@@ -81,68 +81,105 @@
       {"type": "show", "say": "On a number line, the number farther right is greater. Negative 3 is to the right of negative 7, so negative 3 is greater than negative 7.", "show": [{"text": "−7"}, {"text": "−3"}, {"text": "−3 > −7"}]},
       {
         "type": "choose",
-        "say": "Which statement is true?",
-        "options": [{"text": "−5 < −2"}, {"text": "−5 > −2"}, {"text": "−5 = −2"}],
-        "answer": 0,
+        "say": "Jordan says negative 8 is greater than negative 6, because 8 is greater than 6. What would you tell Jordan?",
+        "options": [
+          {"text": "That's right: more is always greater."},
+          {"text": "They are equal, because both are negative."},
+          {"text": "Negative numbers can't be compared."},
+          {"text": "Negative 8 is farther left, so it is less."}
+        ],
+        "answer": 3,
         "hints": [
-          "On a number line, is negative 5 to the left or to the right of negative 2?",
-          "The number farther left is less. Which sign means is less than?"
+          "Put both numbers on a number line. Which one is farther right?",
+          "Think of two winter mornings. Which one is colder?"
         ]
       },
       {
-        "type": "choose",
-        "say": "It is negative 4 degrees at the cabin and negative 9 degrees at the lake. Which statement is true?",
-        "options": [{"text": "−9 °C > −4 °C, so the lake is warmer"}, {"text": "−4 °C < −9 °C, so the cabin is colder"}, {"text": "−4 °C > −9 °C, so the cabin is warmer"}],
-        "answer": 2,
+        "type": "sort",
+        "say": "Sort each statement: true or false?",
+        "bins": [{"text": "True"}, {"text": "False"}],
+        "items": [
+          {"text": "−2 > −20", "bin": 0},
+          {"text": "−4.5 > −4", "bin": 1},
+          {"text": "−3/4 < −1/4", "bin": 0},
+          {"text": "−0.5 < −1", "bin": 1},
+          {"text": "0 > −7", "bin": 0},
+          {"text": "−10 > 1", "bin": 1}
+        ],
         "hints": [
-          "On a thermometer, which temperature is higher up?",
-          "Higher on a thermometer means greater and warmer. Which place is higher?"
+          "Picture both numbers on the floor line. Which one is farther right?",
+          "For two negative numbers, which one is closer to 0? Is that one greater or less?"
         ]
       },
       {
         "type": "order",
         "say": "Put these numbers in order from least to greatest.",
-        "items": [{"text": "−6"}, {"text": "−2.5"}, {"text": "−1/2"}, {"text": "0"}, {"text": "1.75"}],
-        "hints": [
-          "Find the number farthest left on the number line. That is the least.",
-          "For two negative numbers, the one farther from 0 is farther left, so it is less."
-        ]
-      },
-      {
-        "type": "sort",
-        "say": "Sort each statement into true or false.",
-        "bins": [{"text": "True"}, {"text": "False"}],
         "items": [
-          {"text": "−8 < −3", "bin": 0},
-          {"text": "−1 > 0", "bin": 1},
-          {"text": "−4.5 > −4", "bin": 1},
-          {"text": "−2 > −20", "bin": 0},
-          {"text": "−3/4 < −1/4", "bin": 0},
-          {"text": "−10 > 1", "bin": 1}
+          {"text": "−2"},
+          {"text": "−1.2"},
+          {"text": "−3/4"},
+          {"text": "−1/4"},
+          {"text": "0.5"}
         ],
         "hints": [
-          "Picture both numbers on a number line. Which one is farther right?",
-          "The sign must point to the number that is farther left, the smaller one. Does it?"
+          "Which number is farthest left? Which is the only one to the right of 0?",
+          "Is negative 1.2 past negative 1 or before it? Which of the two fractions is closer to 0?"
         ]
       },
       {
         "type": "choose",
-        "say": "One diver is at negative 30 feet and another is at negative 45 feet. Which sentence is true?",
-        "options": [{"text": "−45 > −30, so the second diver is higher"}, {"text": "−30 > −45, so the first diver is closer to the surface"}, {"text": "−30 < −45, so the first diver is deeper"}],
+        "say": "One diver is at negative 30 feet and another is at negative 45 feet. Choose every true sentence.",
+        "options": [
+          {"text": "−30 > −45"},
+          {"text": "−45 > −30"},
+          {"text": "The diver at −30 feet is higher."},
+          {"text": "The diver at −45 feet is higher."},
+          {"text": "−45 < −30"}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "Draw a vertical line with the surface at 0. Which diver is closer to it?",
+          "Higher on the line means greater. Can two of these sentences say the same thing in different ways?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which number is between negative 3 and negative 4?",
+        "options": [{"text": "−2.9"}, {"text": "−3.6"}, {"text": "−4.1"}, {"text": "3.5"}],
         "answer": 1,
         "hints": [
-          "Draw a vertical line with 0 at the surface. Which diver's point is higher?",
-          "Higher on a vertical line means greater. Which diver is higher, and so closer to the surface?"
+          "Is the number to the left of negative 3, or to the right?",
+          "Would it be colder than negative 3 degrees? Would it be warmer than negative 4 degrees?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Five mornings in Winnipeg. Put them in order from coldest to warmest.",
+        "items": [
+          {"text": "−8 °C"},
+          {"text": "−5.5 °C"},
+          {"text": "−3 °C"},
+          {"text": "−0.5 °C"},
+          {"text": "1 °C"}
+        ],
+        "hints": [
+          "Which temperature is lowest on a thermometer?",
+          "Which of the ones below 0 is closest to 0? Is it warmer or colder than the others?"
         ]
       },
       {
         "type": "choose",
-        "say": "Jordan says negative 8 is greater than negative 6 because 8 is greater than 6. What would you tell Jordan?",
-        "options": [{"text": "−8 is to the left of −6, so −8 < −6"}, {"text": "Jordan is right, because 8 is greater than 6"}, {"text": "They are equal, because both are negative"}],
-        "answer": 0,
+        "say": "Which is greater, −0.08 or −0.8, and why?",
+        "options": [
+          {"text": "−0.8, because 8 tenths is more than 8 hundredths."},
+          {"text": "−0.08, because it is closer to 0, so it is farther right."},
+          {"text": "−0.08, because it has more digits."},
+          {"text": "They are equal, because the 0 doesn't change anything."}
+        ],
+        "answer": 1,
         "hints": [
-          "Put both numbers on a number line. Which one is farther left?",
-          "Think of temperatures. Is negative 8 degrees warmer or colder than negative 6 degrees?"
+          "Which is closer to 0: 8 tenths or 8 hundredths?",
+          "On the left side of 0, is the number closer to 0 greater or less?"
         ]
       },
       {

@@ -31,6 +31,9 @@ Everything is household or paper. Keep the number lines and cards in a folder fo
 - Grid paper and a ruler
 - Index cards, sticky notes and a marker
 - Colored pencils in at least two colors
+- A small hand mirror
+- A tall clear glass or pitcher, a paper clip and thread
+- Two dice
 - Play money or slips of paper marked in dollars
 - A deck of playing cards (for one of the games)
 - Paper and a pencil

@@ -79,70 +79,114 @@
     "screens": [
       {"type": "show", "say": "Positive numbers are above 0 and negative numbers are below 0. 5 degrees above zero is 5. 5 degrees below zero is negative 5.", "show": [{"text": "5 °C"}, {"text": "0 °C"}, {"text": "−5 °C"}]},
       {
-        "type": "choose",
-        "say": "Badwater Basin in Death Valley is 282 feet below sea level. Which number gives its elevation?",
-        "options": [{"text": "282 feet"}, {"text": "−282 feet"}, {"text": "0 feet"}],
-        "answer": 1,
+        "type": "sort",
+        "say": "Does each one get a positive number, a negative number or 0?",
+        "bins": [{"text": "Positive"}, {"text": "Negative"}, {"text": "0"}],
+        "items": [
+          {"text": "Spend 12 dollars", "bin": 1},
+          {"text": "Climb 300 feet up a hill", "bin": 0},
+          {"text": "The team gains no yards", "bin": 2},
+          {"text": "A cave 6 meters below sea level", "bin": 1},
+          {"text": "Deposit 40 dollars", "bin": 0},
+          {"text": "The water level stays the same", "bin": 2},
+          {"text": "The temperature drops 6 degrees", "bin": 1}
+        ],
         "hints": [
-          "Is Badwater Basin above sea level or below it?",
-          "Places below sea level get a sign that shows they are under 0. Which sign is that?"
+          "For each one, which way does it go: up, down, or no change?",
+          "Which stories have no change at all? Which ones go out, down or below?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each number to its story.",
+        "items": [
+          {"text": "−12"},
+          {"text": "12"},
+          {"text": "−3"},
+          {"text": "0"}
+        ],
+        "spots": [{"text": "12 floors above the lobby"}, {"text": "3 strokes under par in mini golf"}, {"text": "A diver 12 meters under the surface"}, {"text": "The team ends the play where it began"}],
+        "answer": [2, 0, 1, 3],
+        "layout": "column",
+        "hints": [
+          "What does 0 mean in each story? Is the story above or below that?",
+          "The sign tells which way. The number tells how far. Which story goes 12 down?"
         ]
       },
       {
         "type": "choose",
         "say": "On a Celsius thermometer, what does 0 degrees mean?",
-        "options": [{"text": "There is no temperature at all"}, {"text": "The coldest temperature possible"}, {"text": "The temperature at which water freezes"}],
-        "answer": 2,
-        "hints": [
-          "Can a winter day be colder than 0 degrees Celsius? Then is 0 the coldest possible?",
-          "What happens to a puddle when the air reaches 0 degrees Celsius?"
-        ]
-      },
-      {
-        "type": "sort",
-        "say": "Sort each change. Does it get a positive number or a negative number?",
-        "bins": [{"text": "Positive number"}, {"text": "Negative number"}],
-        "items": [
-          {"text": "Deposit 40 dollars", "bin": 0},
-          {"text": "Spend 12 dollars", "bin": 1},
-          {"text": "Climb 300 feet up a hill", "bin": 0},
-          {"text": "Dive 20 meters down", "bin": 1},
-          {"text": "The temperature drops 6 degrees", "bin": 1},
-          {"text": "Gain 5 yards in football", "bin": 0}
+        "options": [
+          {"text": "There is no temperature"},
+          {"text": "The coldest it can ever get"},
+          {"text": "The temperature where water freezes"},
+          {"text": "Neither warm nor cold weather"}
         ],
-        "hints": [
-          "For each one, ask: does the amount go up or down? In or out?",
-          "Going up, putting in and gaining are positive. Going down, taking out and losing are negative."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Sam's bank account shows a debit of 30 dollars. Lee's shows a credit of 30 dollars. Which is true?",
-        "options": [{"text": "Sam's change is −30 dollars and Lee's is +30 dollars"}, {"text": "Both changes are +30 dollars"}, {"text": "Sam's change is +30 dollars and Lee's is −30 dollars"}],
-        "answer": 0,
-        "hints": [
-          "A debit takes money out of the account. Does that make the balance go up or down?",
-          "Money taken out is a negative change. What kind of change is money put in?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which situation could the number negative 4 describe?",
-        "options": [{"text": "Climbing 4 floors up in a building"}, {"text": "Earning 4 dollars"}, {"text": "A temperature 4 degrees below zero"}],
         "answer": 2,
         "hints": [
-          "A negative number means below 0, down, out or lost. Which option goes that way?",
-          "Climbing up and earning both make an amount bigger. Which one is below 0?"
+          "Can a winter day be colder than 0 degrees Celsius?",
+          "What happens to a puddle when the air stays at 0 degrees Celsius?"
         ]
       },
       {
         "type": "choose",
-        "say": "A submarine is at negative 200 meters and a plane is at 200 meters. What does 0 mean here?",
-        "options": [{"text": "Sea level"}, {"text": "The bottom of the ocean"}, {"text": "The highest point the plane can fly"}],
-        "answer": 0,
+        "say": "Fairbanks is at negative 24 °C, Oslo at negative 4 °C and London at 7 °C. Remy says Fairbanks is the warmest. Why is that wrong?",
+        "options": [
+          {"text": "24 is less than 7."},
+          {"text": "London's number has no sign, so it can't be compared."},
+          {"text": "Negative 24 is far below 0, so it is the coldest."},
+          {"text": "Negative numbers all mean the same cold."}
+        ],
+        "answer": 2,
         "hints": [
-          "These numbers are elevations. Elevation is measured above or below what?",
-          "The submarine is under the water and the plane is above it. What lies between them?"
+          "On a thermometer, which way do you go from 0 to reach negative 24?",
+          "Which of the three cities is lowest on the thermometer? What does low mean for the weather?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Choose every story that negative 5 could describe.",
+        "options": [
+          {"text": "A fever goes down 5 degrees."},
+          {"text": "You find 5 dollars in a pocket."},
+          {"text": "You owe a friend 5 dollars."},
+          {"text": "An elevator stops 5 floors below the street."},
+          {"text": "A plant grows 5 inches."}
+        ],
+        "answer": [0, 2, 3],
+        "hints": [
+          "For each story, does the amount go up or down? In or out?",
+          "Which stories end below where they started, or below 0?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A plane is at 200 meters and a submarine is at negative 200 meters. Which sentence is true?",
+        "options": [
+          {"text": "They are at the same height."},
+          {"text": "Both are 200 meters from sea level, in opposite directions."},
+          {"text": "The submarine is 0 meters from sea level."},
+          {"text": "The plane is 200 meters above the submarine."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What does 0 mean when you measure elevation?",
+          "How far is each one from 0? Then how far apart are they from each other?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A week of money: +10, −4, 0, −3, +5. What does the 0 tell you?",
+        "options": [
+          {"text": "The wallet was empty that day."},
+          {"text": "No money came in or went out that day."},
+          {"text": "All the money was spent that day."},
+          {"text": "Nobody wrote anything down that day."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Each number is a change. What was the change on the day before?",
+          "After +10 and −4, was there still money in the wallet?"
         ]
       },
       {

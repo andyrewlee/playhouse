@@ -78,69 +78,96 @@
       {"type": "show", "say": "Absolute value is distance from 0. Negative 6 is 6 steps from 0, so the absolute value of negative 6 is 6.", "show": [{"text": "|−6| = 6"}, {"text": "|6| = 6"}]},
       {
         "type": "choose",
-        "say": "What is the absolute value of negative 15?",
-        "options": [{"text": "15"}, {"text": "−15"}, {"text": "0"}],
-        "answer": 0,
+        "say": "What is |−15|?",
+        "options": [{"text": "−15"}, {"text": "0"}, {"text": "1/15"}, {"text": "15"}],
+        "answer": 3,
         "hints": [
-          "Absolute value is a distance. Can a distance be negative?",
-          "How many steps is it from negative 15 back to 0?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which two numbers both have an absolute value of 8?",
-        "options": [{"text": "8 and 0"}, {"text": "−8 and 1/8"}, {"text": "8 and −8"}],
-        "answer": 2,
-        "hints": [
-          "Which numbers are exactly 8 steps from 0?",
-          "Count 8 steps right of 0, then 8 steps left of 0. Where do you land?"
+          "The bars ask how far a number is from 0. Can a distance be negative?",
+          "How long would a string be from 0 to negative 15?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort the numbers by their absolute value.",
-        "bins": [{"text": "Distance 5 from 0"}, {"text": "Distance 2.5 from 0"}],
+        "say": "Sort the numbers by how far they are from 0.",
+        "bins": [{"text": "2.5 away"}, {"text": "5 away"}, {"text": "7 away"}],
         "items": [
-          {"text": "−5", "bin": 0},
-          {"text": "5", "bin": 0},
-          {"text": "−2.5", "bin": 1},
-          {"text": "2 1/2", "bin": 1},
-          {"text": "−(−5)", "bin": 0},
-          {"text": "−5/2", "bin": 1}
+          {"text": "−5", "bin": 1},
+          {"text": "−2.5", "bin": 0},
+          {"text": "7", "bin": 2},
+          {"text": "−(−5)", "bin": 1},
+          {"text": "−5/2", "bin": 0},
+          {"text": "−7", "bin": 2},
+          {"text": "2 1/2", "bin": 0}
         ],
         "hints": [
-          "Ignore the sign and ask how far each number is from 0.",
-          "Write the fractions and brackets as plain numbers first: 2 1/2 and 5/2 are both 2.5."
+          "Which side of 0 is each number on? Does the side change how far away it is?",
+          "Write the fractions as decimals first. How many halves are in 5/2?"
         ]
       },
       {
         "type": "choose",
-        "say": "Kai's bank balance is negative 40 dollars. How much does Kai owe?",
-        "options": [{"text": "−40 dollars"}, {"text": "40 dollars"}, {"text": "Nothing, because the balance is below 0"}],
+        "say": "Which numbers make this true: |?| = 8? Choose every one.",
+        "options": [{"text": "−8"}, {"text": "0"}, {"text": "1/8"}, {"text": "8"}, {"text": "16"}],
+        "answer": [0, 3],
+        "hints": [
+          "Pinch a string 8 steps long and hold one end on 0. Where can the other end reach?",
+          "Did you look on both sides of 0?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kai's bank balance is negative 40 dollars. How much does Kai owe, and how do you write it?",
+        "options": [
+          {"text": "−40 dollars, because |−40| = −40"},
+          {"text": "40 dollars, because |−40| = 40"},
+          {"text": "0 dollars, because the balance is below 0"},
+          {"text": "80 dollars, because |−40| = 40 + 40"}
+        ],
         "answer": 1,
         "hints": [
-          "A negative balance means Kai owes money. How far is the balance from 0?",
-          "The size of a debt is the absolute value of the balance. What is that here?"
+          "What does the minus sign tell you about Kai's money? What does the 40 tell you?",
+          "How far is Kai's balance from owing nothing?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which is true about absolute value?",
-        "options": [{"text": "It is always the opposite of the number"}, {"text": "It is always less than the number"}, {"text": "It is never negative"}],
+        "say": "What is −|5|?",
+        "options": [{"text": "5"}, {"text": "0"}, {"text": "−5"}, {"text": "There is no answer."}],
         "answer": 2,
         "hints": [
-          "Absolute value is a distance. Try the absolute value of 4: is it the opposite of 4? Is it less than 4?",
-          "Can you ever be a negative distance away from something?"
+          "Is the minus sign inside the bars or outside them?",
+          "Find the absolute value first. Then what does the minus sign tell you to do?"
         ]
       },
       {
         "type": "choose",
         "say": "A submarine is at negative 250 meters and a hilltop is at 180 meters. Which is farther from sea level?",
-        "options": [{"text": "The hilltop, because 180 > −250"}, {"text": "The submarine, because |−250| = 250 and 250 > 180"}, {"text": "They are the same distance from sea level"}],
-        "answer": 1,
+        "options": [
+          {"text": "The hilltop, because 180 > −250"},
+          {"text": "The hilltop, because it is above sea level"},
+          {"text": "The submarine, because |−250| > |180|"},
+          {"text": "The submarine, because −250 > 180"},
+          {"text": "They are the same distance"}
+        ],
+        "answer": 2,
         "hints": [
-          "Farther from sea level is about distance from 0, not about which is higher. Which tool measures distance from 0?",
-          "Find the absolute value of each elevation, then compare those."
+          "Is the question about which one is higher, or about how far each is from 0?",
+          "Find both distances from 0. Then check that the reason is true too."
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these numbers in order from the closest to 0 to the farthest from 0.",
+        "items": [
+          {"text": "−1.5"},
+          {"text": "2"},
+          {"text": "−2.5"},
+          {"text": "3"},
+          {"text": "−3.5"}
+        ],
+        "hints": [
+          "Cover the signs for a moment. What does each number tell you about distance?",
+          "Which two numbers are less than 2 1/4 away from 0? Which of them is closer?"
         ]
       },
       {

@@ -85,68 +85,84 @@
         "say": "This number line goes from negative 5 to 5. Fill in the missing numbers.",
         "from": -5,
         "to": 5,
+        "step": 1,
         "missing": [-4, -1, 3],
-        "options": [-4, -1, 3, 4, 1],
+        "options": [-4, -3, -1, 1, 3, 4],
         "hints": [
-          "Numbers to the left of 0 are negative. Count left from 0 one step at a time.",
-          "Each number on the left matches its opposite on the right. Look across 0 for a partner."
+          "Start at 0 and count left, one step at a time. What do the numbers there have in front?",
+          "Look across 0 for each number's partner. Which numbers have no partner showing yet?"
         ]
       },
       {
         "type": "choose",
-        "say": "What is the opposite of negative 7?",
-        "options": [{"text": "−7"}, {"text": "7"}, {"text": "0"}],
+        "say": "What is −(−7)?",
+        "options": [{"text": "−14"}, {"text": "−7"}, {"text": "0"}, {"text": "7"}],
+        "answer": 3,
+        "hints": [
+          "Read it as 'the opposite of negative 7'. Which side of 0 is negative 7 on?",
+          "Put a coin on 7 and jump it across 0 once for each minus sign. Where does it stop?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is −(−(−2.5))?",
+        "options": [{"text": "−7.5"}, {"text": "−2.5"}, {"text": "2.5"}, {"text": "7.5"}],
         "answer": 1,
         "hints": [
-          "Is negative 7 to the left of 0 or to the right of 0?",
-          "The opposite is the same distance from 0 on the other side. Which side is that?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "What number is the opposite of the opposite of 9?",
-        "options": [{"text": "−9"}, {"text": "0"}, {"text": "9"}],
-        "answer": 2,
-        "hints": [
-          "Start with the inside. What is the opposite of 9?",
-          "Now flip that number across 0 one more time. Where do you land?"
+          "Start with 2.5. How many times will the coin jump across 0?",
+          "Say each stop out loud. Which side is the coin on after an odd number of jumps?"
         ]
       },
       {
         "type": "sort",
         "say": "Where is each number: left of 0, right of 0, or at 0?",
-        "bins": [{"text": "Left of 0"}, {"text": "Right of 0"}, {"text": "At 0"}],
+        "bins": [{"text": "Left of 0"}, {"text": "At 0"}, {"text": "Right of 0"}],
         "items": [
-          {"text": "−6", "bin": 0},
-          {"text": "−(−2)", "bin": 1},
-          {"text": "the opposite of 0", "bin": 2},
           {"text": "the opposite of 8", "bin": 0},
-          {"text": "11", "bin": 1},
-          {"text": "−(−(−1))", "bin": 0}
+          {"text": "−(−2)", "bin": 2},
+          {"text": "the opposite of 0", "bin": 1},
+          {"text": "−(−(−1))", "bin": 0},
+          {"text": "the opposite of −3/4", "bin": 2},
+          {"text": "−(−(−(−6)))", "bin": 2}
         ],
         "hints": [
           "Read each minus sign as 'the opposite of' and work from the inside out.",
-          "Every flip across 0 changes the side. Two flips bring a number back to the side it started on."
+          "How many times does each number get flipped across 0? What do two flips do?"
         ]
       },
       {
         "type": "choose",
-        "say": "Ana says 0 has no opposite. Is Ana right?",
-        "options": [{"text": "No. 0 is its own opposite."}, {"text": "Yes. Only positive numbers have opposites."}, {"text": "No. The opposite of 0 is 1."}],
+        "say": "Teddy says: The opposite of a number is always negative. Choose every number that proves Teddy wrong.",
+        "options": [{"text": "−4"}, {"text": "0"}, {"text": "3"}, {"text": "−1/2"}, {"text": "10"}],
+        "answer": [0, 1, 3],
+        "hints": [
+          "Find the opposite of each number. Is it negative?",
+          "Think about numbers that start on the left. Where do they land? And what about the number that doesn't move?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Two hikers start at 0 and walk the same distance in opposite directions. They end up 18 miles apart. Where are they?",
+        "options": [{"text": "−18 and 18"}, {"text": "0 and 18"}, {"text": "−9 and 9"}, {"text": "−9 and 18"}],
+        "answer": 2,
+        "hints": [
+          "Draw a number line with 0 in the middle. How far is each hiker from 0?",
+          "If one walked 18 miles and the other walked 18 miles too, how far apart would they be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentence is always true about a number and its opposite?",
+        "options": [
+          {"text": "They are the same distance from 0."},
+          {"text": "One of them is bigger by 1."},
+          {"text": "They are both on the same side of 0."},
+          {"text": "The number is positive and its opposite is negative."}
+        ],
         "answer": 0,
         "hints": [
-          "How far is 0 from 0? Then how far from 0 must its opposite be?",
-          "Which number is no distance at all from 0?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which pair of numbers are opposites?",
-        "options": [{"text": "−3 and −(−(−3))"}, {"text": "−3.5 and 3.5"}, {"text": "2 and 1/2"}],
-        "answer": 1,
-        "hints": [
-          "Opposites are on different sides of 0. Which pairs have one number on each side?",
-          "Work out −(−(−3)) from the inside. Is it on the same side as −3?"
+          "Test each sentence with 6. Then test it with negative 6.",
+          "Now test it with 0. Which sentence still works?"
         ]
       },
       {

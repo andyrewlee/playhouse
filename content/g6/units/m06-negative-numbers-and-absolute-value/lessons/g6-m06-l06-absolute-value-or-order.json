@@ -79,69 +79,104 @@
       {"type": "show", "say": "A balance less than negative 30 dollars is a debt of more than 30 dollars. For negative numbers, order and size point opposite ways.", "show": [{"text": "−50 < −30"}, {"text": "|−50| > |−30|"}]},
       {
         "type": "choose",
-        "say": "Which balance shows a debt of more than 30 dollars?",
-        "options": [{"text": "−25 dollars"}, {"text": "+30 dollars"}, {"text": "−45 dollars"}],
-        "answer": 2,
+        "say": "Last week the balance was negative 30 dollars. Now it is negative 60 dollars. Choose every true sentence.",
+        "options": [
+          {"text": "The balance is greater now."},
+          {"text": "The balance is less now."},
+          {"text": "The debt is bigger now."},
+          {"text": "The debt is smaller now."}
+        ],
+        "answer": [1, 2],
         "hints": [
-          "A debt is a negative balance. Which balances are negative?",
-          "For each negative balance, how far is it from 0? Which distance is more than 30?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "These statements are about negative 12 and negative 4. Which two statements are both true?",
-        "options": [{"text": "−12 < −4 and |−12| > |−4|"}, {"text": "−12 > −4 and |−12| > |−4|"}, {"text": "−12 < −4 and |−12| < |−4|"}],
-        "answer": 0,
-        "hints": [
-          "First the order: which number is farther left on the number line?",
-          "Now the absolute values: which number is farther from 0?"
+          "Where are the two balances on the number line? Which is farther left?",
+          "Which stack of IOUs is taller, the one for last week or the one for now?"
         ]
       },
       {
         "type": "sort",
         "say": "Is each statement about order or about absolute value?",
-        "bins": [{"text": "About order"}, {"text": "About absolute value"}],
+        "bins": [{"text": "Order: where is it?"}, {"text": "Absolute value: how far from 0?"}],
         "items": [
-          {"text": "It is colder today than yesterday", "bin": 0},
-          {"text": "The diver is more than 20 meters below the surface", "bin": 1},
-          {"text": "The balance dropped below −30 dollars", "bin": 0},
-          {"text": "The debt is greater than 30 dollars", "bin": 1},
-          {"text": "−7 °C is warmer than −10 °C", "bin": 0},
-          {"text": "The temperature is 15 degrees away from zero", "bin": 1}
+          {"text": "It is colder today than yesterday.", "bin": 0},
+          {"text": "The diver is more than 20 meters below the surface.", "bin": 1},
+          {"text": "The balance dropped below −30 dollars.", "bin": 0},
+          {"text": "The debt is greater than 30 dollars.", "bin": 1},
+          {"text": "−7 °C is warmer than −10 °C.", "bin": 0},
+          {"text": "The mine goes 90 meters deep.", "bin": 1}
         ],
         "hints": [
-          "Does the statement say which is higher, lower, warmer or colder? Or does it say how big or how far?",
-          "Words like below, colder and warmer compare positions. Words like more than 20 meters, debt and away from zero describe a size."
+          "Does it compare places on the number line, or does it give a size?",
+          "Could the size in the sentence be measured with a string from 0?"
         ]
       },
       {
         "type": "choose",
-        "say": "The temperature is less than negative 10 degrees. Which must be true?",
-        "options": [{"text": "It is less than 10 degrees below zero"}, {"text": "It is more than 10 degrees below zero"}, {"text": "It is between negative 10 and 0 degrees"}],
+        "say": "Which pair of statements is true for negative 12 and negative 4?",
+        "options": [
+          {"text": "−12 > −4 and |−12| > |−4|"},
+          {"text": "−12 < −4 and |−12| > |−4|"},
+          {"text": "−12 < −4 and |−12| < |−4|"},
+          {"text": "−12 > −4 and |−12| < |−4|"}
+        ],
         "answer": 1,
         "hints": [
-          "Name a temperature that is less than negative 10. Is it above or below negative 10 on a thermometer?",
-          "How far below zero is the temperature you named?"
+          "First the order: which number is farther left?",
+          "Then the distance: which number is farther from 0?"
         ]
       },
       {
         "type": "choose",
-        "say": "Riley says negative 60 feet is greater than negative 20 feet because 60 is bigger. What is a correct way to say what Riley means?",
-        "options": [{"text": "−60 feet is deeper: |−60| > |−20|, but −60 < −20"}, {"text": "−60 > −20, so negative 60 feet is higher"}, {"text": "|−60| < |−20|, so negative 60 feet is closer to sea level"}],
-        "answer": 0,
+        "say": "The temperature is less than negative 10 degrees. Choose every temperature it could be.",
+        "options": [{"text": "−8 °C"}, {"text": "−10 °C"}, {"text": "−10.5 °C"}, {"text": "−23 °C"}, {"text": "12 °C"}],
+        "answer": [2, 3],
         "hints": [
-          "Is negative 60 feet higher or lower than negative 20 feet?",
-          "Which elevation is farther from sea level? That is a statement about absolute value."
+          "Which way do you go from negative 10 on a thermometer to find less?",
+          "Does 'less than negative 10' include negative 10 itself?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which account is in more debt, a balance of negative 75 dollars or negative 120 dollars?",
-        "options": [{"text": "−75 dollars, because −75 > −120"}, {"text": "They are in the same amount of debt"}, {"text": "−120 dollars, because |−120| > |−75|"}],
+        "say": "A shipwreck is deeper than 20 meters. Which describes its elevation?",
+        "options": [
+          {"text": "elevation > −20"},
+          {"text": "elevation < −20"},
+          {"text": "elevation > 20"},
+          {"text": "elevation = −20"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Name a depth deeper than 20 meters. What number is its elevation?",
+          "On a vertical line, is that spot above or below negative 20?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Riley says negative 60 feet is greater than negative 20 feet, because 60 is bigger. What does Riley probably mean?",
+        "options": [
+          {"text": "−60 feet is higher, since −60 > −20."},
+          {"text": "−60 feet is closer to the surface, since |−60| < |−20|."},
+          {"text": "−60 feet is deeper, since |−60| > |−20|."},
+          {"text": "Both are the same depth, since both are negative."}
+        ],
         "answer": 2,
         "hints": [
-          "More debt is about the size of the amount owed. Is that order or absolute value?",
-          "Find how far each balance is from 0. Which is farther?"
+          "Riley noticed that 60 is bigger. Is 60 a place on the line or a distance?",
+          "Which spot is farther from the surface? Which spot is lower?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A bank wants to alert people who owe more than 50 dollars. Which rule works?",
+        "options": [
+          {"text": "Alert if balance > −50"},
+          {"text": "Alert if balance < −50"},
+          {"text": "Alert if balance < 50"},
+          {"text": "Alert if |balance| > 50"}
+        ],
+        "answer": 1,
+        "hints": [
+          "Test each rule with a balance of negative 80 dollars. Should that person get an alert?",
+          "Now test each rule with a balance of 90 dollars, and with negative 20. Who should not get an alert?"
         ]
       },
       {
