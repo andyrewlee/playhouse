@@ -7,7 +7,6 @@
  * and the records don't know of it.
  */
 import type { CourseLesson, CourseLevel } from "./course"
-import { LEVEL_IDS } from "./levels"
 import { counting, ticked, type LogEntry } from "./log"
 import {
 	addDays,
