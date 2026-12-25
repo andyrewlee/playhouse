@@ -164,7 +164,7 @@
         ],
         "hints": [
           "Does the phrase happen once, at the start, or again for every pizza?",
-          "Starting amounts belong with x = 0. Amounts for each pizza belong with the rate."
+          "Try 0 pizzas, then 1, then 2. Which part of the price is there every time, and which part grows?"
         ]
       },
       {

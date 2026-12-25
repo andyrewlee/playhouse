@@ -106,7 +106,7 @@
         ],
         "hints": [
           "Find how much each list changes from one number to the next. Are the jumps the same each time?",
-          "Same jump every time, up or down, means linear. Jumps that grow or shrink mean nonlinear."
+          "Picture each list as dots, one step across each time. If every jump is the same size, what do the dots make? What if the jumps grow or shrink?"
         ]
       },
       {

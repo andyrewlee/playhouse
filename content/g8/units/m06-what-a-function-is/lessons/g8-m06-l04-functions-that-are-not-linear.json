@@ -78,7 +78,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Not every function is linear. The area of a square, A = s², goes up by 3, then 5, then 7 for equal steps in s, so its points are not on a straight line.", "show": [{"text": "s: 1, 2, 3, 4"}, {"text": "A: 1, 4, 9, 16"}, {"text": "up 3, then 5, then 7"}]},
+      {"type": "show", "say": "Not every function is linear. A block staircase needs 1 block for 1 step, 3 for 2 steps, 6 for 3 steps and 10 for 4. The blocks go up by 2, then 3, then 4, so the points are not on a straight line.", "show": [{"text": "steps: 1, 2, 3, 4"}, {"text": "blocks: 1, 3, 6, 10"}, {"text": "up 2, then 3, then 4"}]},
       {
         "type": "sort",
         "say": "Sort each function: linear or not linear?",
