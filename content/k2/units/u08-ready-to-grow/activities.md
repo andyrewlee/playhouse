@@ -190,6 +190,6 @@ Pure sounds reminder: hold stretchy sounds ("mmm", "sss", "fff"); say stop sound
 2. **Say:** "Ladies and gentlemen, welcome to the Look How I've Grown Show! Our star started Pre-K 4 knowing a few letters. Now watch!"
 3. After each act, the audience claps. Between acts, tell one specific thing you noticed: "Remember when 'b' and 'd' were so tricky? Now look!"
 4. End with the certificate or crown and the celebration snack. **Say:** "You worked so hard this year. You grew so much. You're ready for Kindergarten!"
-**Make it easier:** 2 or 3 acts only, and do them with your child.
+**Make it easier:** 2 or 3 acts only, and do them with your child. If being watched is too much, the audience is one stuffed animal, or you film an act and the family watches it later.
 **Make it harder:** Your child is also the announcer and introduces each act.
 **Why it works:** Looking back at real progress, with specific praise for effort, builds pride and a love of learning more than any prize could.

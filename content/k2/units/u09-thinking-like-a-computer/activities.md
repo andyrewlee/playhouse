@@ -89,7 +89,7 @@ Hands-on games for Day 3 of each lesson, for the Unit 9 check and for any time. 
 1. Put on the computer mask. **Say:** "I'm a guessing computer. I guess the next word. Sometimes I'm wrong."
 2. Start a rhyme and stop. Your child guesses first, then the computer guesses. Make some of your guesses silly ("Humpty Dumpty sat on a... cake").
 3. Check each guess in the book together. **Say:** "Who was right? How do we know?" A right guess earns a counter. Catching a wrong computer guess earns them a bonus counter.
-4. Swap: they wear the mask and you guess first. The player with more counters after 6 rhymes wins, and the loser says the rule out loud: "Computers can be wrong, so we check with a grown-up."
+4. Swap: they wear the mask and you guess first. Count the counters after 6 rhymes, then say the rule out loud together: "Computers can be wrong, so we check with a grown-up."
 **Make it easier:** Show 2 picture cards for each last word: the right one and a silly one.
 **Make it harder:** Use everyday sentences ("We brush our..."). Talk about how more than one word can fit, so a guess is not always the only answer.
 **Why it works:** Filling in the last word of a familiar rhyme is a dialogic reading prompt that builds language [Whitehurst et al. 1988] and rhyme awareness [NELP 2008].

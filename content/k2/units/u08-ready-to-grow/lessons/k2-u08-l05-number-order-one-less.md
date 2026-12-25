@@ -93,8 +93,8 @@ The Kindergarten standards ask children to count forward from any number instead
 
 ## If it's easy (extend)
 
-1. **Count on past 10.** Start on 12 on the number path and count on to 20.
-2. **One less without objects.** "What's one less than 9? Than 6?" Then check on the path.
+1. **Count on past 10.** Start on 12 on the number path and count on to 20. If that is easy, start at 47 and stop at 53, with no path.
+2. **One less without objects.** "What's one less than 9? Than 6?" Then check on the path. Too easy? One less than 20, 30 and 50.
 3. **Two steps.** "Frog is on 7. One less, then one less again. Where is Frog?"
 
 ## Computer science twist

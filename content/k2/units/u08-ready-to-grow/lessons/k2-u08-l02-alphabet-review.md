@@ -54,7 +54,7 @@ Knowing letter names and sounds is one of the strongest early predictors of late
 
 ### You do: your child's turn (3 min)
 **Say:** "Now you fish alone. I'll be the basket keeper. How many can you catch before the timer beeps?"
-**Do:** Set a 3-minute timer. Your child fishes while you sort into baskets. Save any cards left for Day 2.
+**Do:** Set a 3-minute timer. If a clock makes your child freeze, skip it and say, "Catch ten!" Your child fishes while you sort into baskets. Save any cards left for Day 2.
 **Listen for:** Which letters go to still growing. Write them on the sticky note. For many children this is 0 to 5 letters.
 
 ### Wrap-up (1 min)
