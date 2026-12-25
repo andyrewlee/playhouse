@@ -12,6 +12,7 @@ The Grade 5 standard asks your child to solve real problems by graphing points i
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m10-l03-cards-to-cut.pdf), or write them by hand.
 - On graph paper, draw a plane numbered 0 to 10. Label the x-axis "east (blocks)" and the y-axis "north (blocks)", add arrows marked E and N, write "1 unit = 1 block", and tape it to the table.
 - Six small objects to stand for buildings, such as LEGO bricks, bottle caps or game pieces, and six sticky note flags: town square, school, library, pool, bakery, park.
 - A toy car or a coin to drive the streets.

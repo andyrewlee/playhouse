@@ -20,6 +20,7 @@ A web is good for predicting. Think of a hanging mobile. Snip one string, and pi
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-s02-l03-cards-to-cut.pdf), or write them by hand.
 - 10 index cards marked: *air and water*, *soil*, *grass*, *oak tree*, *caterpillar*, *mouse*, *spider*, *robin*, *hawk*, *fungi and bacteria*. Your child can add a small sketch to each.
 - A ball of string or yarn, scissors and tape.
 - A big sheet of paper, or a floor you can tape on.

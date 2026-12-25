@@ -10,8 +10,9 @@ Partial products from Grade 4 show every piece but take a lot of writing. The st
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m03-l01-cards-to-cut.pdf), or write them by hand.
 - Play money from any board game, or paper slips you cut and mark: 20 slips marked $1, 16 marked $10, 10 marked $100 and 2 marked $1,000.
 - A money mat: a large sheet of paper with four columns labeled Thousands, Hundreds, Tens and Ones.
 - Grid paper, or lined paper turned sideways so the lines make columns. One digit goes in each box.

@@ -10,8 +10,9 @@ In grade 4 your child saw that one shape can be in several groups. Now they lear
 
 ## Prep
 
-About 15 minutes.
+About 11 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m10-l05-cards-to-cut.pdf), or write them by hand.
 - Someone to play Teddy: a stuffed animal, an action figure or, if your child is past that, an empty chair.
 - A square sticky note, a square cracker or coaster, a hardcover book, an envelope and a playing card.
 - Four palm-sized shape cards cut from paper or a cereal box with a ruler: a rhombus with no right angles, a slanted parallelogram with unequal sides, a trapezoid with exactly one pair of parallel sides, and a four-sided shape with no parallel sides.

@@ -12,6 +12,7 @@ Real information arrives mixed: a forecaster talks over a map, a museum sign pai
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w03-l06-cards-to-cut.pdf), or write them by hand.
 - Read What Our Garden Taught Us to yourself once so you can read it aloud smoothly.
 - Copy the harvest table and the garden map (below) large on separate sheets. Keep the map hidden.
 - Three small kitchen things to stand for the crops, such as a lettuce leaf, a green bean and a cherry tomato, or three bottle caps labeled L, B and T.

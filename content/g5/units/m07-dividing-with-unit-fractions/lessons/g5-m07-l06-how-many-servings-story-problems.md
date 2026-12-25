@@ -10,8 +10,9 @@ This last lesson brings both kinds of division together in stories. Choosing the
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m07-l06-cards-to-cut.pdf), or write them by hand.
 - About 2 1/2 cups of dry cereal in its box, a 1 cup measure, a 1/4 cup measure, 8 small zip bags, a mixing bowl and 2 small bowls.
 - Write these stories on index cards, one per card:
   - "A ribbon is 5 meters long. It is cut into pieces 1/2 meter long. How many pieces are there?"

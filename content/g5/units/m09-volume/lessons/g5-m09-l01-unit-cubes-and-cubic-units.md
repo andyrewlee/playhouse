@@ -10,8 +10,9 @@ Your child already measures length in one direction and area in two. Volume adds
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m09-l01-cards-to-cut.pdf), or write them by hand.
 - On grid paper with 1-inch squares (or plain paper you rule into 1-inch squares), draw a cube net: a column of 4 squares with one extra square on each side of the second square. Draw two nets.
 - Set out scissors, tape, a ruler and a pencil.
 - For the hook, put four things in a row on the table: a die, a sticky note, a domino (or a rectangular eraser) and a cube-shaped tissue box (or any box that is close to a cube).

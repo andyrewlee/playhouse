@@ -18,8 +18,9 @@ And the gains don't land evenly. When shoes made overseas get cheap, shoppers ar
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-h04-l02-cards-to-cut.pdf), or write them by hand.
 - 4 barter cards for Step 1: *Baker: has bread, wants fish. Fisher: has fish, wants shoes. Shoemaker: has shoes, wants eggs. Farmer: has eggs, wants bread.*
 - 4 slips with the goods on them, and 4 coins.
 - A world map or globe, and 10 small sticky notes.

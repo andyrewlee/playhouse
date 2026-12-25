@@ -10,8 +10,9 @@ Grade 5 stories, poems and even science books lean on comparisons. A child who r
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l02-l04-cards-to-cut.pdf), or write them by hand.
 - Write the three-question card and keep it on the table: 1. What is compared? 2. What do they share? 3. What does it mean here?
 - Put five objects in a bag: a rock, a dry sponge, an ice cube in a cup, a spoon or small mirror you can see your face in, and a feather.
 - Write these sentences on cards, one per card:

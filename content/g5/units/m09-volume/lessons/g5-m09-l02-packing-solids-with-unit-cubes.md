@@ -10,8 +10,9 @@ In lesson 1 your child met the unit cube. Now they pack and count. Two condition
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m09-l02-cards-to-cut.pdf), or write them by hand.
 - Gather about 30 same-size cubes (dice, sugar cubes or square building blocks).
 - Find a small open container whose bottom takes a neat rectangle of cubes, such as a gift box or a soap box with the top cut off. If nothing fits, stand four books around a 3 by 4 patch of table as walls.
 - Have grid paper, colored pencils, paper and a pencil.

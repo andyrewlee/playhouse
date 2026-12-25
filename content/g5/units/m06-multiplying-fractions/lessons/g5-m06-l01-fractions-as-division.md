@@ -12,6 +12,7 @@ Until now a fraction was part of a whole, and a division had a whole-number answ
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m06-l01-cards-to-cut.pdf), or write them by hand.
 - Cut 10 paper circles the same size by tracing a small plate. These are the pizzas.
 - Line up 4 stuffed animals or action figures on the table as the hungry friends.
 - Write on index cards: "3 pizzas, 4 friends", "2 pizzas, 3 friends", "5 pizzas, 4 friends", "50 pounds, 8 bags" and "17/5".

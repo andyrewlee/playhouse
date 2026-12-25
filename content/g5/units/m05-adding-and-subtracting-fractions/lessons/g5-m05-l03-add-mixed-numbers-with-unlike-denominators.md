@@ -10,8 +10,9 @@ Real measurements are rarely tidy: a board is 3 3/4 feet long, a recipe needs 1 
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 6 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m05-l03-cards-to-cut.pdf), or write them by hand.
 - A tape measure marked in feet and inches, a ball of string or yarn, scissors and masking tape.
 - A sheet with two columns headed "Wholes" and "Fractions" (the Wholes and Fractions table).
 - For the games: 12 index cards with one mixed number each: 1 1/2, 1 1/3, 2 2/3, 1 1/4, 2 3/4, 1 5/6, 2 1/6, 3 1/2, 1 3/8, 2 5/8, 3 1/4, 1 2/3. Then 12 more cards for Mixed Number Match-Up (see Hands-on activities).

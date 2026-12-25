@@ -18,8 +18,9 @@ So how do we know all this? Partly from things: roads, storehouses and hundreds 
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-h01-l03-cards-to-cut.pdf), or write them by hand.
 - A piece of string or yarn about 50 centimeters long. Tie on it, from the top: 3 knots close together, a gap, 2 knots, a gap, then 5 knots near the bottom end. This is your "message".
 - 8 more strings of about 40 centimeters, and a longer one to hang some of them from. Tie three of them ahead of time for Step 4: 316, 240 and 58.
 - 3 index cards, copied from Day 2, Step 3.

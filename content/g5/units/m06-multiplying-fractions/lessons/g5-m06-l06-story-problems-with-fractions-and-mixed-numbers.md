@@ -10,8 +10,9 @@ This lesson brings the unit together in problems people really meet: scaling rec
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m06-l06-cards-to-cut.pdf), or write them by hand.
 - Measuring cups (1/3 cup and 1 cup at least), a pitcher or big bowl, and water in a jug. Work over the sink or a towel.
 - A pancake recipe that makes about 8 pancakes. If its milk isn't 2/3 cup, tell the story with 2/3 cup anyway.
 - A few paper strips split into thirds and a few split into halves.

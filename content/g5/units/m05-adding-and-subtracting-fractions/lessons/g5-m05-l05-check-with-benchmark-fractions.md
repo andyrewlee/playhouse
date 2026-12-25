@@ -10,8 +10,9 @@ Your child can now add and subtract any fractions, but one slip, like adding top
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m05-l05-cards-to-cut.pdf), or write them by hand.
 - A roll of painter's or masking tape: stick an 8-foot line along the floor of a hallway or room.
 - Five sticky notes labeled 0, 1/2, 1, 1 1/2 and 2, and a marker.
 - Eight index cards with one fraction each: 5/8, 1/10, 4/7, 9/10, 2/5, 5/6, 3/8, 7/12.

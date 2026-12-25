@@ -20,6 +20,7 @@ The groups of stars that we call **constellations** keep the same patterns, year
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-s04-l04-cards-to-cut.pdf), or write them by hand.
 - A lamp without its shade, in the middle of a room that you can darken. It gets hot, so nobody touches it.
 - 4 sheets of paper, each with a big star pattern in dots. **Orion:** three stars close together in a slanting row, with two bright stars above and two below. **Leo:** a backward question mark with a triangle to its left. **Scorpius:** a long letter J, like a fishhook. **Pegasus:** a big square.
 - Tape them to the four walls in this order, going around the room counterclockwise (to your left as you face the walls): Orion, Leo, Scorpius, Pegasus.

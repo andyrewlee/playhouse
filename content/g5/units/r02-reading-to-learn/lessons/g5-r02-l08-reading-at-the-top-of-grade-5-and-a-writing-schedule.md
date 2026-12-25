@@ -10,6 +10,7 @@ By the end of grade 5, your child is expected to read the hardest texts of the g
 
 ## Prep
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-r02-l08-cards-to-cut.pdf), or write them by hand.
 - Read both texts yourself, then print them in large type. (6 min)
 - Write the four hook sentences from Step 1 on an index card. (2 min)
 - Make the fix-up menu on a card: Reread. Read ahead to the end of the paragraph. Use the words around a hard word. Say the sentence in your own words. Picture it. Ask a question, then read on for the answer. (2 min)

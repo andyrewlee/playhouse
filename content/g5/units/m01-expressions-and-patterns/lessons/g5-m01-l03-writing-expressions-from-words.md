@@ -10,8 +10,9 @@ This is translating, from everyday words into the exact language of math and bac
 
 ## Prep
 
-About 5 minutes.
+About 3 minutes if you print the cards, 9 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m01-l03-cards-to-cut.pdf), or write them by hand.
 - About 40 pieces of dry cereal or dried pasta, and a small cup.
 - Crayons in two colors, paper and a pencil.
 - For the game: 12 index cards and a marker. Write a calculation in words on each card with points in the corner: 1 for one step ("subtract 7 from 20"), 2 for two steps ("add 6 and 4, then multiply by 3"), 3 for a "sum of" or "difference of" card.

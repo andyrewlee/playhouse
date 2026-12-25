@@ -10,8 +10,9 @@ Context clues and word parts give a guess; sometimes your child needs to be sure
 
 ## Prep
 
-About 12 minutes.
+About 8 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l02-l03-cards-to-cut.pdf), or write them by hand.
 - Copy this dictionary entry onto an index card:
 
   **pres·ent**

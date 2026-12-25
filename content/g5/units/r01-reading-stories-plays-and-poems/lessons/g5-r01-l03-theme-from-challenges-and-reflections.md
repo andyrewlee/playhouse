@@ -10,8 +10,9 @@ Grade 5 points to where themes most often hide: in how a character handles a cha
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-r01-l03-cards-to-cut.pdf), or write them by hand.
 - Read The Crack and Willow yourself once, the poem aloud. Print both in large type. (5 min)
 - Find two bendable things: a stick of dry spaghetti and a plastic straw (a pipe cleaner or a strip of cardboard also works). (1 min)
 - Write five events on paper strips, one per strip, and shuffle them: Anika practices the solo for three months. Her high note cracks at the concert. She keeps playing to the end. Daniel and her grandmother praise her for going on. On Monday she practices the high note again. (2 min)

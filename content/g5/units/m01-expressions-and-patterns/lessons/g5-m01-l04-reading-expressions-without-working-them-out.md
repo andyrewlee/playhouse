@@ -10,8 +10,9 @@ The standard's own example is that 3 × (18,932 + 921) is three times as large a
 
 ## Prep
 
-About 5 minutes, out of your child's sight.
+About 3 minutes if you print the cards, 6 if you write them, out of your child's sight.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m01-l04-cards-to-cut.pdf), or write them by hand.
 - Four mugs your child can't see into. Count 16 dried pasta pieces into each of three of them, and don't say how many. Leave the fourth empty.
 - A sticky note and a marker.
 - Paper and a pencil. Put the calculator away: today nobody works anything out until Step 5.

@@ -10,8 +10,9 @@ Fifth grade science and social studies books use the words of experts: hydrogen,
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-f01-l02-cards-to-cut.pdf), or write them by hand.
 - Root cards: each root on its own index card, with its meaning on the back. Greek: bio (life), geo (earth), therm (heat), hydr (water), chron (time), log or logy (word, study of), meter (measure), micro (small), scope (look at), photo (light), plus a graph (write) card from last year. Latin: ject (throw), scrib or script (write), duc or duct (lead), mit or miss (send), vert or vers (turn), cred (believe).
 - Three small cards with just the letter o, for joining Greek parts, and one with the letter y, for the end of geography.
 - On a sheet of paper, four words in a row for the hook: microscope, microwave, telescope, thermometer.

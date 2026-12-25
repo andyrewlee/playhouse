@@ -12,6 +12,7 @@ Last lesson your child gave two fractions the same size pieces. Now that pays of
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m05-l02-cards-to-cut.pdf), or write them by hand.
 - A clear liquid measuring cup with cup marks (1/4, 1/3, 1/2, 2/3, 3/4 and 1 cup), a 1/2 cup measure and a 1/3 cup measure.
 - A jug of water and a tray or the sink to pour over. Dry rice works too.
 - A strip of masking tape stuck down the side of the clear cup, and a marker.

@@ -10,8 +10,9 @@ Fifth grade books are full of words with these endings: population, explosion, t
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-f01-l01-cards-to-cut.pdf), or write them by hand.
 - A cereal box, cracker box or soup can with a Nutrition Facts label. Find two or three more packages or bottles from the kitchen or bathroom with long words on them (look for directions, caution, moisture, natural, delicious).
 - Ten ending cards, one ending per index card: tion, sion, cian, ture, sure, ous, cious, tious, cial, tial.
 - Word cards, one word per index card: action, invention, motion, vision, decision, explosion, tension, mansion, mission, musician, magician, electrician, picture, nature, adventure, measure, treasure, pressure, famous, nervous, delicious, precious, cautious, special, social, partial.

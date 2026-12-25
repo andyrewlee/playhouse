@@ -26,6 +26,7 @@ There is no game or acting in this lesson. Nobody pretends to walk the trail.
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-h02-l03-cards-to-cut.pdf), or write them by hand.
 - Read the whole lesson alone first.
 - Copy Sources 1, 2 and 3 from Day 1 onto three sheets, with their dates.
 - Paper, a pencil and three colors.

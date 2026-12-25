@@ -10,8 +10,9 @@ Grade 5 asks for a sharper start than grade 4: a big true idea that gives the re
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w01-l04-cards-to-cut.pdf), or write them by hand.
 - Print or copy The Octopus: Escape Artist of the Sea (below) in large type.
 - A kitchen funnel (or a cone of rolled paper), a bowl and a cup of dry rice, sugar or salt. Beans get stuck.
 - Draw a big funnel on paper with three slots, top to bottom: General observation, Moving in, Focus. Write the three camel sentences from Step 1 on three cards.

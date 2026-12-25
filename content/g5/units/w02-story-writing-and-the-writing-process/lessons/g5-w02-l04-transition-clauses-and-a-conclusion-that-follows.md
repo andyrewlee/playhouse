@@ -10,8 +10,9 @@ A story told with only then and next sounds like a list. Grade 5 adds transition
 
 ## Prep
 
-About 8 minutes.
+About 7 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w02-l04-cards-to-cut.pdf), or write them by hand.
 - Make 15 transition cards with a marker on index cards, in three piles. Words: meanwhile, suddenly, finally, later, afterward. Phrases: two hours later, by noon, that night, at the last second, across town. Clauses: while ___, as soon as ___, by the time ___, just as ___, after ___.
 - Write four transitions on a sheet of paper for step 1: meanwhile, three days later, as soon as the bell rang, while the pie baked.
 - Set out the story Two Hours to Judging from lesson 1, the unit story draft, a highlighter, lined paper and a pencil.

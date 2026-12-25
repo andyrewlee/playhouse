@@ -20,8 +20,9 @@ A percent means "out of 100". If 100 people stood for all the water on Earth, be
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-s03-l02-cards-to-cut.pdf), or write them by hand.
 - A clear 1-liter pitcher or a large jar with a mark at 1,000 milliliters, and tap water.
 - A teaspoon, an ice cube tray or small cup, two other small clear cups, and a dropper, straw or clean fingertip for drops.
 - Salt, a paper label for each cup, and a clear jar of sand or gravel.

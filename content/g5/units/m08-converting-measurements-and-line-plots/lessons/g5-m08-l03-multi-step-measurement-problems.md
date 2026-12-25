@@ -10,8 +10,9 @@ Real measurement questions rarely come in one unit. A recipe is in cups and the 
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m08-l03-cards-to-cut.pdf), or write them by hand.
 - Cut a piece of ribbon, yarn or string exactly 3 meters long. Have scissors, a meter stick and a centimeter ruler nearby.
 - Find 14 paper lunch bags or envelopes to be party bags.
 - A 12 inch ruler, and two strips of paper or streamer: one 2 ft 8 in long and one 3 ft 9 in long.

@@ -10,8 +10,9 @@ In grade 4 your child named the structure of one text. Grade 5 asks them to comp
 
 ## Prep
 
-About 12 minutes.
+About 4 minutes if you print the cards, 20 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-r02-l04-cards-to-cut.pdf), or write them by hand.
 - Read the three texts yourself once. Print or copy two sets in large type, and cut the second set into single sentences (30 strips, 10 for each text). Keep each text's strips in its own pile.
 - Write the four hook texts from Step 1 on four index cards.
 - Write four structure cards: Time order, Cause and effect, Problem and solution, Comparison.

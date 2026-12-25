@@ -12,6 +12,7 @@ Book reports, research notes and reviews all name titles, and the marks tell a r
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l01-l06-cards-to-cut.pdf), or write them by hand.
 - A chapter book with a table of contents, a magazine or newspaper, and a song your child knows (on a playlist or a CD case).
 - On paper, write this sentence in your neatest handwriting, with the book title underlined: In the book Owls of the North, my favorite chapter is "Hunting in the Snow."
 - Index cards: write the base words hope, hop, begin, happy on four, the suffixes -ing, -ing, -ing, -ness on four more, plus one card with a second p, one with a second n and one with a small i.

@@ -12,6 +12,7 @@ In grade 4 your child learned the parts of poems and plays: stanzas, scenes, sta
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-r01-l05-cards-to-cut.pdf), or write them by hand.
 - Read The Missing Recipe and Seed yourself once. Print both in large type, plus a second copy of the play. (5 min)
 - Cut the second copy of the play into its three scenes. (1 min)
 - Write a simple recipe on four paper strips, one step each, and shuffle them: Butter two slices of bread. Put cheese between them. Cook in a pan until golden on both sides. Cut it in half and eat it. (2 min)

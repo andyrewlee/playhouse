@@ -12,6 +12,7 @@ Dividing by a decimal answers questions like "How many 0.25-liter cups can I pou
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m04-l06-cards-to-cut.pdf), or write them by hand.
 - Pour about 4 cups of dry rice (or dried beans) into a big bowl. Set out a 1-cup, a 1/2-cup and a 1/4-cup measure and an empty bowl.
 - Draw a number line from 0 to 3 on a long strip of paper, with a mark at every tenth and the whole numbers labeled. Find a coin or small toy to hop.
 - Have 8 quarters, real or paper, a tape measure, grid paper and a pencil.

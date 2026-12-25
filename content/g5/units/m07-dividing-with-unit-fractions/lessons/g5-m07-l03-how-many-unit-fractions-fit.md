@@ -12,6 +12,7 @@ Your child knows two meanings of division from whole numbers: sharing (12 ÷ 3 i
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m07-l03-cards-to-cut.pdf), or write them by hand.
 - Make a floor number line with painter's tape, about 180 centimeters long, with a mark every 60 centimeters labeled 0, 1, 2 and 3. Leave space to stand on it.
 - Have 15 or so sticky notes ready for marking hops.
 - Cut 4 paper strips: two 24 centimeters long marked in thirds (every 8 centimeters), two 25 centimeters long marked in fifths (every 5 centimeters).

@@ -10,8 +10,9 @@ Last lesson, (2/3) × 12 meant 2/3 of 12. Now the second factor is a fraction to
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m06-l03-cards-to-cut.pdf), or write them by hand.
 - Tear or cut a strip off one end of a sheet of paper so it looks like a pan with 1/4 of the brownies gone, and draw a line where the missing quarter was.
 - Have 6 or more sheets of plain paper and colored pencils in yellow and blue (where they overlap looks green).
 - Write on index cards: (1/2) × (3/4), (2/3) × (4/5), (1/3) × (1/4) and (1/2) × (1/3).

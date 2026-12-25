@@ -10,8 +10,9 @@ Expression is how meaning shows: nobody reads Nico's whisper well without knowin
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-f01-l06-cards-to-cut.pdf), or write them by hand.
 - The Blackout and The Kite (below) in large print, or read from this page, and a pencil.
 - A flashlight, and a room you can darken.
 - A reading chart: bars for Readings 1, 2 and 3, a side scale for words correct in one minute from 0 to 200 by 10s, and a box under each bar for an expression score.

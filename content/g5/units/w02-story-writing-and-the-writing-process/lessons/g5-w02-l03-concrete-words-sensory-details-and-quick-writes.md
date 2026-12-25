@@ -12,6 +12,7 @@ Vague words like nice, stuff and went make a reader guess, and a guessing reader
 
 About 6 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w02-l03-cards-to-cut.pdf), or write them by hand.
 - Without your child seeing, put 4 kitchen things with a strong smell, sound or feel into a paper bag: a lemon, a cinnamon stick, a small box of rice and a dry sponge work well.
 - Write this on a sheet of paper: "I went into the kitchen. It smelled good. There was stuff on the counter. My brother was doing something weird."
 - Write 8 vague sentences on index cards for the Vague word swap race, such as "The dog did something," "We had a nice time," "He went to the store," "The food was good."

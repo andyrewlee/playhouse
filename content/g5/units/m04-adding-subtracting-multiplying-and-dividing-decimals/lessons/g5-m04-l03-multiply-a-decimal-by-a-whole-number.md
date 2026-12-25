@@ -10,8 +10,9 @@ Multiplying a decimal by a whole number is how you find the cost of several thin
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m04-l03-cards-to-cut.pdf), or write them by hand.
 - Write four cards: 4 × 0.3, 3 × 0.4, 6 × 0.2 and 2 × 0.5.
 - Gather about 20 dimes, 20 pennies and a few paper dollar bills, real or paper.
 - Write 12 coin-group cards for the game, such as "4 dimes" (0.4), "7 dimes" (0.7), "3 dimes and 5 pennies" (0.35), "1 dime and 5 pennies" (0.15), "6 dimes" (0.6), "8 pennies" (0.08), "9 dimes" (0.9), "2 dimes and 5 pennies" (0.25), "5 dimes" (0.5), "1 dime and 2 pennies" (0.12), "3 dimes" (0.3) and "6 dimes and 5 pennies" (0.65).

@@ -10,8 +10,9 @@ Real events have many sides. Grade 4 compared two accounts; grade 5 asks your ch
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-r02-l06-cards-to-cut.pdf), or write them by hand.
 - Read all three accounts yourself once, and print or copy them in large type.
 - Sticky notes in three colors: one color for the article, one for Dale, one for Ana.
 - On a large sheet of paper, trace around a dinner plate three times so the circles overlap in the middle. Label them Article, Dale and Ana.

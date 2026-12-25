@@ -12,6 +12,7 @@ In Grade 4 your child divided by one-digit numbers. Grade 5 adds two-digit divis
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m03-l04-cards-to-cut.pdf), or write them by hand.
 - 24 dimes. If you don't have that many, cut 24 small paper squares and write 10¢ on each.
 - A sticky note that says "Gumballs 30¢".
 - Paper and a pencil.

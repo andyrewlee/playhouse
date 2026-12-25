@@ -10,8 +10,9 @@ Your child will subtract mixed numbers whose fraction parts have different denom
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m05-l04-cards-to-cut.pdf), or write them by hand.
 - Trace a dinner plate on paper 8 times and cut out the circles: these are the pies. Cut one pie into fourths. Leave the rest whole, and keep scissors handy for your child.
 - On an index card, write these four problems: A. 4 5/6 - 1 1/6, B. 3 1/4 - 1 1/2, C. 6 2/3 - 2 1/4, D. 7 1/2 - 3.
 - For the games: 10 index cards, a tape measure and painter's tape.

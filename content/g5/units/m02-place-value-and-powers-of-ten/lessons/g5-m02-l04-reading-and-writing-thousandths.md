@@ -10,8 +10,9 @@ A decimal said out loud has to be written down exactly, whether it is a race tim
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m02-l04-cards-to-cut.pdf), or write them by hand.
 - The place value chart, the digit cards and the coin for the decimal point.
 - The paper pieces from lesson 1: strips (tenths), small squares (hundredths) and the big drawing of a small square split into slivers (thousandths). If they're gone, cut and draw new ones from grid paper.
 - 18 index cards for Three Ways Memory, made as the game describes. Your child can help write them.

@@ -25,6 +25,7 @@ So the useful question isn't "Which system is this?" It is "**What is this one d
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-s03-l01-cards-to-cut.pdf), or write them by hand.
 - One muddy shoe, or a clod of damp soil with some grass in it, on newspaper. Wash hands after touching it.
 - A big clear glass bowl, a cup or two of clean sand or gravel, and a small stone or two.
 - Hot water from the tap. **Adult only:** pour it. Tap-hot is enough; don't use boiling water, which can crack glass.

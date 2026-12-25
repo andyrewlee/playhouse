@@ -10,8 +10,9 @@ Many children believe "multiplying always makes it bigger", because it was true 
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m06-l05-cards-to-cut.pdf), or write them by hand.
 - A ball of string or yarn, scissors and a ruler. Cut one piece exactly 12 inches long and lay it on the table. (Paper strips taped end to end work too.)
 - Write four cards for the hook: 3/4 × 20, 4/4 × 20, 5/4 × 20 and 3/2 × 20.
 - Write five more cards: 5/6 × 48, 7/5 × 48, 6/6 × 48, 9/10 × 48 and 1/10 × 48. Make three paper signs: "less than 48", "equal to 48" and "more than 48".

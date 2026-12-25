@@ -12,6 +12,7 @@ In grade 4 your child linked ideas inside a section with words like also and bec
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w01-l06-cards-to-cut.pdf), or write them by hand.
 - Print or copy Two Ways to Fly: Birds and Bats (below) in large type.
 - An umbrella and a feather (from a pillow, or a picture of a bird's wing).
 - Bridge cards, one per index card: In contrast, On the other hand, While, Unlike (difference); Similarly, Just as, Both, Also (likeness); Especially, For example (standout or example).

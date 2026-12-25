@@ -10,8 +10,9 @@ In grade 4 your child pointed to details to prove an answer. Grade 5 raises the 
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-r01-l01-cards-to-cut.pdf), or write them by hand.
 - Read The Radio on the Top Shelf yourself once. Print it in large type with wide margins. (5 min)
 - Write a note and stick it on the fridge: "Gone to get milk. Back at 4. Don't eat the last two cookies." Put two cookies, or any small snack, on a plate beside it. (2 min)
 - Label two sticky notes Outright and Inferred. Set out six index cards, a highlighter and a pencil. (1 min)

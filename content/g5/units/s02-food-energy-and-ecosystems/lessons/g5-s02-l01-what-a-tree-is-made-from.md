@@ -22,6 +22,7 @@ Soil still matters. It holds the plant up, holds water, and supplies small amoun
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-s02-l01-cards-to-cut.pdf), or write them by hand.
 - Something wooden: a spoon, a pencil or a log.
 - 10 coins and 4 slips of paper marked *soil*, *water*, *air* and *sunlight*.
 - 6 green onions (scallions) with their roots on. Cut off the green tops so that each stalk is about 8 centimeters (3 inches) long.

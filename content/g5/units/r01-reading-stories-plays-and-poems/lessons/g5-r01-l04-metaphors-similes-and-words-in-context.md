@@ -10,8 +10,9 @@ Grade 5 names two tools writers use to paint pictures: similes and metaphors. Sp
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-r01-l04-cards-to-cut.pdf), or write them by hand.
 - Read Snow Day yourself once, noticing the comparisons. Print it in large type. (4 min)
 - Put five things on a tray: an ice cube in a small bowl, two sugar cubes or a spoonful of sugar, a ribbon or long strip of gray paper, a cooked noodle or a floppy sock, and a flashlight or small lamp. (3 min)
 - Write two index cards: Simile (like or as) and Metaphor (is or was). Write three word cards: hushed, trudged, glinting. (2 min)

@@ -10,8 +10,9 @@ In grade 4 your child changed big units to small ones with whole numbers (2 m = 
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m08-l01-cards-to-cut.pdf), or write them by hand.
 - Find two drink bottles with metric labels: a small one (often 500 mL) and a big one (2 L, or 1 L). Empty and rinse them.
 - Set out a meter stick or metric tape measure, a roll of masking tape and 10 sticky notes.
 - Pull out three food packages with grams on the label, such as a bag of rice, a box of pasta and a jar of peanut butter.

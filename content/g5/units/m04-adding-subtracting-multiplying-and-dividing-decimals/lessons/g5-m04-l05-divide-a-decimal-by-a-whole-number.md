@@ -12,6 +12,7 @@ Dividing a decimal by a whole number is how you split a bill, share a length of 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m04-l05-cards-to-cut.pdf), or write them by hand.
 - Stick a note on a pack of 3 things (granola bars, yogurt cups, soap bars) that says "3 for $2.85".
 - Gather 8 paper dollar bills, about 45 dimes and 40 pennies (paper ones are fine), and 3 or 4 paper plates or squares of paper. Choose one spot on the table as "the bank".
 - For the game, write four plate cards for each player: 2, 3, 4 and 5.

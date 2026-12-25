@@ -10,8 +10,9 @@ Your child now knows simple, progressive and perfect tenses; this lesson uses th
 
 ## Prep
 
-About 8 minutes.
+About 5 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l01-l04-cards-to-cut.pdf), or write them by hand.
 - A toy car, a cutting board or big hardcover book for a ramp, three books to prop it up, and about 10 blocks or plastic cups for a tower.
 - The paper timeline from lesson 3, and sticky notes.
 - On lined paper, write the four if-sentences from Step 1, numbered.

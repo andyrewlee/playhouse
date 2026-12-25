@@ -10,8 +10,9 @@ Most long words in grade 5 science and history books are built from Greek and La
 
 ## Prep
 
-About 12 minutes.
+About 8 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l02-l02-cards-to-cut.pdf), or write them by hand.
 - On white index cards, write one root per card with its meaning underneath: photo (light), graph (write, draw), synthesis (putting together), phon (sound), chron (time), geo (earth), therm (heat), bio (life), micro (small), aud (hear), dict (say), rupt (break), port (carry), tele (far), scope (look).
 - On colored cards (or white cards marked with a colored marker), write these affixes with meanings: pre- (before), re- (again), in- (not), inter- (between), trans- (across), contra- (against), -logy (study of), -ist (a person who), -ible (can be), -ion or -ation (the act of), -meter (measure), -logical (having to do with an order or a study).
 - Write photograph, telephone and microscope in big letters on three paper strips, and have scissors ready.

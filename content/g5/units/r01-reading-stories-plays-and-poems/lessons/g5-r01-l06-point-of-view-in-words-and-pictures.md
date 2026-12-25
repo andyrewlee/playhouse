@@ -12,6 +12,7 @@ Two narrators can both say "I" and describe the same moment completely different
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-r01-l06-cards-to-cut.pdf), or write them by hand.
 - Read both tellings and the graphic novel page yourself once. Print them in large type. (5 min)
 - Sketch the four panels on one sheet of paper from their descriptions. Stick figures are fine; add a few strokes of yellow in Panels 1 to 3 and gray pencil in Panel 4. (3 min)
 - Set a pot and a wooden spoon on the table. (1 min)

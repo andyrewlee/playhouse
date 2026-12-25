@@ -12,6 +12,7 @@ A beginning writer gives every minute the same space, so the ride to the game ta
 
 About 8 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w02-l02-cards-to-cut.pdf), or write them by hand.
 - Print The Ticket (below) in large type. Have the lesson 1 plan from the writing folder.
 - Hang a jacket with pockets on a chair, and slip a folded paper "ticket" into a pocket.
 - Write six feeling words on index cards for the Same moment game: relieved, jealous, embarrassed, proud, nervous, disappointed. Write four event cards: "The field trip is canceled," "A new puppy arrives," "The power goes out," "You won the raffle."

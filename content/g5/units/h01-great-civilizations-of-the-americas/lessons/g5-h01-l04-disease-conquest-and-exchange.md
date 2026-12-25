@@ -20,8 +20,9 @@ You will read a few lines written by Nahua people about smallpox in their own ci
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-h01-l04-cards-to-cut.pdf), or write them by hand.
 - Read the whole lesson by yourself first.
 - 12 small cards, one word each: corn, potato, tomato, chili pepper, cacao (chocolate), cassava; wheat, rice, sugarcane, cow, horse, orange.
 - A large sheet of paper with a rough world map: the Americas on the left; Europe, Africa and Asia on the right.

@@ -12,6 +12,7 @@ Subtracting decimals answers "How much is left?" and "How much more?": the chang
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m04-l02-cards-to-cut.pdf), or write them by hand.
 - Find a loaf of bread or any grocery item and stick a $3.68 price on it.
 - Gather 5 paper dollar bills, about 20 dimes and 20 pennies (real or paper). Draw a few $10 bills on paper for the game.
 - Write 12 price cards on index cards, between $1.05 and $8.95, such as $3.68, $6.45, $2.09, $7.82, $4.99, $1.37, $5.50, $8.26, $2.74, $6.08, $3.15 and $8.91.

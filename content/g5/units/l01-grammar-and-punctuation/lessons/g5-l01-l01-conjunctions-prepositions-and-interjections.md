@@ -10,8 +10,9 @@ In grade 4 your child used these words. Now the question is "What is this word d
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l01-l01-cards-to-cut.pdf), or write them by hand.
 - A cookie or cracker on a plate.
 - A small toy and a shoebox.
 - 24 index cards in three colors, or plain cards marked with three colors of marker. Color 1, conjunctions: and, but, or, so, yet, because, although, when, unless, while. Color 2, prepositions: in, under, during, toward, between, with, beneath, across. Color 3, interjections: Wow, Oops, Ouch, Hey, Oh no, Hooray.

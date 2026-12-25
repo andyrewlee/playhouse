@@ -10,8 +10,9 @@ In lesson 4 your child built the formula from cubes. Now the numbers are too big
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m09-l05-cards-to-cut.pdf), or write them by hand.
 - Find a cereal box and a shoebox (or any two boxes where the taller one is thin).
 - Have a ruler, a tape measure, grid paper with 1-inch squares if you have it, paper and a pencil.
 - Write four cards: "Fish tank: 20 in by 10 in by 12 in", "Garden bed: base 32 sq ft, 2 ft deep", "Cereal box: base 140 sq cm, 30 cm tall", "Sandbox: 6 ft by 5 ft by 1 ft".

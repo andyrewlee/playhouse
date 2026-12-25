@@ -18,8 +18,9 @@ Last, taxes. Nobody could sell a streetlight by the hour. Some things work best 
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-h04-l04-cards-to-cut.pdf), or write them by hand.
 - 110 dry beans and three cups labeled *Savers, Bank, Borrower.*
 - 5 small treats or favors to bid for, such as "choose the movie", and 30 coins or buttons.
 - 6 slips for the sort in Step 4.

@@ -10,8 +10,9 @@ Your child has divided whole numbers and decimals and multiplied fractions. Now 
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m07-l01-cards-to-cut.pdf), or write them by hand.
 - A tortilla (or a slice of bread) and a butter knife for you.
 - Cut 8 paper strips 24 centimeters long and about 3 centimeters wide from the long side of printer paper. Leave them blank.
 - On paper, draw a rectangle about 12 by 6 centimeters, split it into 3 equal columns with a ruler, and shade one column.

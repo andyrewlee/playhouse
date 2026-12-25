@@ -12,6 +12,7 @@ In lesson 5 your child learned that properties pass down to the families inside.
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m10-l06-cards-to-cut.pdf), or write them by hand.
 - From lesson 5: the six definition cards, the four shape cards, the square sticky note, the book and the playing card.
 - Masking tape or yarn for drawing lines on the floor.
 - Thin paper or cereal box strips, each labeled with its length in centimeters: three of 6; two of 5 and one of 8; one each of 3, 4 and 5; one each of 4, 6 and 7.

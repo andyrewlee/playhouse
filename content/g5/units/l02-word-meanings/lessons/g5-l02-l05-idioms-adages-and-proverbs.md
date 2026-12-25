@@ -10,8 +10,9 @@ Idioms and sayings fill the way people really talk, and grade 5 novels use them 
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l02-l05-cards-to-cut.pdf), or write them by hand.
 - On cards of one color, write these idioms, one per card: on thin ice, bite off more than you can chew, a blessing in disguise, break the ice, hit the books, under the weather, once in a blue moon, beat around the bush, the ball is in your court.
 - On cards of a second color, write these sayings: Actions speak louder than words. Haste makes waste. Don't count your chickens before they hatch. The early bird catches the worm. Don't judge a book by its cover. Honesty is the best policy. Two heads are better than one. Better late than never.
 - Write a pretend note on a scrap of paper: "Break a leg at your recital tomorrow! Love, Aunt Lila."

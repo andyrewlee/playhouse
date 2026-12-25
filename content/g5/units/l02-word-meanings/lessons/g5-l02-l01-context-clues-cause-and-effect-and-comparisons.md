@@ -10,8 +10,9 @@ Grade 5 books rarely define their hard words. The reader has to reason: the crop
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l02-l01-cards-to-cut.pdf), or write them by hand.
 - Write these seven sentences on index cards, one per card, and underline the new word:
   - Because the town had almost no rain for four months, there was a drought, and the farmers' crops dried up.
   - The medicine alleviated Farid's headache, so he was able to finish his soccer game.

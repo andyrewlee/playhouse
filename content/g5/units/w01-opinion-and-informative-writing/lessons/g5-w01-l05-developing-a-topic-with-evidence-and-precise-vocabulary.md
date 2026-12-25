@@ -10,8 +10,9 @@ Grade 5 asks your child to mix kinds of evidence on purpose: a definition to nam
 
 ## Prep
 
-About 10 minutes, plus freezing the night before.
+About 8 minutes if you print the cards, 10 if you write them, plus freezing the night before.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w01-l05-cards-to-cut.pdf), or write them by hand.
 - The night before, freeze one section of an ice cube tray filled with water and a spoonful of sand or small gravel.
 - A lump of play dough or modeling clay (or a bar of soap) on a plate.
 - A whisk, or another kitchen tool with a clear name, hidden in a paper bag.

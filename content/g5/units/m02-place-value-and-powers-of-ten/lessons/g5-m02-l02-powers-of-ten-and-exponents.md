@@ -10,8 +10,9 @@ Exponents are a short way to write very big numbers, and your child will meet th
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 5 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m02-l02-cards-to-cut.pdf), or write them by hand.
 - The grid paper square and one strip from lesson 1 (or cut a new 10 by 10 square and a strip of 10).
 - A stack of 10 sticky notes or 10 index cards, squared up neatly.
 - The place value chart and the digit cards, with four extra 0 cards. Tape paper to the left end of the chart for two more columns, ten thousands and hundred thousands. Today's numbers need them.

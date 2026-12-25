@@ -10,8 +10,9 @@ Grade 5 asks your child to use preparation out loud, pointing to the exact part 
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w03-l05-cards-to-cut.pdf), or write them by hand.
 - Copy or print The Saturday Promise (below), one copy for each person.
 - A large sheet of paper and a marker for a rules poster.
 - Four index cards for roles: Leader (opens with a question, invites everyone, steers back, closes), Evidence finder (points to lines that support or test ideas), Connector (links the story to life, other books or things we know), Summarizer (sums up the key ideas at the end).

@@ -10,8 +10,9 @@ This lesson is the bridge from counting to formulas. Children who memorize V = l
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m09-l04-cards-to-cut.pdf), or write them by hand.
 - Gather about 30 same-size cubes.
 - On grid paper, draw a 4 by 3 rectangle of squares: the base for Day 1.
 - Choose who plays Teddy: a stuffed animal, an action figure or, if your child is past that, an empty chair.

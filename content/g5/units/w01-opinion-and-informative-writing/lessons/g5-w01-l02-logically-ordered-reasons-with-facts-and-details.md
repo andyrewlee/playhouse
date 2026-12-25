@@ -10,8 +10,9 @@ In grade 4 your child supported reasons with facts and details. Grade 5 adds "lo
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w01-l02-cards-to-cut.pdf), or write them by hand.
 - Print or copy Mateo's first draft and Every Kid Should Learn to Cook (below) in large type.
 - A tablespoon, a teaspoon and a glass of water. No measuring spoons? Use a small cup and a mug.
 - Four order cards: Build to the most important, Time order, Cause and effect chain, Me, my family, everyone.

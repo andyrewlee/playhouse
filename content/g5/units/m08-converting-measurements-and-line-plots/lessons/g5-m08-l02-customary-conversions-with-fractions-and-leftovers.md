@@ -10,8 +10,9 @@ Customary units don't go by tens: 12 inches make a foot, 16 ounces make a pound,
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m08-l02-cards-to-cut.pdf), or write them by hand.
 - A 12 inch ruler, a tape measure, a roll of masking tape and a marker.
 - A 1 pound box of butter with its four sticks, or draw four sticks on paper if you don't have one.
 - A clock with hands, or a paper plate clock with the five-minute marks drawn on.

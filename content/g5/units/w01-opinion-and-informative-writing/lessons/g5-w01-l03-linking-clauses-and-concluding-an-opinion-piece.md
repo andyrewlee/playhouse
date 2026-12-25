@@ -10,8 +10,9 @@ Grade 5 adds clauses to the linking phrases of grade 4: groups of words with the
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w01-l03-cards-to-cut.pdf), or write them by hand.
 - Print or copy A Screen-Free Night for Our Family (below) in large type.
 - Link cards, one per index card. Words: Consequently (result), Specifically (exact details). Phrases: For this reason (reason), As a result (result), In addition (one more). Clause starters: because (reason), since (reason), although (doubt answered), which (more about it), if (condition), so that (goal).
 - Cut a sheet of paper into six strips and write one sentence from Step 2 on each.

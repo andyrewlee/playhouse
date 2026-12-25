@@ -10,8 +10,9 @@ The standard asks your child to "solve word problems involving addition and subt
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m05-l06-cards-to-cut.pdf), or write them by hand.
 - On an index card, write a recipe: "Hike Mix: 3/4 cup oat cereal, 2/3 cup raisins, 1/2 cup sunflower seeds. Pack it all in one 2-cup container."
 - The three ingredients (or any three dry foods), a 2-cup liquid measuring cup, and 1/4, 1/3 and 1/2 cup measures.
 - A dinner plate and a small dessert plate, and two paper circles traced from them.

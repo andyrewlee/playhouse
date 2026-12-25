@@ -10,8 +10,9 @@ The grade 4 progressive tenses (I was walking) show an action in the middle. The
 
 ## Prep
 
-About 8 minutes.
+About 5 minutes if you print the cards, 8 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l01-l03-cards-to-cut.pdf), or write them by hand.
 - A long strip of paper for a timeline, about as long as a hallway rug, taped to the floor. Write PAST at the left end, NOW in the middle and FUTURE at the right end.
 - Sticky notes and a marker. Write four events from your child's real day: "breakfast", "lunch", "now", "bedtime".
 - 8 index cards, one irregular verb in three forms on each: eat, ate, eaten; write, wrote, written; go, went, gone; swim, swam, swum; see, saw, seen; take, took, taken; fly, flew, flown; break, broke, broken.

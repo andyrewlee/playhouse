@@ -10,8 +10,9 @@ A rule without a reason is easy to mix up, so this lesson ties the quick way to 
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m07-l02-cards-to-cut.pdf), or write them by hand.
 - Three paper clocks: trace a plate, write the 12 numbers, then 4 small minute ticks between each pair.
 - On paper, a number line from 0 to 1, 24 centimeters long, marked at 0, 1/2 and 1.
 - On paper, the four divisions for the hook in a 2 by 2 square: (1/2) ÷ 3, (1/3) ÷ 2, (1/4) ÷ 2, (1/6) ÷ 1.

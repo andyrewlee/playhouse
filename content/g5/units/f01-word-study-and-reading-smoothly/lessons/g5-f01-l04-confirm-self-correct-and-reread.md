@@ -10,8 +10,9 @@ Last lesson, moving the stress turned a strange-sounding try into a real word. F
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-f01-l04-cards-to-cut.pdf), or write them by hand.
 - A sticky note on the fridge, in your handwriting: "Record the game tonight! Then put the old record back on the shelf."
 - Two-way word cards, one word per index card, with the thing meaning and its stress on one side (REC-ord, a music disc) and the action meaning on the other (re-CORD, to save): record; present (a gift; to show); project (a big piece of work; to shine on a wall or stick out); object (a thing; to say no); desert (a dry place; to leave behind); produce (fruits and vegetables; to make); conduct (how you behave; to lead); content (what is inside; happy, which is a describing word, not an action); refuse (trash; to say no); contract (a signed agreement; to shrink).
 - A stop card: a square of red paper or a red sticky note.

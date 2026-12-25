@@ -10,8 +10,9 @@ No piece of writing is good for everyone at once: a story that thrills a classma
 
 ## Prep
 
-About 12 minutes.
+About 10 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w02-l05-cards-to-cut.pdf), or write them by hand.
 - A cereal box from the kitchen.
 - Label 3 index cards Task, Audience and Purpose, and sticky notes Praise, Question and Polish.
 - Write an editing checklist on an index card: capitals; end marks; dialogue (quotation marks, the comma or end mark inside, a new paragraph for a new speaker); spelling of words you know; complete sentences.

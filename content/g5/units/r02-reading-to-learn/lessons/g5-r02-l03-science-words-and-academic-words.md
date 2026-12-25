@@ -10,8 +10,9 @@ Science and history books are full of words your child has never met, and a dict
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-r02-l03-cards-to-cut.pdf), or write them by hand.
 - Read Volcanoes: Windows into Earth yourself once, and print or copy it in large type.
 - A small plastic bottle of fizzy water, a towel, and a spot by the sink.
 - Write six clue cards on index cards: Definition, Or restatement, Comparison, Contrast, Word parts, Sense of the paragraph. Have 10 blank cards ready.

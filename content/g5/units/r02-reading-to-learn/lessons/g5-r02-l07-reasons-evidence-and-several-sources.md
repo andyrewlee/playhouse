@@ -10,8 +10,9 @@ Every day your child meets writing that wants them to believe or buy something. 
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-r02-l07-cards-to-cut.pdf), or write them by hand.
 - Read the letter and the four sources yourself once. Print or copy them in large type, each source on its own sheet if you can.
 - Find one thing that tries to sell itself: a toothpaste box, a sunscreen bottle or a junk-mail flyer.
 - On a large sheet of paper, draw two big boxes labeled Point 1 and Point 2.

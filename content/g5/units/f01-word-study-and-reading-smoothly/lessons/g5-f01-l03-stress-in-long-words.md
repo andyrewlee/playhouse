@@ -10,8 +10,9 @@ Your child can now split a long word into parts. But a word read part by part, e
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-f01-l03-cards-to-cut.pdf), or write them by hand.
 - A metal pot or a plastic bowl turned upside down, and a wooden spoon.
 - Word family cards, one word per index card: photograph, photography, photographic; history, historical; electric, electricity; compete, competition; curious, curiosity; academy, academic; origin, original; economy, economic.
 - The long word plan on a sticky note: 1. Find the parts you know. 2. Split the rest. 3. Read the parts. 4. Flex the stress until it sounds like a word. 5. Check: is it a word I know? Does it fit the sentence?

@@ -12,6 +12,7 @@ In Grade 4 your child saw that each place is worth 10 times the place to its rig
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m02-l01-cards-to-cut.pdf), or write them by hand.
 - Find a dime and a penny. A dollar bill helps too, but you can just talk about one.
 - Draw a place value chart on a long strip of paper with eight columns: thousands, hundreds, tens, ones, a narrow column with a big dot for the decimal point, tenths, hundredths, thousandths.
 - Make index cards with the digits 0 to 9, plus three more cards with a 5.

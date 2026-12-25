@@ -10,8 +10,9 @@ In grade 4 your child found 3 × (2/5) as 3 groups of 2 fifths. Now the fraction
 
 ## Prep
 
-About 5 minutes.
+About 4 minutes if you print the cards, 6 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m06-l02-cards-to-cut.pdf), or write them by hand.
 - Count 24 small crackers, cereal pieces or dry beans into a bowl, and set out 4 small bowls or cups.
 - Cut 4 paper strips the same length and draw lines to split each one into thirds. Each strip is a granola bar.
 - Write on index cards: (3/4) × 24, (2/3) × 4, (3/4) × 5 and (5/6) × 18.
