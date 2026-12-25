@@ -169,7 +169,7 @@ Your child writes a rule: "IF relevant AND sufficient THEN keep. ELSE IF relevan
 4. "Name one irrelevant point and one flawed piece of reasoning in Marcus's speech." **Answer:** Irrelevant: lithium mining. Flawed: the grandfather story (a hasty generalization), or "everyone knows" (no evidence).
 5. "Why does Marcus's count of 9 out of 14 collisions need more information?" **Answer:** Without knowing what share of riders were on e-bikes, you can't tell whether e-bikes had more collisions than expected; it is a count, not a rate.
 
-**Mastery:** 4 of 5 correct, including item 2. If not yet, say it aloud with "because": "The school should lend tools because stone tools are old." Nonsense shows itself. Play Claim court this week and ask items 2 and 4 again.
+**Mastery:** 4 of 5 correct, including item 2. If not yet, say it aloud with "because": "The library should lend tools because stone tools are old." Nonsense shows itself. Play Claim court this week and ask items 2 and 4 again.
 
 ## Hands-on activities
 
