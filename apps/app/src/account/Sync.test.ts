@@ -5,7 +5,7 @@
  */
 import { GlobalRegistrator } from "@happy-dom/global-registrator"
 import { afterAll, beforeEach, describe, expect, test } from "bun:test"
-import type { Kid, StateKey, Version } from "@playhouse/family/api"
+import { type Kid, Refused, type StateKey, type Version } from "@playhouse/family/api"
 import { mergeWork } from "@playhouse/family/work"
 import { Effect, Layer } from "effect"
 import type { FamilyClient as FamilyClientId } from "./Client"
@@ -15,6 +15,7 @@ afterAll(() => GlobalRegistrator.unregister())
 
 const { FamilyClient } = await import("./Client")
 const {
+	DEVICE_KEY,
 	FAMILY_STORE_KEY,
 	fingerprint,
 	forgetKid,
@@ -45,6 +46,8 @@ const row = (id: string, day: number) => ({
 let kept: Record<string, unknown> = {}
 let puts: string[] = []
 let reachable = true
+/** A part the server says no to. */
+let refused: StateKey | null = null
 let latest: typeof Version.Type = {
 	mark: "",
 	edits: { version: 1, lessons: {}, units: {} },
@@ -60,18 +63,20 @@ const client = Layer.succeed(FamilyClient, {
 		params: { key: StateKey }
 		payload: { value: unknown; replace?: true }
 	}) =>
-		reachable
-			? Effect.sync(() => {
-					puts.push(params.key)
-					// answers are kept one by one there; the rest is joined as the server's store does
-					kept[params.key] =
-						params.key === "attempts"
-							? mergeAttempts(payload.value, kept.attempts)
-							: payload.replace
-								? payload.value
-								: mergeWork(params.key, kept[params.key], payload.value)
-				})
-			: offline,
+		params.key === refused
+			? Effect.fail(new Refused({ message: "That is more than Playhouse can keep." }))
+			: reachable
+				? Effect.sync(() => {
+						puts.push(params.key)
+						// answers are kept one by one there; the rest is joined as the server's store does
+						kept[params.key] =
+							params.key === "attempts"
+								? mergeAttempts(payload.value, kept.attempts)
+								: payload.replace
+									? payload.value
+									: mergeWork(params.key, kept[params.key], payload.value)
+					})
+				: offline,
 	version: () => Effect.sync(() => latest),
 } as never)
 const run = <A, E>(effect: Effect.Effect<A, E, FamilyClientId>) =>
@@ -82,10 +87,26 @@ beforeEach(() => {
 	kept = {}
 	puts = []
 	reachable = true
+	refused = null
 	latest = { mark: "", edits: { version: 1, lessons: {}, units: {} }, pictures: [] }
 })
 
 describe("a kid's work", () => {
+	test("a part the server won't take is said, and doesn't keep the parts after it from being sent", async () => {
+		refused = "attempts"
+		localStorage.setItem(STORED.attempts, JSON.stringify([row("a", 1)]))
+		localStorage.setItem(STORED.done, JSON.stringify({ "k2-m01-l01": 2 }))
+		let after = device
+		const sent = run(send(device, (now) => void (after = now as typeof device)))
+		expect(await sent.catch((error: unknown) => String(error))).toContain("more than Playhouse")
+		expect(puts).toEqual(["done"])
+		expect(unsent(after).map(([key]) => key)).toEqual(["attempts"])
+	})
+	test("what this device was sent stays its own when another version of the app wrote down the family", () => {
+		const { agents: _, ...family } = device.family
+		localStorage.setItem(DEVICE_KEY, JSON.stringify({ ...device, family, sent: { done: "x" } }))
+		expect(readDevice()).toMatchObject({ person: device.person, kid: MIA.id, sent: { done: "x" } })
+	})
 	test("two logs join as one: each answer once, oldest first, anything else left out", () => {
 		const joined = mergeAttempts([row("b", 2), row("c", 3)], [row("a", 1), row("b", 2), "junk"])
 		expect(joined.map((r) => r.attempt_id)).toEqual(["a", "b", "c"])

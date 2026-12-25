@@ -53,10 +53,34 @@ export const Device = Schema.Struct({
 export type Device = typeof Device.Type
 
 const decode = Schema.decodeUnknownOption(Schema.fromJsonString(Device))
+/**
+ * What must be read whichever version of the app wrote it: whose work is here and what of it was sent.
+ * The rest comes from the server again.
+ */
+const decodeOwner = Schema.decodeUnknownOption(
+	Schema.fromJsonString(
+		Schema.Struct({
+			person: Schema.String,
+			mcp: Schema.String,
+			kid: Schema.NullOr(Schema.String),
+			sent: Schema.Record(Schema.String, Schema.String),
+		}),
+	),
+)
 
 export const readDevice = (): Device | null => {
 	try {
-		return Option.getOrNull(decode(localStorage.getItem(DEVICE_KEY)))
+		const raw = localStorage.getItem(DEVICE_KEY)
+		return Option.getOrElse(decode(raw), () =>
+			Option.match(decodeOwner(raw), {
+				onNone: () => null,
+				onSome: ({ person, mcp, kid, sent }) => ({
+					...newDevice(person, mcp, { person, kids: [], agents: [], pictures: [] }),
+					kid,
+					sent,
+				}),
+			}),
+		)
 	} catch {
 		return null
 	}

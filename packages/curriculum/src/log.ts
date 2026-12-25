@@ -91,8 +91,33 @@ export function counting(log: readonly LogEntry[]): LogEntry[] {
 	})
 }
 
-/** The whole log with this thing done on its day at the moment `at`, or taken off when it was ticked. */
-export function toggled(log: readonly LogEntry[], entry: LogEntry, at: string): LogEntry[] {
+/**
+ * When to say a thing was ticked, taken off or noted: now, or just after the last word on it when that
+ * came from a device whose clock is ahead. Said any earlier, it would lose to what it changes.
+ */
+export function momentFor(
+	log: readonly LogEntry[],
+	entry: Pick<LogEntry, "day" | "key">,
+	now: string,
+): string {
+	const lesson = (key: string) =>
+		key.startsWith(AGAIN) ? key.slice(AGAIN.length) : key.split(":")[0]!
+	const noted = entry.key.startsWith(AGAIN)
+	let at = now
+	for (const e of log) {
+		if (e.day !== entry.day || e.at === undefined || e.at < at) continue
+		// a lesson's ticks and its note to do it again are weighed against each other
+		if (e.key !== entry.key && (isAgain(e) === noted || lesson(e.key) !== lesson(entry.key)))
+			continue
+		const last = Date.parse(e.at)
+		if (!Number.isNaN(last)) at = new Date(last + 1).toISOString()
+	}
+	return at
+}
+
+/** The whole log with this thing done on its day at the moment `now`, or taken off when it was ticked. */
+export function toggled(log: readonly LogEntry[], entry: LogEntry, now: string): LogEntry[] {
 	const was = log.find((e) => e.day === entry.day && e.key === entry.key)
+	const at = momentFor(log, entry, now)
 	return cleanLog([...log, was && !was.off ? { ...was, at, off: true } : { ...entry, at }])
 }

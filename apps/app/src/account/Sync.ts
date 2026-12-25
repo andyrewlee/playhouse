@@ -6,7 +6,7 @@
  * offline is sent whenever the server is next in reach, however long that takes. Both ends join two
  * copies the same way (@playhouse/family work.ts), so devices never write over each other's.
  */
-import type { StateKey, Version } from "@playhouse/family/api"
+import type { Refused, StateKey, Version } from "@playhouse/family/api"
 import { mergeWork } from "@playhouse/family/work"
 import { Effect, Schema } from "effect"
 import { cleared, clearedIsSent } from "../engine/cleared"
@@ -105,29 +105,48 @@ export const takeUp = (device: Device, still: () => boolean = () => true) =>
 		return { device: { ...device, sent }, changed }
 	})
 
-/** Sends what changed here. Fails with the parts already sent kept, so nothing is sent twice. */
+/**
+ * Sends what changed here. Fails with the parts already sent kept, so nothing is sent twice. A part the
+ * server won't take fails it too, but only once the parts after it have been sent.
+ */
 export const send = (device: Device, keep: (device: Device) => void) =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
 		if (device.kid === null) return device
 		const { kid } = device
 		let now = device
+		const refused: Refused[] = []
+		/** Whether the server has the part now. */
 		const put = (key: StateKey, raw: string, replace: boolean) =>
 			Effect.gen(function* () {
 				const value = parse(raw)
-				if (value === undefined) return
-				yield* client.putState({
-					params: { kid, key },
-					payload: { value: value as Schema.Json, ...(replace ? { replace: true as const } : {}) },
-				})
+				if (value === undefined) return true
+				const no = yield* client
+					.putState({
+						params: { kid, key },
+						payload: {
+							value: value as Schema.Json,
+							...(replace ? { replace: true as const } : {}),
+						},
+					})
+					.pipe(
+						Effect.as(undefined),
+						Effect.catchTag("Refused", (error) => Effect.succeed(error)),
+					)
+				if (no !== undefined) {
+					refused.push(no)
+					return false
+				}
 				now = { ...now, sent: { ...now.sent, [key]: fingerprint(raw) } }
 				keep(now)
+				return true
 			})
-		for (const key of cleared()) {
-			yield* put(key, localStorage.getItem(STORED[key]) ?? "{}", true)
-			clearedIsSent(key)
-		}
-		for (const [key, raw] of unsent(now)) yield* put(key, raw, false)
+		for (const key of cleared())
+			if (yield* put(key, localStorage.getItem(STORED[key]) ?? "{}", true)) clearedIsSent(key)
+		// what was cleared here and not taken there yet must not be joined with what is there
+		const waiting = cleared() as readonly string[]
+		for (const [key, raw] of unsent(now)) if (!waiting.includes(key)) yield* put(key, raw, false)
+		if (refused[0] !== undefined) return yield* Effect.fail(refused[0])
 		return now
 	})
 

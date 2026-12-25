@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test"
-import { cleanLog, mergeLogs, ticked, toggled } from "../src/log"
+import { againKey, cleanLog, counting, mergeLogs, ticked, toggled } from "../src/log"
 
 const a = { day: "2026-09-08", key: "g3-m01-l01:1", minutes: 30 }
 const b = { day: "2026-09-07", key: "read-aloud", minutes: 20 }
@@ -11,6 +11,19 @@ describe("the school log", () => {
 		const off = toggled(on, a, "2026-09-08T10:01:00Z")
 		expect(ticked(off)).toEqual([])
 		expect(ticked(toggled(off, a, "2026-09-08T10:02:00Z"))).toHaveLength(1)
+	})
+	test("a tick made by a clock that is ahead still comes off, and goes on again", () => {
+		const on = toggled([], a, "2026-09-08T10:10:00.000Z")
+		const off = toggled(on, a, "2026-09-08T10:00:00.000Z")
+		expect(ticked(off)).toEqual([])
+		expect(ticked(mergeLogs(on, off))).toEqual([])
+		expect(ticked(toggled(off, a, "2026-09-08T10:01:00.000Z"))).toHaveLength(1)
+	})
+	test("a lesson done after a note to do it again counts, though the note's clock was ahead", () => {
+		const note = { day: a.day, key: againKey("g3-m01-l01"), minutes: 0 }
+		const noted = toggled([], note, "2026-09-08T10:10:00.000Z")
+		const done = toggled(noted, a, "2026-09-08T10:05:00.000Z")
+		expect(counting(done).some((e) => e.key === a.key)).toBe(true)
 	})
 	test("two copies keep what either has, once each, oldest first", () => {
 		expect(mergeLogs([a], [b, a])).toEqual([b, a])
