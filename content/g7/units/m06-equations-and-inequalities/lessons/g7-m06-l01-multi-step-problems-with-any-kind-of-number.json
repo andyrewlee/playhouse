@@ -74,85 +74,81 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Pick the easiest form. A 10% raise on 25 dollars an hour is one tenth of 25, which is 2 dollars 50. The new pay is 27 dollars 50.", "show": [{"text": "10% = 1/10 = 0.1"}, {"text": "1/10 of $25 = $2.50"}, {"text": "$25 + $2.50 = $27.50"}]},
       {
-        "type": "sort",
-        "say": "Sort each number by its value: equal to 1/4, or equal to 1/8.",
-        "bins": [{"text": "Equal to 1/4"}, {"text": "Equal to 1/8"}],
-        "items": [
-          {"text": "0.25", "bin": 0},
-          {"text": "12.5%", "bin": 1},
-          {"text": "25%", "bin": 0},
-          {"text": "0.125", "bin": 1},
-          {"text": "2/8", "bin": 0},
-          {"text": "3/24", "bin": 1}
-        ],
+        "type": "choose",
+        "say": "A $45 sweater is 20% off. Then 8% sales tax is added to the sale price. What do you pay?",
+        "options": [{"text": "$39.60"}, {"text": "$36.08"}, {"text": "$38.88"}, {"text": "$9.72"}],
+        "answer": 2,
         "hints": [
-          "Divide the top of each fraction by the bottom. What decimal do you get for 1/4? For 1/8?",
-          "A percent is out of 100. How many hundredths is 0.25? How many hundredths is 0.125?"
+          "What is the sale price? Is that what you save or what you pay?",
+          "Is the tax worked out on $45 or on the sale price?"
         ]
       },
       {
         "type": "choose",
-        "say": "A worker earns $18.40 an hour and gets a 15% raise. What is the new hourly pay?",
-        "options": [{"text": "$18.55"}, {"text": "$21.16"}, {"text": "$20.24"}, {"text": "$27.60"}],
+        "say": "A towel bar 9 3/4 inches long goes in the center of a door 27 1/2 inches wide. How far is it from each edge?",
+        "options": [{"text": "17 3/4 inches"}, {"text": "8 7/8 inches"}, {"text": "18 5/8 inches"}, {"text": "4 7/16 inches"}],
         "answer": 1,
         "hints": [
-          "Split 15% into 10% and 5%. What is 10% of $18.40? What is half of that?",
-          "10% is $1.84 and 5% is $0.92. Add both to the old pay."
+          "How much of the door is left over once the bar is up?",
+          "How many gaps share what is left?"
         ]
       },
       {
         "type": "choose",
-        "say": "A towel bar 9 3/4 inches long goes in the center of a door 27 1/2 inches wide. How far is the bar from each edge of the door?",
-        "options": [{"text": "17 3/4 inches"}, {"text": "13 3/4 inches"}, {"text": "8 7/8 inches"}, {"text": "4 7/16 inches"}],
-        "answer": 2,
-        "hints": [
-          "Take the bar's length away from the door's width. How much is left for the two gaps together?",
-          "The two gaps share 17 3/4 inches equally. What is half of 17 3/4?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "At 6 p.m. it was 2.5 °C. The temperature dropped 1 1/2 degrees each hour for 5 hours. What was the temperature at 11 p.m.?",
-        "options": [{"text": "10 °C"}, {"text": "−7.5 °C"}, {"text": "1 °C"}, {"text": "−5 °C"}],
+        "say": "Two shelves, each 3 1/2 feet long, go side by side on a 10-foot wall. All the gaps are equal: at both ends and between the shelves. How wide is each gap?",
+        "options": [{"text": "1 1/2 feet"}, {"text": "3 feet"}, {"text": "3 1/4 feet"}, {"text": "1 foot"}],
         "answer": 3,
         "hints": [
-          "Write 1 1/2 as a decimal. Each hour the change is negative 1.5. What is the change over 5 hours?",
-          "The whole change is negative 7.5 degrees. Start at 2.5 and add negative 7.5."
+          "How much wall do the two shelves cover?",
+          "Sketch it. How many gaps can you count?"
         ]
       },
       {
         "type": "choose",
-        "say": "Sam says a 15% tip on a $48.60 meal is $72.90. Which estimate shows whether Sam is right?",
-        "options": [
-          {"text": "No. 10% is about $4.86, so 15% is about $7.30."},
-          {"text": "Yes. $72.90 is close to $48.60, so it fits."},
-          {"text": "No. A tip should be more than the meal, about $100."}
-        ],
-        "answer": 0,
-        "hints": [
-          "Should a tip be more or less than the meal itself?",
-          "Find 10% by moving the decimal point one place to the left. Then add half of that for 5%."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A stock was worth $42.80. It lost 1/4 of its value on Monday and gained $3.15 on Tuesday. What was it worth after Tuesday?",
-        "options": [{"text": "$32.10"}, {"text": "$28.95"}, {"text": "$35.25"}, {"text": "$45.95"}],
+        "say": "A diver at −12.6 meters rises 2/3 of the way to the surface, then goes down 2.5 meters. Where is the diver now?",
+        "options": [{"text": "−10.9 meters"}, {"text": "−1.7 meters"}, {"text": "−6.7 meters"}, {"text": "−23.5 meters"}],
         "answer": 2,
         "hints": [
-          "First find 1/4 of $42.80. Is it easier to divide by 4 or to multiply by 0.25?",
-          "1/4 of $42.80 is $10.70, so Monday's change is negative $10.70. Then add Tuesday's change."
+          "How far is 2/3 of the way up? How much is still left to the surface?",
+          "After that, does going down 2.5 make the number greater or less?"
         ]
       },
       {
-        "type": "done",
-        "say": "You chose easy forms for fractions, decimals and percents, solved problems with several steps, and checked them with estimates.",
-        "offscreen": "Next time you see a sale sign or a restaurant bill, estimate the discount or a 15% tip in your head before anyone uses a phone."
-      }
+        "type": "sort",
+        "say": "Judge each answer with an estimate. Don't work it out exactly.",
+        "bins": [{"text": "Way too big"}, {"text": "About right"}, {"text": "Way too small"}],
+        "items": [
+          {"text": "A 15% tip on $48.60 is $72.90.", "bin": 0},
+          {"text": "30% off a $64 jacket saves $1.92.", "bin": 2},
+          {"text": "8% tax on $35 is $2.80.", "bin": 1},
+          {"text": "2/3 of 12.6 is 8.4.", "bin": 1},
+          {"text": "1/8 of $96 is $1.20.", "bin": 2},
+          {"text": "A 5% raise on $16.80 an hour adds $8.40.", "bin": 0}
+        ],
+        "hints": [
+          "What is 10% of each amount? Is the answer near a sensible number of those?",
+          "Where might someone have slid the decimal point the wrong way?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these numbers in order from least to greatest.",
+        "items": [
+          {"text": "−2/3"},
+          {"text": "−60%"},
+          {"text": "3/8"},
+          {"text": "0.4"}
+        ],
+        "hints": [
+          "Write each one in the same form. Decimals work well here.",
+          "For the two below 0, which is farther from 0?"
+        ]
+      },
+      {"type": "done", "say": "You chose easy forms for fractions, decimals and percents, solved problems with several steps, and checked them with estimates.", "offscreen": "Next time you see a sale sign or a restaurant bill, estimate the discount or a 15% tip in your head before anyone uses a phone."}
     ]
   }
 }

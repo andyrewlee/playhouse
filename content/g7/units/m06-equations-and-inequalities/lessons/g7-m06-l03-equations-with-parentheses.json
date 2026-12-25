@@ -73,89 +73,87 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A rectangle has a perimeter of 54 centimeters and a length of 6 centimeters. Its width w fits 2(w + 6) = 54. Divide both sides by 2, then subtract 6.", "show": [{"text": "2(w + 6) = 54"}, {"text": "w + 6 = 27"}, {"text": "w = 21"}]},
       {
         "type": "choose",
-        "say": "Solve 3(x + 4) = 27.",
-        "options": [{"text": "x = 5"}, {"text": "x = 9"}, {"text": "x = 23"}, {"text": "x = 13"}],
-        "answer": 0,
+        "say": "Solve −4(k − 1.5) = 10.",
+        "options": [{"text": "k = 4"}, {"text": "k = −4"}, {"text": "k = −1"}, {"text": "k = 1"}],
+        "answer": 2,
         "hints": [
-          "Divide both sides by 3. What is x + 4 equal to?",
-          "x + 4 = 9. What do you subtract from both sides?"
+          "What is the whole bracket worth? What sign does it have?",
+          "What number minus 1.5 gives that?"
         ]
       },
       {
         "type": "choose",
-        "say": "Solve 4(y − 2.5) = 18.",
-        "options": [{"text": "y = 2"}, {"text": "y = 7"}, {"text": "y = 4.5"}, {"text": "y = 5.125"}],
+        "say": "Solve (3/4)(w − 2) = 6.",
+        "options": [{"text": "w = 6 1/2"}, {"text": "w = 10"}, {"text": "w = 6"}, {"text": "w = 10 2/3"}],
         "answer": 1,
         "hints": [
-          "Divide both sides by 4 first. What is 18 divided by 4?",
-          "y − 2.5 = 4.5. What number minus 2.5 is 4.5?"
+          "Three fourths of the bracket is 6. How much is one fourth of it?",
+          "What is the whole bracket worth? Then what is w?"
         ]
       },
       {
         "type": "sort",
-        "say": "Which of these is a correct first step for solving 6(x + 2) = 30?",
-        "bins": [{"text": "Correct first step"}, {"text": "Not a correct step"}],
+        "say": "Which lines could come next after −3(x − 4) = 18?",
+        "bins": [{"text": "Correct next line"}, {"text": "Has a mistake"}],
         "items": [
-          {"text": "x + 2 = 5", "bin": 0},
-          {"text": "6x + 12 = 30", "bin": 0},
-          {"text": "6x + 2 = 30", "bin": 1},
-          {"text": "x + 2 = 24", "bin": 1},
-          {"text": "6(x) = 28", "bin": 1}
+          {"text": "x − 4 = −6", "bin": 0},
+          {"text": "−3x + 12 = 18", "bin": 0},
+          {"text": "−3x − 12 = 18", "bin": 1},
+          {"text": "−3x − 4 = 18", "bin": 1},
+          {"text": "x − 4 = 6", "bin": 1},
+          {"text": "x − 4 = 21", "bin": 1}
         ],
         "hints": [
-          "Dividing both sides by 6 or using the distributive property are both allowed. Which steps do one of those correctly?",
-          "When you distribute, the 6 multiplies both x and 2. When you divide by 6, the 30 must be divided too."
+          "If you divide first, what is 18 ÷ (−3)?",
+          "If you distribute first, what is −3 times −4?"
         ]
       },
       {
         "type": "choose",
-        "say": "Solve −5(k + 3) = 20.",
-        "options": [{"text": "k = 1"}, {"text": "k = −1"}, {"text": "k = −7"}, {"text": "k = 7"}],
-        "answer": 2,
+        "say": "A rectangle has a perimeter of 37 cm and a width of 4.5 cm. How long is it?",
+        "options": [{"text": "32.5 cm"}, {"text": "16.25 cm"}, {"text": "28 cm"}, {"text": "14 cm"}],
+        "answer": 3,
         "hints": [
-          "Divide both sides by −5. Is 20 divided by −5 positive or negative?",
-          "k + 3 = −4. What number plus 3 is −4? Use a number line if it helps."
-        ]
-      },
-      {
-        "type": "order",
-        "say": "Put the steps in order to solve −5(k + 3) = 20 by distributing first.",
-        "items": [
-          {"text": "−5(k + 3) = 20"},
-          {"text": "Distribute: −5k − 15 = 20"},
-          {"text": "Add 15 to both sides: −5k = 35"},
-          {"text": "Divide both sides by −5: k = −7"},
-          {"text": "Check: −5(−7 + 3) = −5 × (−4) = 20"}
-        ],
-        "hints": [
-          "The distributive property gets rid of the parentheses. Does that come first or last?",
-          "After distributing, it is a two-step equation: undo the subtracting, then the multiplying, then check."
+          "How much is one length and one width together?",
+          "How many widths go around the whole rectangle?"
         ]
       },
       {
         "type": "choose",
-        "say": "Four friends each pay for a ticket plus a $2.50 fee. They pay $58 in all. If t is the price of one ticket, which equation and answer fit?",
-        "options": [
-          {"text": "4t + 2.5 = 58, so t = 13.875"},
-          {"text": "t + 2.5 = 58, so t = 55.5"},
-          {"text": "4(t + 2.5) = 58, so t = 12"}
-        ],
+        "say": "Three shirts cost $51 after one $4 coupon for the whole order. Which equation finds the regular price x of a shirt?",
+        "options": [{"text": "3(x − 4) = 51"}, {"text": "3x = 51 − 4"}, {"text": "3x − 4 = 51"}, {"text": "3(x + 4) = 51"}],
         "answer": 2,
         "hints": [
-          "Does each friend pay the fee, or is the fee paid only once?",
-          "Each friend pays t + 2.5, and there are 4 friends. Check each answer: does it make $58?"
+          "How many times is the $4 taken off?",
+          "What would the shirts cost without the coupon: more or less than $51?"
         ]
       },
       {
-        "type": "done",
-        "say": "You solved equations with parentheses two ways and checked your answers.",
-        "offscreen": "Measure the perimeter of a rectangular table or rug and one of its sides. Write an equation like 2(w + L) = P to find the other side, then measure it to check."
-      }
+        "type": "choose",
+        "say": "You want a rectangle from a 60 cm loop of string, with one side 32 cm long. The equation 2(w + 32) = 60 gives w = −2. What does that mean?",
+        "options": [{"text": "No such rectangle can be made."}, {"text": "The other side is 2 cm long."}, {"text": "The equation was solved wrongly, because answers can't be negative."}, {"text": "The string has to be 2 cm shorter."}],
+        "answer": 0,
+        "hints": [
+          "How much string do two sides of 32 cm use up?",
+          "Can a side have a length below 0? What is the math telling you about the story?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "For which equation is it friendlier to distribute first than to divide first?",
+        "options": [{"text": "5(x + 2) = 45"}, {"text": "−3(x − 1.7) = 12"}, {"text": "8(x + 1.3) = 40"}, {"text": "(2/3)(x + 9) = 10"}],
+        "answer": 3,
+        "hints": [
+          "Divide the right side of each one by the number in front. Which one gets messy?",
+          "In that one, what does the number in front do to the number inside?"
+        ]
+      },
+      {"type": "done", "say": "You solved equations with parentheses two ways and checked your answers.", "offscreen": "Measure the perimeter of a rectangular table or rug and one of its sides. Write an equation like 2(w + L) = P to find the other side, then measure it to check."}
     ]
   }
 }

@@ -73,86 +73,81 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "To solve 3x + 7 = 25, undo the steps in reverse order. Subtract 7 from both sides, then divide both sides by 3.", "show": [{"text": "3x + 7 = 25"}, {"text": "3x = 18"}, {"text": "x = 6"}]},
       {
-        "type": "equation",
-        "say": "You solved part of an equation and now have 5x = 35. Divide both sides by 5. What is x?",
-        "a": 5,
-        "b": 7,
-        "op": "×",
-        "unknown": "b",
-        "options": [6, 7, 30],
-        "answer": 7,
-        "hints": [
-          "5 times what number makes 35?",
-          "Count by 5s until you reach 35. How many 5s did you count?"
-        ]
-      },
-      {
         "type": "choose",
-        "say": "Solve 2.5x + 4 = 19.",
-        "options": [{"text": "x = 9.2"}, {"text": "x = 6"}, {"text": "x = 15"}, {"text": "x = 3.6"}],
-        "answer": 1,
-        "hints": [
-          "First undo the plus 4. What is 2.5x after you subtract 4 from both sides?",
-          "2.5x = 15. How many groups of 2.5 make 15?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Solve (2/3)x − 5 = 7.",
-        "options": [{"text": "x = 8"}, {"text": "x = 3"}, {"text": "x = 18"}, {"text": "x = 4/3"}],
-        "answer": 2,
-        "hints": [
-          "Undo the minus 5 first. What do you add to both sides?",
-          "(2/3)x = 12. If 2 of 3 equal parts make 12, how much is 1 part, and how much are all 3?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Solve −4x + 9 = −11.",
-        "options": [{"text": "x = 5"}, {"text": "x = −5"}, {"text": "x = 0.5"}, {"text": "x = −0.5"}],
+        "say": "Solve −3x − 5 = 16.",
+        "options": [{"text": "x = −7"}, {"text": "x = 7"}, {"text": "x = −3 2/3"}, {"text": "x = −63"}],
         "answer": 0,
         "hints": [
-          "Subtract 9 from both sides. What is negative 11 minus 9?",
-          "−4x = −20. Dividing a negative by a negative gives a positive or a negative?"
+          "What undoes \"minus 5\"? Do it to both sides.",
+          "What do you get when a positive number is divided by −3? Put your answer back in to check."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve (3/4)x + 6 = −3.",
+        "options": [{"text": "x = −6 3/4"}, {"text": "x = −4"}, {"text": "x = 12"}, {"text": "x = −12"}],
+        "answer": 3,
+        "hints": [
+          "After you undo the 6, what is three fourths of x worth?",
+          "If 3 equal parts make that much, what is 1 part? What are all 4?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Solve 0.4x − 2.6 = 3.",
+        "options": [{"text": "x = 1"}, {"text": "x = 14"}, {"text": "x = 2.24"}, {"text": "x = 1.4"}],
+        "answer": 1,
+        "hints": [
+          "What is 0.4x worth once the 2.6 is undone?",
+          "Is dividing by 0.4 going to make the number bigger or smaller?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is x positive, zero or negative? Decide before you solve.",
+        "bins": [{"text": "Positive"}, {"text": "Zero"}, {"text": "Negative"}],
+        "items": [
+          {"text": "3x + 10 = 4", "bin": 2},
+          {"text": "−2x + 5 = −9", "bin": 0},
+          {"text": "0.5x − 3 = −3", "bin": 1},
+          {"text": "−4x − 1 = 7", "bin": 2},
+          {"text": "12 = 4 − 2x", "bin": 2},
+          {"text": "(2/3)x − 5 = 7", "bin": 0}
+        ],
+        "hints": [
+          "Cover the x term. What number has to be hiding under your finger?",
+          "Is that hidden number above or below 0? What sign must x have to make it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ana solves 5x − 10 = 25. She writes x − 10 = 5, so x = 15. What went wrong?",
+        "options": [{"text": "She divided 5x and 25 by 5, but not the 10."}, {"text": "Nothing. x = 15 is right."}, {"text": "She should have subtracted 10 instead of adding it."}, {"text": "You are never allowed to divide first."}],
+        "answer": 0,
+        "hints": [
+          "Put 15 in for x in the first equation. What do you get?",
+          "When you divide a whole side by 5, which terms does that touch?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the steps for solving 0.5x − 3.5 = −8 in order.",
+        "say": "Solve each one, then put the solutions in order from least to greatest.",
         "items": [
-          {"text": "0.5x − 3.5 = −8"},
-          {"text": "Add 3.5 to both sides: 0.5x = −4.5"},
-          {"text": "Divide both sides by 0.5: x = −9"},
-          {"text": "Check: 0.5 × (−9) − 3.5 = −4.5 − 3.5 = −8"}
+          {"text": "2x + 9 = 1"},
+          {"text": "−2x + 7 = 4"},
+          {"text": "0.5x − 1 = 2"},
+          {"text": "(1/3)x + 2 = 5"}
         ],
         "hints": [
-          "Which operation is done last to x in the equation? That is the one you undo first.",
-          "The check always comes at the end, after you have a value for x."
+          "Which one needs x to be below 0?",
+          "For each one, undo the adding or subtracting first. What is left?"
         ]
       },
-      {
-        "type": "choose",
-        "say": "Teddy solved 4x + 12 = 36 like this: 36 ÷ 4 = 9, then 9 − 12 = −3, so x = −3. What went wrong?",
-        "options": [
-          {"text": "Nothing. x = −3 is right."},
-          {"text": "Teddy divided only 36 by 4. Dividing both sides divides every term, so it should be x + 3 = 9, and x = 6."},
-          {"text": "Teddy should have added 12 to get x = 21."}
-        ],
-        "answer": 1,
-        "hints": [
-          "Check Teddy's answer: what is 4 times −3, plus 12? Is it 36?",
-          "If you divide both sides by 4, what happens to the 12 on the left side?"
-        ]
-      },
-      {
-        "type": "done",
-        "say": "You solved two-step equations with fractions, decimals and negative numbers, and checked each one.",
-        "offscreen": "Play I'm Thinking of a Number: you multiply a secret number by something, then add or subtract, and say the result. A grown-up writes the equation and solves it. Then swap."
-      }
+      {"type": "done", "say": "You solved two-step equations with fractions, decimals and negative numbers, and checked each one.", "offscreen": "Play I'm Thinking of a Number: you multiply a secret number by something, then add or subtract, and say the result. A grown-up writes the equation and solves it. Then swap."}
     ]
   }
 }

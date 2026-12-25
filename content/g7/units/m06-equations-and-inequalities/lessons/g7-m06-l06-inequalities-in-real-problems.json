@@ -79,84 +79,72 @@
       {"type": "show", "say": "A salesperson earns 50 dollars a week plus 3 dollars a sale and wants at least 100 dollars. 3s + 50 ≥ 100 gives s ≥ 16 2/3. Sales are whole numbers, so the salesperson needs at least 17 sales.", "show": [{"text": "3s + 50 ≥ 100"}, {"text": "3s ≥ 50"}, {"text": "s ≥ 16 2/3, so at least 17 sales"}]},
       {
         "type": "choose",
-        "say": "Lena earns $30 a week plus $6 for each dog she walks. She wants to earn at least $110 a week. If w is the number of walks, which inequality fits?",
-        "options": [{"text": "6w + 30 ≥ 110"}, {"text": "6w + 30 ≤ 110"}, {"text": "30w + 6 ≥ 110"}, {"text": "6(w + 30) ≥ 110"}],
+        "say": "Lena earns $30 a week plus $6 for each dog walk. She wants at least $110 this week. What is the fewest walks she needs?",
+        "options": [{"text": "14"}, {"text": "13"}, {"text": "13 1/3"}, {"text": "19"}],
         "answer": 0,
         "hints": [
-          "Which amount is paid for each walk, and which is paid once a week?",
-          "At least $110 means $110 or more. Which sign means greater than or equal to?"
+          "How much does she still need after the $30?",
+          "Check the whole numbers on both sides of your answer. Which one reaches the goal?"
         ]
       },
       {
         "type": "choose",
-        "say": "Theo has $50 and buys a $14.50 book. Pens cost $2.25 each. What is the greatest number of pens Theo can buy?",
-        "options": [{"text": "16 pens"}, {"text": "15 pens"}, {"text": "15.78 pens"}, {"text": "22 pens"}],
-        "answer": 1,
+        "say": "An elevator carries at most 1,200 kg. The operator weighs 75 kg and each box weighs 42.5 kg. What is the most boxes it can carry with the operator?",
+        "options": [{"text": "27"}, {"text": "28"}, {"text": "26"}, {"text": "26.47"}],
+        "answer": 2,
         "hints": [
-          "Write 2.25p + 14.5 ≤ 50. What do you do first to get p alone?",
-          "2.25p ≤ 35.5, so p is at most about 15.8. Can Theo buy part of a pen, and should you round up or down?"
+          "How much weight is left for boxes?",
+          "Is this a goal to reach or a limit to stay under? Which way do you round?"
         ]
       },
       {
         "type": "sort",
-        "say": "Can the answer be any number, or only whole numbers?",
-        "bins": [{"text": "Only whole numbers: dots"}, {"text": "Any number: a ray"}],
+        "say": "You solved each inequality. How do you turn the answer into a real one?",
+        "bins": [{"text": "Round up"}, {"text": "Round down"}, {"text": "Don't round"}],
         "items": [
-          {"text": "Number of dog walks", "bin": 0},
-          {"text": "Hours until a freezer is cold enough", "bin": 1},
-          {"text": "Number of boxes in an elevator", "bin": 0},
-          {"text": "Weight of flour in a bag, in kilograms", "bin": 1},
-          {"text": "Number of tickets sold", "bin": 0}
+          {"text": "At least 16 2/3 sales to reach a goal", "bin": 0},
+          {"text": "At most 6.7 cans in a basket", "bin": 1},
+          {"text": "More than 5.5 hours until it is cold enough", "bin": 2},
+          {"text": "At most 12.5 bus rides on a budget", "bin": 1},
+          {"text": "At least 13 1/3 lawns to earn the money", "bin": 0},
+          {"text": "Less than 2.4 kilograms of flour", "bin": 2}
         ],
         "hints": [
-          "Could the answer be 3 1/2 of that thing in real life?",
-          "Things you count, like walks or boxes, come in whole numbers. Amounts you measure, like time or weight, can be any number."
+          "Can you have part of one of these, or only whole ones?",
+          "For the whole ones: do you need to get past the edge, or stay before it?"
         ]
       },
       {
         "type": "choose",
-        "say": "A freezer at 4 °C cools 2.5 °C each hour. When is it colder than −6 °C?",
-        "options": [
-          {"text": "During the first 4 hours"},
-          {"text": "After more than 0.8 hour"},
-          {"text": "After more than 4 hours"},
-          {"text": "At exactly 4 hours, and no other time"}
-        ],
-        "answer": 2,
+        "say": "It is 8 °C and the temperature falls 1.25 °C each hour. When is it below −2 °C?",
+        "options": [{"text": "Before 8 hours have passed"}, {"text": "After more than 8 hours"}, {"text": "After more than 4.8 hours"}, {"text": "At exactly 8 hours, and no other time"}],
+        "answer": 1,
         "hints": [
-          "Write 4 − 2.5h < −6. Subtract 4 from both sides. What is −6 minus 4?",
-          "−2.5h < −10. When you divide by −2.5, what happens to the sign?"
+          "How many degrees must it fall in all to reach −2?",
+          "Is it colder later or earlier? What about at the edge itself?"
         ]
       },
       {
         "type": "choose",
-        "say": "An elevator can carry at most 1,200 kilograms. The operator weighs 75 kilograms, and each box weighs 42.5 kilograms. What is the greatest number of boxes it can carry with the operator?",
-        "options": [{"text": "27 boxes"}, {"text": "28 boxes"}, {"text": "1,125 boxes"}, {"text": "26 boxes"}],
+        "say": "Six club members each pay dues d plus $4.50 for a shirt. The club wants more than $90 in all. What must be true about d?",
+        "options": [{"text": "d is less than $10.50"}, {"text": "d is more than $14.25"}, {"text": "d is more than $19.50"}, {"text": "d is more than $10.50"}],
         "answer": 3,
         "hints": [
-          "Write 42.5b + 75 ≤ 1,200. Take away the operator's weight first. How much is left for boxes?",
-          "42.5b ≤ 1,125, so b is at most about 26.5. Check the whole numbers near that: does the next one go over the limit?"
+          "How many shirts are paid for? Where does the $4.50 go in the inequality?",
+          "How much must each member pay in all? How much of that is the shirt?"
         ]
       },
       {
         "type": "choose",
-        "say": "Six club members each pay dues d plus $4.50 for a shirt. The club wants to collect more than $90. Which answer fits?",
-        "options": [
-          {"text": "6d + 4.5 > 90, so the dues must be more than $14.25"},
-          {"text": "6(d + 4.5) > 90, so the dues must be less than $10.50"},
-          {"text": "6(d + 4.5) > 90, so the dues must be more than $10.50"}
-        ],
+        "say": "Esi's first three test scores add up to 247. She wants a mean above 85 for four tests. What does she need on the fourth?",
+        "options": [{"text": "More than 85"}, {"text": "More than 82"}, {"text": "More than 93"}, {"text": "More than 98"}],
         "answer": 2,
         "hints": [
-          "Does every member pay for a shirt, or is the shirt paid for once?",
-          "Divide both sides by 6, a positive number. Does the sign stay the same?"
+          "If four scores have a mean of 85, what do they add up to?",
+          "How much of that does she already have?"
         ]
       },
-      {
-        "type": "done",
-        "say": "You wrote inequalities for real limits, solved them, and explained what the answers mean in each story.",
-        "offscreen": "Choose a budget, such as $20, and a store's price list. Write an inequality for how many of one item you could buy after one other purchase, and solve it."
-      }
+      {"type": "done", "say": "You wrote inequalities for real limits, solved them, and explained what the answers mean in each story.", "offscreen": "Choose a budget, such as $20, and a store's price list. Write an inequality for how many of one item you could buy after one other purchase, and solve it."}
     ]
   }
 }

@@ -72,89 +72,77 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "Solve 3x + 4 > 19 like an equation: subtract 4, then divide by 3. The solutions are every number greater than 5. On a number line, draw an open circle at 5 and an arrow to the right.", "show": [{"text": "3x + 4 > 19"}, {"text": "3x > 15"}, {"text": "x > 5"}]},
       {
         "type": "choose",
-        "say": "Solve 2x − 7 < 5.",
-        "options": [{"text": "x < 6"}, {"text": "x > 6"}, {"text": "x < −1"}],
-        "answer": 0,
+        "say": "Solve −3x − 4 ≥ 11.",
+        "options": [{"text": "x ≥ −5"}, {"text": "x ≤ −2 1/3"}, {"text": "x ≥ 5"}, {"text": "x ≤ −5"}],
+        "answer": 3,
         "hints": [
-          "Add 7 to both sides first. What is 5 plus 7?",
-          "2x < 12. You are dividing by a positive number, so does the sign stay the same?"
+          "What do you have after you undo the \"minus 4\"?",
+          "What are you dividing by? Test a number from your answer in the first line."
         ]
       },
       {
         "type": "sort",
-        "say": "Does this step keep the inequality sign or reverse it?",
-        "bins": [{"text": "Reverse the sign"}, {"text": "Keep the sign"}],
+        "say": "Will you have to turn the sign around when you solve it?",
+        "bins": [{"text": "Yes, turn it around"}, {"text": "No, keep it"}],
         "items": [
-          {"text": "Divide both sides by −3", "bin": 0},
-          {"text": "Multiply both sides by −1/2", "bin": 0},
-          {"text": "Subtract 7 from both sides", "bin": 1},
-          {"text": "Divide both sides by 4", "bin": 1},
-          {"text": "Add −5 to both sides", "bin": 1}
+          {"text": "3x > −12", "bin": 1},
+          {"text": "−x < 7", "bin": 0},
+          {"text": "x − 9 > −2", "bin": 1},
+          {"text": "−(1/2)x ≥ 3", "bin": 0},
+          {"text": "−6 + 2x < 4", "bin": 1},
+          {"text": "x ÷ (−4) > 1", "bin": 0}
         ],
         "hints": [
-          "Only one kind of step reverses the sign. Is it adding, subtracting, multiplying or dividing, and by what kind of number?",
-          "Multiplying or dividing by a negative number reverses the sign. Adding or subtracting any number never does."
+          "Which number is multiplying or dividing x in each one?",
+          "Does a negative answer flip the sign, or only multiplying and dividing by a negative?"
         ]
       },
       {
         "type": "choose",
-        "say": "Solve −2x < 6.",
-        "options": [{"text": "x < −3"}, {"text": "x > 3"}, {"text": "x > −3"}, {"text": "x < 3"}],
+        "say": "Which graph shows the solutions of −0.5x + 1 ≤ 3?",
+        "options": [{"text": "Closed circle at −4, arrow to the left"}, {"text": "Open circle at −4, arrow to the right"}, {"text": "Closed circle at −4, arrow to the right"}, {"text": "Closed circle at 4, arrow to the left"}],
         "answer": 2,
         "hints": [
-          "Divide both sides by −2. What happens to the sign when you divide by a negative number?",
-          "Test x = 0: is −2 times 0 less than 6? Which answer includes 0?"
+          "Solve the matching equation. Where is the edge, and does the edge itself work?",
+          "Try x = 0 in the inequality. Does the arrow need to cover 0?"
         ]
       },
       {
         "type": "choose",
-        "say": "Solve −4x + 10 > −6.",
-        "options": [{"text": "x > 4"}, {"text": "x < 4"}, {"text": "x < −4"}, {"text": "x > −4"}],
+        "say": "Which inequality has the solutions x < 2?",
+        "options": [{"text": "−3x + 1 > −5"}, {"text": "−3x + 1 < −5"}, {"text": "2x − 1 > 3"}, {"text": "3x + 1 > 7"}],
+        "answer": 0,
+        "hints": [
+          "If x < 2, then x = 0 must work. Which ones does that rule out?",
+          "Now try x = 5. Does it fail, as it should?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Teddy solves −6x + 1 < 19 and gets x < −3. Is he right?",
+        "options": [{"text": "Yes. He did the same steps as for an equation."}, {"text": "No. The answer is x < 3."}, {"text": "No. The answer is x ≤ −3."}, {"text": "No. x = 0 works in the inequality, but it isn't in his answer."}],
+        "answer": 3,
+        "hints": [
+          "Put 0 in for x at the start. Is the sentence true?",
+          "What did Teddy divide by? What should happen to the sign then?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You finish solving and have −3 > x. How do you graph it?",
+        "options": [{"text": "Open circle at −3, arrow to the right"}, {"text": "Open circle at −3, arrow to the left"}, {"text": "Closed circle at −3, arrow to the left"}, {"text": "Closed circle at 3, arrow to the right"}],
         "answer": 1,
         "hints": [
-          "Subtract 10 from both sides first. What is −6 minus 10?",
-          "−4x > −16. Divide by −4 and reverse the sign. Then test x = 0 in the original."
+          "Read it starting from x. Is x more or less than −3?",
+          "Is −3 itself allowed? Name one number that is."
         ]
       },
-      {
-        "type": "choose",
-        "say": "Which graph shows the solutions of 0.5x + 1.5 ≥ 4?",
-        "options": [
-          {"text": "Open circle at 5, arrow to the right"},
-          {"text": "Closed circle at 5, arrow to the left"},
-          {"text": "Closed circle at 5, arrow to the right"},
-          {"text": "Closed circle at 2.5, arrow to the right"}
-        ],
-        "answer": 2,
-        "hints": [
-          "Solve it first: subtract 1.5, then divide by 0.5. Where is the edge?",
-          "The sign is greater than or equal to. Is the edge number a solution? Which way are the bigger numbers?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Teddy solved −5x + 2 < 22 and got x < −4. Test x = 0 in the original inequality. Is Teddy right?",
-        "options": [
-          {"text": "Yes. −5x < 20, so x < −4."},
-          {"text": "No. x = 0 works in the original, but 0 is not less than −4. The answer is x > −4."},
-          {"text": "No. The answer is x < 4."}
-        ],
-        "answer": 1,
-        "hints": [
-          "What is −5 times 0, plus 2? Is that less than 22?",
-          "So 0 is a solution. Is 0 in Teddy's answer, x < −4?"
-        ]
-      },
-      {
-        "type": "done",
-        "say": "You solved inequalities, reversed the sign when you divided by a negative, and checked with test values.",
-        "offscreen": "Write 2 < 5 on a card. Multiply both sides by −1 and write the new numbers. Which sign makes it true now? Try it with two other numbers."
-      }
+      {"type": "done", "say": "You solved inequalities, reversed the sign when you divided by a negative, and checked with test values.", "offscreen": "Write 2 < 5 on a card. Multiply both sides by −1 and write the new numbers. Which sign makes it true now? Try it with two other numbers."}
     ]
   }
 }

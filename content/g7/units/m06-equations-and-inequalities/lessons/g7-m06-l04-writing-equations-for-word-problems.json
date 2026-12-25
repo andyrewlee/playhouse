@@ -71,66 +71,64 @@
     ]
   },
   "interactive": {
-    "screenMin": 9,
+    "screenMin": 10,
     "screens": [
       {"type": "show", "say": "A gym charges a 25 dollar fee plus 12 dollars 50 a month. Pat paid 112 dollars 50. Let m be the number of months.", "show": [{"text": "12.5m + 25 = 112.5"}, {"text": "12.5m = 87.5"}, {"text": "m = 7 months"}]},
       {
         "type": "choose",
-        "say": "A plumber charges a $40 visit fee plus $57.50 an hour. The bill is $212.50. If h is the number of hours, which equation fits?",
-        "options": [{"text": "40h + 57.5 = 212.5"}, {"text": "57.5(h + 40) = 212.5"}, {"text": "57.5h − 40 = 212.5"}, {"text": "57.5h + 40 = 212.5"}],
-        "answer": 3,
+        "say": "A submarine at −15 meters dives at a steady rate. After 8 minutes it is at −63 meters. If r is the change each minute, which equation fits?",
+        "options": [{"text": "8r + 15 = −63"}, {"text": "8r − 15 = −63"}, {"text": "−15r + 8 = −63"}, {"text": "8(r − 15) = −63"}],
+        "answer": 1,
         "hints": [
-          "Which amount is charged once, and which is charged for every hour?",
-          "The hourly price is multiplied by the hours, and the visit fee is added once. Which equation says that?"
+          "Where does it start? Does the start get multiplied by anything?",
+          "What does the 8 count? What happens 8 times?"
         ]
       },
       {
         "type": "choose",
-        "say": "Solve 57.5h + 40 = 212.5 to find the number of hours.",
-        "options": [{"text": "h = 4.39"}, {"text": "h = 3.7"}, {"text": "h = 3"}, {"text": "h = 172.5"}],
-        "answer": 2,
+        "say": "A bike rental costs $3.25 to start plus $1.75 a mile. Ingrid paid $22.50. How many miles did she ride?",
+        "options": [{"text": "11"}, {"text": "About 14.7"}, {"text": "About 12.9"}, {"text": "19.25"}],
+        "answer": 0,
         "hints": [
-          "Take away the visit fee first. What is 212.5 minus 40?",
-          "57.5h = 172.5. How many groups of 57.5 make 172.5?"
+          "How much of the bill was for the miles alone?",
+          "How many lots of $1.75 are in that? Check it in the story."
         ]
       },
       {
         "type": "sort",
-        "say": "Which form of equation does each story lead to?",
-        "bins": [{"text": "px + q = r"}, {"text": "p(x + q) = r"}],
+        "say": "Is the extra amount paid once, or for each one?",
+        "bins": [{"text": "Once: px + q = r"}, {"text": "For each: p(x + q) = r"}],
         "items": [
-          {"text": "A $25 fee plus $12.50 a month", "bin": 0},
-          {"text": "5 notebooks, each $0.40 off the regular price", "bin": 1},
-          {"text": "Start at −4 meters and sink 4.5 meters a minute", "bin": 0},
-          {"text": "A rectangle with a length of 6 cm and an unknown width", "bin": 1}
+          {"text": "3 pizzas, each with $1.50 of extra cheese", "bin": 1},
+          {"text": "3 pizzas and one $4.50 delivery fee", "bin": 0},
+          {"text": "5 notebooks and one $2 coupon", "bin": 0},
+          {"text": "5 notebooks, each $0.40 off", "bin": 1},
+          {"text": "6 friends each buy a ticket and a $3 drink", "bin": 1},
+          {"text": "A $45 visit plus $62.50 an hour", "bin": 0}
         ],
         "hints": [
-          "In which stories does the same change happen to every item in a group?",
-          "A fee paid once is added after multiplying. A change to each item is added before multiplying, inside parentheses."
+          "How many times does the extra amount happen in each story?",
+          "If it happens to every item, should it go inside or outside the brackets?"
         ]
       },
       {
         "type": "choose",
-        "say": "Jo buys 5 notebooks, each $0.40 off the regular price, and pays $13.50. If n is the regular price, which equation and answer fit?",
-        "options": [
-          {"text": "5n − 0.4 = 13.5, so n = $2.78"},
-          {"text": "5(n − 0.4) = 13.5, so n = $3.10"},
-          {"text": "5(n + 0.4) = 13.5, so n = $2.30"}
-        ],
+        "say": "A phone is on sale for 3/4 of its regular price. Ravi also uses a $20 coupon and pays $205. What was the regular price?",
+        "options": [{"text": "$273.33"}, {"text": "$253.33"}, {"text": "$300"}, {"text": "$173.75"}],
+        "answer": 2,
+        "hints": [
+          "What did the phone cost just before the coupon came off?",
+          "That is three fourths of the regular price. What is one fourth?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your equation for the number of tickets gives t = 3.6. What should you do?",
+        "options": [{"text": "Round up and say 4 tickets."}, {"text": "Go back and check the equation and the numbers, because you can't buy 3.6 tickets."}, {"text": "Round down and say 3 tickets."}, {"text": "Say 3.6 tickets, because math is exact."}],
         "answer": 1,
         "hints": [
-          "Is the $0.40 taken off once, or off every notebook?",
-          "Each notebook costs n − 0.4, and there are 5 of them. Which answer makes $13.50 when you check it?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "The temperature is −6.5 °C and rises 1.5 °C each hour. After how many hours will it be 4 °C?",
-        "options": [{"text": "7 hours"}, {"text": "10.5 hours"}, {"text": "−1 2/3 hours"}, {"text": "3 hours"}],
-        "answer": 0,
-        "hints": [
-          "Write the equation 1.5h − 6.5 = 4. What do you do first?",
-          "1.5h = 10.5. How many groups of 1.5 make 10.5?"
+          "What does t count? Which kinds of numbers make sense for it?",
+          "If you check 3 or 4 in the story, will the total come out right?"
         ]
       },
       {
@@ -147,11 +145,7 @@
           "Once the bus is taken away, what is left is shared by the price per student. The check comes last."
         ]
       },
-      {
-        "type": "done",
-        "say": "You wrote equations for real stories, solved them two ways, and checked the answers in the stories.",
-        "offscreen": "Find a price list with a fixed fee and a rate, such as a taxi, a phone plan or a bowling alley. Make up a total and have a grown-up write and solve the equation, then check their work."
-      }
+      {"type": "done", "say": "You wrote equations for real stories, solved them two ways, and checked the answers in the stories.", "offscreen": "Find a price list with a fixed fee and a rate, such as a taxi, a phone plan or a bowling alley. Make up a total and have a grown-up write and solve the equation, then check their work."}
     ]
   }
 }
