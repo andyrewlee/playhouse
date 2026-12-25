@@ -244,6 +244,9 @@ export function lessonProblems(lesson: CourseLesson, plan: PlannedLesson | undef
 	return bad
 }
 
+/** A part some math guides have after the mistakes: right methods that differ from the page's. */
+const ANOTHER_WAY = "When your child does it another way"
+
 /** What is wrong with a unit's parent guide (every subject has one). */
 export function parentGuideProblems(unit: CourseUnit): string[] {
 	const guide = unit.guide[0]
@@ -251,10 +254,12 @@ export function parentGuideProblems(unit: CourseUnit): string[] {
 	const bad: string[] = []
 	const md = guide.markdown
 	const parts = [...md.matchAll(/^### (.+)$/gm)].map((m) => m[1])
-	if (parts.join("|") !== PARENT_PARTS.join("|"))
-		bad.push(`parent guide parts: ${parts.join(", ")}`)
+	const more = parts.includes(ANOTHER_WAY)
+	const due = PARENT_PARTS.flatMap((p, i) => (more && i === 3 ? [p, ANOTHER_WAY] : [p]))
+	if (parts.join("|") !== due.join("|")) bad.push(`parent guide parts: ${parts.join(", ")}`)
 	const n = words(md)
-	if (n < 500 || n > 1050) bad.push(`parent guide is ${n} words, should be 550 to 900`)
+	if (n < 500 || n > (more ? 1250 : 1050))
+		bad.push(`parent guide is ${n} words, should be 550 to ${more ? 1200 : 900}`)
 	if (!/\*\*Answers:\*\*/.test(md)) bad.push("parent guide has no **Answers:**")
 	const list = (from: string, to: string) => md.split(`### ${from}`)[1]?.split(`### ${to}`)[0] ?? ""
 	const terms = list(PARENT_PARTS[2]!, PARENT_PARTS[3]!).match(/^- \*\*.+?\*\*: /gm) ?? []

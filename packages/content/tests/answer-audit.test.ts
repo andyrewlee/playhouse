@@ -30,6 +30,14 @@ const REVIEWED: Record<string, string> = {
 		"2 H2 and 1 O2 make 2 H2O, and 2 is marked right; the audit read the 1 of 1 O2 as a target.",
 	"k2-u07-l04#7 build-target":
 		"One fish for each word in a four-word sentence: the target is the word count, which the child counts.",
+	"k3-f01-l01#9 sort-item":
+		"Letters go with the big or the small one, as the line says; the audit read the letter on the box as a first letter.",
+	"k3-f01-l01#10 sort-item":
+		"Letters go with the big or the small one, as the line says; the audit read the letter on the box as a first letter.",
+	"k3-f01-l01#11 sort-item":
+		"Letters go with the big or the small one, as the line says; the audit read the letter on the box as a first letter.",
+	"k3-f09-l03#8 sort-item":
+		"Kite, hive: i. Bone, cone: o. Cube, mule: u. The box is the vowel that says its name, not the first letter.",
 	"k3-c01-l04#3 say-gives-answer":
 		"The loop lesson reads the loop aloud (clap 4 times); counting the claps it makes is the point.",
 }
