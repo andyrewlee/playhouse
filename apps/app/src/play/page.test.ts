@@ -63,6 +63,8 @@ let T: typeof import("../shell/testing")
 let root: import("../shell/testing").Mounted | null = null
 let styles: readonly { id: string; name: string }[] = []
 let lesson = ""
+/** The games that sort and put in order, each with a lesson that has it. */
+let puts: readonly { id: string; name: string; lesson: string }[] = []
 
 /** The frames waiting to be drawn, and the time they are drawn at. */
 let frames: FrameRequestCallback[] = []
@@ -84,6 +86,13 @@ beforeAll(async () => {
 	lesson = [...COURSE.lessons.values()].find(
 		(each) => each.level === "k3" && canMove(each) && picks(each),
 	)!.id
+	const { PUT_GAMES } = await import("@playhouse/curriculum")
+	puts = PUT_GAMES.map(({ id, name }) => {
+		const has = [...COURSE.ordered.get("g3")!, ...COURSE.ordered.get("k3")!].find(
+			(each) => movingGame(id, each) !== undefined,
+		)!
+		return { id, name, lesson: has.id }
+	})
 	// the whole app and course: far more than the usual five seconds when the computer is busy
 }, 60_000)
 afterAll(async () => {
@@ -156,10 +165,11 @@ async function goAsTold(): Promise<boolean> {
 }
 
 describe("the moving games", () => {
-	test("each style can be started, answered from the keyboard and finished", async () => {
+	test("each style, and each game that sorts or orders, can be started, answered from the keyboard and finished", async () => {
 		const real = window.requestAnimationFrame
-		for (const { id, name } of styles) {
-			await open(`game/${id}/${lesson}`)
+		const games = [...styles.map((style) => ({ ...style, lesson })), ...puts]
+		for (const { id, name, lesson: from } of games) {
+			await open(`game/${id}/${from}`)
 			expect(host().querySelector("h1")?.textContent).toBe(name)
 			frames = []
 			clock = performance.now()
@@ -174,7 +184,11 @@ describe("the moving games", () => {
 				const next = things[i % Math.max(1, things.length)]
 				await T.act(async () => next?.click())
 				const bins = all(".play-bin")
-				if (bins.length > 0) await T.act(async () => bins[i % bins.length]!.click())
+				if (bins.length > 0) {
+					// another box each time round, so that every one of them is tried for each thing
+					const box = Math.floor(i / Math.max(1, things.length)) % bins.length
+					await T.act(async () => bins[box]!.click())
+				}
 			}
 			window.requestAnimationFrame = globalThis.requestAnimationFrame = real
 			expect([id, named("Play again") !== undefined]).toEqual([id, true])

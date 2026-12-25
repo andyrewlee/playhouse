@@ -878,8 +878,157 @@ const skillGame = (
 	only: Pick<SkillGame, "levels" | "says"> = {},
 ): SkillGame => ({ id, name, about, codes, ...only, spec: { kind: "play", title: name, ...spec } })
 
+const named = (names: string) => names.split(" ").map((picture): Visual => ({ picture }))
+/** Everything in the first list goes to the first place, and everything in the second to the other. */
+const twoHomes = (
+	say: string,
+	homes: readonly [Visual, Visual],
+	first: readonly Visual[],
+	second: readonly Visual[],
+): PlayRound => ({
+	aim: "sort",
+	say,
+	bins: [...homes],
+	items: [first, second].flatMap((all, bin) => all.map((each) => ({ ...each, bin }))),
+})
+const tokens = (names: string) => names.split(" ").map((token): Visual => ({ token }))
+const shapes = (names: string) => names.split(" ").map((shape): Visual => ({ shape }))
+
+const COLOR_HOMES: PlayRound[] = [
+	["red", "blue"],
+	["yellow", "green"],
+	["blue", "yellow"],
+	["green", "red"],
+].map(([a, b], i) => {
+	const [p, q] = [
+		["circle", "star"],
+		["heart", "square"],
+		["star", "heart"],
+		["square", "circle"],
+	][i]!
+	return twoHomes(
+		`Take the ${a} ones to ${a}. Take the ${b} ones to ${b}.`,
+		[{ token: `circle-${a}` }, { token: `circle-${b}` }],
+		tokens(`${p}-${a} ${q}-${a}`),
+		tokens(`${p}-${b} ${q}-${b}`),
+	)
+})
+const every = (say: string, fits: Visual[], others: Visual[]): PlayRound => ({
+	aim: "every",
+	say,
+	fits,
+	others,
+})
+const CIRCLES: PlayRound[] = [
+	every("Get every circle!", tokens("circle-red circle-blue"), named("banana")),
+	every("Get every circle!", tokens("circle-green circle-yellow"), tokens("star-yellow heart-red")),
+	every("Get everything round!", named("ball clock cookie"), named("book")),
+	every("Get every circle!", tokens("circle-blue circle-red circle-yellow"), tokens("star-blue")),
+	every("Get everything round!", named("coin orange"), named("banana door")),
+]
+const SQUARES: PlayRound[] = [
+	every("Get every square!", tokens("square-red square-blue"), tokens("circle-red")),
+	every(
+		"Get every square!",
+		tokens("square-yellow square-green"),
+		tokens("circle-blue circle-green"),
+	),
+	every(
+		"Now get every circle!",
+		tokens("circle-yellow circle-red"),
+		tokens("square-red square-blue"),
+	),
+	every(
+		"Get every square!",
+		tokens("square-blue square-yellow square-red"),
+		tokens("circle-yellow"),
+	),
+	every("Get every square!", tokens("square-green square-red"), tokens("circle-red circle-green")),
+]
+const turned = (...by: number[]) => by.map((rotate): Visual => ({ shape: "triangle", rotate }))
+const TRIANGLES: PlayRound[] = [
+	every("Get every triangle!", turned(0, 0), shapes("circle")),
+	every("Get every triangle! Some are tipped over.", turned(0, 180), shapes("circle square")),
+	every("Get every triangle!", turned(30, 0), shapes("square circle")),
+	every("Get every triangle! Some are tipped over.", turned(0, 90, 200), shapes("circle")),
+	every("Get every triangle!", turned(180, 20), shapes("square square")),
+]
+const SHAPE_HOMES: PlayRound[] = [
+	twoHomes(
+		"Circles with circles. Squares with squares.",
+		[{ shape: "circle" }, { shape: "square" }],
+		tokens("circle-red circle-blue"),
+		tokens("square-red square-blue"),
+	),
+	twoHomes(
+		"Triangles with triangles. Circles with circles.",
+		[{ shape: "triangle" }, { shape: "circle" }],
+		turned(0, 180),
+		tokens("circle-green circle-yellow"),
+	),
+	twoHomes(
+		"Squares with squares. Triangles with triangles.",
+		[{ shape: "square" }, { shape: "triangle" }],
+		tokens("square-yellow square-green"),
+		turned(0, 30),
+	),
+	{
+		aim: "sort",
+		say: "Take each shape to its own kind.",
+		bins: shapes("circle square triangle"),
+		items: [
+			{ token: "circle-blue", bin: 0 },
+			{ token: "square-red", bin: 1 },
+			{ shape: "triangle", rotate: 180, bin: 2 },
+		],
+	},
+]
+const sizes = (big: string, little: string) =>
+	twoHomes(
+		"Big things go to the elephant. Little things go to the mouse.",
+		[{ picture: "elephant" }, { picture: "mouse" }],
+		named(big),
+		named(little),
+	)
+const BIG_LITTLE: PlayRound[] = [
+	sizes("bus house", "ladybug key"),
+	sizes("tree whale", "bee strawberry"),
+	sizes("train giraffe", "ant coin"),
+	sizes("truck volcano", "snail nut"),
+]
+const weights = (heavy: string, light: string) =>
+	twoHomes(
+		"Heavy things go to the rock. Light things go to the feather.",
+		[{ picture: "rock" }, { picture: "feather" }],
+		named(heavy),
+		named(light),
+	)
+const HEAVY_LIGHT: PlayRound[] = [
+	weights("elephant car", "leaf balloon"),
+	weights("bus bear", "butterfly sock"),
+	weights("truck cow", "snowflake bee"),
+	weights("train horse", "flower envelope"),
+]
+const groups = (picture: string, ...sizes: number[]): PlayRound => ({
+	aim: "order",
+	say: "Get the one with the fewest first. Then more. Then the most!",
+	items: sizes.map((dots) => ({ picture, ...(dots > 1 && { dots }) })),
+})
+const ONE_MORE_EACH: PlayRound[] = [
+	groups("apple", 1, 3),
+	groups("duck", 1, 2, 4),
+	groups("cookie", 1, 3, 5),
+	groups("fish", 1, 2, 3),
+]
+const inOrder = (from: number, to: number): PlayRound => ({
+	aim: "order",
+	say: from === 1 ? "Start at 1. Get the numbers in order!" : `Start at ${from}. What comes next?`,
+	items: Array.from({ length: to - from + 1 }, (_, i) => ({ numeral: from + i })),
+})
+const NUMBER_ORDER: PlayRound[] = [inOrder(1, 2), inOrder(1, 3), inOrder(2, 3), inOrder(1, 3)]
+
 /**
- * Games for one skill, whose questions are new each time. Like the styles they are only mixes of the
+ * Games for one skill, whose questions are new each time; only those for Pre-K 3 have their own few. Like the styles they are only mixes of the
  * blocks: a new one is a new line here.
  */
 export const SKILL_GAMES: readonly SkillGame[] = [
@@ -914,6 +1063,129 @@ export const SKILL_GAMES: readonly SkillGame[] = [
 		["K.CC.B.4", "K.CC.B.5"],
 		{ you: "body", ask: { from: "moves", upTo: 10 }, look: { place: "meadow" } },
 		{ levels: ["k2", "k3"] },
+	),
+	skillGame(
+		"color-homes",
+		"Color homes",
+		"Take each color home.",
+		["K.MD.B.3"],
+		{
+			you: "hands",
+			things: { path: "still" },
+			ask: { from: "mine", rounds: COLOR_HOMES },
+			rounds: COLOR_HOMES.length,
+			look: { on: "card", place: "meadow" },
+		},
+		{ levels: ["k1"], says: /\b(colou?r|sorts objects)\b/i },
+	),
+	skillGame(
+		"circle-pop",
+		"Get the circles",
+		"Get every circle, and leave the rest.",
+		["K.G.A.2"],
+		{
+			you: "hands",
+			things: { path: "still" },
+			ask: { from: "mine", rounds: CIRCLES },
+			look: { on: "none", place: "sky" },
+		},
+		{ levels: ["k1"], says: /\bnames circles\b/i },
+	),
+	skillGame(
+		"square-pop",
+		"Get the squares",
+		"Get every square, and leave the circles.",
+		["K.G.A.2"],
+		{
+			you: "hands",
+			things: { path: "still" },
+			ask: { from: "mine", rounds: SQUARES },
+			look: { on: "none", place: "sea" },
+		},
+		{ levels: ["k1"], says: /\bnames squares\b/i },
+	),
+	skillGame(
+		"triangle-pop",
+		"Get the triangles",
+		"Get every triangle, whichever way it is turned.",
+		["K.G.A.2"],
+		{
+			you: "hands",
+			things: { path: "still" },
+			ask: { from: "mine", rounds: TRIANGLES },
+			look: { on: "none", place: "sky" },
+		},
+		{ levels: ["k1"], says: /\bnames triangles\b/i },
+	),
+	skillGame(
+		"shape-homes",
+		"Shape homes",
+		"Take each shape to where it belongs.",
+		["K.G.A.2"],
+		{
+			you: "hands",
+			things: { path: "still" },
+			ask: { from: "mine", rounds: SHAPE_HOMES },
+			rounds: SHAPE_HOMES.length,
+			look: { on: "card", place: "meadow" },
+		},
+		{ levels: ["k1"], says: /\bcircles, squares and triangles\b/i },
+	),
+	skillGame(
+		"big-little",
+		"Elephant or mouse?",
+		"Big things go to the elephant, and little ones to the mouse.",
+		["K.MD.A.1", "K.MD.A.2"],
+		{
+			you: "hands",
+			things: { path: "still" },
+			ask: { from: "mine", rounds: BIG_LITTLE },
+			rounds: BIG_LITTLE.length,
+			look: { on: "card", place: "meadow" },
+		},
+		{ levels: ["k1"], says: /\bbigger\b/i },
+	),
+	skillGame(
+		"heavy-light",
+		"Heavy or light?",
+		"Heavy things go to the rock, and light ones to the feather.",
+		["K.MD.A.1", "K.MD.A.2"],
+		{
+			you: "hands",
+			things: { path: "still" },
+			ask: { from: "mine", rounds: HEAVY_LIGHT },
+			rounds: HEAVY_LIGHT.length,
+			look: { on: "card", place: "meadow" },
+		},
+		{ levels: ["k1"], says: /\bheavier\b/i },
+	),
+	skillGame(
+		"one-more-each",
+		"One more each time",
+		"Start with the fewest, then get one more each time.",
+		["K.CC.C.6"],
+		{
+			you: "steer",
+			things: { path: "still" },
+			ask: { from: "mine", rounds: ONE_MORE_EACH },
+			rounds: ONE_MORE_EACH.length,
+			look: { hero: "bee", on: "cloud", place: "sky" },
+		},
+		{ levels: ["k1"], says: /\b(more|same)\b/i },
+	),
+	skillGame(
+		"number-order",
+		"One, two, three",
+		"Get the numbers in order.",
+		["K.CC.A.3"],
+		{
+			you: "hands",
+			things: { path: "still" },
+			ask: { from: "mine", rounds: NUMBER_ORDER },
+			rounds: NUMBER_ORDER.length,
+			look: { on: "balloon", place: "meadow" },
+		},
+		{ levels: ["k1"], says: /\bnumerals\b/i },
 	),
 	skillGame("clock-hours", "Turn the clock", "Turn the short hand to the time.", ["1.MD.B.3"], {
 		you: "hands",
@@ -1594,6 +1866,122 @@ export const MATH_GAMES: readonly Omit<SkillGame, "codes">[] = [
 	},
 ]
 
+/**
+ * For any lesson of reading, writing, science, history or the world that has something to sort or to put in
+ * order: its own first, a word to spell among them, and then those of the lessons before it.
+ */
+export const PUT_GAMES: readonly Omit<SkillGame, "codes">[] = [
+	{
+		id: "sort-cards",
+		name: "Sort the cards",
+		about: "Carry each card to where it belongs.",
+		spec: {
+			kind: "play",
+			title: "Sort the cards",
+			you: "hands",
+			things: { path: "still" },
+			ask: { from: "lesson", as: "sort" },
+			rounds: 3,
+			look: { on: "card", place: "meadow" },
+		},
+	},
+	{
+		id: "order-cards",
+		name: "First, next, last",
+		about: "Get them in the right order.",
+		spec: {
+			kind: "play",
+			title: "First, next, last",
+			you: "hands",
+			things: { path: "still" },
+			ask: { from: "lesson", as: "order" },
+			rounds: 4,
+			look: { on: "card", place: "sea" },
+		},
+	},
+	{
+		id: "sort-moves",
+		name: "Move and sort",
+		about: "Step, jump or squat to say where each one goes.",
+		spec: {
+			kind: "play",
+			title: "Move and sort",
+			you: "body",
+			ask: { from: "lesson", as: "sort" },
+			rounds: 3,
+			look: { place: "meadow" },
+		},
+	},
+	{
+		id: "order-flight",
+		name: "Fly the right way round",
+		about: "Fly from the first to the last.",
+		spec: {
+			kind: "play",
+			title: "Fly the right way round",
+			you: "steer",
+			things: { path: "still" },
+			ask: { from: "lesson", as: "order" },
+			rounds: 4,
+			look: { hero: "owl", on: "card", place: "sky" },
+		},
+	},
+	{
+		id: "sort-run",
+		name: "Run it home",
+		about: "Run each one to the place it belongs.",
+		spec: {
+			kind: "play",
+			title: "Run it home",
+			you: "slide",
+			ask: { from: "lesson", as: "sort" },
+			rounds: 3,
+			look: { hero: "fox", on: "card", place: "night" },
+		},
+	},
+	{
+		id: "order-jump",
+		name: "Jump in order",
+		about: "Jump for each one when its turn comes.",
+		spec: {
+			kind: "play",
+			title: "Jump in order",
+			you: "hop",
+			ask: { from: "lesson", as: "order" },
+			rounds: 4,
+			look: { hero: "frog", on: "balloon", place: "meadow" },
+		},
+	},
+	{
+		id: "sort-freeze",
+		name: "Freeze and sort",
+		about: "March along, and freeze on the place each one goes.",
+		spec: {
+			kind: "play",
+			title: "Freeze and sort",
+			you: "body",
+			do: "march",
+			ask: { from: "lesson", as: "sort" },
+			rounds: 3,
+			look: { on: "card", place: "snow" },
+		},
+	},
+	{
+		id: "sort-flight",
+		name: "Special delivery",
+		about: "Pick each one up and fly it to its place.",
+		spec: {
+			kind: "play",
+			title: "Special delivery",
+			you: "steer",
+			things: { path: "still" },
+			ask: { from: "lesson", as: "sort" },
+			rounds: 3,
+			look: { hero: "airplane", on: "card", place: "sky" },
+		},
+	},
+]
+
 /** For any lesson whose unit teaches words with meanings, for children who read them themselves. */
 export const WORD_GAMES: readonly Omit<SkillGame, "codes">[] = [
 	{
@@ -1650,7 +2038,7 @@ export const PLAY_BLOCKS = {
 	},
 	ask: {
 		lesson:
-			'the lesson\'s own questions: {"from":"lesson"}. For math, "as":"line" has them answered on a number line, "weigh" by building the answer from weights, "order" by putting several in order of their answers, "sort" by sorting them',
+			'the lesson\'s own questions: {"from":"lesson"}. For math, "as":"line" has them answered on a number line, "weigh" by building the answer from weights, "order" by putting several in order of their answers, "sort" by sorting them. For any other lesson, "order" asks only what it has to put in order, words to spell among them, and "sort" what it has to sort',
 		skill:
 			'fresh questions of a practice game kind: {"from":"skill","skill":{"kind":"add","within":10}}',
 		facts: 'number facts: {"from":"facts","op":"×","table":6,"upTo":10}',

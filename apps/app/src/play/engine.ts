@@ -651,7 +651,7 @@ export class Play {
 				t: "text",
 				text: `${amount(this.sum, q.parts, q.base)} → ${amount(q.target, q.parts, q.base)}`,
 			}
-		if (q?.aim === "place" || q?.aim === "weigh") return q.show
+		if (q?.aim === "place" || q?.aim === "weigh" || q?.aim === "order") return q.show
 		if (q?.aim === "solve") return { t: "text", text: equationText(this.equation) }
 		if (q?.aim === "pattern") {
 			// it is given twice, for a pattern is what comes again, and then what has been done

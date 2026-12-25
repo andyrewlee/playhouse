@@ -30,6 +30,7 @@ import { generateRounds } from "../engine/rounds"
 import { amount, either, fewest, goodMove } from "./adding"
 import type { Board } from "./board"
 import { inForm, onLine, weighed } from "./forms"
+import { fewAtOnce, longestIn, placeByPlace, spelled } from "./puts"
 import { stepsLeft, type Equation } from "./solving"
 import { builds, equations, moves, patterns, points, turns } from "./places"
 import type { Pace, Visual } from "../engine/types"
@@ -60,7 +61,14 @@ export type Question =
 			readonly fits: readonly Item[]
 			readonly others: readonly Item[]
 	  }
-	| { readonly aim: "order"; readonly say: string; readonly items: readonly Item[] }
+	| {
+			readonly aim: "order"
+			readonly say: string
+			/** A word to spell is heard, and shown as its picture. */
+			readonly aloud?: string | undefined
+			readonly show?: Visual | undefined
+			readonly items: readonly Item[]
+	  }
 	| {
 			readonly aim: "sort"
 			readonly say: string
@@ -174,6 +182,38 @@ const widthOf = (words: string): number =>
 	)
 const LINE = 1.08
 
+/** How wide some words are, of their height, on one line, on two and on three: as even as they break. */
+function widthOn(words: string, lines: number): number {
+	const each = words.split(/\s+/).map(widthOf)
+	const linesAt = (room: number) => {
+		let [count, used] = [1, 0]
+		for (const width of each) {
+			const more = used === 0 ? width : used + 0.3 + width
+			if (more <= room) used = more
+			else [count, used] = [count + 1, width]
+		}
+		return count
+	}
+	let room = Math.max(...each)
+	while (linesAt(room) > lines) room += 0.2
+	return room
+}
+/**
+ * The size of the names on boxes that stand side by side across the foot of the stage, as CSS: the biggest
+ * at which every one of them fits its box, on up to three lines.
+ */
+export function boxSize(names: readonly string[]): string {
+	const wide = 86 / Math.max(1, names.length)
+	const each = names.map((name) => {
+		const fits = [1, 2, 3].map(
+			(lines) =>
+				`min(${(14 / (lines * LINE)).toFixed(2)}cqh, ${(wide / widthOn(name, lines)).toFixed(2)}cqw)`,
+		)
+		return `max(${fits.join(", ")})`
+	})
+	return `min(${["8cqh", ...each].join(", ")})`
+}
+
 /** How big words can be drawn in a thing, as a share of its radius: as big as all of them fit. */
 export function wordSize(words: string, on: Holder = "bubble"): number {
 	const [across, down] = ROOM[on]
@@ -203,7 +243,8 @@ const text = (value: string | number): Item => ({
 	visual: { t: "text", text: String(value) },
 	label: String(value),
 })
-const reads = (items: readonly Item[]) => items.every((each) => each.label.length <= LONGEST)
+const reads = (items: readonly Item[], longest = LONGEST) =>
+	items.every((each) => each.label.length <= longest)
 const once = (items: readonly Item[]) =>
 	new Set(items.map((each) => each.label)).size === items.length
 
@@ -273,7 +314,7 @@ export function fromRound(round: PlayRound): Question {
 
 /** What the voice says for a question. */
 export const spokenQuestion = (q: Question): string => {
-	if (q.aim === "place" || q.aim === "weigh") return q.aloud ?? q.say
+	if (q.aim === "place" || q.aim === "weigh" || q.aim === "order") return q.aloud ?? q.say
 	if (q.aim !== "pick") return q.say
 	if (!q.byEar) return q.aloud ?? q.say
 	const names = q.choices.map(({ label }) => `${label[0]!.toUpperCase()}${label.slice(1)}.`)
@@ -305,8 +346,11 @@ export const countsHere = (spec: PlaySpec, q: Question): boolean =>
 /** "Fill the barn" says how many only to a child who sees the barn. */
 const A_NUMBER = /\d|\b(one|two|three|four|five|six|seven|eight|nine|ten)\b/i
 
-/** A lesson's own screens as questions: those that ask for something a moving thing can be. */
-export function fromScreens(lesson: CourseLesson): Question[] {
+/**
+ * A lesson's own screens as questions: those that ask for something a moving thing can be. `longest` is for
+ * what is sorted or put in order: more can be read on a card that holds still.
+ */
+export function fromScreens(lesson: CourseLesson, longest = LONGEST): Question[] {
 	const out: Question[] = []
 	const add = (question: Question, items: readonly Item[]) => {
 		if (reads(items) && once(items)) out.push(question)
@@ -317,7 +361,13 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 		if (s.type !== "equation" && !standsAlone(lesson, s.say, s.look !== undefined)) continue
 		// A picture the question is about comes along where a game can show one; without it nobody could answer.
 		const look = s.look && ({ t: "course", v: s.look } as const)
-		if (look && s.type !== "equation" && (s.type !== "choose" || Array.isArray(s.answer))) continue
+		if (
+			look &&
+			s.type !== "equation" &&
+			s.type !== "order" &&
+			(s.type !== "choose" || Array.isArray(s.answer))
+		)
+			continue
 		switch (s.type) {
 			case "choose": {
 				const options = s.options.map(item)
@@ -347,13 +397,14 @@ export function fromScreens(lesson: CourseLesson): Question[] {
 				const bins = s.bins.map(item)
 				if (bins.length > 4 || bins.length < 2 || !reads(bins)) break
 				const items = s.items.map(({ bin, ...v }) => ({ ...item(v), bin }))
-				if (reads(items) && items.every((each) => bins[each.bin] !== undefined))
+				if (reads(items, longest) && items.every((each) => bins[each.bin] !== undefined))
 					out.push({ aim: "sort", say: s.say, bins, items: items.slice(0, 8) })
 				break
 			}
 			case "order": {
 				const items = s.items.map(item)
-				if (items.length <= 8) add({ aim: "order", say: s.say, items }, items)
+				if (items.length <= 8 && reads(items, longest) && once(items))
+					out.push({ aim: "order", say: s.say, ...(look && { show: look }), items })
 				break
 			}
 			case "equation": {
@@ -767,6 +818,8 @@ export const wholeOf = (q: Question): string => {
 			return JSON.stringify([q.say, q.show, q.at])
 		case "pick":
 			return JSON.stringify([q.say, q.show, q.choices[q.answer]!.label])
+		case "order":
+			return JSON.stringify([q.say, q.items.map(({ label }) => label)])
 		case "sort":
 			return JSON.stringify([q.say, q.items.map(({ label }) => label).toSorted()])
 		default:
@@ -863,6 +916,10 @@ function formed(
 	want: number,
 	context: AskContext,
 ): Question[] {
+	if (lesson.strand !== "math")
+		return form === "sort" || form === "order"
+			? put(form, lesson, context.before(lesson), spec, rng, want)
+			: []
 	const picksOf = (each: CourseLesson, seed: number): Question[] => [
 		...shuffle(rng, fromScreens(each)),
 		...fresh(each, rng, seed, FRESH_POOL),
@@ -883,6 +940,34 @@ function formed(
 	return inForm(form, [...closest(), ...before], lesson.level, spec, rng, want)
 }
 const LOOKS_AT = 4
+
+/** What a lesson that isn't math has to sort or to put in order, and then what those before it had. */
+function put(
+	form: "sort" | "order",
+	lesson: CourseLesson,
+	before: readonly CourseLesson[],
+	spec: PlaySpec,
+	rng: Rng,
+	want: number,
+): Question[] {
+	const longest = longestIn(form, spec)
+	const all = (each: CourseLesson) =>
+		shuffle(rng, [
+			...fromScreens(each, longest).filter(({ aim }) => aim === form),
+			...(form === "order" ? spelled(each) : []),
+		])
+	const own = all(lesson)
+	if (own.length === 0) return []
+	const more = before.flatMap(all)
+	return differs([...own, ...more, ...own.flatMap(placeByPlace)], wholeOf)
+		.slice(0, want)
+		.map((q) => fewAtOnce(q, rng))
+}
+/** Each once, the first of those that are the same. */
+const differs = <T>(items: readonly T[], by: (each: T) => string): T[] => {
+	const seen = new Set<string>()
+	return items.filter((each) => !seen.has(by(each)) && seen.add(by(each)))
+}
 
 /** The questions of one game, or none when there is nothing here a moving game can ask. */
 export function questionsFor(spec: PlaySpec, context: AskContext): Question[] {

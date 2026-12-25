@@ -7,6 +7,7 @@ import {
 	gradeOfLevel,
 	isPrekLevel,
 	MATH_GAMES,
+	PUT_GAMES,
 	PLAY_STYLES,
 	SKILL_GAMES,
 	WORD_GAMES,
@@ -61,7 +62,7 @@ function allGames(lesson: CourseLesson): MovingGame[] {
 		}))
 	return [
 		...own,
-		...made([...skillGames(lesson), ...mathGames(lesson), ...wordGames(lesson)]),
+		...made([...skillGames(lesson), ...madeGames(lesson), ...wordGames(lesson)]),
 		...(hasQuestions(lesson) ? made(isOlder(lesson) ? OLDER_STYLES : STYLES) : []),
 		...made(raceBeside(lesson)),
 	]
@@ -165,13 +166,15 @@ function raceBeside(lesson: CourseLesson): readonly Ready[] {
 }
 
 const formed = new WeakMap<CourseLesson, readonly Ready[]>()
-/** The games in which a math lesson's answers are made and not picked, where it has enough to ask. */
-function mathGames(lesson: CourseLesson): readonly Ready[] {
-	if (lesson.strand !== "math") return []
+/**
+ * The games in which nothing is picked, where a lesson has enough to ask: in math the answers are made, and
+ * in every other subject things are sorted and put in order.
+ */
+function madeGames(lesson: CourseLesson): readonly Ready[] {
 	const known = formed.get(lesson)
 	if (known !== undefined) return known
 	const context = askFrom(1, "steady")
-	const games = MATH_GAMES.filter(({ spec }) => {
+	const games = (lesson.strand === "math" ? MATH_GAMES : PUT_GAMES).filter(({ spec }) => {
 		const asked = questionsFor(ofLesson(spec, lesson) as PlaySpec, context)
 		return asked.length >= (spec.rounds ?? ROUNDS_PER_GAME)
 	})
@@ -231,8 +234,8 @@ function isRaceDay(lesson: CourseLesson): boolean {
  * without this the same game would come first in all of them. A game made for what the lesson teaches leads
  * twice before any other math game does, one of those twice before a style, and none two lessons in a row
  * while there is another. A race leads about once a week and is third on the other days. Each lesson has one
- * of the word games, in turn; the words lead every fourth lesson, and never one of math, where a game is for
- * doing the math.
+ * of the word games, in turn; the words lead every fourth lesson that has nothing to sort or put in order, and
+ * never one of math, where a game is for doing the math.
  */
 function turnsOf(unit: CourseUnit): ReadonlyMap<string, readonly string[]> {
 	const led = new Map<string, number>()
@@ -242,7 +245,7 @@ function turnsOf(unit: CourseUnit): ReadonlyMap<string, readonly string[]> {
 	unit.lessons
 		.toSorted((a, b) => a.order - b.order)
 		.forEach((lesson, i) => {
-			const math = turned(mathGames(lesson), i).map(({ id }) => id)
+			const math = turned(madeGames(lesson), i).map(({ id }) => id)
 			const made = madeFor(lesson)
 			const ids = [
 				...skillGames(lesson).map(({ id }) => id),
@@ -262,7 +265,8 @@ function turnsOf(unit: CourseUnit): ReadonlyMap<string, readonly string[]> {
 			]
 			const words = ids.find((id) => WORD_IDS.has(id))
 			const others = ids.filter((id) => !WORD_IDS.has(id))
-			const wordy = words !== undefined && lesson.strand !== "math" && i % 4 === 3
+			const wordy =
+				words !== undefined && lesson.strand !== "math" && math.length === 0 && i % 4 === 3
 			/** How soon it is its turn: the lower, the sooner. */
 			const turn = (id: string) =>
 				((led.get(id) ?? 0) + 1) / (made.has(id) ? 2 : math.includes(id) ? 1 : 0.5)

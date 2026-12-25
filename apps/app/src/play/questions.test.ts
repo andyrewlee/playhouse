@@ -314,7 +314,7 @@ describe("made questions", () => {
 			])
 			expect([lesson.id, games[0]?.spec.ask.from]).not.toEqual([lesson.id, "words"])
 		}
-	}, 30_000)
+	}, 60_000)
 
 	test("every lesson's questions can all be answered, in each style in turn", () => {
 		const stuck: string[] = []
@@ -607,6 +607,39 @@ describe("what an agent is told", () => {
 		}
 		const angles = math.find(({ title }) => title === "Measuring angles with a protractor")!
 		expect(first(angles.id).id).toBe("open-angle")
+	}, 60_000)
+
+	test("in reading, writing, science and history a lesson's own things to sort or put in order lead", () => {
+		const asked = (id: string, title: string) => {
+			const lesson = [...COURSE.lessons.values()].find((each) => each.title === title)!
+			const spec = movingGame(id, lesson)
+			return spec === undefined ? [] : questionsFor(spec, askFrom(3, "steady"))
+		}
+		// its own come first, and nothing is picked
+		const alive = asked("sort-cards", "Alive or not alive?")
+		expect(alive).toHaveLength(3)
+		expect(alive.every(({ aim }) => aim === "sort" || aim === "every")).toBe(true)
+		expect(alive[0]!.say).toBe("Alive or not alive?")
+		const words = asked("order-cards", "Short e: blending CVC words")
+		for (const q of words) {
+			if (q.aim !== "order") throw new Error(q.aim)
+			if (q.show === undefined) continue
+			// the word is heard and seen as a picture, and never read
+			const word = q.items.map(({ label }) => label).join("")
+			expect(q.aloud).toStartWith(`Spell ${word}.`)
+			expect(q.say).not.toContain(word)
+		}
+		let [picked, all] = [0, 0]
+		for (const lesson of COURSE.ordered.get("g2")!) {
+			if (lesson.strand === "math") continue
+			const spec = movingGames(lesson)[0]?.spec
+			if (spec === undefined) continue
+			for (const { aim } of questionsFor(spec, askFrom(3, "steady"))) {
+				all++
+				if (aim === "pick") picked++
+			}
+		}
+		expect(picked / all).toBeLessThan(0.5)
 	}, 60_000)
 
 	test("each lesson has one word game at most", () => {

@@ -31,7 +31,7 @@ import { goalPast, runOf, type Run } from "../../engine/run"
 import { REVIEW_NOTE } from "../../parent/plan"
 import type { Fit } from "../../play/bodies"
 import type { Missed, PlayEvent } from "../../play/engine"
-import { questionsFor, wordSize, wordsOf, type Question } from "../../play/questions"
+import { boxSize, questionsFor, wordSize, wordsOf, type Question } from "../../play/questions"
 import { Snap, Stage, type StageReport } from "../../play/stage"
 import { addAttemptsAtom } from "../../state/atoms"
 import { Done, KeepRun, MarkDone, Settings } from "../atoms"
@@ -778,7 +778,9 @@ interface FaceFit {
 const tall = (show: Visual) =>
 	show.t === "course" ? show.v.model !== undefined : show.t === "group" && show.n > 10
 
-/** The words above a game and on the boxes have a line to themselves: only a long one is smaller. */
+/** Words above a game are never smaller than this, however many they are: about 17 pixels. */
+const SHOWN = 0.24
+/** The words above a game have a line to themselves: only a long one is smaller. */
 function showSize(visual: Visual): number | undefined {
 	const words = wordsOf(visual)
 	if (words === null) return undefined
@@ -817,7 +819,7 @@ function Game(
 	const waiting = watching && model.began && model.seen !== true && !paused
 	const sorting = (snap?.bins.length ?? 0) > 0
 	/** The boxes stand in a row, so their names are all of one size. */
-	const binSize = Math.min(...(snap?.bins ?? []).map(({ visual }) => showSize(visual) ?? 0.95))
+	const binSize = boxSize((snap?.bins ?? []).flatMap(({ visual }) => wordsOf(visual) ?? []))
 	return sx(h.div, "play", s.page).children(
 		sx(h.div, undefined, s.top).children(
 			HoldButton(h, {
@@ -875,7 +877,12 @@ function Game(
 		snap?.show &&
 			sx(h.div, "play-show", s.show, tall(snap.show) && s.showTall)
 				.key(`show-${snap.index}-${snap.again}-${snap.got}`)
-				.children(Face(h, snap.show, { unit: "4.6rem", size: showSize(snap.show) })),
+				.children(
+					Face(h, snap.show, {
+						unit: "4.6rem",
+						size: Math.max(SHOWN, showSize(snap.show) ?? SHOWN),
+					}),
+				),
 		snap?.scale && ScaleView(h, snap.scale),
 		sx(h.div, "play-stage", s.stage, places[place], kidFocus.ring)
 			.key(`stage-${model.seed}-${model.camera}`)
@@ -939,7 +946,7 @@ function Game(
 										"aria-label": `Put it in ${bin.label}`,
 									})
 									.style({ left: `${bin.left * 100}%`, width: `${bin.width * 100}%` })
-									.children(Face(h, bin.visual, { unit: "4.4vh", size: binSize })),
+									.children(Face(h, bin.visual, { unit: binSize, size: 1 })),
 							),
 							snap?.board && BoardView(h, snap.board, snap.say),
 							snap &&

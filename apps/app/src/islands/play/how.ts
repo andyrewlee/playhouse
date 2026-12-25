@@ -167,9 +167,16 @@ const ONE_SORT: Partial<Record<PlaySpec["ask"]["from"], Asking>> = {
 	patterns: "pattern",
 	moves: "do",
 }
+/** A lesson's own questions of one form are all sorted, or all put in order. */
+function formAsking({ you, ask }: PlaySpec): Asking | undefined {
+	if (ask.from !== "lesson") return undefined
+	if (ask.as === "order") return "order"
+	if (ask.as !== "sort") return undefined
+	return you === "hands" || you === "steer" ? "carry" : "bring"
+}
 /** What to do, for the page before a game and the pause in it. */
 export function howToStart(spec: PlaySpec, seated = false): How {
-	const asking = ONE_SORT[spec.ask.from]
+	const asking = ONE_SORT[spec.ask.from] ?? formAsking(spec)
 	return asking === undefined
 		? howTo(spec, seated)
 		: {
