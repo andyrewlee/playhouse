@@ -14,9 +14,10 @@ The evidence: print concepts are easy to teach during shared reading. Shared rea
 
 ## Materials
 
-- 3 board books your child likes, including *From Head to Toe* by Eric Carle, this week's book.
+- 3 board books your child likes, including *From Head to Toe* by Eric Carle, this week's book. No copy yet? Use any 3 books, and for the movement break stomp like an elephant and clap like a seal without it.
 - A teddy or doll as your child's book buddy (any stuffed animal works).
 - Book Buddies page (to print), crayons, music for freeze dance.
+- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
 
 ## Before you start
 

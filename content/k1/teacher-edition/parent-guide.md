@@ -6,8 +6,17 @@ _For the parent. Read this first._
 
 Welcome to Pre-K 3, for ages 3 to 4. Pre-K 3, Pre-K 4 and Kindergarten together end at Common Core Kindergarten reading and math, so {{child_name}} walks into 1st grade ready.
 
+**What the codes mean.** **Common Core** is a list, used by most US states, of what children learn in reading and math by the end of each grade. It starts in Kindergarten, so nothing on it is expected of a 3-year-old. Codes such as RF.K.1.a and K.MD.B.3 are its line numbers. They show where a game is heading. You can skip every one of them.
+
 At 3, learning looks like play, and most of it happens with you. Every lesson file is a teacher's edition: what to do, what to say, why it matters, and what to do if it's too hard or too easy. This guide explains the ideas behind all of them.
 
+
+### The evening before week 1
+
+1. Read the first lesson's "At a glance" and session A. It takes about 5 minutes.
+2. Put these in one basket: a teddy, 3 books your child likes, short crayons, big paper, 3 pairs of socks, and a card with 4 faces you drew on it (happy, sad, mad, scared). The faces come out in every warm-up, all year.
+3. Print the first lesson's page. The other cards for the unit are on the unit page. **No printer?** Most games say what to use from home instead, and a quick drawing works for the rest.
+4. Ask the library for the first month's books now, because popular ones can take a week or two. The list is in the Unit 1 guide. Until a book comes, read any picture book your child loves and ask the same kinds of questions.
 
 ---
 
@@ -71,11 +80,11 @@ Each lesson file also has Why this matters, **Guided play** (your goal and quest
 
 ## Review and the secure rule
 
-### Most of every session is review
+### Most of the playing is review
 
-Young children forget fast, so about **three-quarters of each session is review** and only a little is new. Each skill comes back on a growing schedule: later the same day, then after 1 day, 3 days, 7 days and 14 days. At Pre-K 3 the gap never goes past 14 days until a skill is secure. In 3-year-olds, gaps that started short and grew beat equal gaps, and the 14-day cap is there because young children forget quickly.
+Young children forget fast. The four lesson days bring one new thing each, and the rest is old: the warm-up, Friday's game and any second sitting go back to skills your child has met. Over a year, that makes **far more review than new learning**. Each skill comes back on a growing schedule: later the same day, then after 1 day, 3 days, 7 days and 14 days. At Pre-K 3 the gap never goes past 14 days until a skill is secure. In 3-year-olds, gaps that started short and grew beat equal gaps, and the 14-day cap is there because young children forget quickly.
 
-The app keeps the review list for you and puts the most overdue items first. On paper, use the review list in each unit guide and the games in Review games in the level guide. At most one new item joins a session.
+The app keeps the review list for you and puts the most overdue items first. On paper, use the review list in each unit guide and the games in Review games in the level guide. Never bring in more than one new thing in a sitting.
 
 **How to run a review session**
 
@@ -102,7 +111,7 @@ A skill is **secure** only when all four are true:
 
 This is much stricter than "they got it twice", and that is on purpose. A young child's behaviour and self-control can swing day to day, so one good day, or one bad day, tells you little. A secure skill your child misses on 2 separate days goes back to "developing" and returns to the review list.
 
-**Unit 1 is exposure only.** Your child has just turned 3, so the first month is a settling-in time. Play every lesson, notice what they do, and score nothing.
+**Unit 1 is exposure only.** Exposure means your child meets something and nobody expects them to know it yet. Your child has just turned 3, so the first month is a settling-in time. Play every lesson, notice what they do, and score nothing.
 
 ---
 
@@ -236,7 +245,7 @@ Each stroke goes through the same four steps:
 
 1. **Big body movement.** Rain falls down: arms high, then low.
 2. **Finger** in sand, salt or shaving cream, or on the screen.
-3. **Crayon on big paper.** Shapes at least 5 to 8 cm tall, no lines.
+3. **Crayon on big paper.** Shapes at least 2 to 3 inches (5 to 8 cm) tall, on paper with no lines.
 4. **Copying from a model.** You draw one, then your child draws one beside it.
 
 Say it as you draw: "Start at the top, pull down." Praise the try, not neatness.
@@ -293,7 +302,7 @@ The free *Tucker Turtle* home story teaches it. It comes from the Pyramid Model,
 
 ## Movement games
 
-Each unit has one movement game (see the units table). It is the warm-up of every lesson in the unit, and the movement break when a session runs long. Stopping on a signal, waiting and remembering two steps are early self-control skills, and they change fastest from 3 to 5. Freeze dance, Red Light Green Light and songs with motions are the Pre-K 3 games the notes recommend, and a circle-time version of Red Light, Green Light improved self-regulation in Head Start children.
+Each unit has one movement game (see the units table). It is the warm-up of every lesson in the unit, and the movement break when a session runs long. Stopping on a signal, waiting and remembering two steps are early self-control skills, and they change fastest from 3 to 5. Freeze dance, Red Light Green Light and songs with motions are the Pre-K 3 games that suit this age best, and a circle-time version of Red Light, Green Light improved self-regulation in Head Start children.
 
 **Make it harder only after about 4 successes in 5.** Steadily rising challenge is what made these games work. For freeze dance: first stop when the music stops; then stop in a pose; then hold the pose a little longer. If your child misses a lot, go back a step. Gains are real but modest and close to what was practiced, so play these games for fun, not to make them "smarter".
 
@@ -334,7 +343,7 @@ The app has no ads, purchases, streaks, timers, coins or characters who beg your
 Checks tell you what to play next. They are not tests, and your child should never feel tested. Experts advise against formal testing of preschoolers and favor watching everyday play, collecting work samples and listening to families.
 
 - **Every lesson** ends with a Check for understanding: a quick game you watch during normal play, with what "got it" and "not yet" look like and which format it counts as.
-- **Each unit** has an observation log in `checks/` (for example the unit check), filled in during normal play.
+- **Each unit** has a check on the unit's page, which you fill in during normal play.
 - **End of Pre-K 3** (the end-of-level check): in weeks 34 and 35 you look over each skill's logged status and replay only the not-secure ones as games.
 
 Make it a game: "Can the bear help me find the circles?" is a check; "Show me what you know" is a test. Pick a fed, rested moment.
@@ -354,6 +363,8 @@ Children vary by many months. Teach to where your child is, not to their age.
 3. **Go back a lesson** for a few days.
 4. **Stop and try tomorrow.** End on something your child can do.
 
+**"No!"** A 3-year-old who won't play isn't telling you they can't. Ask once, warmly. If it's still no, don't coax or bargain. Play the game yourself with Teddy, out loud and a little wrong, where your child can see. Many come over to fix it. If they don't, put it away cheerfully and offer it at another time of day. If it's no for a week, drop that lesson, read and play, and come back to it next month. Skipping a lesson at 3 does no harm.
+
 Being slower on a skill is not, on its own, a sign that anything is wrong. If you notice missed milestones or lost skills, or you're simply worried, talk to your pediatrician: a reason to ask, not a diagnosis.
 
 **Racing ahead?** Go wider, not faster. Use the Extend section: new materials, new places, let your child teach a stuffed animal. **Hold these for Pre-K 4**, even if they seem interested: letter sounds as a scored skill, lowercase, making up rhymes, first sounds of words, writing letters or numerals, counting objects past 10, and ABB patterns (Scope and sequence in the level guide, "Not in Pre-K 3"). Sound-by-sound work goes best paired with letters, which Pre-K 4 does.
@@ -363,6 +374,22 @@ Being slower on a skill is not, on its own, a sign that anything is wrong. If yo
 ---
 
 ## Glossary
+
+**Common Core.** The list of what children learn in each grade, used by most US states. It starts in Kindergarten.
+
+**AB pattern.** Two things taking turns: red, blue, red, blue. In an **ABB** pattern the second one comes twice: red, blue, blue.
+
+**Exposure.** Your child meets something for fun. Nobody expects them to know it yet.
+
+**Attribute.** One thing you can sort by, such as color, shape or size.
+
+**Numeral.** A written number: 1, 2, 3.
+
+**Uppercase and lowercase.** Big letters and little letters: M and m.
+
+**Pre-writing stroke.** A line or shape that comes before letters: a line down, a line across, a circle.
+
+**CSTA and AI4K12.** Two lists of what children learn about computers. They are named in the optional Computer science twist, and you can skip them.
 
 **Session A and B.** The two days of one lesson. A: warm-up, hook, screen, a first round of play, talk. B: warm-up, play, talk.
 

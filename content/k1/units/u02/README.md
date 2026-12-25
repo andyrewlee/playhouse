@@ -18,7 +18,7 @@ One short sitting a day, 10 to 15 minutes. The app's Today page gives you one pa
 
 Week numbers in this guide are the plan's pace, not dates. If a week slips, the app keeps your place and the unit still ends with its check.
 
-About three-quarters of every session is review. Items come back on an expanding schedule: same day, 1 day, 3 days, 7 days, then every 14 days until secure. The app keeps this list for you; on paper, use the review list below, with the unit's Activities and Review games in the level guide as the game pool.
+Lesson days bring the new skill. Warm-ups, Fridays and second sittings are review. Skills come back on an expanding schedule: same day, 1 day, 3 days, 7 days, then every 14 days until secure. The app keeps this list for you; on paper, use the review list below, with the unit's Activities and Review games in the level guide as the game pool.
 
 Unit 1 was exposure only. From this unit on, jot each "Check for understanding" try as on their own / a little help / not yet. A skill is **secure** only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats (for example the app and a real book), including one success a week or more after the try before. Clap the Words (`k1-u02-l3`) stays exposure and is never scored.
 
@@ -112,7 +112,7 @@ Each week's math review should also touch one shape activity (circles or squares
 **Printed (cardstock is best):**
 
 - Lesson pages: each lesson has one page to print, at the end of its own page here.
-- Manipulatives: `shape-cards`, `position-cards`, `counters`, `counting-mats`, `stroke-cards`, `name-cards` and `number-road` (all in `manipulatives/`).
+- Manipulatives: `shape-cards`, `position-cards`, `counters`, `counting-mats`, `stroke-cards`, `name-cards` and `number-road` (all on this unit's page, under the cards to print).
 
 **From around the house:**
 

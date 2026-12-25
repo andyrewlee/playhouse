@@ -34,7 +34,7 @@ One short sitting a day, 10 to 15 minutes. The app's Today page gives you one pa
 
 Week numbers in this guide are the plan's pace, not dates. If a week slips, the app keeps your place and the unit still ends with its check.
 
-**Review is most of the work.** About three-quarters of each session is review. Items come back on an expanding schedule (same day, 1 day, 3 days, 7 days, then 14 days, never longer at Pre-K 3 until secure), most overdue first, with at most one new item a session. The app keeps this list. On paper, use the review list below.
+**Review is most of the work.** Lesson days bring the new skill. Warm-ups, Fridays and second sittings go back to older ones. Skills come back on an expanding schedule (same day, 1 day, 3 days, 7 days, then 14 days, never longer at Pre-K 3 until secure), most overdue first, with at most one new item a session. The app keeps this list. On paper, use the review list below.
 
 **Every day:** read the book of the week, 2 to 5 minutes of drawing or scribbling in play on big or upright paper, a song or rhyme, the movement game, counting and shape talk in routines, about 3 hours of active play with 1 hour of it energetic, and one calm practice of the turtle while your child is calm. No screen part within an hour of bed.
 
@@ -78,7 +78,7 @@ Use these on Friday or in a second sitting, a few items a session, most overdue 
 
 ## Materials for the unit
 
-Most of this you already have. All cards are in `manipulatives/`.
+Most of this you already have. All the cards are on this unit's page, under the cards to print.
 
 - Letter cards (only your child's name letters and M, S, A, T, P, I), letter tiles and name cards.
 - Rhyme cards and syllable cards.

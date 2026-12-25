@@ -20,7 +20,7 @@ One short sitting a day, 10 to 15 minutes. The app's Today page gives you one pa
 
 Week numbers in this guide are the plan's pace, not dates. If a week slips, the app keeps your place and the unit still ends with its check.
 
-About three-quarters of every session is review. Items come back on an expanding schedule: same day, 1 day, 3 days, 7 days, then 14 days, never longer at Pre-K 3 until secure, most overdue first, with at most one new item a session. The app keeps this list for you; on paper, use the review list below.
+Lesson days bring the new skill. Warm-ups, Fridays and second sittings are review. Skills come back on an expanding schedule: same day, 1 day, 3 days, 7 days, then 14 days, never longer at Pre-K 3 until secure, most overdue first, with at most one new item a session. The app keeps this list for you; on paper, use the review list below.
 
 **Secure means:** 4 of their last 5 tries on their own, across at least 3 days that span a week or more, in at least 2 formats (for example the app and pointing in a book), including one success a week or more after the try before. A secure skill they miss on 2 separate days goes back to "developing". Record each try as on their own / a little help / not yet.
 
@@ -39,7 +39,7 @@ About three-quarters of every session is review. Items come back on an expanding
 - `k1-u05-m3` **What Comes Next?** Sun, cloud, sun, cloud: your child keeps an AB pattern going and fixes the piece the wind blew away.
 
 **Week 20**
-- `k1-u05-l4` **Build a Snowman.** Big arm circles, finger circles in salt, then crayon on big plain paper (no lines, shapes at least 5 to 8 cm). Any marks are welcome. Your child tells you about their snowman while you write their words.
+- `k1-u05-l4` **Build a Snowman.** Big arm circles, finger circles in salt, then crayon on big plain paper (no lines, shapes at least 2 to 3 inches tall). Any marks are welcome. Your child tells you about their snowman while you write their words.
 - `k1-u05-m4` **Long and Short.** At the scarf shop your child lines things up at a snow line to tell which is longer and which is shorter.
 - `k1-u05-c1` **Guess the Next Word.** Extension (computing): your child finishes rhymes like "One, two, buckle my... shoe," the way a talking computer guesses the next word, and checks a sock-puppet robot that sometimes guesses wrong.
 
@@ -110,7 +110,7 @@ If one is still "not yet" by week 20, that is fine. It stays on the review list 
 
 ## Materials to gather for the whole unit
 
-**Manipulatives to print** (from `manipulatives/`, cardstock is best):
+**Manipulatives to print** (on this unit's page; thick paper is best):
 - rhyme-cards (Rhyme Finish)
 - dot-cards, 1 to 4 only, dice and line arrangements (Quick Look 4, Numerals 1, 2, 3)
 - letter-cards: A, T, M, S and your child's name letters (Meet A and T)

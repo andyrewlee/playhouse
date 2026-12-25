@@ -15,8 +15,9 @@ The evidence: hearing the sounds inside words is one of the two strongest early 
 ## Materials
 
 - Sound cards (to print; dog, bell, drum, car, water, phone, duck, cow).
-- Sound makers: 2 spoons, a plastic jar with a spoonful of rice (lid on tight), a pot and lid. Keys or crinkly paper also work.
+- Sound makers: 2 spoons, a plastic jar with a spoonful of rice (lid taped shut, because rice is a choking risk), a pot and lid. Keys or crinkly paper also work.
 - Sound Pairs page (to print), crayons, music for freeze dance.
+- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
 
 ## Before you start
 

@@ -4,7 +4,7 @@
 
 Cars, trucks, buses, boats and trains are everywhere in a 3-year-old's day, so this unit uses them to carry real skills. In literacy your child claps 2-beat words (and tries 3-beat ones with you), meets the last two Pre-K 3 letters, P and I, tells a story with puppets, and builds the first letter of their name. In math they match the numerals 4 and 5 to groups, play the harder Number Road, pick the group with more, see one more and one less, and feel heavy and light.
 
-Every session is short and mostly off screen, and about three-quarters of each session is review. You sit beside your child for the few minutes on screen. They should succeed most of the time; stop at the first sign of frustration.
+Every session is short and mostly off screen. Lesson days bring the new skill; warm-ups, Fridays and second sittings are review. You sit beside your child for the few minutes on screen. They should succeed most of the time; stop at the first sign of frustration.
 
 ## Movement game and feelings
 

@@ -18,6 +18,7 @@ The evidence: sorting and classifying by one feature, then counting the groups, 
 - 2 bowls and 6 to 8 small red and yellow toys.
 - My Color Sort page (to print), a red and a yellow crayon, music for freeze dance.
 - Substitutes: red and yellow paper plates for mats; strawberries and bananas.
+- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
 
 ## Before you start
 

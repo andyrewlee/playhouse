@@ -32,7 +32,7 @@ One short sitting a day, 10 to 15 minutes. The app's Today page gives you one pa
 
 Week numbers in this guide are the plan's pace, not dates. If a week slips, the app keeps your place and the unit still ends with its check.
 
-Most of every session is review: items come back on an expanding schedule (same session, next day, 3 days, 7 days, then every 14 days until secure), most overdue first, with at most one new thing a session. The game pool is in the unit's Activities and Review games in the level guide. **Secure** means 4 of their last 5 tries on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before. That rule starts counting in unit 2; this month you are building the rhythm.
+Lesson days bring the new skill. Warm-ups, Fridays and second sittings are review: each skill comes back after 1 day, 3 days, 7 days, and then every 14 days until it is secure. Play the one that has waited longest first. The game pool is in the unit's Activities and Review games in the level guide. **Secure** means 4 of their last 5 tries on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before. That rule starts counting in unit 2; this month you are building the rhythm.
 
 ## The 8 lessons in teaching order
 
@@ -85,24 +85,26 @@ Read the week's book at least 3 times, with talk each time. Hearing the same sto
 
 In week 3, point out the letters of your child's name ({{name_letters}}) when they climb the tree. Just enjoy them; no quizzing.
 
+**Get the books early.** Ask the library for all four before week 1. If one hasn't come, read any picture book your child loves and ask the same kinds of questions: finish a line, "What is happening here?", "Who is this?"
+
 More books your child may love this month: *Mouse Paint* by Ellen Stoll Walsh (colors), *Mr. Brown Can Moo! Can You?* by Dr. Seuss (silly sounds for Listening Ears week), *I Like Myself!* by Karen Beaumont, and a homemade "All About Me" book of photos with their name on the cover.
 
 ## Review list: what comes back when
 
-A quick 1 to 2 minute review game can open any sitting. The rest are for Friday and for a second sitting. Game numbers: activity picks are from the unit's Activities, review games (k1-fri) from Review games in the level guide.
+A quick 1 to 2 minute review game can open any sitting. The rest are for Friday and for a second sitting. A game with a number in brackets is in this unit's Activities. The others are in Review games in the level guide. "After 3 days" means about 3 days after the lesson.
 
 | Week | New lessons | Friday games | For a second sitting |
 |---|---|---|---|
-| 1 | Book Buddies (l1) and Same or Different (m1), sessions A and B | This week's picks: Book Nest Picnic (01), Sock Match Laundry Day (02) | l1 and m1, 3-day step: Book Detective (k1-fri-01), Twin Match Dash (k1-fri-07) |
-| 2 | Listening Ears (l2) and Color Sort (m2) | l1 and m1, 7-day step: Book Detective (k1-fri-01), Twin Match Dash (k1-fri-07) | l2 and m2, 3-day step: Listening Walk (04) or Shaker Twins (05), Color Hop (06) |
-| 3 | My Name Is Special (l3) and One and Two (m3) | l2 and m2, 7-day step: Ears On, Hands Ready (k1-fri-02), Sort It Out Relay (k1-fri-08) | l3 and m3, 3-day step: Name Hide and Seek (07), Peek Cup (08) |
-| 4 | Rain Lines (l4) and Counting Songs (m4) | l3 and m3, 7-day step: Letter Fishing (k1-fri-04), Flash and Jump (k1-fri-09); l1 and m1, 14-day step: k1-fri-01, k1-fri-07 | l4 and m4, 3-day step: Rain on the Fence (09), Counting Stomp Parade (10) |
+| 1 | Book Buddies and Same or Different, sessions A and B | Book Nest Picnic (01), Sock Match Laundry Day (02) | This week's lessons, after 3 days: Book Detective, Twin Match Dash |
+| 2 | Listening Ears and Color Sort | Week 1's lessons, after 7 days: Book Detective, Twin Match Dash | This week's lessons, after 3 days: Listening Walk (04) or Shaker Twins (05), Color Hop (06) |
+| 3 | My Name Is Special and One and Two | Week 2's lessons, after 7 days: Ears On, Hands Ready; Sort It Out Relay | This week's lessons, after 3 days: Name Hide and Seek (07), Peek Cup (08) |
+| 4 | Rain Lines and Counting Songs | Week 3's lessons, after 7 days: Letter Fishing, Flash and Jump. If they want more, week 1's again: Book Detective, Twin Match Dash | This week's lessons, after 3 days: Rain on the Fence (09), Counting Stomp Parade (10) |
 
 Carrying into unit 2 (the unit 2 guide and your due list pick these up):
 
-- **Week 5:** Rain Lines and Counting Songs (7-day step: k1-fri-06, k1-fri-10); Listening Ears and Color Sort (14-day step: k1-fri-02, k1-fri-08).
-- **Week 6:** My Name Is Special and One and Two (14-day step); Book Buddies and Same or Different (14 days again).
-- **Week 7:** Rain Lines and Counting Songs (14-day step); Listening Ears and Color Sort (14 days again).
+- **Week 5:** Rain Lines and Counting Songs, after 7 days (Magic Lines, Feed the Hungry Monster); Listening Ears and Color Sort, after 14 days (Ears On, Hands Ready; Sort It Out Relay).
+- **Week 6:** My Name Is Special and One and Two, after 14 days; Book Buddies and Same or Different again.
+- **Week 7:** Rain Lines and Counting Songs, after 14 days; Listening Ears and Color Sort again.
 
 From week 5 the secure rule starts, so begin the paper due list on the fridge then (Review games in the level guide). Your child's name, sorting and counting keep coming back all year.
 
@@ -130,7 +132,7 @@ These are first exposures, not deadlines. The unit check, on the unit's page, is
 - The 4 books of the week, a teddy or doll, and music for freeze dance.
 - A card with 4 faces drawn on it (happy, sad, mad, scared), or a mirror to make them.
 - 3 pairs of your child's socks, a basket, 2 bowls, red and yellow toys.
-- 2 metal spoons, a small plastic jar with a spoonful of rice, a pot and lid.
+- 2 metal spoons, a small plastic jar with a spoonful of rice (tape the lid shut), a pot and lid.
 - A photo of your child, a small mirror, tape.
 - Playdough, a baking tray with a thin layer of salt or sand.
 - Short or broken crayons and a large sheet of paper for the wall.

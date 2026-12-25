@@ -50,7 +50,7 @@ Then do the screens together. Your child puts steps in order, then finds the sil
 
 **Session A, first round (3 min).** Right after the screen, swap the jacket in the row for the spoon. **Say: "Which step is silly?"** *"The spoon! We don't wear a spoon!"* Your child puts the jacket back. Stop while they still want more.
 
-**Session B. Robot gets dressed.** You are a robot that follows the steps exactly, in the order on the floor, left to right. Take turns setting up the row.
+**Session B. Robot gets dressed.** You are a robot that follows the steps exactly, in the order on the floor, left to right. Take turns setting up the row. Steps 1 to 3 are the lesson. Do the rest only if your child wants more, or on Friday.
 
 1. Your child lays out the steps with real clothes. **Say: "Beep! First step!"** Do each step exactly as laid out, slowly and stiffly.
 2. Your turn to set up: while your child covers their eyes, swap two steps (shoe before sock) or slip in the spoon. Act it out, very literally: the spoon goes on your head like a hat. **Say: "Beep! Something went wrong. Which step is silly?"** *They may point at the right step but say "do it again." Ask, "Which one do we change?"*

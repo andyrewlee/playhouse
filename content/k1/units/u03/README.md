@@ -18,7 +18,7 @@ One short sitting a day, 10 to 15 minutes. The app's Today page gives you one pa
 
 Week numbers in this guide are the plan's pace, not dates. If a week slips, the app keeps your place and the unit still ends with its check.
 
-About three-quarters of every session is review. Week 11 has a second math lesson, Block Towers and Puzzles, so it runs into week 12.
+Lesson days bring the new skill. Warm-ups, Fridays and second sittings are review. Week 11 has a second math lesson, Block Towers and Puzzles, so it runs into week 12.
 
 ## The 9 lessons, in teaching order
 
@@ -84,7 +84,7 @@ More animal books for any day: *Dear Zoo* by Rod Campbell, *Goodnight, Gorilla* 
 
 ## Review list
 
-New skills enter review the day they are taught and come back the same day, then 1, 3, 7 and 14 days later, never longer at Pre-K 3 until secure. Most overdue first, about three-quarters of each session, one new item at most. The app keeps this schedule; on paper, tick the boxes on each printable and pick from this pool.
+New skills enter review the day they are taught and come back the same day, then 1, 3, 7 and 14 days later, never longer at Pre-K 3 until secure. Play the one that has waited longest first, with one new thing at most. The app keeps this schedule; on paper, tick the boxes on each printable and pick from this pool.
 
 | Skill (id) | From | One-minute review game |
 |---|---|---|
@@ -103,7 +103,7 @@ Unit 1 skills were exposure only; from now on, your child's tries count toward s
 
 ## Materials to gather for the whole unit
 
-Print on cardstock from `manipulatives/`: `syllable-cards` (1- and 2-beat animals), `name-cards`, `letter-tiles` (your child's name letters), `letter-cards` (their first letter plus 2 others), `shape-cards` (triangles big, small and tipped, circles, squares), `big-little-cards`, `dot-cards` (1 to 3, dice and line patterns), `counters` (bears), `counting-mats` (the 5-circle mat), `position-cards`, `playdough-mats` (circle), `stroke-cards` (ball), `number-road`.
+Print on cardstock, from the cards to print on this unit's page: `syllable-cards` (1- and 2-beat animals), `name-cards`, `letter-tiles` (your child's name letters), `letter-cards` (their first letter plus 2 others), `shape-cards` (triangles big, small and tipped, circles, squares), `big-little-cards`, `dot-cards` (1 to 3, dice and line patterns), `counters` (bears), `counting-mats` (the 5-circle mat), `position-cards`, `playdough-mats` (circle), `stroke-cards` (ball), `number-road`.
 
 Print the lesson pages: each lesson has one, at the end of its own page here.
 

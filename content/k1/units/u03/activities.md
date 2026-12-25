@@ -390,7 +390,7 @@ Seven of these are take-turns games with a clear finish, where you play too and 
 - **Where:** indoors, table or floor
 - **Manipulative:** none (a simple puzzle, or one you make)
 
-**Why:** Simple 4 to 8 piece puzzles are one of the Pre-K 3 spatial targets in the research notes, and spatial training helps math. Putting pieces together is the first step on the road to building pictures from shapes.
+**Why:** Simple 4 to 8 piece puzzles suit this age, and practice with how things fit together helps math. Putting pieces together is the first step on the road to building pictures from shapes.
 
 **Materials:** a 4 to 6 piece puzzle, or make one: glue an animal picture (cut from a cereal box or a magazine) onto card, then you cut it into 4 big pieces with straight cuts. A second copy of the whole picture to look at helps.
 

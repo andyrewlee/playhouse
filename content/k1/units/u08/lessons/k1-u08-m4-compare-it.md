@@ -15,7 +15,7 @@ Children's math grows in a predictable order, and matching one to one to compare
 ## Materials
 
 - More-fewer cards (to print) with groups like 2 and 6.
-- Big-little cards, long-short strips and heavy-light cards (manipulatives folder).
+- Big-little cards, long-short strips and heavy-light cards (to print).
 - Counters (to print), about 10.
 - Something your child wore as a baby (a sock or hat), one of their shoes and one of yours, a basket.
 - A real heavy-light pair to hold: a can of soup and a sock.
@@ -51,7 +51,7 @@ No screen? Hold up your shoe and your child's. **Say: "Which one is longer?"**
 
 **Session A, first round (3 min).** Right after the screen, your child pulls two pairs from the basket and you solve them together. Stop while they still want more. **Session B** plays the whole game.
 
-**Session B. Detective basket.** Take turns: the puller reaches in without looking and picks a pair, and the other detective asks the question for it. Your child gets to ask you the question on their turns, which 3-year-olds love.
+**Session B. Detective basket.** Take turns: the puller reaches in without looking and picks a pair, and the other detective asks the question for it. Your child gets to ask you the question on their turns, which 3-year-olds love. Four pairs are plenty. Keep the page for Friday if they have had enough.
 
 1. Start with the shoes. Stand them side by side, heels touching the wall. **Say: "Same start. My shoe goes farther. Mine is longer."**
 2. Ask the question that fits each pair:

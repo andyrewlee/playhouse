@@ -11,7 +11,7 @@
 
 A line from top to bottom is the first pre-writing stroke. Children usually make vertical lines before side-to-side lines, circles and crosses, and these strokes come before letters. Many uppercase letters, maybe some of {{name_letters}}, are built from straight-down lines. This supports the Common Core Kindergarten standard L.K.1.a, printing letters, which comes years later.
 
-The evidence: the usual order for each new stroke is big body movement, finger in salt, playdough, crayon on big blank paper (shapes 5 to 8 cm or more), then copying a model. Copying simple shapes is linked to copying letters well later. Most children hold a crayon with fingers and thumb by 4, not 3, so don't fix your child's grip now.
+The evidence: the usual order for each new stroke is big body movement, finger in salt, playdough, crayon on big blank paper (shapes 2 to 3 inches, or 5 to 8 cm, or more), then copying a model. Copying simple shapes is linked to copying letters well later. Most children hold a crayon with fingers and thumb by 4, not 3, so don't fix your child's grip now.
 
 ## Materials
 
@@ -19,6 +19,7 @@ The evidence: the usual order for each new stroke is big body movement, finger i
 - A baking tray with a thin layer of salt, sugar or sand.
 - Short or broken crayons (they nudge a finger grip), big paper taped to a wall or door.
 - Rain Lines page (to print), music for freeze dance.
+- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
 
 ## Before you start
 
@@ -120,7 +121,7 @@ Say the rain step once: "Start at the cloud, pull down." Then hold up 2 fingers:
 - **Your child starts at the bottom.** They start wherever their hand is. Put a finger on the green dot and wait: "Rain falls down from here."
 - **Your child grips in a fist.** Common at 3. Short or broken crayons and the upright wall nudge a finger grip without a word from you.
 - **You correct your child's grip or ask for neat lines.** Praise starting at the top, not neatness.
-- **You use small paper or lined paper.** Keep lines big, at least 5 to 8 cm, on blank paper.
+- **You use small paper or lined paper.** Keep lines big, at least 2 to 3 inches (5 to 8 cm), on blank paper.
 
 ## Check for understanding
 

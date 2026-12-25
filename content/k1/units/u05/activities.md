@@ -32,7 +32,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Materials:** 3 or 4 pillows or blue towels for "puddles" (or real puddles and rain boots).
 
-**Setup:** Spread the puddles across the floor in a row.
+**Setup:** Spread the puddles in a row on a rug or carpet. On a bare floor pillows slide, so use tape shapes instead.
 
 **How to play:**
 1. Spread the puddles in a row and stand at one end together. Each of you has a "splash" to earn at every puddle.

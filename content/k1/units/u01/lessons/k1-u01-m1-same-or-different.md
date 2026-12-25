@@ -19,6 +19,7 @@ The evidence: sorting and classifying by one feature at a time is the path to th
 - 3 pairs of your child's socks that look clearly different, and a basket.
 - Find the Twin page (to print), crayons, music for freeze dance.
 - Substitutes: pairs of shoes, two matching spoons and a fork.
+- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
 
 ## Before you start
 

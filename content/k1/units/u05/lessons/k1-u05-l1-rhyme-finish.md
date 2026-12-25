@@ -15,7 +15,7 @@ Hearing the sounds inside words is one of the two early skills that best predict
 
 ## Materials
 
-- An umbrella. Substitute: a big mixing bowl as the pretend umbrella.
+- An umbrella, with a blunt tip if you have one. Substitute: a big mixing bowl as the pretend umbrella.
 - Rhyme cards (to print). Pull out hat, house and tree, plus three no-rhyme cards (cup, apple, ball).
 - Rhyme Finish page (to print). Crayons.
 - The feelings card, for the warm-up.
@@ -47,7 +47,7 @@ Hold the closed umbrella and tug at it, frowning. It "won't open".
 
 Sing "Rain, rain, go away" twice, with a big bounce on "day". The third time, stop before the last word. Lean in, raise your eyebrows and count to five in your head. Waiting is the teaching.
 
-*"Day!"* Pop the umbrella open over both of you.
+*"Day!"* Stand up, point the umbrella away from both your faces and open it. Then hold it over the two of you.
 
 **Say: You did it! Away, day. They sound the same at the end.**
 

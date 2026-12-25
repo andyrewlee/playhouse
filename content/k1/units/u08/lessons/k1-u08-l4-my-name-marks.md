@@ -16,7 +16,7 @@ Children copy letters better once they can copy the basic shapes, and at Pre-K 3
 ## Materials
 
 - Your child's name card plus 2 decoys (to print), and letter tiles for their name (to print).
-- A baking tray with a thin layer of salt, sugar or sand.
+- A baking tray with a thin layer of salt, sugar or sand. Salt stings eyes and a mouthful can make a child ill, so stay beside them, put it away after and wash hands.
 - Short crayons and big paper taped to a wall or table.
 - For the big-arms warm-up: your child's red and green cards and the 4 feeling faces (happy, sad, mad, scared).
 - Printable (to print).
@@ -54,7 +54,7 @@ No screen? Make air name marks together, then name your child's first letter on 
 
 **Session A, first round (3 min).** Right after the screen, your child makes their name marks in the air and in the salt tray, then signs the unsigned drawing from the hook. Stop while they still want more. **Session B** plays the whole game.
 
-**Session B.**
+**Session B.** Steps 1 and 2 are the lesson. Do step 3 if your child is still happy, and keep the page and the letter hunt for Friday.
 
 1. **Air and salt:** **Say: "Make your name in the air. Big as you can!"** *Your child swoops their arm.* Then their finger makes their name marks in the salt tray. Shake to erase and try again if they like.
 2. **Crayon:** **Say: "Make marks that say your name, your way."** Stay quiet and keep your hands in your lap. Then **Say: "Read it to me."** *"That says me!"* Describe what you see: **Say: "You made a tall line and a round one."** Write the date in the corner.

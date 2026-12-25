@@ -16,7 +16,7 @@ Math skills at school entry were the strongest single predictor of later achieve
 ## Materials
 
 - Dot cards (to print). Use only 1 to 4 in the dice and line arrangements. Put the 5s and the scattered cards away for now.
-- 4 cotton balls or crumpled paper "snowballs", and a dish towel to hide them.
+- 4 cotton balls or crumpled paper "snowballs", and a dish towel to hide them. Stay close and put them away after: cotton balls aren't for mouths.
 - Snowflake Windows pages (to print), with a folded sheet of paper to cover each window.
 - Crayons. Substitute for dot cards: big dots on sticky notes, in a square or a row.
 - The feelings card, for the frog song.
@@ -65,6 +65,8 @@ Sit beside your child. Dots flash like snowflakes for 1 to 2 seconds and they sa
 After each of you has been the cloud 3 times, the cloud makes a snowstorm: toss all 4 snowballs in the air and catch what you can. When your child is the cloud, they will often hide 4 every time. Let them: it's their new favorite number.
 
 Now and then (not every time) ask: **Say: How did you see it?** *"Two and two!"* That is exactly the thinking we want.
+
+**Is your child still keen?** Snow Cloud Swap is enough for one sitting. The next two games are for a child who wants more, or for Friday.
 
 **Card flash.** Go through the game pile. Follow every 4 with a 1, 2 or 3, so the game always comes back to something easy.
 

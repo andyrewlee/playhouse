@@ -18,6 +18,7 @@ The evidence: at about 3, children typically recite to 10 and count small lines 
 - Counters (to print), about 5 (or crackers, blocks).
 - 3 small toys.
 - Count and Touch page (to print), crayons, music for freeze dance.
+- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
 
 ## Before you start
 

@@ -20,7 +20,7 @@ One short sitting a day, 10 to 15 minutes. The app's Today page gives you one pa
 
 Week numbers in this guide are the plan's pace, not dates. If a week slips, the app keeps your place and the unit still ends with its check.
 
-About three-quarters of every session is review. Items come back on a growing schedule: later the same day, then 1 day, 3 days, 7 days and 14 days later, never longer at Pre-K 3 until the skill is secure. Do the most overdue items first and add at most one new thing a session.
+Lesson days bring the new skill. Warm-ups, Fridays and second sittings are review. Skills come back on a growing schedule: later the same day, then 1 day, 3 days, 7 days and 14 days later, never longer at Pre-K 3 until the skill is secure. Do the most overdue items first and add at most one new thing a session.
 
 ## The 8 lessons, in teaching order, plus one extension
 

@@ -109,7 +109,7 @@ Use this on Friday or in a second sitting. Items come back on an expanding sched
 
 ## Gather for the whole unit
 
-**Printed manipulatives** (from `manipulatives/`, print on cardstock):
+**Printed manipulatives** (on this unit's page; thick paper is best):
 
 - pose-cards, feelings-faces, calm-cards (every lesson)
 - rhyme-cards, letter-cards, name-cards, sequence-cards (planting set)

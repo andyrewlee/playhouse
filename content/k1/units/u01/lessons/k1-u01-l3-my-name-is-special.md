@@ -17,6 +17,7 @@ The evidence: knowing letters is one of the strongest early predictors of readin
 - Name cards (to print), or index cards and a marker.
 - Tape, and a photo of your child or a small mirror.
 - Find My Name page (to print), crayons, music for freeze dance.
+- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
 
 ## Before you start
 

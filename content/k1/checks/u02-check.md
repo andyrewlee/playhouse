@@ -125,7 +125,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Makes side-to-side horizontal lines with a crayon.
 - **Builds toward:** L.K.1.a · **Skill ids:** pmp-fine-motor, wr-grip-posture
-- **Materials:** `stroke-cards` (road card); big paper (lines at least 5 to 8 cm, no printed lines); a fat crayon; a toy car.
+- **Materials:** `stroke-cards` (road card); big paper (lines at least 2 to 3 inches, no printed lines); a fat crayon; a toy car.
 - **One try:** 3 lines after you make one first.
 
 **Game: Build a road.** Big movement first: your child's arms swoop side to side like a road. Then a finger along the road card from the green dot. Then the crayon.

@@ -2,7 +2,7 @@
 
 Weeks 1 to 4. **Unit 1 is a settling-in month: exposure only, nothing scored.** Your child has just turned 3, and this month is about getting to know the games, the routine and you beside them. This file is an **exposure log**: tick that they met each game and jot down what they did. If a game is too hard, step back to free play with the same things and try again another day.
 
-From week 5, these eight skills join the review list. Their tries go in the second table at the end ("Record: tries from week 5"), using the secure rule in `README.md`. Read `README.md` once before you start: it explains the three results, the formats and the review schedule.
+From week 5, these eight skills join the review list. Their tries go in the second table at the end ("Record: tries from week 5"), using the secure rule. Read "Review and the secure rule" in the level guide once before you start: it explains the three results, the formats and when each skill comes back.
 
 **Movement game:** freeze dance: stop when the music stops. **Feeling focus:** happy. **Calm practice:** flower-and-candle breathing ("smell the flower, blow out the candle"), once a day while calm.
 
@@ -143,7 +143,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Makes top-to-bottom vertical lines with a crayon.
 - **Builds toward:** L.K.1.a · **Skill ids:** pmp-fine-motor, wr-grip-posture, wr-marks-with-meaning
-- **Materials:** `stroke-cards` (rain card); big paper (lines at least 5 to 8 cm, no printed lines); a fat crayon.
+- **Materials:** `stroke-cards` (rain card); big paper (lines at least 2 to 3 inches, no printed lines); a fat crayon.
 - **One try (from week 5):** 3 lines after you make one first.
 
 **Game: Make it rain.** Big movement first: rain falls from your child's raised arms down to their toes. Then a finger down the rain card from the green dot. Then the crayon.

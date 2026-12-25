@@ -19,6 +19,7 @@ The evidence: parents who often count and name small groups the child can see ha
 - Counters (to print), about 6. Crackers or blocks work too.
 - A small mirror, a paper plate.
 - One or Two page (to print), crayons, music for freeze dance.
+- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
 
 ## Before you start
 

@@ -14,7 +14,7 @@ One short sitting a day, 10 to 15 minutes, Monday to Thursday, and a game on Fri
 | A second sitting, only if your child wants more | Review games that are due. From week 6, the Number Road once or twice a week |
 | Every day | Read the book of the week together (same book at least 3 times a week), 2 to 5 minutes of drawing or scribbling in play, a song or rhyme, the unit's movement game, counting and shape talk in routines, about 3 hours of active play (1 hour of it energetic), a calm-down practice while calm |
 
-**Review is most of the work.** About three-quarters of each session is review. Items come back on an expanding schedule (same day, 1 day, 3 days, 7 days, then 14 days, never longer at Pre-K 3 until secure), most overdue first, with at most one new item a session. The app keeps this list; on paper, use the review list in each unit guide and Review games in the level guide as the game pool.
+**Review is most of the work.** Lesson days bring the new skill. Warm-ups, Fridays and second sittings go back to older ones. Skills come back on an expanding schedule (same day, 1 day, 3 days, 7 days, then 14 days, never longer at Pre-K 3 until secure), most overdue first, with at most one new item a session. The app keeps this list; on paper, use the review list in each unit guide and Review games in the level guide as the game pool.
 
 **Secure means:** 4 of their last 5 tries on their own, across at least 3 days that span a week or more, in at least 2 formats (for example the app and pointing in a book), including one success a week or more after the try before. A secure skill they miss on 2 separate days goes back to "developing". Unit 1 is a settling-in month: exposure only, nothing scored.
 

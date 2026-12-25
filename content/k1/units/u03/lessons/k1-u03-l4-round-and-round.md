@@ -24,7 +24,7 @@ Most 3-year-olds can draw a circle when shown how. Children who copy basic shape
 
 - Tape the paper at your child's shoulder height; upright paper helps little wrists. For session A's first round, set out the salt tray. Use sugar instead if your child still tastes everything: a lot of salt is not safe to swallow. Stay beside them.
 - Put a green dot near the top. Every circle starts there and goes round to the left, like C.
-- Circles on paper should be big, at least 5 to 8 cm across, with no lines to stay inside.
+- Circles on paper should be big, at least 2 to 3 inches (5 to 8 cm) across, with no lines to stay inside.
 
 ## Teach it
 

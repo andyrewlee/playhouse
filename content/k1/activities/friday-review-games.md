@@ -37,7 +37,7 @@ How your child's answer moves a skill:
 ## How to run a review session (10 to 15 minutes)
 
 1. **Warm up (1 to 2 min).** The unit's movement game and the 10-second feelings check-in with the 4 faces (see Daily routines in the level guide).
-2. **Items due today (most of the session).** Look at your due list. Pick the items due today, **most overdue first**, and play the game the review map below names for each. Two or three games of 3 to 5 minutes fill a session. About three-quarters of every session is this review.
+2. **Items due today (most of the session).** Look at your due list. Pick the items due today, **most overdue first**, and play the game the review map below names for each. Two or three games of 3 to 5 minutes fill a session. On a review day, this is most of the sitting.
 3. **At most 1 new thing.** Usually it is this week's lesson, which is due again on day 4 or 5 (the 3-day step). Use the unit file's review-session pick for it. Never add more than one new item to a session.
 4. **Wiggle break (1 min)** if the session runs past 10 minutes: ten jumps, a run to the door and back, or the movement game.
 5. **End on a success.** If a game goes badly, switch to something your child can do and finish there. Leave the materials out; if they keep playing, that's the best review there is.

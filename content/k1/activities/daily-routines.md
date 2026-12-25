@@ -66,7 +66,7 @@ CROWD names five kinds of prompts. At Pre-K 3, use the first three. Recall ("Wha
 | **O**pen-ended | Ask about the picture with no one right answer | "Tell me what's happening here." |
 | **W**h- questions | Who, what, where | "Who is that? Where is the cat?" |
 
-**The prompt card for each book** has 5 prompts: 1 completion, 2 open-ended, and 2 who/what/where. Fill in a dialogic-prompt-card (from `k1/manipulatives/`) or an index card, and keep it in the book. Here is a sample for a traditional tale:
+**The prompt card for each book** has 5 prompts: 1 completion, 2 open-ended, and 2 who/what/where. Fill in a dialogic-prompt-card (with the cards to print on the unit page) or an index card, and keep it in the book. Here is a sample for a traditional tale:
 
 > **The Three Little Pigs.** Completion: "I'll huff and I'll puff and I'll blow your house..." (*in*). Open-ended: "Tell me about this page." "What's happening here?" Who/what/where: "Who is knocking at the door?" "Where are the pigs now?" Target words: straw, brick, huff.
 

@@ -2,7 +2,7 @@
 
 Weeks 33 to 35. This is the last look at Pre-K 3, built on every Pre-K 3 exit benchmark in Scope and sequence in the level guide (the section "Where Pre-K 3 ends"). It is **not a test week**. All year, the unit logs have been collecting tries during normal play. Now you read those logs, mark which benchmarks are already **secure**, and play games only for the ones that aren't, as observation during normal review sessions. Week 36 is for finishing My Book About Me and celebrating, whatever the results.
 
-Read `README.md` again if it has been a while. The same rules hold:
+Read "Review and the secure rule" in the level guide again if it has been a while. The same rules hold:
 
 - **Secure** means 4 of their last 5 tries on their own, on at least 3 days that span a week or more, in at least 2 formats (app, hands-on, everyday), including one success a week or more after the try before. A secure skill they miss on 2 separate days goes back to developing.
 - Each try is noted as on their own (✓), a little help (~) or not yet (○), with its format (A, H or E).
@@ -10,7 +10,7 @@ Read `README.md` again if it has been a while. The same rules hold:
 - Everyday sightings and what the family has seen count as tries in the everyday format.
 - No single result labels your child or holds them back.
 
-Manipulative ids are from the cards to print on the unit page; each is `manipulatives/<id>.pdf`.
+Names written like `this` are cards you have printed during the year. If one is lost, print it again from its unit's page.
 
 ## The three-week plan
 
@@ -28,6 +28,8 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 # Literacy
 
 ## L1. Shared book: stays with it and answers questions
+
+*In each row, **Benchmark** is what most children can do by the end of Pre-K 3. **Builds toward** is a line number from the Kindergarten list, and you can skip it. **Draws on** names the lessons to go back to.*
 
 - **Benchmark:** Stays engaged in a 5 to 10 minute shared book with talk; answers simple who, what and where questions about pictures.
 - **Builds toward:** RL.K.1, RL.K.3, RL.K.10, SL.K.2
