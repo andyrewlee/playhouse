@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on a day when your child is rested. There are 18 items, so run it over two sittings of about 15 minutes each: items 1 to 9 on one day and items 10 to 18 on the next.
+- Do the check after the last lesson, on a day when your child is rested. There are 18 items, so run it over two sittings of 20 to 30 minutes each, since some items send your child back to the passage or into the dictionary: items 1 to 9 on one day and items 10 to 18 on the next.
 - Call it a word challenge, not a test: "Let's see how many of our word tools you can use." Sit side by side.
 - You need: paper and a pencil; a student dictionary; the dictionary entry for minute and the thesaurus entry for important from lesson g6-l02-l03; the passage The Summer London Held Its Nose from lesson g6-l02-l04; your child's word log.
 - Read each item in your normal voice. You can repeat a prompt once. Your child answers out loud, and may jot notes first.

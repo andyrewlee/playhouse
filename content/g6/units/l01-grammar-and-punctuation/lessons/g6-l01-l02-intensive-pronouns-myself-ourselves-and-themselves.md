@@ -145,7 +145,7 @@ Write the rule as a program: "Remove the -self word. If the sentence still works
 
 **You need:** a flashlight, 15 index cards with one -self sentence each (five intensive, five reflexive, five with no antecedent or a nonstandard form), paper for the score
 
-Turn the lights down and shuffle the cards face down. On your turn, draw a card, read it aloud and make a call: "Spotlight!" (intensive), "Mirror!" (reflexive) or "Lights on!" (an error, which you must fix out loud). Before you call, you may shine the flashlight on the antecedent for help, but a call made with the flashlight scores 1 point and a call made in the dark scores 2. A wrong call scores nothing, and the other player may steal the card by calling it right. Most points when the deck runs out wins. In round two, each player writes three new cards to slip into the deck for the other.
+Turn the lights down a little, but leave enough to read by, and shuffle the cards face down. On your turn, draw a card, read it aloud and make a call: "Spotlight!" (intensive), "Mirror!" (reflexive) or "Lights on!" (an error, which you must fix out loud). Before you call, you may shine the flashlight on the antecedent for help, but a call made with the flashlight scores 1 point and a call made without it scores 2. A wrong call scores nothing, and the other player may steal the card by calling it right. Most points when the deck runs out wins. In round two, each player writes three new cards to slip into the deck for the other.
 
 ### Who did it? (8 min)
 

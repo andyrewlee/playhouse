@@ -59,7 +59,7 @@ Today, scientists know that cholera is caused by a tiny bacterium that lives in 
 
 ### Step 2. Read: the Great Stink, two highlighters (10 min)
 
-**Do:** Take turns reading the passage aloud by paragraph. Your child highlights, in one color, every word they aren't completely sure of, and in the other, any phrase where the author explains a word right there (an explanation that people use..., or made dirty). Afterward, go back to the wonders: "Which ones did the passage answer?"
+**Do:** Take turns reading the passage aloud by paragraph. Your child highlights, in one color (or circles), every word they aren't completely sure of, and in the other (or underlines), any phrase where the author explains a word right there (an explanation that people use..., or made dirty). Afterward, go back to the wonders: "Which ones did the passage answer?"
 
 **Say:** "Some hard words come with a built-in explanation. Others, like epidemic, don't. Those we guess and check."
 
@@ -75,7 +75,7 @@ Today, scientists know that cholera is caused by a tiny bacterium that lives in 
 
 ### Step 4. Test: try each guess everywhere the word appears (8 min)
 
-**Do:** For each word, your child reads the sentence aloud with the guess in place, then finds every other place the word appears (epidemic shows up three times) and tries it there too, marking OK or Doesn't fit.
+**Do:** For each word, your child reads the sentence aloud with the guess in place, then finds every other place the word appears (epidemic shows up three times) and tries it there too, marking OK or Doesn't fit. A word that appears only once gets tested against the sentences just before and after it.
 
 **Say:** "Test your guess like a hypothesis. Thousands died in each outbreak. Is any illness big enough for epidemic?"
 

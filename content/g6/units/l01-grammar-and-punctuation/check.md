@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-- Do the check after the last lesson, on days when your child is rested. There are 20 items, so run it over three sittings of about 15 minutes each: items 1 to 7 on one day, items 8 to 14 on the next and items 15 to 20 on a third.
+- Do the check after the last lesson, on days when your child is rested. There are 20 items, so run it over three sittings of 20 to 40 minutes each, depending on how fast your child writes: items 1 to 7 on one day, items 8 to 14 on the next and items 15 to 20 on a third.
 - Call it a challenge, not a test: "Let's see how many of these editor's jobs you can do." Sit side by side.
 - You need: lined paper and a pencil for your child, and a second sheet for the sentences you write out.
 - Read each item in your normal voice. Items that say "Say this twice" or "Say each word" are dictation: read the words aloud and your child writes them, with no punctuation spoken. Items that say "Write" mean you write the sentence on paper for your child to see.

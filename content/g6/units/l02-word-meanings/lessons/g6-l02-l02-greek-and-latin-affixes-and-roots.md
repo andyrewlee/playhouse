@@ -12,7 +12,7 @@ A large share of the long words in grade 6 science, history and math books come 
 
 About 12 minutes.
 
-- Make part cards in three colors (or white cards with three marker colors), part on the front, meaning on the back.
+- Make part cards in three colors (or white cards with three marker colors), part on the front, meaning on the back. Write a small R (root), P (prefix) or S (suffix) in a corner of both sides, so the piles can be told apart without the color.
 - Root cards: aud (hear), spect (look), port (carry), rupt (break), dict (say), struct (build), tract (pull), chron (time), graph (write), therm (heat), bio (life), vis (see).
 - Prefix cards: in- or im- (not, or into), re- (again or back), pre- (before), inter- (between), trans- (across), ex- or e- (out), sub- (under), tele- (far), auto- (self), un- (not).
 - Suffix cards: -able or -ible (can be), -ion or -ation (the act of), -er or -or (one who), -logy (the study of), -ive (tending to), -ure (the result of).

@@ -66,11 +66,11 @@ It was a simple idea. It saved countless lives.
 
 ### Step 3. Read: three colors of patterns (8 min)
 
-**Do:** Read the article aloud together, taking turns by paragraph. Then your child marks sentences with three highlighters: one color for sentences that open with a phrase or clause before the subject ("For most of history," "In 1823,"), one for very short sentences, one for sentences that join two ideas with and, but, which, when or because.
+**Do:** Read the article aloud together, taking turns by paragraph. Then your child marks sentences with three highlighters, or with letters in the margin: one color (or O) for sentences that open with a phrase or clause before the subject ("For most of history," "In 1823,"), one (or S) for very short sentences, one (or J) for sentences that join two ideas with and, but, which, when or because.
 
 **Say:** "Why do you think 'There was a problem, though.' is so short, right in the middle of long ones?"
 
-**Your child:** "It's a turn in the story. It makes you want to know the problem." If they highlight almost everything one color, ask "Does it start with the subject, or with something before the subject?"
+**Your child:** "It's a turn in the story. It makes you want to know the problem." If they mark almost everything the same way, ask "Does it start with the subject, or with something before the subject?"
 
 ### Step 4. Splice: cut and join sentence strips (8 min)
 

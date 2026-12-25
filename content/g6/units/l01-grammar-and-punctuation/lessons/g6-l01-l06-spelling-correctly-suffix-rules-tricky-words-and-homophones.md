@@ -47,7 +47,7 @@ About 10 minutes.
 
 ### Step 3. Build: double, drop or change (10 min)
 
-**Do:** Lay out the base word cards and suffix cards. Your child builds each word with the cards and sticky notes, then writes it. To double, they stick a second letter note on. To drop a silent e, they peel the e off. To change y to i, they flip the y note over. Build in this order: stop + ing, plan + ed, begin + ing, admit + ed, forget + ing, open + ed, visit + ing, happen + ed; then hope + ing, hope + ful, use + able, carry + ed, carry + ing, happy + ness, play + ed, enjoy + ment.
+**Do:** Lay out the base word cards and suffix cards. Your child builds each word with the cards and sticky notes, then writes it. To double, they stick a second letter note on. To drop a silent e, they peel the e off. To change y to i, they flip the y note over. Build in this order: stop + ing, plan + ed, begin + ing, admit + ed, forget + ing, open + ed, visit + ing, happen + ed; then hope + ing, hope + ful, use + able, carry + ed, carry + ing, happy + ness, play + ed, enjoy + ment. If the writing is slow, build them all and write every other one.
 
 **Say:** "Look at your dots from Step 2. Which words got a second letter? What do they have in common? When did the e come off, and when did it stay?"
 
