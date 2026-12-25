@@ -657,6 +657,27 @@ describe("screens the lesson writers asked for", () => {
 		expect(spoken.at(-1)).toMatch(/^10 red and 2 yellow make 12\./)
 	})
 
+	test("count on a ten frame: two rows of five with the empty boxes drawn, and a second frame past ten", async () => {
+		const frame = (count: number) => ({
+			type: "count" as const,
+			say: "Count the ten frame.",
+			picture: "apple",
+			count,
+			arrangement: "ten-frame" as const,
+			options: [count - 1, count, count + 1],
+			answer: count,
+		})
+		await mount(one("k3", [frame(8), frame(13)]))
+		const frames = () => [...host.querySelectorAll(".sp-count-frame")]
+		const filled = () =>
+			frames().map((f) => [...f.children].map((box) => (box.querySelector("button") ? 1 : 0)))
+		expect(filled()).toEqual([[1, 1, 1, 1, 1, 1, 1, 1, 0, 0]])
+		await tap("8")
+		await tap("Next")
+		expect(filled().map((f) => f.length)).toEqual([10, 10])
+		expect(filled()[1]).toEqual([1, 1, 1, 0, 0, 0, 0, 0, 0, 0])
+	})
+
 	test("equation: the unknown can be any number and the total can come first", async () => {
 		await mount(
 			one("k3", [

@@ -114,6 +114,27 @@ export const CountTask = Html.component({
 							)
 					}),
 				)
+		} else if (arrangement === "ten-frame") {
+			// Two rows of five, filled from the top left, with the empty boxes drawn; past ten, more frames.
+			things = h.div
+				.class("sp-frames")
+				.attrs({ role: "group", "aria-label": label })
+				.children(
+					Array.from({ length: Math.ceil(screen.count / 10) }, (_, f) =>
+						h.div
+							.key(String(f))
+							.class("sp-count-frame")
+							.children(
+								Array.from({ length: 10 }, (_, c) => {
+									const i = f * 10 + c
+									return h.span
+										.key(`box${c}`)
+										.class("sp-frame-box")
+										.children(i < screen.count && item(i))
+								}),
+							),
+					),
+				)
 		} else {
 			const cols = screen.columns ?? arrayColumns(screen.count)
 			things = h.div

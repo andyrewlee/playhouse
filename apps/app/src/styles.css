@@ -1169,6 +1169,33 @@
 		border-width: clamp(1px, calc(var(--item) * 0.06), 4px);
 		border-radius: calc(var(--item) * 0.25);
 	}
+	/* A ten frame is two rows of five with every box drawn, however small a phone makes them. */
+	.sp-count-frame {
+		--cell: min(var(--tap), calc((100vw - 80px) / 5));
+		--item: calc(var(--cell) - 6px);
+		display: grid;
+		grid-template-columns: repeat(5, var(--cell));
+		background: #fff;
+		border: 2px solid var(--foreground);
+		border-radius: 10px;
+	}
+	.sp-frame-box {
+		display: grid;
+		place-items: center;
+		width: var(--cell);
+		height: var(--cell);
+		border: 2px solid var(--foreground);
+	}
+	.sp-frame-box .sp-count-item {
+		width: 100%;
+		height: 100%;
+		min-width: 0;
+		min-height: 0;
+		padding: 0;
+		border: 0;
+		border-radius: 0;
+		box-shadow: none;
+	}
 	.sp-count-dice {
 		gap: var(--child-gap);
 	}
