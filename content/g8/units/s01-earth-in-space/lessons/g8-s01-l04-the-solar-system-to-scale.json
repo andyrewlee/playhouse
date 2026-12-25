@@ -63,54 +63,98 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "One millimeter stands for 10,000 kilometers. Let's see how good your sense of scale is.", "show": [{ "text": "1 mm" }, { "text": "10,000 km" }] },
       {
         "type": "choose",
-        "say": "If Earth were a coin, how far away would the moon be?",
-        "options": [{ "text": "about 3 coins" }, { "text": "about 30 coins" }, { "text": "about 3,000 coins" }],
-        "answer": 1,
-        "hints": ["It was much farther than you guessed the first time.", "Divide 384,400 by 12,756. Is that near 3, 30 or 3,000?"]
+        "say": "In a model, Earth is a ball 25 centimeters wide. The moon is really 30 Earths away and about a quarter as wide. How should you place it?",
+        "options": [
+          {"text": "a 6-centimeter ball, about 7.5 meters away"},
+          {"text": "a 6-centimeter ball, 30 centimeters away"},
+          {"text": "a 25-centimeter ball, about 7.5 meters away"},
+          {"text": "a 1-centimeter ball, about 75 meters away"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What is a quarter of 25? That takes care of the moon's size.",
+          "How many centimeters are 30 Earths, when each one is 25 centimeters?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Our scale is 1 millimeter for 10,000 kilometers. The asteroid Ceres is about 940 kilometers wide. How wide is it in the model?",
+        "options": [
+          {"text": "about 9.4 millimeters"},
+          {"text": "about 0.94 millimeters"},
+          {"text": "about 0.09 millimeters"},
+          {"text": "about 94 millimeters"}
+        ],
+        "answer": 2,
+        "hints": [
+          "Is Ceres wider or narrower than 10,000 kilometers? So should it be more or less than 1 millimeter?",
+          "Divide 940 by 10,000. How many places does the decimal point move?"
+        ]
       },
       {
         "type": "order",
-        "say": "Order these from smallest to widest.",
-        "items": [{ "text": "the moon" }, { "text": "Earth" }, { "text": "Jupiter" }, { "text": "the sun" }],
-        "hints": ["Which one goes around Earth?", "Jupiter is 11 Earths wide, and the sun is about 10 Jupiters wide."]
-      },
-      {
-        "type": "choose",
-        "say": "At 1 millimeter to 10,000 kilometers, how wide is a planet that is 120,000 kilometers across?",
-        "options": [{ "text": "12 millimeters" }, { "text": "120 millimeters" }, { "text": "1.2 millimeters" }],
-        "answer": 0,
-        "hints": ["How many ten thousands are there in 120,000?", "Divide 120,000 by 10,000."]
-      },
-      {
-        "type": "sort",
-        "say": "You walked from the sun to Neptune, 452 meters. Which planets came in the first 25 meters?",
-        "bins": [{ "text": "First 25 meters" }, { "text": "After that" }],
+        "say": "Put these in order from smallest to largest.",
         "items": [
-          { "text": "Venus", "bin": 0 },
-          { "text": "Saturn", "bin": 1 },
-          { "text": "Mars", "bin": 0 },
-          { "text": "Uranus", "bin": 1 }
+          {"text": "the width of Earth"},
+          {"text": "the width of Jupiter"},
+          {"text": "the distance from Earth to the moon"},
+          {"text": "the width of the sun"},
+          {"text": "the distance from Earth to the sun"}
         ],
-        "hints": ["Earth was at 15 meters.", "The four small, rocky planets are bunched up close to the sun."]
+        "hints": [
+          "The moon is 30 Earths away. Jupiter is 11 Earths wide. How do those two compare?",
+          "The sun is about 109 Earths wide. Where does that fit?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why do posters squeeze the planets close together?",
-        "options": [{ "text": "Nobody knows the real distances" }, { "text": "The planets really are close" }, { "text": "With true distances, planets would be too small to see" }],
+        "say": "A poster shows Earth 2 centimeters wide, with the sun 30 centimeters away. The sun is really about 11,700 Earth widths from us. How far away should it be?",
+        "options": [
+          {"text": "about 60 centimeters"},
+          {"text": "about 2.3 meters"},
+          {"text": "about 234 meters"},
+          {"text": "about 23 meters"}
+        ],
         "answer": 2,
-        "hints": ["What happened to Earth when we shrank the distances to fit a park?", "Think of a pinhead 15 meters from a grapefruit. Would that fit on a wall?"]
+        "hints": [
+          "How many centimeters are 11,700 Earth widths, when each one is 2 centimeters?",
+          "How many centimeters are there in a meter?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which takes light the longest to cross?",
-        "options": [{ "text": "Earth to the moon" }, { "text": "the sun to the next nearest star" }, { "text": "the sun to Neptune" }],
+        "say": "Nico's hallway is 10 meters long. He wants the true sizes and distances out to Neptune on one scale. What will go wrong?",
+        "options": [
+          {"text": "Neptune won't fit in the hallway."},
+          {"text": "The planets will be too small to see."},
+          {"text": "The sun will be wider than the hallway."},
+          {"text": "The distances between the planets will all come out equal."}
+        ],
         "answer": 1,
-        "hints": ["Which distance is the largest?", "Neptune is a walk away in our model. The next star is across a continent."]
+        "hints": [
+          "If 4,500 million kilometers have to fit in 10 meters, how much does everything shrink?",
+          "What happened to Earth in our model, which was 45 times as long?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Light takes 8 minutes to reach Earth from the sun, 150 million kilometers away. Jupiter is 779 million kilometers from the sun. About how long does its light take?",
+        "options": [
+          {"text": "about 8 minutes"},
+          {"text": "about 20 minutes"},
+          {"text": "about 42 minutes"},
+          {"text": "about 4 hours"}
+        ],
+        "answer": 2,
+        "hints": [
+          "About how many times as far away as Earth is Jupiter?",
+          "If light goes five times as far, how much longer does it take?"
+        ]
       },
       { "type": "done", "say": "You know how empty space really is.", "offscreen": "Hold up a grape and say it is Earth. Ask someone to place the moon." }
     ]

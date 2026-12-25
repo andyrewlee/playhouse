@@ -64,50 +64,103 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "The moon is falling right now. So why doesn't it land? Let's find out what you remember.", "show": [{ "text": "moon" }, { "text": "Earth" }] },
       {
         "type": "choose",
-        "say": "A marble rolls around a plate and reaches a gap in the rim. Which way does it go?",
-        "options": [{ "text": "it keeps curving around" }, { "text": "it shoots outward from the middle" }, { "text": "straight ahead, the way it was moving" }],
-        "answer": 2,
-        "hints": ["What was turning the marble before the gap?", "With no rim to push it, nothing changes its direction."]
-      },
-      {
-        "type": "choose",
-        "say": "What would happen to Earth if it stopped moving sideways?",
-        "options": [{ "text": "It would fall into the sun" }, { "text": "It would float in place" }, { "text": "It would fly away" }],
-        "answer": 0,
-        "hints": ["Is the sun's pull still there?", "The pull points at the sun. With no sideways motion, where does it take you?"]
-      },
-      {
-        "type": "order",
-        "say": "Order these planets from fastest to slowest.",
-        "items": [{ "text": "Mercury" }, { "text": "Earth" }, { "text": "Jupiter" }, { "text": "Neptune" }],
-        "hints": ["Where is the sun's pull strongest?", "The closer to the sun, the faster the planet has to move."]
-      },
-      {
-        "type": "choose",
-        "say": "Why do astronauts float on the space station?",
-        "options": [{ "text": "There is no gravity there" }, { "text": "They and the station are falling together" }, { "text": "The air holds them up" }],
+        "say": "A ball on a string swings in a circle over your head. The string snaps. Which way does the ball go at first?",
+        "options": [
+          {"text": "straight away from your hand, as if thrown outward"},
+          {"text": "straight ahead, the way it was moving when the string broke"},
+          {"text": "around the same circle for one more turn"},
+          {"text": "inward, toward your hand"}
+        ],
         "answer": 1,
-        "hints": ["What keeps the station from flying away?", "Gravity up there is about 90 percent as strong as here. What would you feel in a falling elevator?"]
+        "hints": [
+          "What was the string doing to the ball the whole time?",
+          "With nothing to turn it, what does a moving thing do?"
+        ]
       },
       {
-        "type": "place",
-        "say": "Match each one to what it goes around.",
-        "items": [{ "text": "the moon" }, { "text": "Mars" }, { "text": "the sun" }],
-        "spots": [{ "text": "around the middle of the Milky Way" }, { "text": "around Earth" }, { "text": "around the sun" }],
-        "answer": [1, 2, 0],
-        "hints": ["Which one is our own natural satellite?", "Mars is a planet. The sun is a star in a galaxy."]
+        "type": "sort",
+        "say": "What would happen to Earth in each case?",
+        "bins": [
+          {"text": "It flies off in a straight line"},
+          {"text": "It falls toward the sun"},
+          {"text": "It keeps going around"}
+        ],
+        "items": [
+          {"text": "The sun's gravity suddenly stops.", "bin": 0},
+          {"text": "Nothing changes.", "bin": 2},
+          {"text": "The moon disappears.", "bin": 2},
+          {"text": "Earth stops moving sideways.", "bin": 1},
+          {"text": "The sun suddenly disappears.", "bin": 0}
+        ],
+        "hints": [
+          "Which of its two needs does Earth lose: the pull, or the sideways motion?",
+          "If only the pull is left, where does it take you? If only the motion is left?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A planet drifts off its predicted path. What is the best first question?",
-        "options": [{ "text": "Is something we can't see pulling on it?" }, { "text": "Is the planet tired?" }, { "text": "Did gravity switch off?" }],
+        "say": "Saturn is about 1,430 million kilometers from the sun, and Jupiter is 779 million. Jupiter moves at 13.1 kilometers a second. How fast does Saturn probably move?",
+        "options": [
+          {"text": "about 26 kilometers a second"},
+          {"text": "about 13 kilometers a second"},
+          {"text": "0, because the sun's pull doesn't reach it"},
+          {"text": "about 10 kilometers a second"}
+        ],
+        "answer": 3,
+        "hints": [
+          "What happened to speed in the table as you went outward?",
+          "Neptune is much farther out, and it moves at 5.4. So where does Saturn fit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An astronaut lets go of a wrench on the space station, and it floats beside them. Why?",
+        "options": [
+          {"text": "There is no gravity at that height."},
+          {"text": "The wrench, the astronaut and the station are all falling together."},
+          {"text": "The station's gravity pulls equally from every side."},
+          {"text": "The wrench weighs less than the air around it."}
+        ],
+        "answer": 1,
+        "hints": [
+          "If there were no gravity up there, what would the station itself do?",
+          "Imagine dropping a wrench in an elevator that is falling, too. What would you see?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which change would make the pull between two planets stronger?",
+        "options": [
+          {"text": "moving them farther apart"},
+          {"text": "moving them closer together"},
+          {"text": "giving them a brighter sun"},
+          {"text": "making each of them spin faster"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What two things decide how strong gravity is?",
+          "Which of these changes a mass or a distance? In which direction?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Astronomers see a star racing around a spot where nothing can be seen. What is the best conclusion?",
+        "options": [
+          {"text": "Something with a great deal of mass is there but gives off little light."},
+          {"text": "Gravity must work in a different way in that part of space."},
+          {"text": "The star is moving by itself, because there is nothing there."},
+          {"text": "The star will soon fly off in a straight line."}
+        ],
         "answer": 0,
-        "hints": ["What can change the motion of a planet?", "This is how Neptune was found."]
+        "hints": [
+          "What has to be there for a path to keep bending?",
+          "How did Uranus tell people about Neptune?"
+        ]
       },
       { "type": "done", "say": "You can explain why the moon never lands.", "offscreen": "Tell someone that the moon is falling. See if you can convince them." }
     ]

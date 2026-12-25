@@ -63,54 +63,119 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "Summer is warm and winter is cold. Let's see if you remember why.", "show": [{ "text": "summer" }, { "text": "winter" }] },
       {
         "type": "choose",
-        "say": "When is Earth closest to the sun?",
-        "options": [{ "text": "early January" }, { "text": "early April" }, { "text": "early July" }],
-        "answer": 0,
-        "hints": ["It is the opposite of what most people expect.", "It happens in the middle of winter in the north."]
+        "say": "A classmate says, \"It's summer when Earth is closest to the sun.\" Which fact does the most damage to that idea?",
+        "options": [
+          {"text": "The sun is much hotter than Earth."},
+          {"text": "Earth takes about 365 days to go around the sun."},
+          {"text": "Summer days are longer than winter days."},
+          {"text": "In January, Australia has summer while Canada has winter."}
+        ],
+        "answer": 3,
+        "hints": [
+          "If the idea were right, what would every place on Earth have in January?",
+          "Which fact compares two places at the same distance from the sun?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A flashlight lights 40 squares straight down and 80 squares on a slant. What does each square get on the slant?",
-        "options": [{ "text": "twice as much light" }, { "text": "the same light" }, { "text": "half as much light" }],
-        "answer": 2,
-        "hints": ["Did the flashlight get any brighter?", "The same light is shared by twice as many squares."]
-      },
-      {
-        "type": "choose",
-        "say": "What makes summer warmer in the north?",
-        "options": [{ "text": "Earth moves closer to the sun" }, { "text": "The sun is higher and the days are longer" }, { "text": "The sun gives out more light" }],
+        "say": "A flashlight gives 600 units of light. Straight down, it covers 30 squares. Slanted, it covers 75. How does each square's share change?",
+        "options": [
+          {"text": "It drops from 30 units to 75."},
+          {"text": "It drops from 20 units to 8."},
+          {"text": "It stays at 600 units."},
+          {"text": "It rises from 8 units to 20."}
+        ],
         "answer": 1,
-        "hints": ["Think about where the noon sun is, and when it gets dark.", "Tilt changes two things: the angle of the light, and one more."]
+        "hints": [
+          "How do you share 600 units among 30 squares?",
+          "Did the flashlight get weaker? What did change?"
+        ]
       },
       {
         "type": "sort",
-        "say": "It is December. What season is it in each place?",
-        "bins": [{ "text": "Summer" }, { "text": "Winter" }],
+        "say": "Is each one a reason that June is warm in Chicago, or not a reason?",
+        "bins": [{"text": "A reason"}, {"text": "Not a reason"}],
         "items": [
-          { "text": "Australia", "bin": 0 },
-          { "text": "Canada", "bin": 1 },
-          { "text": "Chile", "bin": 0 },
-          { "text": "Germany", "bin": 1 }
+          {"text": "The lean brings Chicago much closer to the sun.", "bin": 1},
+          {"text": "The sun gives out more light in June.", "bin": 1},
+          {"text": "The sun is up for about 15 hours.", "bin": 0},
+          {"text": "Earth is a little closer to the sun in June.", "bin": 1},
+          {"text": "The noon sun is high, so its light is packed close together.", "bin": 0}
         ],
-        "hints": ["Which places are south of the equator?", "In December the southern half leans toward the sun."]
+        "hints": [
+          "Is it true? If it isn't, can it be a reason?",
+          "The lean moves Chicago a few thousand kilometers. How far away is the sun?"
+        ]
       },
       {
-        "type": "order",
-        "say": "Order these places in June, from the shortest day to the longest day.",
-        "items": [{ "text": "southern Chile" }, { "text": "the equator" }, { "text": "Florida" }, { "text": "northern Norway" }],
-        "hints": ["In June, which half of the world leans toward the sun?", "Going north in June, the days keep getting longer."]
+        "type": "sort",
+        "say": "It is late December. What is it like in each place?",
+        "bins": [
+          {"text": "Long days, summer"},
+          {"text": "Short days, winter"},
+          {"text": "Days of about 12 hours, as always"}
+        ],
+        "items": [
+          {"text": "Ecuador, on the equator", "bin": 2},
+          {"text": "Germany", "bin": 1},
+          {"text": "Chicago", "bin": 1},
+          {"text": "Sydney, Australia", "bin": 0},
+          {"text": "southern Chile", "bin": 0}
+        ],
+        "hints": [
+          "Which half of the world leans toward the sun in December?",
+          "Spin the orange. Does a dot on its middle line get more light in one season than in another?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What would happen to the seasons if Earth stood straight up?",
-        "options": [{ "text": "They would be stronger" }, { "text": "There would be almost none" }, { "text": "They would stay the same" }],
-        "answer": 1,
-        "hints": ["What changes the height of the sun through the year?", "With no tilt, neither half would ever lean toward the sun."]
+        "say": "In June the North Pole has 24 hours of sunlight, but it is still cold. Why?",
+        "options": [
+          {"text": "It is farther from the sun than any other place."},
+          {"text": "Its light comes from the moon and not from the sun."},
+          {"text": "The night there is cold enough to cancel the day."},
+          {"text": "The sun stays low, so its light is spread thin, and ice reflects much of it."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Long days are one of the two reasons for warmth. What is the other?",
+          "How high does the sun climb at the pole? What does that do to each patch of ground?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A planet leans twice as much as Earth. What would its seasons be like?",
+        "options": [
+          {"text": "stronger than ours, with greater changes in day length"},
+          {"text": "weaker than ours, because the light is shared out more evenly"},
+          {"text": "the same as ours, because only distance matters"},
+          {"text": "gone, because it would tip right over"}
+        ],
+        "answer": 0,
+        "hints": [
+          "What would happen to the seasons with no lean at all?",
+          "So which way do things go as the lean gets bigger?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these places in order by hours of daylight in late June, fewest first.",
+        "items": [
+          {"text": "southern Chile"},
+          {"text": "the equator"},
+          {"text": "Florida"},
+          {"text": "Chicago"},
+          {"text": "northern Norway"}
+        ],
+        "hints": [
+          "Which half of the world leans toward the sun in June?",
+          "In that half, what happens to the day as you go away from the equator?"
+        ]
       },
       { "type": "done", "say": "You can explain the seasons better than most grown-ups.", "offscreen": "Ask someone why summer is warmer. Then show them with a flashlight." }
     ]

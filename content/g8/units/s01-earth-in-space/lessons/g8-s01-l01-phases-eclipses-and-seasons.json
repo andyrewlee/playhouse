@@ -64,54 +64,105 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 9,
     "screens": [
       { "type": "show", "say": "The sun, Earth and moon are always moving. Let's see what your model can explain.", "show": [{ "text": "sun" }, { "text": "Earth" }, { "text": "moon" }] },
       {
         "type": "choose",
-        "say": "You see a crescent moon. Why is the rest of the moon dark?",
-        "options": [{ "text": "Earth's shadow is on it" }, { "text": "It is the moon's own night side" }, { "text": "Clouds are covering it" }],
-        "answer": 1,
-        "hints": ["Is anything between the sun and the moon?", "The sun lights only the side that faces it. What about the other side?"]
+        "say": "You see a half moon high in the south as the sun sets in the west. Which side of the moon is lit, and why is the other side dark?",
+        "options": [
+          {"text": "The left side is lit; Earth's shadow covers the right."},
+          {"text": "The right side is lit; Earth's shadow covers the left."},
+          {"text": "The left side is lit; the right is the moon's own night."},
+          {"text": "The right side is lit; the left is the moon's own night."}
+        ],
+        "answer": 3,
+        "hints": [
+          "You are facing south. Which hand points west, toward the sun?",
+          "If the sun is off to one side, where does Earth's shadow point? Can it reach the moon?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the phases in order, starting with new moon.",
-        "items": [{ "text": "new moon" }, { "text": "first quarter" }, { "text": "full moon" }, { "text": "third quarter" }],
-        "hints": ["The lit part grows first, then shrinks.", "First quarter comes a quarter of the way around. Full moon is halfway."]
+        "say": "Put these in order for one trip around Earth, starting with the moon between us and the sun.",
+        "items": [
+          {"text": "new moon"},
+          {"text": "crescent, lit on the right"},
+          {"text": "first quarter"},
+          {"text": "full moon"},
+          {"text": "third quarter"}
+        ],
+        "hints": [
+          "How much of the lit half can you see at the start?",
+          "You turned to the left with the ball. Which edge lit up first?"
+        ]
       },
       {
         "type": "choose",
-        "say": "It is a full moon. Where is Earth?",
-        "options": [{ "text": "off to one side" }, { "text": "behind the moon" }, { "text": "between the sun and the moon" }],
+        "say": "You are standing on the moon on the night when people on Earth see a full moon. What does Earth look like from there?",
+        "options": [
+          {"text": "a full, bright Earth"},
+          {"text": "a half-lit Earth"},
+          {"text": "a dark Earth"},
+          {"text": "a crescent that grows by the hour"}
+        ],
         "answer": 2,
-        "hints": ["In the model, where was your back when you saw a full moon?", "To see the whole lit side, you stand between the light and the ball."]
+        "hints": [
+          "Where are the sun, Earth and the moon that night? Who is in the middle?",
+          "Which side of Earth is lit, and which side faces you?"
+        ]
       },
       {
         "type": "sort",
-        "say": "What causes each one?",
-        "bins": [{ "text": "Our view changes" }, { "text": "A shadow falls" }],
-        "items": [
-          { "text": "crescent moon", "bin": 0 },
-          { "text": "solar eclipse", "bin": 1 },
-          { "text": "half moon", "bin": 0 },
-          { "text": "lunar eclipse", "bin": 1 }
+        "say": "What is each one caused by?",
+        "bins": [
+          {"text": "Our view of the lit half"},
+          {"text": "A shadow that falls on something"},
+          {"text": "Earth's tilt"}
         ],
-        "hints": ["Which ones happen every single month?", "Eclipses need a shadow. Phases don't."]
+        "items": [
+          {"text": "long days in June in Canada", "bin": 2},
+          {"text": "a lunar eclipse", "bin": 1},
+          {"text": "a solar eclipse", "bin": 1},
+          {"text": "a new moon", "bin": 0},
+          {"text": "summer in Australia in January", "bin": 2},
+          {"text": "a half moon", "bin": 0},
+          {"text": "a crescent moon", "bin": 0}
+        ],
+        "hints": [
+          "Which ones happen every month? Which ones need a straight line?",
+          "Which ones take a whole year to come around again?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Why isn't there an eclipse every month?",
-        "options": [{ "text": "The moon's path is tilted" }, { "text": "The moon stops moving" }, { "text": "The sun is too bright" }],
+        "say": "A friend says, \"There's a new moon every month, so there should be a solar eclipse every month.\" What is wrong with that?",
+        "options": [
+          {"text": "The moon's path is tilted, so its shadow usually passes above or below Earth."},
+          {"text": "The new moon happens at night, when there is no sun to block."},
+          {"text": "The moon is too small to make a shadow most of the time."},
+          {"text": "The moon's shadow does fall on Earth each month, but clouds hide it."}
+        ],
         "answer": 0,
-        "hints": ["In the model, what happened when you held the ball a bit high?", "The shadow usually passes above or below Earth. What makes it miss?"]
+        "hints": [
+          "In the model, what did you change to make the shadow land on your face?",
+          "Is the moon always exactly on the line between the sun and Earth?"
+        ]
       },
       {
         "type": "choose",
-        "say": "In December, which way does the northern half of Earth lean?",
-        "options": [{ "text": "toward the sun" }, { "text": "away from the sun" }, { "text": "it stands straight up" }],
-        "answer": 1,
-        "hints": ["Is December a warm or a cold month in the north?", "The axis points the same way all year. In June the north leans toward the sun."]
+        "say": "Suppose the moon's path had no tilt at all. What would we see?",
+        "options": [
+          {"text": "a solar eclipse and a lunar eclipse every month"},
+          {"text": "no phases, but the same number of eclipses"},
+          {"text": "a full moon every night"},
+          {"text": "stronger summers and winters"}
+        ],
+        "answer": 0,
+        "hints": [
+          "With no tilt, where would the moon be at every new moon? At every full moon?",
+          "Are the phases caused by the tilt, or by something else?"
+        ]
       },
       { "type": "done", "say": "You can explain the sky with a lamp and a ball.", "offscreen": "Find the moon this week. Point to where the sun must be." }
     ]
