@@ -2300,7 +2300,7 @@
 				},
 				{
 					"ask": "Four even numbers in a row start at n: n, n + 2, n + 4, n + 6. Write the sum, then factor it. What does the factored form show?",
-					"answer": "4n + 12 = 4(n + 3). The sum is 4 times the number in the middle of the list, n + 3.",
+					"answer": "4n + 12 = 4(n + 3). The sum is 4 times the number halfway along, n + 3.",
 					"from": "g7-m05-l05",
 					"how": "Try 2, 4, 6, 8: the sum is 20, and 4 × 5 = 20.",
 					"check": "2+4+6+8 = 4*(2+3)"

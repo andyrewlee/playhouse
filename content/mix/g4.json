@@ -574,7 +574,7 @@
 				},
 				{
 					"ask": "A library cart holds 7 shelves of 9 books. Someone takes 25 books away. About how many are left? Then find the exact number.",
-					"answer": "About 40, and exactly 38",
+					"answer": "About 30 or 40, and exactly 38",
 					"from": "g4-m01-l06",
 					"how": "7 × 9 = 63 is about 60, and 25 is about 20 or 30. The exact answer is 63 - 25.",
 					"check": "7*9-25 = 38"

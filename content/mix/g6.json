@@ -1791,7 +1791,7 @@
 					"check": "16-14.5 = 1.5"
 				},
 				{
-					"ask": "A car's trip meter shows 128.4 miles at breakfast, 203.15 at lunch and 291.9 at dinner. How much farther did it go after lunch than before?",
+					"ask": "A car's trip meter shows 128.4 miles at breakfast, 203.15 at lunch and 291.9 at dinner. How much farther did it go between lunch and dinner than between breakfast and lunch?",
 					"answer": "14 miles farther",
 					"from": "g6-m04-l03",
 					"how": "Before lunch: 74.75 miles. After lunch: 88.75 miles.",
