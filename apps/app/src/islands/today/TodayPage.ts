@@ -58,7 +58,7 @@ import {
 	extrasSummary,
 	type ExtrasSummary,
 } from "../../parent/extras"
-import { findAhead, glance, levelSeeds, needsFor, planOrder } from "../../parent/plan"
+import { findAhead, glance, levelSeeds, needsFor, planOrder, startsEarly } from "../../parent/plan"
 import {
 	duration,
 	markedLessons,
@@ -875,7 +875,9 @@ function Tonight(h: H, day: SchoolDay, name: string) {
 		})
 	const find = lessonsOf(day.soon).flatMap(({ step, lesson }) => {
 		const things = step.session === 1 ? findAhead(lesson, name) : []
-		return things.length > 0 ? [{ step, lesson, things }] : []
+		const { days } = startsEarly(lesson)
+		const start = step.session === 1 ? days : null
+		return things.length > 0 || start ? [{ step, lesson, things, start }] : []
 	})
 	if (units.length === 0 && day.next.steps.length === 0) return null
 	return sx(h.section, "tonight", ps.card)
@@ -926,6 +928,9 @@ function Tonight(h: H, day: SchoolDay, name: string) {
 										`#/${lesson && step.session === 1 ? `${lessonPath(lesson.id)}?at=prep` : stepPath(step)}`,
 									)
 									.children(stepTitle(step, name)),
+								lesson && step.session === 1 && startsEarly(lesson).night
+									? h.strong.children(" Some of it is for tonight. Open it now.")
+									: null,
 								sx(h.span, undefined, ps.small, ps.muted).children(
 									!lesson
 										? " Open it to see how it goes and what to have out."
@@ -947,14 +952,21 @@ function Tonight(h: H, day: SchoolDay, name: string) {
 				? sx(h.ul, "tonight-soon", ps.stack)
 						.key("soon")
 						.children(
-							...find.map(({ step, lesson, things }) =>
+							...find.map(({ step, lesson, things, start }) =>
 								h.li
 									.key(step.key)
 									.children(
 										h.a
 											.attr("href", `#/${lessonPath(lesson.id)}?at=prep`)
 											.children(fillText(lesson.title, name)),
-										sx(h.span, undefined, ps.small, ps.muted).children(` ${things.join("; ")}.`),
+										start
+											? h.strong.children(
+													` Something in it has to be started ${start} ahead. Open it now.`,
+												)
+											: null,
+										things.length > 0
+											? sx(h.span, undefined, ps.small, ps.muted).children(` ${things.join("; ")}.`)
+											: null,
 									),
 							),
 						)

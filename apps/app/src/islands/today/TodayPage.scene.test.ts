@@ -8,11 +8,13 @@ import { Effect, type Scope } from "effect"
 import { Component } from "effect/ui"
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { Locator } from "effect/ui/testing"
+import { courseLesson } from "../../course/data"
 import { fillText } from "../../course/personalize"
 import { emptyProgress } from "../../engine/progress"
 import { DEFAULT_SETTINGS, type Settings as SettingsValue } from "../../engine/settings"
 import { corePlan } from "../../parent/extras"
 import { levelForAge } from "../../parent/placement"
+import { startsEarly } from "../../parent/plan"
 import { withSetup, withSubject } from "../../state/setup"
 import { Attempts, Log, Played, ProgressNotes, SelfChecks, Settings } from "../atoms"
 import { TodayPageEvents, TodayPageNoDeps } from "./TodayPage"
@@ -102,6 +104,12 @@ describe("Today page view (HtmlScene)", () => {
 					.toExist()
 			}),
 		))
+
+	test("what has to be started days ahead is found in a lesson's Prep", () => {
+		expect(startsEarly(courseLesson("g6-s02-l01")!).days).toBe("two days")
+		expect(startsEarly(courseLesson("g8-s05-l01")!)).toEqual({ days: null, night: true })
+		expect(startsEarly(courseLesson("g6-m04-l02")!)).toEqual({ days: null, night: false })
+	})
 
 	test("a subject from another grade counts toward the year", () =>
 		run(
