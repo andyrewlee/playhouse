@@ -162,6 +162,76 @@ describe("fresh practice", () => {
 		expect(list("1215, 405")).toBe(false)
 	})
 
+	test("takes what a keyboard can type: x for times, spaces, brackets, units and factors in any order", () => {
+		const n = (top: number, d = 1) => ({ n: top, d })
+		const num = (top: number, d = 1, form?: "lowest" | "pi" | "decimal") =>
+			({ as: "number", value: n(top, d), ...(form ? { form } : {}) }) as const
+		const text = (...any: string[]) => ({ as: "text", any }) as const
+		const primes = { as: "factors", primes: [2, 2, 3, 3] } as const
+		const both = { as: "list", values: [n(4), n(-4)], ordered: false } as const
+		const line = (a: number, b: number, letter: string) =>
+			({ as: "linear", a: n(a), b: n(b), letter }) as const
+		const cases: Array<[FreshProblem["takes"], string[], string[]]> = [
+			[
+				primes,
+				[
+					"2 x 2 x 3 x 3",
+					"2x2x3x3",
+					"3*2*3*2",
+					"2^2 x 3^2",
+					"3^2 * 2^2",
+					"3² × 2²",
+					"2 × 2 × 3^2",
+					"(2^2)(3^2)",
+				],
+				["36", "4 x 9", "6^2", "2 x 3", "2^2 + 3^2", "", "2 x 2 x 9"],
+			],
+			[
+				text("6(2 + 5)", "6(5 + 2)"),
+				["6 x (2+5)", "6*(5+2)", "(2+5)6", "(2 + 5) x 6"],
+				["6(2-5)", "6+(2+5)", "(2+5)-6", "2(6+5)", "42"],
+			],
+			[text("3(y + 5)"), ["3 x (y+5)", "(y+5)3", "(y + 5) * 3"], ["3y+5", "-3(y+5)", "(y+5)-3"]],
+			[text("3(x + 5)"), ["3 x (x+5)", "(x+5)3", "3*(x+5)"], ["3x+5", "3(x-5)"]],
+			[text("x > 4", "4 < x"), ["x>4", "4 < x"], ["x<4", "x>=4", "× > 4"]],
+			[num(1, 2), ["1 / 2", "1/2", ".5", "(1/2)"], ["1 2", "2/1", "1 / 3"]],
+			[num(7, 2), ["3 and 1/2", "3 1/2", "3.5"], ["3 and 1", "31/2"]],
+			[num(-7), ["(-7)", "-7", "- 7", "x = (-7)"], ["7", "(7)"]],
+			[num(-3, 4, "lowest"), ["-(3/4)", "(-3)/4", "-3/4"], ["(-6/8)", "-(6/8)", "3/4"]],
+			[
+				num(60),
+				["60.", "60 mi/h", "60 miles/hour", "60 miles per hour", "60 mi / h"],
+				["60/2", "60 pi", "6"],
+			],
+			[num(5), ["5 cm", "5 r"], ["5 r2", "5 R 2"]],
+			[num(3), ["$3/lb", "$3 / lb", "3 dollars", "$3.00"], ["$3/2"]],
+			[
+				both,
+				["±4", "4 or -4", "x = 4 or x = -4", "-4 and 4", "+/-4", "x = ±4"],
+				["4", "-4", "±5", "4, 4"],
+			],
+			[
+				text("9 × 10⁻⁷"),
+				["9 x 10^(-7)", "9*10^-7", "9.0 x 10^-7", "9x10^-7"],
+				["9 x 10^7", "90 x 10^-8", "9 x 10 - 7"],
+			],
+			[text("6⁵"), ["6^(5)", "6^5"], ["5^6", "6 x 5", "6 x 6 x 6 x 6 x 6"]],
+			[line(-1, -13, "n"), ["-n + -13", "-n - 13", "(-n-13)", "-13 - n"], ["-n + 13", "n - 13"]],
+			[line(3, 4, "y"), ["(3y+4)", "y*3 + 4", "3 x y + 4"], ["3(y+4)", "3y-4"]],
+			[line(5, 0, "x"), ["x*5", "5*x", "5x"], ["x+5", "5"]],
+			[num(200, 3, "pi"), ["(200 pi)/3", "200π/3", "(200/3) x pi"], ["200/3", "200 pi"]],
+			[num(20, 1, "pi"), ["pi*20", "20 pi", "20 x π", "pi x 20 cm"], ["20", "pi/20", "2 pi"]],
+		]
+		const wrong = cases.flatMap(([takes, yes, no]) => {
+			const marked = (typed: string) => isRight({ ask: "", answer: "", takes }, typed)
+			return [
+				...yes.filter((t) => !marked(t)).map((t) => `refused ${t}`),
+				...no.filter(marked).map((t) => `took ${t}`),
+			]
+		})
+		expect(wrong).toEqual([])
+	})
+
 	test("each lesson has one skill at most, and shares its standard", () => {
 		const content = path.join(import.meta.dir, "../../../content")
 		const lessons = FRESH_SKILLS.flatMap((s) => s.lessons.map((l) => ({ s, l })))

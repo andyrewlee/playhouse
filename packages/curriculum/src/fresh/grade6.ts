@@ -395,25 +395,10 @@ export const GRADE6 = [
 				return k > 1 ? `${p}${raised(k)}` : `${p}`
 			})
 			.join(" × ")
-		// any order is right, so every order of a short list is one of the answers taken
-		const orders = new Set<string>()
-		const walk = (left: number[], done: number[]) => {
-			if (left.length === 0) orders.add(done.join(" × "))
-			else
-				new Set(left).forEach((p) => {
-					const i = left.indexOf(p)
-					walk([...left.slice(0, i), ...left.slice(i + 1)], [...done, p])
-				})
-		}
-		walk(f, [])
 		const all = f.join(" × ")
 		return {
-			...written(
-				`Write the prime factorization of ${n}.`,
-				all,
-				powers,
-				...[...orders].filter((o) => o !== all),
-			),
+			ask: `Write the prime factorization of ${n}.`,
+			takes: { as: "factors", primes: f },
 			answer: all === powers ? all : `${all} (or ${powers})`,
 		}
 	}),

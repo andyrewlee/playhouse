@@ -210,6 +210,7 @@ export const typingHelp = (set: readonly FreshProblem[]): string[] => {
 		any(/\d\/\d/) ? "Type a fraction like 3/4, and a mixed number like 1 3/4." : "",
 		any(/ R\d/) ? "Write what is left over with an R, like 5 R2." : "",
 		any(/π/) ? "Type pi for π." : "",
+		any(/×/) ? "Type x or * for ×." : "",
 		any(/[⁰¹²³⁴⁵⁶⁷⁸⁹]/) ? "Type a raised number with ^, like 3^4." : "",
 		any(/[≤≥]/) ? "Type <= for ≤ and >= for ≥." : "",
 	].filter(Boolean)
