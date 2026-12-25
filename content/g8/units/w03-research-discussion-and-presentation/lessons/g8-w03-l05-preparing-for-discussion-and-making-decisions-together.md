@@ -157,7 +157,7 @@ Three friends are building a simple app that warns users when the clocks change 
 4. "Rewrite 'Have a good discussion' as a goal with a deadline." **Answer:** For example: "By minute 6, each person states a position with two pieces of evidence."
 5. "What does a progress tracker do when a goal is slipping?" **Answer:** Says how much time is left and suggests a next step to get back on track.
 
-**Mastery:** 4 of 5 correct, including item 2.
+**Mastery:** 4 of 5 correct, including item 2. If not yet, fill in one prep card together, with two pieces of evidence for each side and a question that starts with "why" or "what if". Hold a Dinner table decision and ask items 2 and 4 again.
 
 ## Hands-on activities
 

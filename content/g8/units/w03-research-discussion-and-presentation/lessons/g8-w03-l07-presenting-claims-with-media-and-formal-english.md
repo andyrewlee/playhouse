@@ -159,7 +159,7 @@ Your child gives the opening and the starred point to two listeners. Each listen
 4. "Give two ways to make a salient point stand out." **Answer:** For example: a signal phrase, a pause before it, slowing down, a visual that points to it, or repeating it in the conclusion.
 5. "Make this formal: The storm totally wrecked the power." **Answer:** For example: "The storm caused a widespread power failure."
 
-**Mastery:** 4 of 5 correct, including item 3.
+**Mastery:** 4 of 5 correct, including item 3. If not yet, hold up each card and each slide and ask, "What would they miss without this?" If the answer is nothing, cut it. Play Same idea, three audiences and ask items 2, 3 and 5 again.
 
 ## Hands-on activities
 

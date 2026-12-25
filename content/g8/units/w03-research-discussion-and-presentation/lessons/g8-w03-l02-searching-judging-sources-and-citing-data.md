@@ -165,7 +165,7 @@ Your child is building a pretend space weather app from four borrowed parts: a g
 4. "Paraphrase this with a citation: 'Within about 90 seconds, the whole grid shut down.'" **Answer:** For example: "The entire grid went dark in a minute and a half (Singh)."
 5. "Write the Works Cited entry for Source A." **Answer:** Singh, Amara. "Space Weather and the Power Grid." Northern University Space Physics Lab, 2025.
 
-**Mastery:** 4 of 5 correct, including item 2.
+**Mastery:** 4 of 5 correct, including item 2. If not yet, ask of one source, "Who made it? What do they gain? Does another source say the same?" Turn it face down before paraphrasing. Play Two-source check and ask items 2 and 4 again.
 
 ## Hands-on activities
 

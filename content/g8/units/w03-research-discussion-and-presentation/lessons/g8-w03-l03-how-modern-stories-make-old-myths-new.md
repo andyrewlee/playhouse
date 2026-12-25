@@ -175,7 +175,7 @@ Your child writes the matched strips as a procedure: "proud_artist(artist, skill
 4. "Why might the author have changed the ending?" **Answer:** For example: to show that telling a hard truth can connect a community, or that even powerful people can know the truth, as Varga's note admits.
 5. "What theme do both texts explore?" **Answer:** For example: the courage it takes, and the price you may pay, to show a hard truth to someone powerful; or the danger of pride.
 
-**Mastery:** 4 of 5 correct, including item 3.
+**Mastery:** 4 of 5 correct, including item 3. If not yet, lay the two endings side by side and ask, "If the author had kept the old one, what would the story stop saying?" Play Make it new this week and ask items 3 and 4 again.
 
 ## Hands-on activities
 

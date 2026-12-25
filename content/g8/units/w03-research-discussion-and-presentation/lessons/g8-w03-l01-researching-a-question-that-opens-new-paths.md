@@ -169,7 +169,7 @@ Your child takes down one note, such as "How do power companies protect transfor
 4. "What makes a new question open a different avenue?" **Answer:** It looks at the topic from a different side, such as its science, technology, history or the people it affects, instead of asking the first question again in new words.
 5. "Name two facts from different sources that support the idea that a big solar storm could cause damage today." **Answer:** For example: the 1859 storm pushed enough current through telegraph lines to carry messages without batteries [2], and the much smaller 1989 storm cut power to about six million people in Quebec [3].
 
-**Mastery:** 4 of 5 correct, including item 4.
+**Mastery:** 4 of 5 correct, including item 4. If not yet, stick two facts from different sources together and say one sentence that needs both. Then ask what a doctor or an engineer would want to know. Play Source scout and ask items 3 and 5 again.
 
 ## Hands-on activities
 

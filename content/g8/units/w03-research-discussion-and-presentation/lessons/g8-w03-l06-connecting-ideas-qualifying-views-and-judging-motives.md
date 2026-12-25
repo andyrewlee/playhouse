@@ -169,7 +169,7 @@ Write six posts on cards, each with pretend seconds watched: the ad (8), the fly
 4. "Give a question that connects two speakers' ideas from the family discussion." **Answer:** For example: "Aunt Rosa, you said the taxes would help the schools, and Grandpa Lee, you said the water use worries you. Could the town approve it only with a water limit?"
 5. "What does it mean to qualify your view? Give an example." **Answer:** To keep the view but add a limit or condition because of new evidence, such as "I support it, but only if the permit requires the recycling system."
 
-**Mastery:** 4 of 5 correct, including item 1.
+**Mastery:** 4 of 5 correct, including item 1. If not yet, take one piece and ask, "Who made it? What do they gain if I believe it? Which number did they pick?" Play Three formats, one issue and ask items 1 and 2 again.
 
 ## Hands-on activities
 
