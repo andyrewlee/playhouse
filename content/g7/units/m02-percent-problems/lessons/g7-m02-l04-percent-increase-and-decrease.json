@@ -74,7 +74,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Percent change compares the change with the original amount. From 40 to 50, the change is 10, and 10 out of 40 is 25%. So it is a 25% increase.", "show": [{"text": "percent change = change ÷ original"}, {"text": "40 to 50: 10 ÷ 40 = 25% increase"}]},
+      {"type": "show", "say": "Percent change compares the change with the original amount. From 25 to 28, the change is 3, and 3 out of 25 is 12%. So it is a 12% increase.", "show": [{"text": "percent change = change ÷ original"}, {"text": "25 to 28: 3 ÷ 25 = 12% increase"}]},
       {
         "type": "choose",
         "say": "A tree grew from 48 inches to 84 inches. What is the percent increase?",

@@ -78,7 +78,7 @@
         "type": "show",
         "say": "The probability of a compound event is the number of outcomes where it happens divided by the number of outcomes in the sample space. The outcomes must be equally likely.",
         "look": {"model": {"kind": "table", "head": ["", "H", "T"], "rows": [["H", "HH", "HT"], ["T", "TH", "TT"]]}},
-        "show": [{"text": "Two flips: HH, HT, TH, TT"}, {"text": "One of each: HT and TH"}, {"text": "Probability: 2/4 = 1/2"}]
+        "show": [{"text": "Two flips: HH, HT, TH, TT"}, {"text": "Two heads: HH only"}, {"text": "Probability: 1/4"}]
       },
       {
         "type": "choose",

@@ -80,7 +80,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "Simple interest is principal times rate times time. $500 at 4% a year for 3 years earns 500 × 0.04 × 3, which is $60. Percent error compares the error with the actual value.", "show": [{"text": "interest = principal × rate × time"}, {"text": "percent error = error ÷ actual value"}]},
+      {"type": "show", "say": "Simple interest is principal times rate times time. $300 at 4% a year for 2 years earns 300 × 0.04 × 2, which is $24. Percent error compares the error with the actual value.", "show": [{"text": "interest = principal × rate × time"}, {"text": "percent error = error ÷ actual value"}]},
       {
         "type": "choose",
         "say": "You borrow $600 at 5% simple interest a year for 18 months. How much interest do you pay?",

@@ -76,7 +76,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A salesperson earns 50 dollars a week plus 3 dollars a sale and wants at least 100 dollars. 3s + 50 ≥ 100 gives s ≥ 16 2/3. Sales are whole numbers, so the salesperson needs at least 17 sales.", "show": [{"text": "3s + 50 ≥ 100"}, {"text": "3s ≥ 50"}, {"text": "s ≥ 16 2/3, so at least 17 sales"}]},
+      {"type": "show", "say": "A salesperson earns 50 dollars a week plus 7 dollars a sale and wants at least 100 dollars. 7s + 50 ≥ 100 gives s ≥ 7 1/7. Sales are whole numbers, so the salesperson needs at least 8 sales.", "show": [{"text": "7s + 50 ≥ 100"}, {"text": "7s ≥ 50"}, {"text": "s ≥ 7 1/7, so at least 8 sales"}]},
       {
         "type": "choose",
         "say": "Lena earns $30 a week plus $6 for each dog walk. She wants at least $110 this week. What is the fewest walks she needs?",

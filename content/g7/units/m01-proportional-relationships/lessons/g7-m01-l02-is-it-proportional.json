@@ -79,8 +79,8 @@
       {
         "type": "show",
         "say": "Two quantities are proportional when y divided by x is the same in every row. On a graph, that makes a straight line through (0, 0).",
-        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 5}, {"x": 4, "y": 10}], "join": "path"}},
-        "show": [{"text": "x: 2, 4, 6"}, {"text": "y: 5, 10, 15"}, {"text": "y ÷ x is always 2.5"}]
+        "look": {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 4, "y": 5}, {"x": 8, "y": 10}], "join": "path"}},
+        "show": [{"text": "x: 4, 8, 12"}, {"text": "y: 5, 10, 15"}, {"text": "y ÷ x is always 1.25"}]
       },
       {
         "type": "choose",

@@ -76,7 +76,7 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "The constant of proportionality is the unit rate every pair shares: y divided by x. In y = 3x it is 3, and on the graph it is the y-value at x = 1.", "show": [{"text": "k = y ÷ x"}, {"text": "y = kx"}, {"text": "the point (1, k)"}]},
+      {"type": "show", "say": "The constant of proportionality is the unit rate every pair shares: y divided by x. In y = 5x it is 5, and on the graph it is the y-value at x = 1.", "show": [{"text": "k = y ÷ x"}, {"text": "y = kx"}, {"text": "the point (1, k)"}]},
       {
         "type": "choose",
         "say": "This table is proportional. What is its constant of proportionality?",
