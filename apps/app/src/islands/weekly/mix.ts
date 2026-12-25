@@ -11,7 +11,7 @@ export const MixPart = <M>(h: Html.H<M>, w: MixWeek) => [
 		h,
 		w.timed
 			? `This one is practice for a timed test. Clear the table, set a timer for ${w.timed} minutes, and don't help. When it rings, draw a line and let your child finish. Look at what they knew, not at the clock.`
-			: "Your child works alone, on paper, and shows the steps. A hard one gets a circle and another try at the end. Two sittings are fine.",
+			: "Your child works alone, on paper, and shows the steps. A hard one gets a circle and another try at the end. After about 30 minutes, stop. What's left can wait for another day, or be left out.",
 	),
 	sx(h.ol, undefined, styles.problems).children(
 		w.problems.map((p, i) =>
