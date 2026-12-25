@@ -145,7 +145,7 @@ Your child is a computer learning one cutoff from the 20 card flights: shorter o
 4. "Why do we measure the gap in MADs instead of just using the gap?" **Answer:** The same gap can be big or small depending on how spread out the data are
 5. Bonus: "Two groups have MADs of 5, and their means are 3 MADs apart. One mean is 40. What could the other be?" **Answer:** 25 or 55
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, cut a paper strip one MAD long and count how many fit in the gap between the means. Draw both groups on one line. Play Build the Gap and ask again.
 
 ## Hands-on activities
 

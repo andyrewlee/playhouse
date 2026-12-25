@@ -158,7 +158,7 @@ Your child draws boxes for actions and diamonds for questions: Start, "Roll the 
 4. "Why does a sample of words picked by eye usually have too long a mean word length?" **Answer:** Long words stand out, so they get picked more often than they should
 5. Bonus: "How many random digits would you read at a time to pick from 1,000 people numbered 000 to 999?" **Answer:** Three
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, draw a line after every two digits, cross out the pairs that belong to no one, then the repeats. Do one small sample a day, play Rolled or Picked? and check again.
 
 ## Hands-on activities
 

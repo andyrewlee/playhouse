@@ -142,7 +142,7 @@ Tell your child: "A voice app that turns speech into text learned from 40 people
 4. "True or false: a sample of 10,000 volunteers is always better than a random sample of 100." **Answer:** False; volunteers can be biased no matter how many there are
 5. Bonus: "Name a question where a census is easy and a sample isn't needed." **Answer:** For example, the favorite fruit of the people in our family
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, draw a big circle for everyone and a small one for those asked. Then ask, "Did each person have the same chance to be picked?" Play Spot the Lean and ask again.
 
 ## Hands-on activities
 

@@ -150,7 +150,7 @@ Your child writes: "Repeat 10 times: set white to 0; repeat 10 times: draw a bea
 4. "One random sample of 10 beans was 50% white, but the bag is 25% white. What does that show?" **Answer:** A single small sample can be far off by chance
 5. Bonus: "In a sample of 25 beans, how many percentage points does one white bean add?" **Answer:** 4 points (1 ÷ 25 = 4%)
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, draw 10 beans three times, putting them back each time, and compare. Nobody did anything wrong, and they still differ. Then ask where the notes pile up. Play Risky Sample.
 
 ## Hands-on activities
 

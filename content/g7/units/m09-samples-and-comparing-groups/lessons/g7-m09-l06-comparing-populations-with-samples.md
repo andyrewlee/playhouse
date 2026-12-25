@@ -149,7 +149,7 @@ Write version 1: "If meanB is greater than meanA, print 'B is bigger'; otherwise
 4. "Why are five pairs of samples that all agree more convincing than one pair?" **Answer:** One pair could differ by luck; many pairs pointing the same way are unlikely to be luck
 5. Bonus: "Write a careful conclusion for medians of 6 and 4 letters whose boxes overlap from 4 to 6." **Answer:** For example, "Words in the first book tend to be longer than in the second, but many words in both are short."
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, look at the gap beside the spread: 1 inch, when typical heights are 4 inches off the mean, is hardly a gap. Play Same Bag Twice, then ask items 2 and 3 again.
 
 ## Hands-on activities
 

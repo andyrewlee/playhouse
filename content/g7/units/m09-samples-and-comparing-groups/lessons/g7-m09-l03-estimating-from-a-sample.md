@@ -155,7 +155,7 @@ Your child writes a procedure card: "procedure estimateCount(hits, sampleSize, p
 4. "Why do we say 'about' when we estimate from a sample?" **Answer:** We didn't measure everyone, and a different random sample would give a slightly different estimate
 5. Bonus: "A ranger tags 60 fish. Later, a random catch of 40 fish has 8 tagged ones. About how many fish are in the lake?" **Answer:** About 300 (8 of 40 is 1/5, and 60 is about 1/5 of the fish)
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, shade 6 of 25 boxes and ask, "If the whole school looks like this, how many is that of 400?" Play Scoop and Guess this week and ask item 1 again.
 
 ## Hands-on activities
 
