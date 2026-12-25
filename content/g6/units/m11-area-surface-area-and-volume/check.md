@@ -15,7 +15,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 
 ## The check
 
-1. **Parallelogram (6.G.A.1).** "A parallelogram has a base of 15 cm, a slanted side of 8 cm and a height of 6 cm. What is its area? Why not use the 8?" **Answer:** 90 square cm; the slanted side is not the height
+1. **Parallelogram (6.G.A.1).** "A parallelogram has a base of 15 cm, a slanted side of 8 cm and a height of 6 cm. What is its area? Which lengths did you use, and why those?" **Answer:** 90 square cm; the base and the height, because the slanted side is not the height
 2. **Rectangle from coordinates (6.G.A.3).** "Plot (−3, 4), (6, 4), (6, −2) and (−3, −2). Find the side lengths, perimeter and area." **Answer:** 9 by 6 units; perimeter 30 units; area 54 square units
 3. **Net of a box (6.G.A.4).** "A box is 7 in by 5 in by 2 in. Sketch its net and find its surface area." **Answer:** 118 square in
 4. **Fraction cubes (6.G.A.2).** "A box is 3 in by 1 1/2 in by 1/2 in. How many half-inch cubes fill it? What is its volume? Check by multiplying the edges." **Answer:** 18 cubes, 2 1/4 cubic in

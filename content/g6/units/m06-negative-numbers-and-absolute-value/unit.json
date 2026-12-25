@@ -104,8 +104,8 @@
     },
     {
       "id": "g6-m06-check-13",
-      "prompt": "Say: 'A hiker in a canyon is at −25 meters and a friend is at −60 meters. Write an inequality and say who is higher. Then explain what −25 > −60 means in this story.'",
-      "lookFor": "−25 > −60 (or −60 < −25). The hiker at −25 meters is higher; the statement means −25 meters is a higher elevation.",
+      "prompt": "Say: 'A hiker in a canyon is at −25 meters and a friend is at −60 meters. Write an inequality and say who is higher. Then explain what your inequality means in this story.'",
+      "lookFor": "−25 > −60 (or −60 < −25). The hiker at −25 meters is higher; the inequality means −25 meters is a higher elevation than −60 meters.",
       "ifNotYet": "Revisit g6-m06-l04. Put both elevations on a vertical number line and ask 'Which is higher?' before writing the sign. Do one elevation comparison a day for a week.",
       "standards": ["6.NS.C.7.b", "MP2"],
       "lessons": ["g6-m06-l04"]

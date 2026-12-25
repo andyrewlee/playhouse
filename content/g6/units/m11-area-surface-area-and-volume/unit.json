@@ -8,7 +8,7 @@
   "checks": [
     {
       "id": "g6-m11-check-01",
-      "prompt": "Draw a parallelogram with a base of 15 cm, a slanted side of 8 cm and a height of 6 cm, and label all three. Say: 'What is its area? Why didn't you use the 8?'",
+      "prompt": "Draw a parallelogram with a base of 15 cm, a slanted side of 8 cm and a height of 6 cm, and label all three. Say: 'What is its area? Which lengths did you use, and why those?'",
       "lookFor": "90 square centimeters. Your child explains that cutting off the triangle at one end and sliding it to the other makes a 15 by 6 rectangle, and that the slanted side is not the height.",
       "ifNotYet": "Revisit g6-m11-l01. Cut out a paper parallelogram, slide the end triangle across and tape it, then measure the rectangle. Do one a day for a week, then ask again with new numbers.",
       "standards": ["6.G.A.1", "MP7"],
