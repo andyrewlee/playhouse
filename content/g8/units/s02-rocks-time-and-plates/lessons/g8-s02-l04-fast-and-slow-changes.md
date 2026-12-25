@@ -23,6 +23,7 @@ How can anyone tell, thousands of years later, whether a valley was made slowly 
 
 About 15 minutes. Do this outside, or in a bathtub or sink that you can rinse without letting sand go down the drain.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-s02-l04-cards-to-cut.pdf), or write them by hand.
 - Two baking trays or shallow boxes lined with a trash bag.
 - Enough damp sand or sifted garden soil to fill each about 3 centimeters deep.
 - Two books or bricks of the same size to prop them up.

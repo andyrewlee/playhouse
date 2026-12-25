@@ -10,8 +10,9 @@ In the last lesson your child read a graph and told its story. Now they go the o
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m07-l05-cards-to-cut.pdf), or write them by hand.
 - A clear plastic bottle that is straight on the sides and narrows at the top, such as a 2-liter soda bottle with its label peeled off, and a 1-cup measuring cup. A funnel helps. Stand the bottle in the sink or on a towel.
 - A ruler, a strip of masking tape stuck up the side of the bottle, and a marker.
 - Grid paper, plain paper, a pencil with an eraser and colored pencils.

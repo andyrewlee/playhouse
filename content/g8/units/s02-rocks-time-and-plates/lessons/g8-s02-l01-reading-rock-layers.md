@@ -18,8 +18,9 @@ Earth itself is about 4.54 billion years old. Its first rocks have been destroye
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-s02-l01-cards-to-cut.pdf), or write them by hand.
 - Modeling dough in 4 colors, a table knife, and a small pebble. Four colors of folded towel will do if you have no dough.
 - A laundry basket, or a pile of papers or mail that has been building up.
 - Copy the three cliffs in Step 4 onto strips of paper, one box for each layer, and cut the three strips apart.
