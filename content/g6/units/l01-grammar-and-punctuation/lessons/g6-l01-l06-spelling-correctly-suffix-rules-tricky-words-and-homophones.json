@@ -80,53 +80,111 @@
     "screens": [
       {"type": "show", "say": "Spelling rules tell you what happens when you add a suffix.", "show": {"text": "begin + ing = beginning. open + ed = opened. hope + ing = hoping. carry + ed = carried."}},
       {
-        "type": "choose",
-        "say": "Pick the correct spelling of begin plus ing.",
-        "options": [{"text": "begining"}, {"text": "beginning"}, {"text": "beggining"}],
-        "answer": 1,
-        "hints": ["Say begin slowly. Which part is stressed: be or gin?", "When the stressed last syllable ends in one vowel and one consonant, double that consonant before -ing."]
+        "type": "sort",
+        "say": "Which sticky-note move does each word need?",
+        "bins": [{"text": "Add a letter"}, {"text": "Peel the e"}, {"text": "Flip the y"}, {"text": "Nothing"}],
+        "items": [
+          {"text": "forget + ing", "bin": 0},
+          {"text": "use + able", "bin": 1},
+          {"text": "happy + ness", "bin": 2},
+          {"text": "visit + ing", "bin": 3},
+          {"text": "enjoy + ment", "bin": 3},
+          {"text": "admit + ed", "bin": 0},
+          {"text": "hope + ful", "bin": 3},
+          {"text": "carry + ed", "bin": 2}
+        ],
+        "hints": [
+          "For words like forget and visit, clap the beats. Is the loud beat at the end?",
+          "For a silent e or a y, look at two things: how the suffix starts, and what letter comes before the y."
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Add the suffix, then spell the new word: begin + ing.",
+        "word": "beginning",
+        "letters": ["b", "e", "g", "i", "n", "n", "i", "n", "g", "e"],
+        "hints": [
+          "Clap begin. Is the loud beat at the start or at the end?",
+          "The last beat ends in one vowel and one consonant. Which sticky-note move does that call for?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Pick the correct spelling of open plus ed.",
-        "options": [{"text": "opened"}, {"text": "openned"}, {"text": "opend"}],
-        "answer": 0,
-        "hints": ["Say open slowly. Which part is stressed: o or pen?", "The stress is on the first syllable, so the n does not double."]
+        "say": "Which words are spelled correctly? Choose every one.",
+        "options": [
+          {"text": "openned"},
+          {"text": "visited"},
+          {"text": "plannet"},
+          {"text": "planned"},
+          {"text": "carriing"},
+          {"text": "noticeable"}
+        ],
+        "answer": [1, 3, 5],
+        "hints": [
+          "Where is the loud beat in open and visit? What does that tell you about the last letter?",
+          "Say notice. Is its c soft or hard? What would happen to that sound if the e went away before able?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which choice has the right words for the blanks? ___ going to put ___ tent over ___.",
+        "options": [
+          {"text": "Their, they're, there"},
+          {"text": "They're, there, their"},
+          {"text": "There, their, they're"},
+          {"text": "They're, they're, there"},
+          {"text": "They're, their, there"}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which blank could be filled with they are?",
+          "Which blank shows who owns the tent? Which one names a place?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort the words by the rule used to spell them.",
-        "bins": [{"text": "Drop the e"}, {"text": "Change y to i"}, {"text": "Double the consonant"}],
-        "items": [{"text": "hoping", "bin": 0}, {"text": "happiness", "bin": 1}, {"text": "stopped", "bin": 2}, {"text": "creative", "bin": 0}, {"text": "carried", "bin": 1}, {"text": "admitted", "bin": 2}],
-        "hints": ["Say each base word: hope, happy, stop, create, carry, admit. How did each one change?", "Look at the end of each base word: a silent e, a y, or one vowel and one consonant."]
+        "say": "Where does each word belong?",
+        "bins": [{"text": "i before e"}, {"text": "ei after c, or says ay"}, {"text": "Breaks the rule"}],
+        "items": [
+          {"text": "believe", "bin": 0},
+          {"text": "receive", "bin": 1},
+          {"text": "weird", "bin": 2},
+          {"text": "ceiling", "bin": 1},
+          {"text": "neighbor", "bin": 1},
+          {"text": "piece", "bin": 0},
+          {"text": "seize", "bin": 2}
+        ],
+        "hints": [
+          "What letter comes right before the ie or ei? Does the word say ay?",
+          "If it isn't after c and doesn't say ay, which order does the rhyme tell you to expect? Is that what you see?"
+        ]
+      },
+      {
+        "type": "build-word",
+        "say": "Spell the word that means not needed: un + necessary.",
+        "word": "unnecessary",
+        "letters": ["u", "n", "n", "e", "c", "e", "s", "s", "a", "r", "y", "c"],
+        "hints": [
+          "Does adding un change any letter of necessary? How many n's will there be?",
+          "Think of a shirt with one collar and two sleeves. Which letter is the collar, and which is the sleeves?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence is spelled correctly?",
-        "options": [{"text": "They're bringing their tent over there."}, {"text": "Their bringing they're tent over there."}, {"text": "There bringing their tent over they're."}],
-        "answer": 0,
-        "hints": ["Test each word: which one means they are, which shows ownership, and which names a place?", "They're means they are. Their shows that something belongs to them. There is a place."]
-      },
-      {
-        "type": "choose",
-        "say": "Which word is spelled correctly?",
-        "options": [{"text": "recieve"}, {"text": "receive"}, {"text": "receeve"}],
-        "answer": 1,
-        "hints": ["What letter comes right before the ie or ei sound in this word?", "Use i before e, except after c."]
-      },
-      {
-        "type": "choose",
-        "say": "A spell checker found no errors in this sentence, but one word is wrong. The principle gave us a quiz. Which word?",
-        "options": [{"text": "principle"}, {"text": "gave"}, {"text": "quiz"}],
-        "answer": 0,
-        "hints": ["Which word sounds like another word with a different meaning?", "The person who runs a school is spelled with pal at the end. A rule or belief ends with ple."]
-      },
-      {
-        "type": "choose",
-        "say": "Pick the correct spelling of un plus necessary.",
-        "options": [{"text": "unecessary"}, {"text": "unnecessary"}, {"text": "unneccessary"}],
-        "answer": 1,
-        "hints": ["A prefix doesn't change the base word. How is necessary spelled?", "Keep every letter of un and every letter of necessary, which has one c and two s's."]
+        "say": "A spell checker finds nothing wrong here. Which words are wrong? Choose every one. The principle said the storm will effect the game, so its canceled.",
+        "options": [
+          {"text": "principle"},
+          {"text": "said"},
+          {"text": "effect"},
+          {"text": "game"},
+          {"text": "its"},
+          {"text": "canceled"}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "Which of these words sound just like another word?",
+          "Is it a person or a rule? Is it an action or a result? Can you say it is?"
+        ]
       },
       {"type": "done", "say": "You used spelling rules, memory tricks and your ear for homophones.", "offscreen": "Add one tricky word from today to your personal spelling list, with a memory trick to remember it."}
     ]

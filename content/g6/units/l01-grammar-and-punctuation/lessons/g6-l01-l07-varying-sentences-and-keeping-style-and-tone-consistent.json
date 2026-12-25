@@ -83,45 +83,114 @@
       {"type": "show", "say": "Good writers mix their sentence patterns and keep one tone from start to finish.", "show": {"text": "Short. Then a longer sentence that builds, adds detail and carries the reader forward. Mix them."}},
       {
         "type": "choose",
-        "say": "Which revision varies the sentences best? The bell rang. We grabbed our bags. We ran outside.",
-        "options": [{"text": "The bell rang and we grabbed our bags and we ran outside."}, {"text": "When the bell rang, we grabbed our bags and ran outside."}, {"text": "The bell rang. We grabbed bags. We ran out."}],
-        "answer": 1,
-        "hints": ["Which choice still sounds choppy, and which one strings and after and?", "The best choice opens with a when clause and joins the actions smoothly."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence opens with a phrase that tells where?",
-        "options": [{"text": "A heron waited beneath the old bridge."}, {"text": "The heron waited and waited."}, {"text": "Beneath the old bridge, a heron waited."}],
+        "say": "The fog rolled in. The keeper lit the lamp. Which sentence tells you why the keeper lit the lamp?",
+        "options": [
+          {"text": "The fog rolled in, and the keeper lit the lamp."},
+          {"text": "After the fog rolled in, the keeper lit the lamp."},
+          {"text": "Because the fog rolled in, the keeper lit the lamp."},
+          {"text": "Although the fog rolled in, the keeper lit the lamp."},
+          {"text": "The fog rolled in, but the keeper lit the lamp."}
+        ],
         "answer": 2,
-        "hints": ["Look only at the first few words of each sentence.", "Which sentence puts the place before the subject, followed by a comma?"]
+        "hints": [
+          "Which joiners only tell you the order in time?",
+          "Which joiners say the second part is a surprise? Which one gives a reason?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Choose the joiner that fits each pair of ideas.",
+        "items": [
+          {"text": "The trail was steep. Everyone reached the top."},
+          {"text": "A tree fell across the road. The road closed."},
+          {"text": "The bell rang. We were already in our seats."}
+        ],
+        "spots": [{"text": "so (this made that happen)"}, {"text": "although (this is a surprise)"}, {"text": "when (this is the time)"}],
+        "answer": [1, 0, 2],
+        "layout": "column",
+        "hints": [
+          "What is the link: a cause, a time or a surprise?",
+          "Would you expect everyone to reach the top of a steep trail? Did the tree make something happen?"
+        ]
       },
       {
         "type": "choose",
-        "say": "This report has a formal tone. Which sentence keeps it?",
-        "options": [{"text": "The lens bent light into a strong, narrow beam."}, {"text": "The lens made the light, like, way brighter."}, {"text": "The lens was honestly so awesome."}],
+        "say": "Which revision varies the sentences best and keeps the meaning? The bell rang. We grabbed our bags. We ran outside. It was snowing.",
+        "options": [
+          {"text": "When the bell rang, we grabbed our bags and ran outside. It was snowing!"},
+          {"text": "The bell rang and we grabbed our bags and we ran outside and it was snowing."},
+          {"text": "The bell rang. We took our bags. We went out. There was snow."},
+          {"text": "Because it was snowing, the bell rang, so we grabbed our bags and ran outside."}
+        ],
         "answer": 0,
-        "hints": ["Which choices sound like a text to a friend?", "Formal writing has no slang or filler words such as like and honestly."]
+        "hints": [
+          "Read each one aloud. Which one never stops for breath? Which one still sounds like a list?",
+          "Check the joiners. Did the snow make the bell ring?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Read the start of a museum sign. 1. For centuries, lighthouse lamps were weak. 2. Much of their light was lost to the sky. 3. Honestly, sailors were kind of doomed. 4. Then a French scientist studied how glass bends light. Which sentence breaks the tone?",
+        "options": [
+          {"text": "Sentence 1"},
+          {"text": "Sentence 2"},
+          {"text": "Sentence 3"},
+          {"text": "Sentence 4"},
+          {"text": "None of them"}
+        ],
+        "answer": 2,
+        "hints": [
+          "What is the tone of the sign: serious, playful or spooky?",
+          "Picture each sentence carved on a museum wall. Which words look out of place?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which rewrite fixes the tone and keeps the idea? Report: The villages were evacuated, which was a huge pain for everybody.",
+        "options": [
+          {"text": "The villages were evacuated, which was a really big pain for everybody."},
+          {"text": "The villages were evacuated. Bummer!"},
+          {"text": "The villages were evacuated, and the volcano is in the mountains."},
+          {"text": "The villages were evacuated, which forced families to leave their homes."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which words sound like a text to a friend?",
+          "What does the writer mean by a huge pain? Which rewrite says that in a serious way?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort the sentences by tone.",
-        "bins": [{"text": "Formal"}, {"text": "Casual"}],
-        "items": [{"text": "The results surprised the scientists.", "bin": 0}, {"text": "The results totally blew everyone's minds.", "bin": 1}, {"text": "Sailors could see the light from miles away.", "bin": 0}, {"text": "Sailors were like, whoa, look at that light.", "bin": 1}],
-        "hints": ["Which sentences would fit in a history book?", "Words such as totally, like and whoa are casual."]
+        "say": "What is the tone of each sentence?",
+        "bins": [{"text": "Serious report"}, {"text": "Spooky story"}, {"text": "Chatty text"}],
+        "items": [
+          {"text": "The lens gathered light into a strong beam.", "bin": 0},
+          {"text": "Something breathed behind the locked door.", "bin": 1},
+          {"text": "ok so the lens is actually so cool", "bin": 2},
+          {"text": "The storm caused damage in three towns.", "bin": 0},
+          {"text": "The candle went out, though there was no wind.", "bin": 1},
+          {"text": "storm was wild last night, u ok?", "bin": 2}
+        ],
+        "hints": [
+          "How does the writer want you to feel: informed, nervous or friendly?",
+          "Look at the word choice. Which ones would a newspaper print?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A spooky story is building suspense. Which next sentence keeps the tone?",
-        "options": [{"text": "The door creaked open, inch by inch."}, {"text": "The door opened, which was kind of funny, haha."}, {"text": "The door opened. Anyway, dinner was tacos."}],
-        "answer": 0,
-        "hints": ["A spooky story should make the reader feel tense. Which choices break that feeling?", "Look for the choice that slows down and adds a creepy sound."]
-      },
-      {
-        "type": "choose",
-        "say": "Why might a writer put a very short sentence after several long ones?",
-        "options": [{"text": "because short sentences are always better"}, {"text": "to make an important point stand out"}, {"text": "to fill up space"}],
-        "answer": 1,
-        "hints": ["How does a short sentence feel after long ones: rushed, or sudden and strong?", "Think about the reader's attention. What does a sudden short sentence do to it?"]
+        "say": "The article ends, \"It was a simple idea. It saved countless lives.\" Why did the writer keep these sentences so short?",
+        "options": [
+          {"text": "The writer ran out of facts."},
+          {"text": "Short sentences are easier to spell."},
+          {"text": "A last paragraph has to be short."},
+          {"text": "Short sentences are more casual, so the ending feels like a joke."},
+          {"text": "After long sentences, short ones stand out, so the big point lands."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Think of the bars you drew. What came just before the two shortest ones?",
+          "Read the ending aloud. Where does your voice slow down, and why?"
+        ]
       },
       {"type": "done", "say": "You mixed your sentence patterns and kept your tone steady.", "offscreen": "Read a paragraph you wrote aloud. Change one sentence's pattern, and check that every sentence fits the same tone."}
     ]

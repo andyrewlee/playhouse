@@ -84,45 +84,115 @@
       {"type": "show", "say": "Extra information gets a mark on each side. Commas are neutral, parentheses whisper, and dashes shout.", "show": {"text": "Ms. Lin, our coach, blew the whistle. Ms. Lin (our coach) blew the whistle. Ms. Lin--our coach--blew the whistle."}},
       {
         "type": "choose",
-        "say": "Which sentence sets off the extra information correctly?",
-        "options": [{"text": "Ms. Lin, our coach blew the whistle."}, {"text": "Ms. Lin our coach, blew the whistle."}, {"text": "Ms. Lin, our coach, blew the whistle."}],
-        "answer": 2,
-        "hints": ["Which words could you take out and still know who blew the whistle?", "Extra information in the middle of a sentence needs a comma on both sides."]
-      },
-      {
-        "type": "choose",
-        "say": "In which sentence does the clause tell which ones, so it takes no commas?",
-        "options": [{"text": "Students who finish early may read quietly."}, {"text": "My mom, who is a nurse, works at night."}, {"text": "Lake Superior, which is very cold, borders Canada."}],
-        "answer": 0,
-        "hints": ["Take out each who or which clause. In which sentence do you no longer know who is meant?", "If the clause is needed to point out which people, it takes no commas."]
+        "say": "Which sentences set off the extra information correctly? Choose every one.",
+        "options": [
+          {"text": "Ms. Lin, our coach blew the whistle."},
+          {"text": "Ms. Lin, our coach, blew the whistle."},
+          {"text": "Ms. Lin (our coach) blew the whistle."},
+          {"text": "Ms. Lin our coach, blew the whistle."},
+          {"text": "Ms. Lin, our coach--blew the whistle."}
+        ],
+        "answer": [1, 2],
+        "hints": [
+          "Which words could you take out and still know who blew the whistle?",
+          "Is there a mark where the extra part starts and where it ends? Do the two marks match?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort the sentences. Is the clause extra and needs commas, or needed and takes none?",
+        "say": "Is it a one-mug sentence that needs commas, or a four-mug sentence that takes none?",
         "bins": [{"text": "Extra: needs commas"}, {"text": "Needed: no commas"}],
-        "items": [{"text": "Jupiter which is the largest planet has dozens of moons.", "bin": 0}, {"text": "The book that I borrowed is overdue.", "bin": 1}, {"text": "My best friend who lives next door has a trampoline.", "bin": 0}, {"text": "Anyone who wants pizza should raise a hand.", "bin": 1}],
-        "hints": ["Take out the clause. Do you still know exactly which person or thing is meant?", "There is only one Jupiter and only one best friend, so those clauses are extra."]
+        "items": [
+          {"text": "Jupiter which is the largest planet has many moons.", "bin": 0},
+          {"text": "The bike that has a flat tire belongs to Kenji.", "bin": 1},
+          {"text": "Students who finish early may read.", "bin": 1},
+          {"text": "My grandfather a retired pilot loves airports.", "bin": 0},
+          {"text": "The dog that bit the mail carrier lives on our street.", "bin": 1},
+          {"text": "The test however was easy.", "bin": 0}
+        ],
+        "hints": [
+          "Take out the possible extra words. Do you still know exactly which one is meant?",
+          "How many Jupiters are there? How many students are there?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A writer wants a side note to feel quiet, like a whisper. Which marks fit best?",
-        "options": [{"text": "dashes"}, {"text": "parentheses"}, {"text": "a period"}],
+        "say": "My cousin, who lives in Texas, is visiting. What do the commas tell the reader?",
+        "options": [
+          {"text": "The writer has several cousins, and this one lives in Texas."},
+          {"text": "The cousin is visiting Texas."},
+          {"text": "The writer has just one cousin, and living in Texas is an added fact."},
+          {"text": "The writer isn't sure where the cousin lives."},
+          {"text": "Nothing. The commas only show a pause."}
+        ],
+        "answer": 2,
+        "hints": [
+          "If you take out who lives in Texas, does the writer think you still know which cousin?",
+          "Is it a one-mug table or a four-mug table?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Grandma has three grandsons. Only one plays the trumpet. How should the card begin?",
+        "options": [
+          {"text": "To my grandson, who plays the trumpet,"},
+          {"text": "To my grandson (who plays the trumpet),"},
+          {"text": "To my grandson--who plays the trumpet--"},
+          {"text": "To my grandson who plays the trumpet,"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Would \"To my grandson\" be enough for all three boys to know who it is for?",
+          "Is the trumpet part needed or extra? What do you do around words that are needed?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "The same fact can feel different. Match each effect to the sentence.",
+        "items": [
+          {"text": "A drumroll that stands out"},
+          {"text": "A quiet side note"},
+          {"text": "A calm added fact"}
+        ],
+        "spots": [{"text": "Our puppy, a beagle, ate my shoe."}, {"text": "Our puppy--a beagle--ate my shoe."}, {"text": "Our puppy (a beagle) ate my shoe."}],
+        "answer": [1, 2, 0],
+        "layout": "column",
+        "hints": [
+          "Read each one aloud. Which marks make you lean in, and which make you whisper?",
+          "Which marks look like cupped hands around a secret?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Where do the commas go? The movie I think was too long.",
+        "options": [
+          {"text": "The movie, I think was too long."},
+          {"text": "The movie I think, was too long."},
+          {"text": "The, movie I think, was too long."},
+          {"text": "The movie I think was, too long."},
+          {"text": "The movie, I think, was too long."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Which words could you lift out and still have a whole sentence?",
+          "How many edges does the extra part have? Put a fingertip on each one."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Someone added commas: The students, who finished their work, may go outside. Some students have not finished. Why are the commas a problem?",
+        "options": [
+          {"text": "They make the sentence too long."},
+          {"text": "They say that all the students finished and may go."},
+          {"text": "They should be dashes, because it is exciting."},
+          {"text": "There should be only one comma."},
+          {"text": "There is no problem."}
+        ],
         "answer": 1,
-        "hints": ["Which marks make extra words stand out, and which tuck them away?", "Dashes shout. The quiet marks are curved."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence uses dashes correctly?",
-        "options": [{"text": "The winner--my little sister--held up the trophy."}, {"text": "The winner--my little sister held up the trophy."}, {"text": "The--winner my little sister--held up the trophy."}],
-        "answer": 0,
-        "hints": ["Find the extra words. What do they rename?", "Dashes around extra words in the middle of a sentence come in a pair, one on each side."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence sets off the interrupting word correctly?",
-        "options": [{"text": "The test however, was easier than we expected."}, {"text": "The test, however, was easier than we expected."}, {"text": "The, test however was easier than we expected."}],
-        "answer": 1,
-        "hints": ["Which word interrupts the sentence? Read the sentence without it.", "An interrupter in the middle needs a comma on each side."]
+        "hints": [
+          "Take out the part between the commas. Who may go outside now?",
+          "Does the reader need who finished their work to know which students?"
+        ]
       },
       {"type": "done", "say": "You set off extra information and left needed information alone.", "offscreen": "Find one sentence in a newspaper or magazine with commas, parentheses or dashes around extra information, and read it aloud without the extra part."}
     ]

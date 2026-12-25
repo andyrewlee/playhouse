@@ -84,45 +84,113 @@
       {"type": "show", "say": "Keep your pronouns steady, and give each one a clear noun to point to.", "show": {"text": "Start with we, stay with we. One pronoun, one clear antecedent."}},
       {
         "type": "choose",
-        "say": "Which sentence keeps the same person all the way through?",
-        "options": [{"text": "When we reached the top, you could see the lake."}, {"text": "When we reached the top, we could see the lake."}, {"text": "When we reached the top, one could see the lake."}],
-        "answer": 1,
-        "hints": ["The sentence starts with we. Which choices switch to a different pronoun?", "First person plural is we. Keep it all the way through."]
+        "say": "In which sentences could the pronoun point to more than one person or thing? Choose every one.",
+        "options": [
+          {"text": "When Ana handed Grace the bowl, she dropped it."},
+          {"text": "Ana dropped the bowl, and it broke."},
+          {"text": "Marco told Eli that his bike was flat."},
+          {"text": "Marco fixed his bike before lunch."}
+        ],
+        "answer": [0, 2],
+        "hints": [
+          "Put your finger on she, it or his and read backward. How many nouns could it land on?",
+          "Could you act the sentence out in two different ways?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Pick the pronoun for the blank. My old sneakers are worn out, but ___ still fit.",
-        "options": [{"text": "they"}, {"text": "it"}, {"text": "you"}],
-        "answer": 0,
-        "hints": ["What is the antecedent of the blank?", "Sneakers is plural, so the pronoun must be plural and third person."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence is clear about who dropped the bowl?",
-        "options": [{"text": "When Ana handed Grace the bowl, she dropped it."}, {"text": "Ana and Grace had the bowl, and she dropped it."}, {"text": "Grace dropped the bowl when Ana handed it to her."}],
-        "answer": 2,
-        "hints": ["In each sentence, find she. Could it mean Ana or Grace?", "The clear sentence names the person who dropped the bowl."]
+        "say": "When we reached the top, you could see the lake. What is the mistake, and what is the fix?",
+        "options": [
+          {"text": "You is vague, so say people could see the lake."},
+          {"text": "The number shifts from one to many, so say it could see the lake."},
+          {"text": "The first part is wrong, so say when one reached the top, you could see the lake."},
+          {"text": "The person shifts from we to you, so say we could see the lake."},
+          {"text": "There is no mistake."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Who reached the top? Who saw the lake? Are they the same people?",
+          "Which pronoun does the sentence start with? What person is it, first, second or third?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort the sentences. Is it clear who is speaking, or vague?",
-        "bins": [{"text": "Clear"}, {"text": "Vague"}],
-        "items": [{"text": "The article says the bridge will close.", "bin": 0}, {"text": "It says in the article that the bridge will close.", "bin": 1}, {"text": "They say the bridge will close.", "bin": 1}, {"text": "The mayor announced that the bridge will close.", "bin": 0}],
-        "hints": ["Look for it and they. What noun does each one point back to?", "If a pronoun has no noun to point back to, it is vague."]
+        "say": "What is wrong with the pronoun in each sentence?",
+        "bins": [{"text": "Shift in person or number"}, {"text": "Two nouns it could mean"}, {"text": "No noun to point to"}],
+        "items": [
+          {"text": "My earbuds broke, so I threw it away.", "bin": 0},
+          {"text": "Dad called Uncle Ray, and he laughed.", "bin": 1},
+          {"text": "They say the bridge will close.", "bin": 2},
+          {"text": "When campers forget water, you get thirsty.", "bin": 0},
+          {"text": "Mom put the vase on the shelf and dusted it.", "bin": 1},
+          {"text": "It says in the article that dogs dream.", "bin": 2}
+        ],
+        "hints": [
+          "Draw the arrow from the pronoun. Does it land on one noun, two nouns or none?",
+          "If it lands on one noun, check the match. Is it the same person and the same number?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which revision fixes the shift? If students practice every day, you will improve.",
-        "options": [{"text": "If students practice every day, he will improve."}, {"text": "If you practice every day, students will improve."}, {"text": "If students practice every day, they will improve."}],
+        "say": "Which rewrite makes this clear? Farah called Noemi while she was eating dinner.",
+        "options": [
+          {"text": "While she was eating dinner, Farah called Noemi, and she answered."},
+          {"text": "Farah called her while Noemi was eating dinner and she talked."},
+          {"text": "While Noemi was eating dinner, Farah called her."},
+          {"text": "Farah called Noemi while they were eating dinner, but not she."}
+        ],
         "answer": 2,
-        "hints": ["Who is practicing? Who should improve?", "Students is plural and third person, so the pronoun should match it."]
+        "hints": [
+          "Who was eating? Does the new sentence tell you by name?",
+          "Check every pronoun in the rewrite. Can each arrow land on only one person?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence has a vague pronoun?",
-        "options": [{"text": "Mom put the vase on the shelf and dusted it."}, {"text": "Mom dusted the shelf after she moved the vase."}, {"text": "Mom dusted the vase and then put it on the shelf."}],
+        "say": "A student fixed a shift like this. Before: My cousins loved the loons because he thought they sounded like ghosts. After: My cousins loved the loons because they thought they sounded like ghosts. What is still wrong?",
+        "options": [
+          {"text": "The second they could mean the cousins or the loons, so name the loons."},
+          {"text": "Nothing. Every pronoun matches now."},
+          {"text": "They should be he both times."},
+          {"text": "Cousins is singular, so it should be it."}
+        ],
         "answer": 0,
-        "hints": ["Find each it and each she. What could each one point to?", "In one sentence, it could mean the vase or the shelf."]
+        "hints": [
+          "Draw an arrow from each they. Where could each one land?",
+          "Who sounded like ghosts? Does the sentence say so, or do you have to guess?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentences are fine as they are? Choose every one.",
+        "options": [
+          {"text": "Someone left their umbrella on the bus."},
+          {"text": "The cookies burned, so I threw it out."},
+          {"text": "If students practice every day, they will improve."},
+          {"text": "They said on the news that it will snow."},
+          {"text": "The weather report says it will snow tomorrow."}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "Is they or their always about more than one person? What do you say when you don't know whose umbrella it is?",
+          "For each pronoun, what noun does it point to? Does it match in number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "They said at school that the field trip is canceled. You heard it in the morning announcements. Which rewrite is best?",
+        "options": [
+          {"text": "It said at school that the field trip is canceled."},
+          {"text": "The teachers all said that the field trip is canceled."},
+          {"text": "Someone said it at school, so it is canceled."},
+          {"text": "You said at school that the field trip is canceled."},
+          {"text": "The morning announcements said that the field trip is canceled."}
+        ],
+        "answer": 4,
+        "hints": [
+          "Who or what really gave the news? How do you know?",
+          "Does the rewrite name a source you are sure of?"
+        ]
       },
       {"type": "done", "say": "You kept your pronouns steady and gave each one a clear antecedent.", "offscreen": "Read a paragraph of something you wrote and draw an arrow from each pronoun to its antecedent."}
     ]

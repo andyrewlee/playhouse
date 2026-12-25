@@ -81,45 +81,114 @@
       {"type": "show", "say": "Standard English is the form expected in formal writing and speaking. A good writer knows how to check for it.", "show": {"text": "Casual: We was gonna go. Formal: We were going to go."}},
       {
         "type": "choose",
-        "say": "Which sentence uses standard English?",
-        "options": [{"text": "We should have brought an umbrella."}, {"text": "We should of brought an umbrella."}, {"text": "We should have brung an umbrella."}],
-        "answer": 0,
-        "hints": ["Should of sounds like a short form of two words. Which two?", "Check the verb after the helper, too. The past form of bring is brought."]
+        "say": "Which sentences would a formal reader expect? Choose every one.",
+        "options": [
+          {"text": "We should have brought an umbrella."},
+          {"text": "We should of brought an umbrella."},
+          {"text": "We should have brung an umbrella."},
+          {"text": "We shouldn't have forgotten the umbrella."},
+          {"text": "We should've went back for it."}
+        ],
+        "answer": [0, 3],
+        "hints": [
+          "Which two words does should've stand for? Which two words does should of use?",
+          "Check the verb after the helper too. How would a news anchor say it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Pick the verb for the blank. The box of old photos ___ in the attic.",
-        "options": [{"text": "are"}, {"text": "be"}, {"text": "is"}],
-        "answer": 2,
-        "hints": ["Cross out the words of old photos. What is the subject now?", "Box is one thing, so it needs a singular verb."]
-      },
-      {
-        "type": "choose",
-        "say": "Which sentence has only one negative word?",
-        "options": [{"text": "I don't have no homework tonight."}, {"text": "I don't have any homework tonight."}, {"text": "I ain't got no homework tonight."}],
+        "say": "Pick the ending for formal writing. Each of the players on both teams ___",
+        "options": [
+          {"text": "have a water bottle."},
+          {"text": "has a water bottle."},
+          {"text": "have got water bottles."},
+          {"text": "are having a water bottle."},
+          {"text": "having a water bottle."}
+        ],
         "answer": 1,
-        "hints": ["Count the negative words, such as don't, ain't and no, in each sentence.", "Standard English uses one negative word for one idea."]
+        "hints": [
+          "Cross out the words between the subject and the verb. What one word is left?",
+          "Is each about one player at a time, or about all of them together?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each sentence to the toolkit card that catches the slip.",
+        "items": [
+          {"text": "The list of chores are long."},
+          {"text": "I don't have no homework."},
+          {"text": "I seen the eclipse."}
+        ],
+        "spots": [{"text": "Count the negatives."}, {"text": "Check the helper verb."}, {"text": "Cross out the middle to find the subject."}],
+        "answer": [2, 0, 1],
+        "layout": "column",
+        "hints": [
+          "What kind of slip is in each one: agreement, negatives or the verb form?",
+          "Which sentence has extra words between its subject and its verb?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort the sentences: standard English, or a variation?",
-        "bins": [{"text": "Standard"}, {"text": "Variation"}],
-        "items": [{"text": "We were late.", "bin": 0}, {"text": "We was late.", "bin": 1}, {"text": "She doesn't know.", "bin": 0}, {"text": "She don't know.", "bin": 1}, {"text": "I saw the comet.", "bin": 0}, {"text": "I seen the comet.", "bin": 1}],
-        "hints": ["Look at the verb in each sentence. Does it match its subject?", "In standard English, seen needs a helper such as have."]
+        "say": "Would you change it?",
+        "bins": [{"text": "Change it for the reader"}, {"text": "Leave it as it is"}],
+        "items": [
+          {"text": "In a report: The results was surprising.", "bin": 0},
+          {"text": "In a story: \"I ain't going,\" Grandpa said.", "bin": 1},
+          {"text": "In a job letter: I done this work before.", "bin": 0},
+          {"text": "In a text to a friend: we was so close lol", "bin": 1},
+          {"text": "In a speech to the school board: We didn't get no warning.", "bin": 0},
+          {"text": "In a report: The box of photos is old.", "bin": 1}
+        ],
+        "hints": [
+          "Who is the audience? What do they expect?",
+          "When a writer lets a character talk in a dialect, is it a slip or a choice? Is every sentence with an of phrase wrong?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence would fit a formal speech?",
-        "options": [{"text": "The team played real good in the final game."}, {"text": "The team played really well in the final game."}, {"text": "The team played super good in the final game."}],
+        "say": "Me and Bao was supposed to meet, but he didn't see nobody. Which rewrite fixes every slip?",
+        "options": [
+          {"text": "Bao and I was supposed to meet, but he didn't see anybody."},
+          {"text": "Bao and me were supposed to meet, but he didn't see anybody."},
+          {"text": "Bao and I were supposed to meet, but he didn't see nobody."},
+          {"text": "Bao and I were supposed to meet, but he didn't see anybody."},
+          {"text": "Bao and myself were supposed to meet, but he saw nobody."}
+        ],
+        "answer": 3,
+        "hints": [
+          "There are three slips: a pronoun, a verb and a negative. Which rewrites fix the pronoun?",
+          "Cover Bao and to check the pronoun. Then check the verb and count the negative words."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Tia says, \"People who say we was are just speaking badly.\" What is the best reply?",
+        "options": [
+          {"text": "Tia is right. There is only one way to speak English."},
+          {"text": "Many dialects use we was with rules of their own. Formal readers expect we were."},
+          {"text": "Nobody ever says we was, so it doesn't matter."},
+          {"text": "We was is standard English when you are talking about the past."}
+        ],
         "answer": 1,
-        "hints": ["The word after played tells how the team played. Should it be good or well?", "Also check real and super. Which choice uses a word a news anchor would use?"]
+        "hints": [
+          "Does everyone who hears we was understand it? Do people use it in a regular way?",
+          "Is the difference about being good or bad, or about who the audience is?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which strategy helps most with this sentence? The list of chores are on the fridge.",
-        "options": [{"text": "Count the words in the sentence."}, {"text": "Make the sentence longer."}, {"text": "Cross out the of phrase to find the subject."}],
-        "answer": 2,
-        "hints": ["What kind of problem is in this sentence: spelling, agreement or length?", "Agreement problems hide when a phrase sits between the subject and the verb."]
+        "say": "A phone's grammar checker finds nothing wrong here: The stack of library books were huge. What should you do?",
+        "options": [
+          {"text": "Cross out of library books, read what is left, and fix the verb."},
+          {"text": "Trust it. The phone knows the rules."},
+          {"text": "Change books to book so that it matches."},
+          {"text": "Add a comma after books."}
+        ],
+        "answer": 0,
+        "hints": [
+          "What was huge: the books, or the one stack?",
+          "Which toolkit card helps you find the subject? Try it."
+        ]
       },
       {"type": "done", "say": "You spotted variations and chose standard English for formal moments.", "offscreen": "Add one pattern you often use to your personal watch list, and check for it in your next piece of writing."}
     ]

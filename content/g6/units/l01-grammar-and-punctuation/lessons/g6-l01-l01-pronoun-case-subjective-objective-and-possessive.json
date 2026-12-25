@@ -81,52 +81,109 @@
       {"type": "show", "say": "A pronoun changes its form to fit its job. Subjects, objects and owners each get their own case.", "show": {"text": "Subject: I, we, they, who. Object: me, us, them, whom. Owner: my, our, its, their, whose."}},
       {
         "type": "choose",
-        "say": "Which sentence is correct?",
-        "options": [{"text": "Maria and I painted the fence."}, {"text": "Maria and me painted the fence."}, {"text": "Me and Maria painted the fence."}],
-        "answer": 0,
-        "hints": ["Cover the words Maria and. Which pronoun sounds right alone before painted?", "The pronoun is part of the subject, so it needs the subjective case."]
+        "say": "Which sentences use the right pronouns for formal writing? Choose every one.",
+        "options": [
+          {"text": "Maria and I painted the fence."},
+          {"text": "Dad drove Maria and I to practice."},
+          {"text": "Me and Maria painted the fence."},
+          {"text": "Dad drove Maria and me to practice."},
+          {"text": "The fence was painted by Maria and I."}
+        ],
+        "answer": [0, 3],
+        "hints": [
+          "Cover the words Maria and. Would you say I painted, or me painted? Would you say drove I, or drove me?",
+          "By is a word like to and for. Which column of your chart comes after words like that?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Pick the pronoun for the blank. The librarian handed the new books to Theo and ___.",
-        "options": [{"text": "I"}, {"text": "me"}, {"text": "myself"}],
+        "say": "Pick the pronoun for the blank. Between you and ___, that movie was too long.",
+        "options": [{"text": "I"}, {"text": "me"}, {"text": "myself"}, {"text": "mine"}, {"text": "we"}],
         "answer": 1,
-        "hints": ["Is the pronoun doing the action, or does it come after the word to?", "After a preposition such as to, a pronoun takes the objective case."]
+        "hints": [
+          "Is between a doing word, or a word like to and for?",
+          "Which column of your chart comes after a word like that? Which of these choices is in that column?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Sort each pronoun by its case.",
+        "say": "Which case goes in each blank?",
         "bins": [{"text": "Subjective"}, {"text": "Objective"}, {"text": "Possessive"}],
-        "items": [{"text": "they", "bin": 0}, {"text": "him", "bin": 1}, {"text": "theirs", "bin": 2}, {"text": "we", "bin": 0}, {"text": "us", "bin": 1}, {"text": "whose", "bin": 2}],
-        "hints": ["Which pronouns could start a sentence and do the action?", "Which ones show that something belongs to someone?"]
+        "items": [
+          {"text": "___ called last night?", "bin": 0},
+          {"text": "To ___ did you give the key?", "bin": 1},
+          {"text": "___ jacket is on the bus?", "bin": 2},
+          {"text": "The dog hurt ___ paw.", "bin": 2},
+          {"text": "The coach picked ___ players first.", "bin": 1},
+          {"text": "___ campers sang all evening.", "bin": 0}
+        ],
+        "hints": [
+          "What job does the blank do: the one who acts, the one who gets something, or the owner?",
+          "For players and campers, take that word away. Would you say picked we, or picked us?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which sentence shows ownership correctly?",
-        "options": [{"text": "The cat licked it's paw."}, {"text": "The cat licked its' paw."}, {"text": "The cat licked its paw."}],
-        "answer": 2,
-        "hints": ["Read it's as it is. Does the cat licked it is paw make sense?", "Possessive pronouns such as his, ours and theirs never use an apostrophe."]
-      },
-      {
-        "type": "choose",
-        "say": "Finish the sentence for formal writing: My cousin is taller than ___ am.",
-        "options": [{"text": "me"}, {"text": "myself"}, {"text": "I"}],
-        "answer": 2,
-        "hints": ["The pronoun is the subject of the verb am. Who am?", "Subjects take the subjective case."]
-      },
-      {
-        "type": "choose",
-        "say": "Pick the pronoun for the blank. ___ sixth graders organized the food drive.",
-        "options": [{"text": "Us"}, {"text": "We"}, {"text": "Our"}],
-        "answer": 1,
-        "hints": ["Drop the words sixth graders and read the sentence with each choice.", "The pronoun is the subject of organized. Which choice is subjective?"]
-      },
-      {
-        "type": "choose",
-        "say": "Which question is written correctly?",
-        "options": [{"text": "Whose turn is it?"}, {"text": "Who's turn is it?"}, {"text": "Whos turn is it?"}],
+        "say": "Mom drove him and I to the store. What is the right fix?",
+        "options": [
+          {"text": "Mom drove him and me to the store."},
+          {"text": "Mom drove he and I to the store."},
+          {"text": "Mom drove he and me to the store."},
+          {"text": "Mom drove himself and me to the store."},
+          {"text": "Nothing needs to change."}
+        ],
         "answer": 0,
-        "hints": ["Read who's as who is. Does who is turn is it make sense?", "The question asks about ownership of a turn. Which word is the possessive form?"]
+        "hints": [
+          "There are two pronouns in the pair. What happens when you test each one alone?",
+          "Is Mom the one who drives, or the one who gets the ride? So what job do the other two people have?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which sentences have an apostrophe mistake? Choose every one.",
+        "options": [
+          {"text": "The bird built it's nest in the gutter."},
+          {"text": "It's too late to call now."},
+          {"text": "Who's idea was this?"},
+          {"text": "Who's bringing the cake?"},
+          {"text": "The blue bikes are theirs."}
+        ],
+        "answer": [0, 2],
+        "hints": [
+          "Read each it's as it is, and each who's as who is. Which sentences still make sense?",
+          "Which sentences are about owning something? Do his and hers have an apostrophe?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each sentence to the test that settles it.",
+        "items": [
+          {"text": "Lena and (I, me) won the raffle."},
+          {"text": "My cousin is taller than (I, me)."},
+          {"text": "The team lost (its, it's) first game."}
+        ],
+        "spots": [{"text": "Say the long form, it is."}, {"text": "Cover the other name."}, {"text": "Add the missing verb at the end."}],
+        "answer": [1, 2, 0],
+        "layout": "column",
+        "hints": [
+          "What makes each sentence tricky: a pair, a comparison or an apostrophe?",
+          "Try each test on the sentence. Which one gives you something you can hear?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Omar says, \"Between you and I sounds more polite, so it must be right.\" What is the best answer to Omar?",
+        "options": [
+          {"text": "Omar is right. I is always more polite than me."},
+          {"text": "It should be between I and you, because you put yourself first."},
+          {"text": "It is wrong only because you should never say between in an essay."},
+          {"text": "Polite or not, between is followed by the objective case, and I isn't objective."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Does sounding polite tell you what job a word is doing?",
+          "Would you say for I, or with I? What do for, with and between have in common?"
+        ]
       },
       {"type": "done", "say": "You matched every pronoun to its job: subject, object or owner.", "offscreen": "Listen for one me and I mix-up in a show or a conversation today, and tell a grown-up the cover-up test that fixes it."}
     ]
