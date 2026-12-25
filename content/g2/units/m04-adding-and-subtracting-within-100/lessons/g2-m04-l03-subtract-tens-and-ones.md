@@ -29,9 +29,9 @@ About 6 minutes.
 
 ### Step 1. Guess: what's left after the sharpener? (3 min)
 
-**Do:** Hold 7 dimes and 8 pennies in your open hands. Point to the sharpener with its "35 cents" tag.
+**Do:** Give your child 7 dimes and 8 pennies. You keep the shop. Point to the sharpener with its "35 cents" tag.
 
-**Say:** "I have 78 cents. The sharpener costs 35 cents. After I buy it, will I have more than 50 cents or less? Just guess."
+**Say:** "You have 78 cents. The sharpener costs 35 cents. After you buy it, will you have more than 50 cents or less? Just guess."
 
 **Your child:** Any guess is fine. Some say "3 cents," thinking only of the pennies. Say "Let's pay and find out." If coins are new, lay 10 pennies beside a dime: "A dime is worth 10 pennies."
 
@@ -45,7 +45,7 @@ About 6 minutes.
 
 ### Step 3. Sketch: draw the coins and cross them out (4 min)
 
-**Do:** Your child draws 86 cents as 8 circles marked 10 and 6 small circles marked 1. You "buy" a 24-cent eraser. They cross out 2 big circles and 4 small ones.
+**Do:** Your child draws 86 cents as 8 circles marked 10 and 6 small circles marked 1. Now you sell them a 24-cent eraser. They cross out 2 big circles and 4 small ones.
 
 **Say:** "Cross out what you pay. What's left?"
 

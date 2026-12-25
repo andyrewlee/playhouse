@@ -70,7 +70,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Your child says each count aloud and writes the next two numbers.
+Your child says each count aloud and writes the next two numbers. The last one counts backward: if that stops them, walk the sticky-note path from 405 back to 395.
 
 1. Count by 1s: 506, 507, 508, ___, ___
 2. Pages in a book: 297, 298, 299, ___, ___

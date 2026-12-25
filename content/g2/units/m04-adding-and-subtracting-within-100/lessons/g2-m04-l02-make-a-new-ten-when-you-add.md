@@ -69,7 +69,7 @@ About 8 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page. Before each problem, they peek at the ones and say "new ten" or "no new ten." The ten-cup carton stays on the table.
+Your child works the printed page. Before each problem, they peek at the ones and say "new ten" or "no new ten." The ten-cup carton stays on the table. In number 10, a child who says 91 has added both numbers. Ask, "How many get 28 up to 30? How many more to 63?"
 
 1. 27 + 15
 2. Nia's family picked 38 strawberries on Saturday and 24 on Sunday. How many strawberries in all? 38 + 24 = ___

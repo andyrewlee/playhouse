@@ -38,7 +38,7 @@ About 20 minutes, once. Keep everything in a box for the whole unit.
 
 ### Step 2. Bundle: make tens with rubber bands (5 min)
 
-**Do:** Your child counts out 10 sticks at a time and bands each group. Count the bundles together by tens as they grow.
+**Do:** Your child counts out 10 sticks at a time and bands each group. Make bundles alongside them, or this step takes the whole lesson. Count the bundles together by tens as they grow.
 
 **Say:** "Each bundle is ten. How many bundles so far? How many sticks is that?"
 
