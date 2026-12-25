@@ -100,7 +100,7 @@
       {
         "type": "show",
         "say": "Where is the dog?",
-        "praise": "Under the chair! You said where.",
+        "praise": "The dog is under the chair!",
         "parentCard": "Your child says under, or points.",
         "show": {"picture": "dog-under-chair"}
       },

@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today we find out that the WORDS tell us what to read.
+- **The one thing:** whenever you read, slide your finger under the words, left to right. No letter names or sounding out today.
 - Goal: your child points to the print, not the picture, and follows your finger left to right.
 - Session A (day 1): warm-up, hook, screen time, a first round of play, talk. Session B (day 2): warm-up, Family Note, talk. Each session runs near 12 minutes, and review takes the rest of the week.
 - Gather the items under Materials and an envelope.

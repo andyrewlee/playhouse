@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today we make roads so the car can drive home.
+- **The one thing:** put the crayon (or the car) on the green dot at the left, and go across to the house. Big arm first, crayon last. Leave the grip alone.
 - Goal: your child makes side-to-side lines from a green dot: body first, then finger, then crayon.
 - Session A (day 1): warm-up, body roads, screen time, a first round of play, talk. Session B (day 2): warm-up, finger and crayon roads, talk. Plan on 12 minutes or so each time; Friday brings back older skills.
 

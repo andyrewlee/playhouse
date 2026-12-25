@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today we look for circles. Round and round, no corners!
+- **The one thing:** run a finger around the edge together. Round all the way with no corner is a circle. An egg shape or a ball is not.
 - Goal: your child finds circles among other shapes and around the house and says "circle."
 - Session A (day 1): warm-up, hook, screen time, a first round of play, talk. Session B (day 2): warm-up, Circle Hunt, talk. Count on about 12 minutes a session, with review days after.
 
@@ -123,8 +124,8 @@ You are a learning machine that only knows what it has been shown. Show it 3 exa
 **What to do:** on a review day, during play, lay out 4 shape cards in the usual position: 2 circles of different sizes, 1 square and 1 triangle. **Say: Can you give me all the circles?** Then point to one: **Say: What shape is this?**
 
 - **Got it:** on their own, they give both circles and no other shapes, and name one "circle."
-- **A little help:** your child does it after tracing a shape with you.
-- **Not yet:** your child picks one circle only, picks a square or triangle, or cannot name it.
+- **A little help:** your child does it after tracing a shape with you, or gives both circles but doesn't say the word yet.
+- **Not yet:** your child picks one circle only, or picks a square or triangle.
 - **Format:** the cards count as hands-on, a kitchen hunt as everyday, the screen part as app.
 - **Record** each try as on their own / a little help / not yet. **Secure** means 4 of their last 5 tries on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Next:** not yet means the feely bag with only a lid and a triangle, then pairs of very different cards, on review days.

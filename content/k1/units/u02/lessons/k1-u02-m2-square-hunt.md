@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today we hunt for squares. Straight sides and pointy corners!
+- **The one thing:** feel for corners. Tip a square onto its corner and it is still a square. A long one is not, and that's all you need to say about it.
 - Goal: your child finds and names squares, and sorts squares and circles into two groups.
 - Session A (day 1): warm-up, hook, screen time, a first round of play, talk. Session B (day 2): warm-up, Shape Houses and Square Hunt, talk. Keep each one near 12 minutes; review comes on Friday.
 
@@ -118,8 +119,8 @@ You are a sorting robot with a rule: "If it has corners, it goes in the square h
 **What to do:** on a review day, during play, put out 2 upright squares and 2 circles of different sizes. **Say: Give me a square. Now give me a circle.** Then point to a square: **Say: What shape is this?**
 
 - **Got it:** on their own, they give the square and the circle when asked and name a square.
-- **A little help:** your child needs to trace a card with you first.
-- **Not yet:** your child mixes them up or can point but not name.
+- **A little help:** your child needs to trace a card with you first, or gives the right shapes but doesn't say the word yet.
+- **Not yet:** your child mixes them up.
 - **Format:** the cards count as hands-on, a snack-time pick as everyday, the screen part as app.
 - **Record** each try as on their own / a little help / not yet. **Secure** means 4 of their last 5 tries on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Next:** not yet means sorting square and round crackers onto two plates, tracing each, on review days.

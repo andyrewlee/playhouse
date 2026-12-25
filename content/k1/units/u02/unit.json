@@ -31,7 +31,7 @@
     {
       "id": "k1-u02-check-k1-u02-m1",
       "prompt": "You need: shape cards: circles of different sizes and colors, a square, and an oval as a \"not-circle\". One try: 2 finds (circle and one other card each time) and 1 name. Game: Circle catcher. In play, show big and small circles and the oval (\"It's round, but it's stretched. Not a circle\"). For the try, use a clear circle and a clear other shape. 1. Say: \"I'm looking for a circle. Round, round, round. Can you catch the circle?\" (Your child points to the circle.) 2. Do it again with a different circle and a different other card. 3. Hold up a circle. Say: \"What shape is this?\" (Circle!)",
-      "lookFor": "On their own: 2 of 2 finds and names it once. A little help: right after you run your child's finger around the edge (\"round and round\").",
+      "lookFor": "On their own: 2 of 2 finds and names it once. A little help: right after you run your child's finger around the edge (\"round and round\"), or finds both but doesn't say the word yet.",
       "ifNotYet": "Not yet looks like: picks any shape, or calls every shape \"circle\". Secure: spot circles on walks. Not yet twice: trace round things with your child's finger and use the two most different cards.",
       "milestone": "Finds and names circles.",
       "skills": ["geo-shapes-2d-name", "geo-shapes-in-world"],
@@ -51,7 +51,7 @@
     {
       "id": "k1-u02-check-k1-u02-m2",
       "prompt": "You need: shape cards: squares and circles in different sizes and colors, one square turned on its corner, and a long rectangle as a \"not-square\". One try: 2 finds (one \"show me the square\", one \"show me the circle\", mixed) and 1 name, with shapes in their usual position. Game: Square or circle? In play, show the turned square (\"Still a square! Four sides the same, four corners\") and the long rectangle (\"Not a square. Too stretched\"). 1. Lay out one square and one circle. Say: \"Show me the square. Straight sides and pointy corners.\" 2. Say: \"Now show me the circle.\" 3. Hold up a square. Say: \"What's this one called? How do you know?\" Accept \"corners\" or a finger along the sides. 4. Say: \"You looked for the corners. That's how you knew!\"",
-      "lookFor": "On their own: 2 of 2 finds and names the square once. A little help: right after you touch the corners together (\"pointy, pointy, pointy, pointy\").",
+      "lookFor": "On their own: 2 of 2 finds and names the square once. A little help: right after you touch the corners together (\"pointy, pointy, pointy, pointy\"), or finds both but doesn't say the word yet.",
       "ifNotYet": "Not yet looks like: mixes up square and circle, or always picks the same side. Secure: hunt squares at home, including tipped ones. Not yet twice: use 1 square and 1 circle in the same color and trace the corners.",
       "milestone": "Finds and names squares and tells them apart from circles.",
       "skills": ["geo-shapes-2d-name", "geo-shapes-in-world"],
@@ -71,7 +71,7 @@
     {
       "id": "k1-u02-check-k1-u02-m3",
       "prompt": "You need: a teddy and a box; position cards. One try: 3 placements (in, on, under, mixed) and 1 \"Where is Teddy?\" answer. Game: Teddy hide and seek. 1. Say: \"Teddy wants to hide. Can you put Teddy in the box?\" Then under, then on. 2. Put Teddy under the box yourself while your child watches. Say: \"Where is Teddy?\" (Under!) 3. Say: \"You put Teddy right under the box. Good hiding!\"",
-      "lookFor": "On their own: 3 of 3 placements and one position word said right. A little help: right after you show it once with another toy.",
+      "lookFor": "On their own: 3 of 3 placements and one position word said right. A little help: right after you show it once with another toy, or places all 3 but doesn't say a position word yet.",
       "ifNotYet": "Not yet looks like: always puts Teddy in, or next to the box. \"Under\" often comes last. Secure: use the words all day. Not yet twice: practice with their own body (\"Sit on the cushion. Crawl under the table\"). Next to, behind and in front come in Unit 7.",
       "milestone": "Puts a toy in, on or under something when asked and says where it is.",
       "skills": ["geo-position-words", "lv-prepositions"],
@@ -101,7 +101,7 @@
     {
       "id": "k1-u02-check-x1",
       "prompt": "You need: shape cards (a circle and a square); a cup and a box. One try: 2 shape names and 2 placements. Game: Shape hide and seek. 1. Hold up the circle. Say: \"What shape is this?\" (Circle!) 2. Say: \"Put the circle under the cup.\" (Your child hides it.) 3. Hold up the square. Say: \"What's this one? Put it on the box.\" 4. Say: \"You named the shapes and put them in just the right places.\"",
-      "lookFor": "On their own: both shapes named and both placed right. A little help: names them after you trace a corner with your child, or places them after you show one.",
+      "lookFor": "On their own: both shapes named and both placed right. A little help: names them after you trace a corner with your child, places them after you show one, or places both right without saying the names yet.",
       "ifNotYet": "Not yet looks like: mixes up the shapes, or puts them anywhere, even after a model. Secure alone but not mixed: in review, ask a shape name and a place word in the same turn for a week. Not yet: one shape and one place word at a time.",
       "milestone": "Names a circle and a square and puts each one where you say: in, on or under.",
       "skills": ["geo-shapes-2d-name", "geo-position-words", "lv-prepositions"],

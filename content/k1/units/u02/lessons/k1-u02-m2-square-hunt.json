@@ -34,7 +34,7 @@
       "id": "k1-u02-m2-check",
       "prompt": "on a review day, during play, put out 2 upright squares and 2 circles of different sizes. Say: Give me a square. Now give me a circle. Then point to a square: Say: What shape is this?",
       "lookFor": "on their own, they give the square and the circle when asked and name a square.",
-      "ifNotYet": "Not yet looks like: your child mixes them up or can point but not name. Not yet goes back to real objects and the Scaffold moves on review days.",
+      "ifNotYet": "Not yet looks like: your child mixes them up. Giving the right shapes without saying the word yet is a little help. Not yet goes back to real objects and the Scaffold moves on review days.",
       "standards": ["K.G.A.2", "K.G.B.4"]
     }
   ],

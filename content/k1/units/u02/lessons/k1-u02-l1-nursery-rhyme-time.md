@@ -3,7 +3,7 @@
 ## At a glance
 
 - Today we say our favorite rhymes and YOU say the last word.
-- Goal: your child joins in four nursery rhymes and fills in the rhyming word when you pause.
+- **The one thing:** stop right before the last word, close your mouth and count to five in your head. Your child fills it in, or you say it together.
 - Session A (day 1): warm-up, hook, screen time, a first round of play, talk. Session B (day 2): warm-up, Rhyme Pick, talk, about 12 minutes; the other days this week are review.
 - Gather the items under Materials, plus one clean sock for the hook.
 

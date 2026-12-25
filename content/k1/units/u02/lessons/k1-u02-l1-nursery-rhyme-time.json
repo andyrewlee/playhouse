@@ -72,7 +72,7 @@
           "Dock, dock... cl... Which one?",
           "Clock! Dock, clock. Tap the clock."
         ],
-        "praise": "You said clock. Dock and clock rhyme!",
+        "praise": "Clock! Dock and clock rhyme!",
         "parentCard": "Wait. Let your child say clock before they tap.",
         "options": [{"picture": "clock"}, {"picture": "shoe"}],
         "answer": 0
@@ -96,9 +96,9 @@
         "hints": [
           "Let's listen again. Humpty Dumpty had a great...",
           "He sat on a wall. He had a great f...",
-          "Fall! Wall, fall. You say it: fall."
+          "Fall! Wall, fall. Say it together: fall."
         ],
-        "praise": "You said fall. Wall, fall!",
+        "praise": "A great fall! Wall, fall!",
         "parentCard": "Give a thumbs-up when your child says fall, with or without help.",
         "show": {"picture": "egg"}
       },

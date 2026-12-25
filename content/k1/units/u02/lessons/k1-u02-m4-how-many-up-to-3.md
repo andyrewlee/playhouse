@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today we count and find out HOW MANY. The last number tells!
+- **The one thing:** ask "How many?" after every count. If your child starts counting again, just say the last number, big: "THREE!"
 - Goal: your child touch-counts 1, 2 or 3 things and answers "how many?" with the last number they said. They also hear "none" when the basket is empty.
 - Session A (day 1): warm-up, hook, screen time, a first round of play, talk. Session B (day 2): warm-up, Counting Basket, talk. Aim for about 12 minutes each; Friday is for review.
 

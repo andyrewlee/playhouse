@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today Teddy plays hide and seek. Is he IN, ON or UNDER?
+- **The one thing:** say the word, big, every time Teddy moves: "UNDER the pillow!" When you test it, don't point or look at the spot.
 - Goal: your child puts a toy in, on or under something when you ask, then tells you where it is.
 - Session A (day 1): warm-up, hook, screen time, a first round of play, talk. Session B (day 2): warm-up, Teddy Hide and Seek, talk. Both are short, around 12 minutes, and Friday is for review games.
 

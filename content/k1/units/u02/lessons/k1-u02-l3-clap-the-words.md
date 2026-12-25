@@ -3,6 +3,7 @@
 ## At a glance
 
 - Today we clap along to our family chant: one clap for every word.
+- **The one thing:** say each word with a gap, like a slow robot, and clap once on each. Don't ask how many.
 - Goal (exposure only): your child claps along with you to short chants. Nothing is scored.
 - Session A (day 1): warm-up, hook, screen time, a first round of play, talk. Session B (day 2): warm-up, Family Word Train, talk, roughly 12 minutes, then review on Friday.
 - Everything is spoken. No print today.
@@ -135,5 +136,5 @@ The bear is a robot that is learning to listen. Your child says a family chant t
 ## Everyday moments
 
 - **Meals:** clap before eating: "Time (clap) to (clap) eat (clap)."
-- **Car rides:** take turns clapping "Hi, Dad" and "Bye, house" as you pull out of the driveway.
+- **Car rides:** take turns clapping "Hi, Dad" and "Bye, house" as you set off.
 - **Story time:** in Where's Spot?, clap "Where's (clap) Spot (clap)?" before you lift each flap.

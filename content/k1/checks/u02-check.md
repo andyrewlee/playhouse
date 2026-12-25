@@ -45,7 +45,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. Hold up a circle. **Say: "What shape is this?"** *Circle!*
 
 - **On their own:** 2 of 2 finds and names it once.
-- **A little help:** right after you run your child's finger around the edge ("round and round").
+- **A little help:** right after you run your child's finger around the edge ("round and round"), or finds both but doesn't say the word yet.
 - **Not yet:** picks any shape, or calls every shape "circle".
 - **Formats:** App: tap the circle. Hands-on: Circle catcher. Everyday: points out a wheel, plate or the moon and says "circle".
 - **What next:** Secure: spot circles on walks. Not yet twice: trace round things with your child's finger and use the two most different cards.
@@ -85,7 +85,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 4. **Say: "You looked for the corners. That's how you knew!"**
 
 - **On their own:** 2 of 2 finds and names the square once.
-- **A little help:** right after you touch the corners together ("pointy, pointy, pointy, pointy").
+- **A little help:** right after you touch the corners together ("pointy, pointy, pointy, pointy"), or finds both but doesn't say the word yet.
 - **Not yet:** mixes up square and circle, or always picks the same side.
 - **Formats:** App: tap the square. Hands-on: Square or circle? Everyday: finds a square window, cracker or tile.
 - **What next:** Secure: hunt squares at home, including tipped ones. Not yet twice: use 1 square and 1 circle in the same color and trace the corners.
@@ -116,7 +116,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 3. **Say: "You put Teddy right under the box. Good hiding!"**
 
 - **On their own:** 3 of 3 placements and one position word said right.
-- **A little help:** right after you show it once with another toy.
+- **A little help:** right after you show it once with another toy, or places all 3 but doesn't say a position word yet.
 - **Not yet:** always puts Teddy in, or next to the box. "Under" often comes last.
 - **Formats:** App: drag Teddy in, on or under. Hands-on: Teddy hide and seek, or `position-cards`. Everyday: "Shoes under the bed" while tidying.
 - **What next:** Secure: use the words all day. Not yet twice: practice with their own body ("Sit on the cushion. Crawl under the table"). Next to, behind and in front come in Unit 7.
@@ -182,7 +182,7 @@ These two games put two of this unit's skills together in one task. Play each on
 4. **Say: "You named the shapes and put them in just the right places."**
 
 - **On their own:** both shapes named and both placed right.
-- **A little help:** names them after you trace a corner with your child, or places them after you show one.
+- **A little help:** names them after you trace a corner with your child, places them after you show one, or places both right without saying the names yet.
 - **Not yet:** mixes up the shapes, or puts them anywhere, even after a model.
 - **Formats:** Hands-on: shape hide and seek. App: tap the shape, then the place. Everyday: "The plate is on the table. It's a circle!"
 - **What next:** Secure alone but not mixed: in review, ask a shape name and a place word in the same turn for a week. Not yet: one shape and one place word at a time.

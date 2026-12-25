@@ -68,7 +68,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Why:** At 3, children learn shapes from clear, typical examples first, and naming them in real places adds the shape words your child needs.
 
-**Materials:** a basket for each player, two "trick" things that are round but not circles (an egg, a ball) or have corners (a square napkin), and real circles around the kitchen: jar lids, a plate, a cup bottom, the clock on the wall. You hold any coin-sized button.
+**Materials:** a basket for each player, two "trick" things that are round but not circles (a toy egg, a ball) or have corners (a square napkin), and real circles around the kitchen: jar lids, a plate, a cup bottom, the clock on the wall. You hold any coin-sized button.
 
 **Setup:** Put a blanket on the floor as the safari camp. Hide the two tricks among the circles on a low shelf.
 
@@ -124,7 +124,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 
 **Make it harder:** Draw a big chalk circle and a small chalk circle. "Jump in a circle!" Either one is right.
 
-**Safety:** Play on grass or a soft rug for "all fall down".
+**Safety:** Play on grass or a soft rug. Step or jump inside the hoop, not on its edge: it slides. If jumping ends in a tumble, use chalk or tape and step in.
 
 ---
 

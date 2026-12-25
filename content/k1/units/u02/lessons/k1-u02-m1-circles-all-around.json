@@ -35,7 +35,7 @@
       "id": "k1-u02-m1-check",
       "prompt": "on a review day, during play, lay out 4 shape cards in the usual position: 2 circles of different sizes, 1 square and 1 triangle. Say: Can you give me all the circles? Then point to one: Say: What shape is this?",
       "lookFor": "on their own, they give both circles and no other shapes, and name one \"circle.\"",
-      "ifNotYet": "Not yet looks like: your child picks one circle only, picks a square or triangle, or cannot name it. Not yet goes back to pairs of very different shapes on review days.",
+      "ifNotYet": "Not yet looks like: your child picks one circle only, or picks a square or triangle. Giving both circles without saying the word yet is a little help. Not yet goes back to pairs of very different shapes on review days.",
       "standards": ["K.G.A.2"]
     }
   ],
