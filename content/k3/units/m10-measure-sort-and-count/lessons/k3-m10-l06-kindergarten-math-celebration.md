@@ -18,7 +18,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Fifteen minutes, the night before. Count 10 cereal pieces into each of 10 paper cups. Blow up 6 balloons and write a fact on each: 2 + 3, 4 - 1, 5 - 5, 1 + 3, 3 + 2, 5 - 2. Lay the hundred chart on the floor and set out the equation cards. Make a certificate naming three things your child learned this year. Have their "I can" record page and some music they love. Keep the balloons out of reach when you're done, and throw away the pieces if one pops, because a child can choke on them.
+Fifteen minutes, the night before. Count 10 cereal pieces into each of 10 paper cups. Blow up 6 balloons and write a fact on each: 2 + 3, 4 - 1, 5 - 5, 1 + 3, 3 + 2, 5 - 2. Lay the hundred chart on the floor and set out the equation cards. Make a certificate naming three things your child learned this year. Small ones count: "lines things up to be fair" is as good as "counts to 100". Have their "I can" record page and some music they love. Keep the balloons out of reach when you're done, and throw away the pieces if one pops, because a child can choke on them.
 
 ## Questions to ask
 
@@ -74,7 +74,7 @@ Fifteen minutes, the night before. Count 10 cereal pieces into each of 10 paper 
 
 ## Day 2: Practice
 
-Day 2 opens with Fact Spin (below), then the "My Math Year" keepsake page and the app review. Within the next week or two, on a calm day, give the end-of-kindergarten readiness check, which is on the Kindergarten page. Call it a game where your child shows you everything they know.
+Day 2 opens with Fact Spin (below), then the "My Math Year" keepsake page and the app review. The last line of that page says "I can count to 100". If your child isn't there yet, change it to the number they do reach, so every word on it is true. Within the next week or two, on a calm day, give the end-of-kindergarten readiness check, which is on the Kindergarten page. Call it a game where your child shows you everything they know.
 
 ### Worksheet: My Math Year
 

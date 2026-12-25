@@ -44,6 +44,8 @@ After each unit, spend one session on the unit check, on the unit's page. The ye
 
 **Can't sit that long.** Many 5-year-olds last about five minutes. A lesson is made of short steps, so stop after any of them: two now, and the rest after a run outside or tomorrow. Let them stand, kneel or lie on the floor. They can listen that way too.
 
+**Hates the pencil.** On a math page, what counts is the number your child says. You can write it, or they can lay down a number card. Save the pencil for the lessons about writing numbers and for handwriting time.
+
 **Can't.** Give one hint. If that isn't enough, show them, do one together, and let them do an easy one to finish. Then use "If your child needs more support" in the lesson. "If not yet", near its end, tells you whether to repeat it or go on.
 
 **Already knows it.** Play the lesson's "Quick check" first. If they get all of it on their own, skip the steps, play one of the lesson's games or an idea from "If your child is ready for more", and take the next lesson tomorrow.

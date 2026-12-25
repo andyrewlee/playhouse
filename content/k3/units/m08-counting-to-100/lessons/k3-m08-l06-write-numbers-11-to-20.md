@@ -92,6 +92,7 @@ On day 2, do one row of each number on the numeral writing page, then the worksh
 
 - Put a green dot where each digit starts and let your child trace your number before writing their own.
 - Keep the double ten frame built next to your child while they write, so they can look from the full ten to the 1.
+- If the hand gets tired, your child makes the number from two cards, a 1 and a 6 for sixteen, then writes just one or two in the salt.
 - Work on 11 to 15 for a few days before adding 16 to 20.
 
 ## If your child is ready for more

@@ -25,7 +25,7 @@ Ten minutes. Print two full hundred charts. Leave one whole. Cut the other into 
 - **Ask, don't tell:** "Which strip do you think goes after the one that ends in 40? Why?" "How do you know 52 is right under 42?" Then a mistake to catch: "Teddy says the number under 15 is 16. Is Teddy right?"
 - **If your child is stuck:** Put your finger on a row: "Read across: forty-one, forty-two. What comes next?" For a column: "Look at the end of each number in this column. What stays the same?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you know?" or "Can you find it another way on the chart?" Then somewhere new: "This book has 32 pages. Where is 32 on our chart?"
-- **Come back to it:** Two days later, mix up three of the cut strips and let your child put them in order. Next week, look at elevator buttons or house numbers on your street and ask what number comes next.
+- **Come back to it:** Two days later, mix up three of the cut strips and let your child put them in order. Next week, open a book anywhere, read the page number and ask what the next page will be.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
@@ -151,4 +151,4 @@ Take turns. The riddler secretly picks a number and gives one clue at a time: "I
 
 ## Connect to life
 
-In a lift or an apartment building, read the floor buttons and notice which way they go. On a walk, read the house numbers and guess the next one before you reach it. When your child is reading a picture book, find its last page number and then find that number on their chart.
+In a lift or an apartment building, read the floor buttons and notice which way they go. On a walk, read the house numbers and guess the next one before you reach it. On many streets one side skips a number each time (12, 14, 16), so let your child catch that. When your child is reading a picture book, find its last page number and then find that number on their chart.

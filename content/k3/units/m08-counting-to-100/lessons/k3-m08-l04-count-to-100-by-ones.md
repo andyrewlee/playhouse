@@ -67,7 +67,7 @@ Five minutes. Lay the hundred chart flat. Pick a small toy to be the elevator (a
 
 ### Step 5. Time it: one more ride against the clock (2 min)
 
-**Do:** Start the timer, and your child counts from 1 to 100 out loud while the elevator rides. You join only at a stuck floor if they need help. Write the time on a sticky note on the chart.
+**Do:** If one long ride was plenty today, save this one for tomorrow. Otherwise start the timer, and your child counts from 1 to 100 out loud while the elevator rides. You join only at a stuck floor if they need help. Write the time on a sticky note on the chart.
 
 > **Say:** "Let's see how long it takes to ride all 100 floors. Next week we'll try to beat it."
 

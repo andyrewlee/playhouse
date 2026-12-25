@@ -119,7 +119,7 @@ Tick the score as you go.
 - *Score (tick one):*
   - ☐ **2**: Picks 19 and explains (more extra ones, or counted).
   - ☐ **1**: Picks 19 but can't say why.
-  - ☐ **0**: Picks 13.
+  - ☐ **0**: Picks 15.
 
 **09.** Show two groups of 12 arranged differently (one on a frame, one in a pile). 'More, fewer or the same?'
 - *You need:* 24 counters

@@ -73,7 +73,7 @@ These games are for play time, on top of the 15-minute lessons. Pick one or two 
 1. Two or more players stand in a line. The leader calls a move: stomp, clap, jump or spin.
 2. The first player does the move and shouts "10!", the next does it and shouts "20!", and so on down the line and back, by tens to 100.
 3. The player who says 100 gets to be the next leader and picks the move and the voice: a whisper, a giant voice or a robot voice.
-4. A player who says the wrong ten (or "tenty") sits down for one round and cheers. The last player who has never sat down wins.
+4. If someone says the wrong ten (or "tenty"), everybody shouts the right one together and the line carries on. Count the rescues. You all win when you get to 100 with fewer rescues than last time.
 5. End by asking: "How many tens did we stomp to get to 100?"
 
 **What your child learns:** They count by tens to 100, which helps them see how our number system is built from tens. (K.CC.A.1)

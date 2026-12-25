@@ -123,7 +123,7 @@
     "screens": [
       {
         "type": "equation",
-        "say": "Quick facts! How fast can you say it?",
+        "say": "Fact party! What's the answer?",
         "a": 2,
         "b": 3,
         "op": "+",
@@ -136,7 +136,7 @@
       },
       {
         "type": "equation",
-        "say": "Quick facts! How fast can you say it?",
+        "say": "Fact party! What's the answer?",
         "a": 4,
         "b": 1,
         "op": "-",
@@ -149,33 +149,33 @@
       },
       {
         "type": "equation",
-        "say": "Quick facts! How fast can you say it?",
+        "say": "Fact party! What's the answer?",
         "a": 1,
         "b": 3,
         "op": "+",
         "options": [3, 4, 5],
         "answer": 4,
         "hints": [
-          "What is the first number?",
+          "Can you turn it around and start at 3?",
           "Hold up 1 finger, then put up 3 more."
         ]
       },
       {
         "type": "equation",
-        "say": "Quick facts! How fast can you say it?",
+        "say": "Fact party! What's the answer?",
         "a": 5,
         "b": 2,
         "op": "-",
         "options": [2, 3, 4],
         "answer": 3,
         "hints": [
-          "What is the first number?",
+          "2 and what make 5?",
           "Hold up 5 fingers, then fold down 2."
         ]
       },
       {
         "type": "equation",
-        "say": "Quick facts! How fast can you say it?",
+        "say": "Fact party! What's the answer?",
         "a": 0,
         "b": 5,
         "op": "+",
@@ -188,7 +188,7 @@
       },
       {
         "type": "equation",
-        "say": "Quick facts! How fast can you say it?",
+        "say": "Fact party! What's the answer?",
         "a": 3,
         "b": 3,
         "op": "-",
