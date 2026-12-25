@@ -74,30 +74,37 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A good line of fit follows the direction of the dots, with about as many above it as below it all along its length. The miss is the actual value minus the line's value. Smaller misses mean a closer fit.", "show": [{"text": "Follow the direction of the dots"}, {"text": "About half above, half below, all along"}, {"text": "Miss = actual − line's value"}, {"text": "Smaller misses: closer fit"}]},
       {
         "type": "choose",
-        "say": "Which line fits the femur data better? Line A has 4 dots above it and 4 below, with misses of 1 or 2 cm. Line B has all 8 dots above it, with misses up to 12 cm.",
-        "options": [{"text": "Line B"}, {"text": "They fit equally well"}, {"text": "Line A"}],
+        "say": "Two lines are drawn for the same 8 dots. Line A: 4 dots above and 4 below, mixed all along it. Line B: 4 dots above it at the left end and 4 below it at the right end. What is true?",
+        "options": [
+          {"text": "They fit equally well, because both have 4 above and 4 below."},
+          {"text": "Line B is too low and should move up."},
+          {"text": "Line A fits better. Line B has the wrong slope."},
+          {"text": "Line B fits better, because its dots are in groups."}
+        ],
         "answer": 2,
         "hints": [
-          "A good line has dots on both sides of it. Which line has dots only on one side?",
-          "Compare the sizes of the misses too. Which line's dots are closer to it?"
+          "Where are Line B's dots: mixed, or at the two ends?",
+          "Lay a pencil on the table as Line B. Would sliding it or turning it help?"
         ]
       },
       {
-        "type": "equation",
-        "say": "The line predicts a height of 185 cm, but the person is 187 cm tall. How many cm above the line is the dot?",
-        "a": 187,
-        "b": 185,
-        "op": "-",
-        "options": [2, 3, 372],
-        "answer": 2,
+        "type": "choose",
+        "say": "A line gives a height of 185 cm for a 46 cm thigh bone. The real person is 182 cm tall. What is the miss?",
+        "options": [
+          {"text": "3 cm: the dot is above the line"},
+          {"text": "−3 cm: the dot is below the line"},
+          {"text": "3 cm: the line is below the dot"},
+          {"text": "−4 cm: the dot is below the line"}
+        ],
+        "answer": 1,
         "hints": [
-          "The miss is the actual height minus the line's height. Which number is the actual height?",
-          "Subtract the line's height from the actual height."
+          "Which number is the actual height, and which is the line's?",
+          "What is actual minus line? Is the dot above or below?"
         ]
       },
       {
@@ -119,22 +126,58 @@
       },
       {
         "type": "choose",
-        "say": "The sizes of Line A's misses add to 12 cm and the sizes of Line C's misses add to 32 cm, for the same 8 dots. What does that tell you?",
-        "options": [{"text": "Line C fits the dots more closely"}, {"text": "Line A fits the dots more closely"}, {"text": "You can't compare lines by their misses"}],
-        "answer": 1,
+        "say": "Three lines are tried on the same dots. Which one fits best?",
+        "options": [
+          {"text": "Line P: misses +4, +5, +3, +6"},
+          {"text": "Line Q: misses −6, −2, +2, +6"},
+          {"text": "Line R: misses +1, −2, +2, −1"},
+          {"text": "Line S: misses −3, −3, −2, −4"}
+        ],
+        "answer": 2,
         "hints": [
-          "Is a big total miss a sign that the dots are near the line or far from it?",
-          "The smaller the total of the misses, the closer the dots are to the line."
+          "How big are the misses for each line if you ignore the signs?",
+          "Which lines have dots on both sides, mixed all along?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which data set should NOT be modeled with a straight line?",
-        "options": [{"text": "Braking distances 5, 20, 45, 80, 125 feet as the speed goes up by 10 mph each time"}, {"text": "Temperatures 68, 66, 62, 59, 55 °F as the elevation goes up by 1,000 feet each time"}, {"text": "Battery 100, 88, 75, 64, 51 percent as the hours go up by 1 each time"}],
-        "answer": 0,
+        "say": "For which data would a straight line be a poor model? Tap every one.",
+        "options": [
+          {"text": "Braking distance: 5, 20, 45, 80, 125 feet, for each 10 mph more"},
+          {"text": "Temperature: 68, 66, 62, 59, 55 °F, for each 1,000 feet higher"},
+          {"text": "Area of a square: 1, 4, 9, 16, 25, for each 1 cm more on a side"},
+          {"text": "Battery: 100, 88, 75, 64, 51 percent, for each hour more"}
+        ],
+        "answer": [0, 2],
         "hints": [
-          "Find the jumps in each list. Which list's jumps are about the same each time, and which list's keep growing?",
-          "A straight line fits jumps that are about equal. Growing jumps make a curve."
+          "What are the jumps in each list?",
+          "Which jumps stay about the same, and which keep growing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A line of fit goes through (40, 170) and (48, 190). What height does it give at 44?",
+        "options": [{"text": "174"}, {"text": "175"}, {"text": "185"}, {"text": "180"}],
+        "answer": 3,
+        "hints": [
+          "How much does the line rise from 40 to 48?",
+          "Where is 44 between those two? So how far has the line risen?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Omar fits a line to his dots. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "I plot the dots. They look like a straight band."},
+          {"text": "I draw the line through the first dot and the last dot."},
+          {"text": "I count: 1 dot is above the line and 5 are below."},
+          {"text": "I call it a good fit, because it touches two dots."}
+        ],
+        "wrong": 1,
+        "fix": {"text": "The first and last dots may be off the pattern. A good line has about as many dots above as below, all along it."},
+        "hints": [
+          "What are the rules for a good line of fit? Is touching dots one of them?",
+          "Where did the line go wrong: before the counting or after it?"
         ]
       },
       {

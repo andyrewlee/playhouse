@@ -82,72 +82,88 @@
         "say": "Sort these survey questions: does the answer give categorical data or numerical data?",
         "bins": [{"text": "Categorical"}, {"text": "Numerical"}],
         "items": [
-          {"text": "Do you have a dog?", "bin": 0},
-          {"text": "How many minutes did you walk today?", "bin": 1},
-          {"text": "How do you get to school: walk, bike, car or bus?", "bin": 0},
           {"text": "How tall are you in cm?", "bin": 1},
-          {"text": "Do you play an instrument?", "bin": 0},
-          {"text": "How many books did you read this year?", "bin": 1}
+          {"text": "How do you get to school?", "bin": 0},
+          {"text": "Do you have a dog?", "bin": 0},
+          {"text": "What is your zip code?", "bin": 0},
+          {"text": "How many books did you read this year?", "bin": 1},
+          {"text": "How many minutes did you walk today?", "bin": 1}
         ],
         "hints": [
-          "Does the answer put the person in a group, or give a number you could average?",
-          "Yes or no and a choice of types are groups. Minutes, heights and counts are numbers."
+          "Does the answer put the person in a group, or measure something?",
+          "Would the average of the answers mean anything?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "A street survey asks two things: has a dog, and walks most days. Put each person in the right cell.",
+        "items": [
+          {"text": "Ana: dog, walks"},
+          {"text": "Ben: dog, doesn't walk"},
+          {"text": "Cam: no dog, walks"},
+          {"text": "Dee: no dog, doesn't walk"}
+        ],
+        "spots": [
+          {"text": "No dog, doesn't walk"},
+          {"text": "Dog, doesn't walk"},
+          {"text": "Dog and walks"},
+          {"text": "No dog, walks"}
+        ],
+        "answer": [2, 1, 3, 0],
+        "hints": [
+          "Read both answers. Which row fits? Which column?",
+          "How many cells can one person be in?"
         ]
       },
       {
         "type": "choose",
-        "say": "In the table of adults on one street, the cell in the Has a dog row and the Walks most days column says 9. What does it mean?",
-        "options": [{"text": "9 adults have a dog"}, {"text": "9 adults have a dog and walk at least 30 minutes most days"}, {"text": "9 adults walk most days"}],
-        "answer": 1,
-        "hints": [
-          "A cell is where a row and a column meet. Does it count people who fit one description, or both?",
-          "Read the row label and the column label together. The cell counts people who fit both."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "In the row for students who live close to school, 24 students walk or bike and the row total is 30. How many students in that row ride in a car or bus?",
-        "a": 30,
-        "b": 24,
-        "op": "-",
-        "options": [6, 16, 54],
-        "answer": 6,
-        "hints": [
-          "Every student in the row either walks or bikes, or rides. The row total counts both groups. What's missing?",
-          "Take the walkers and bikers away from the row total."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "In the Has a dog row, 9 adults walk most days and 2 adults don't. What is the row total?",
-        "a": 9,
-        "b": 2,
-        "op": "+",
-        "options": [7, 11, 18],
-        "answer": 11,
-        "hints": [
-          "The row total counts everyone in the row. Which cells are in the row?",
-          "Add the two cells in the row."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A table of 80 students has row totals of 30 and 50, and column totals of 32 and 48. How can you check the table?",
-        "options": [{"text": "All four totals should add up to 80"}, {"text": "Each row total should equal a column total"}, {"text": "The row totals and the column totals should each add up to 80"}],
+        "say": "Row: 24 students who live close walk or bike, and the row total is 30. Column: 32 students walk or bike in all. How many who live far away walk or bike?",
+        "options": [{"text": "6"}, {"text": "2"}, {"text": "8"}, {"text": "56"}],
         "answer": 2,
         "hints": [
-          "Each student is counted once in a row total and once in a column total. What should each set of totals add up to?",
-          "Try it: add the two row totals, then add the two column totals. What do you get each time?"
+          "Which total counts everyone who walks or bikes?",
+          "How many of those live close? So who is left?"
         ]
       },
       {
         "type": "choose",
-        "say": "The table shows 9 dog owners who walk most days and only 2 people without dogs who walk most days. There are 11 dog owners and 9 people without dogs. Why can't you compare the 9 and the 2 by themselves?",
-        "options": [{"text": "The two groups are different sizes, so you need to compare shares of each group"}, {"text": "You can: 9 is bigger, so that's the whole story"}, {"text": "Two-way tables can't show anything about walking"}],
+        "say": "A table of 80 students has a row total of 30 and a column total of 32. The cell where they cross is 24. What is in the opposite cell (the other row and the other column)?",
+        "options": [{"text": "26"}, {"text": "42"}, {"text": "48"}, {"text": "18"}],
+        "answer": 1,
+        "hints": [
+          "What are the other row total and the other column total?",
+          "How much of the other row is already in the first column?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Eli makes a two-way table for 20 people. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "9 have a dog and walk. 2 have a dog and don't walk."},
+          {"text": "2 have no dog and walk. 7 have no dog and don't walk."},
+          {"text": "Row totals: 9 + 2 = 11 and 2 + 7 = 9."},
+          {"text": "Grand total: 11 + 9 + 11 + 9 = 40."}
+        ],
+        "wrong": 3,
+        "fix": {"text": "The rows alone add to 20, and so do the columns alone. Adding both counts every person twice."},
+        "hints": [
+          "How many people were asked?",
+          "What do the row totals count? Who is counted again in the column totals?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "9 of the 11 dog owners walk most days. 2 of the 9 people without dogs do. Why can't you just compare 9 with 2?",
+        "options": [
+          {"text": "The groups are different sizes, so compare parts of each group."},
+          {"text": "You can: 9 is bigger, so nothing else matters."},
+          {"text": "You must add them first, to get 11 walkers."},
+          {"text": "Walking is numerical, so it can't go in a table."}
+        ],
         "answer": 0,
         "hints": [
-          "Are there the same number of dog owners as people without dogs?",
-          "A fair comparison asks what part of each group walks, such as 9 out of 11 against 2 out of 9."
+          "Were there the same number of people in each group?",
+          "If there were 100 dog owners and 5 others, would the counts be a fair fight?"
         ]
       },
       {

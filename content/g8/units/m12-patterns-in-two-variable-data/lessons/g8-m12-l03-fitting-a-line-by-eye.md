@@ -103,7 +103,7 @@ Your child works the printed page, which has the femur card and plot with Line A
 
 **Answer key:** 1. 4 dots are above (the ones with + misses). The sizes add to 12 cm, so the average miss is 12 ÷ 8 = 1.5 cm. 2. No. Most dots are above it, so it should move up (or tilt) until the dots are about evenly split. 3. Not steep enough. The dots rise faster than the line, so the line should tilt up more. 4. Line P misses: 0, +1, 0, +2, +1, +2; total 6, and no dot is below it, so it's a little low. Line Q misses: −1, 0, −1, +1, 0, +1; total 4, with dots on both sides. Line Q fits better. 5. From 40 to 48 is 8 cm, and the line rises from 168 to 196, which is 28 cm. 28 ÷ 8 = 3.5 cm per cm of femur. 6. 44 cm: 180 cm. 47 cm: halfway between 185 and 190, so 187.5 cm. 7. Not always. The first and last dots may sit above or below the pattern, leaving most dots on one side. The best line balances all the dots. 8. No. The other nine dots make a straight band (about 4 minutes per mile); pulling the line toward one unusual dot makes it miss the rest. Fit the pattern and mention the outlier separately. 9. No. The jumps (3, 5, 7, 9) grow, so the dots curve upward, and a straight line would miss in a pattern: too high in the middle and too low at the ends. 10. Answers vary. For example, (1, 3), (2, 6), (3, 7), (4, 10), (5, 11), with a good line giving 3.5, 5.5, 7.5, 9.5, 11.5 (total miss 2.5) and a low line giving 2, 4, 6, 8, 10 (total 7).
 
-The app game asks your child to slide a line until the misses balance, like the tug-of-war in Step 2. Play it (about 8 minutes) after the page.
+The app game asks your child to judge lines, find a miss and choose the better fit, like Steps 3 and 4. Play it (about 8 minutes) after the page.
 
 ## If your child needs more support
 

@@ -77,82 +77,99 @@
     "screens": [
       {"type": "show", "say": "A line of fit has an equation y = mx + b. The slope m tells how much y tends to change for each extra 1 of x. The intercept b is the line's value when x is 0, which may or may not make sense. Predict only inside the data.", "show": [{"text": "y = mx + b"}, {"text": "Slope: change in y for each extra 1 in x"}, {"text": "Intercept: the line's y when x is 0"}, {"text": "Predict inside the range of the data"}]},
       {
-        "type": "equation",
-        "say": "In a model for used bikes, the price drops 15 dollars for each year of age. How many dollars does it drop over 6 years?",
-        "a": 15,
-        "b": 6,
-        "op": "×",
-        "options": [21, 90, 150],
-        "answer": 90,
-        "hints": [
-          "The price drops the same amount each year. Is that adding the drop once, or once for each year?",
-          "Multiply the drop for one year by the number of years."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "The model starts at 240 dollars for a new bike. The older bike's price is 90 dollars less than that. What price does the model predict?",
-        "a": 240,
-        "b": 90,
-        "op": "-",
-        "options": [150, 160, 330],
-        "answer": 150,
-        "hints": [
-          "Is the older bike's price more or less than the starting price?",
-          "Subtract the drop from the starting price."
-        ]
-      },
-      {
         "type": "choose",
-        "say": "A model for crickets is T = 0.25c + 40, where c is chirps per minute and T is the temperature in °F. What does the 0.25 mean?",
-        "options": [{"text": "Crickets chirp 0.25 times each minute"}, {"text": "Each extra chirp per minute goes with a temperature about 0.25 °F warmer"}, {"text": "The temperature is 0.25 °F when crickets are silent"}],
-        "answer": 1,
-        "hints": [
-          "The slope is the number multiplied by c. It tells how T changes when c goes up by 1.",
-          "Slope has both units: degrees of temperature for each chirp per minute. Which sentence describes a change?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A line of fit goes through (100, 65) and (180, 85), with chirps per minute across and temperature up. What is its slope?",
-        "options": [{"text": "4 °F per chirp per minute"}, {"text": "20 °F per chirp per minute"}, {"text": "0.25 °F per chirp per minute"}],
-        "answer": 2,
-        "hints": [
-          "Slope is the change in temperature divided by the change in chirps. How much does each one change between the two points?",
-          "The temperature goes up 20 degrees while the chirps go up 80. Divide 20 by 80."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A femur model from adult data is h = 2.5f + 70, in cm. What can you say about its intercept, 70?",
-        "options": [{"text": "It is the line's height at a femur of 0 cm, which has no real meaning here"}, {"text": "Every adult is at least 70 cm tall because of it"}, {"text": "It means each cm of femur adds 70 cm of height"}],
+        "say": "A model for used bikes is price = −15 × age + 240. What do the numbers mean?",
+        "options": [
+          {"text": "A new bike costs about $240 and loses about $15 each year."},
+          {"text": "A new bike costs about $15 and gains $240 each year."},
+          {"text": "A bike costs $15 less than $240, whatever its age."},
+          {"text": "A bike loses about $240 every 15 years."}
+        ],
         "answer": 0,
         "hints": [
-          "The intercept is the value of h when f is 0. Can a person have a femur of 0 cm?",
-          "The data come from femurs of about 36 to 50 cm. Is 0 anywhere near that?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "A camp's water model goes up 12 gallons for each camper. After you take away the starting amount, 600 gallons are left. About how many campers does that stand for?",
-        "a": 600,
-        "b": 12,
-        "op": "÷",
-        "options": [50, 588, 7200],
-        "answer": 50,
-        "hints": [
-          "Each camper goes with the same number of gallons. How many groups of that size fit into the gallons that are left?",
-          "Divide the gallons that are left by the gallons for each camper."
+          "What does the model give for a bike that is 0 years old?",
+          "What changes when the age goes up by 1?"
         ]
       },
       {
         "type": "choose",
-        "say": "The cricket model came from chirp rates between 80 and 200 per minute. Which prediction is the riskiest to trust?",
-        "options": [{"text": "The temperature at 150 chirps per minute"}, {"text": "The temperature at 120 chirps per minute"}, {"text": "The temperature at 400 chirps per minute"}],
+        "say": "A model for used bikes is price = −15 × age + 240. About how old is a bike that sells for $150?",
+        "options": [{"text": "10 years"}, {"text": "16 years"}, {"text": "6 years"}, {"text": "90 years"}],
         "answer": 2,
         "hints": [
-          "Which chirp rate is outside the range of the data the model came from?",
-          "A pattern may change outside the data. Which chirp rate is far beyond the highest one measured?"
+          "How far has the price dropped from the start?",
+          "How many years does it take to drop that much?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A model for crickets is T = 0.25c + 40, with c chirps per minute and T in °F. One night a cricket chirps 20 more times per minute than the night before. What does the model say?",
+        "options": [
+          {"text": "It is about 20 °F warmer."},
+          {"text": "It is about 45 °F warmer."},
+          {"text": "It is about 80 °F warmer."},
+          {"text": "It is about 5 °F warmer."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What does 1 more chirp per minute do to T?",
+          "Does the 40 change from one night to the next?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A line of fit goes through (2, 60) and (6, 80), with hours studied across and test score up. What is its equation?",
+        "options": [
+          {"text": "score = 0.2 × hours + 60"},
+          {"text": "score = 5 × hours + 60"},
+          {"text": "score = 5 × hours + 50"},
+          {"text": "score = 20 × hours + 40"}
+        ],
+        "answer": 2,
+        "hints": [
+          "How much does the score go up for each extra hour?",
+          "Where is the line at 0 hours? Is that one of the two points?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "In which stories does the intercept make sense, and in which does it only place the line?",
+        "bins": [{"text": "Makes sense"}, {"text": "Only places the line"}],
+        "items": [
+          {"text": "Thigh bone: height = 2.5 × bone + 70", "bin": 1},
+          {"text": "Phone: battery = −12 × hours + 100", "bin": 0},
+          {"text": "Bikes: price = −15 × age + 240", "bin": 0},
+          {"text": "Taxi: cost = 2 × miles + 4", "bin": 0},
+          {"text": "Crickets: temperature = 0.25 × chirps + 40", "bin": 1}
+        ],
+        "hints": [
+          "What does each model give when x is 0?",
+          "Could x really be 0 in this story? Is that anywhere near the data?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A camp's model is water = 12 × campers + 150 gallons a day. The tank holds 870 gallons. How many campers can it serve for a day?",
+        "options": [{"text": "72"}, {"text": "60"}, {"text": "85"}, {"text": "10,590"}],
+        "answer": 1,
+        "hints": [
+          "How much water is used before any campers come?",
+          "How much is left for the campers? How many times does one camper's share fit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The cricket model T = 0.25c + 40 came from 80 to 200 chirps per minute. Which uses are safe? Tap every one.",
+        "options": [
+          {"text": "the temperature at 150 chirps"},
+          {"text": "the chirps at 75 °F"},
+          {"text": "the temperature at 400 chirps"},
+          {"text": "the chirps at 20 °F"}
+        ],
+        "answer": [0, 1],
+        "hints": [
+          "Which chirp rates did the data cover? What temperatures go with those?",
+          "For each one, are you inside the data or outside it?"
         ]
       },
       {

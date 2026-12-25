@@ -84,22 +84,26 @@
       {"type": "show", "say": "A scatter plot shows paired data: one dot for each pair. If the dots tend to rise from left to right, the association is positive. If they tend to fall, it is negative. A shapeless cloud means no association.", "show": [{"text": "One dot for each pair (x, y)"}, {"text": "Dots tend to rise: positive"}, {"text": "Dots tend to fall: negative"}, {"text": "Shapeless cloud: no association"}]},
       {
         "type": "choose",
-        "say": "On a scatter plot of daily temperature and ice pops sold, there is a dot at (86, 36). What does it mean?",
-        "options": [{"text": "On a 36°F day, the snack bar sold 86 ice pops"}, {"text": "The snack bar sold 86 ice pops in 36 days"}, {"text": "On an 86°F day, the snack bar sold 36 ice pops"}],
+        "say": "On a scatter plot of daily temperature (across) and ice pops sold (up), there is a dot at (86, 36). The dot for the day before is at (84, 38). What do the two dots say?",
+        "options": [
+          {"text": "It was hotter on the second day, and more ice pops were sold."},
+          {"text": "36 ice pops cost $86, and 38 cost $84."},
+          {"text": "It was 2 degrees hotter on the second day, but 2 fewer ice pops were sold."},
+          {"text": "The plot must be wrong, because hotter days always sell more."}
+        ],
         "answer": 2,
         "hints": [
-          "The first number tells how far right the dot is. Which variable is on the horizontal axis?",
-          "The temperature is on the horizontal axis and the ice pops are on the vertical axis. Read the pair in that order."
+          "Which number in each pair is the temperature?",
+          "How did each number change from one day to the next? Does a trend promise every day?"
         ]
       },
       {
-        "type": "choose",
-        "say": "Here are five pairs: (1, 30), (2, 26), (3, 25), (4, 20), (5, 17). What kind of association do they show?",
-        "options": [{"text": "Positive association"}, {"text": "Negative association"}, {"text": "No association"}],
-        "answer": 1,
+        "type": "model",
+        "say": "Five students gave their hours of practice and their mistakes in a song: (1, 9), (2, 7), (4, 6), (5, 3), (6, 4). Plot them, with hours across and mistakes up.",
+        "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 9}, {"x": 2, "y": 7}, {"x": 4, "y": 6}, {"x": 5, "y": 3}, {"x": 6, "y": 4}]},
         "hints": [
-          "Read the second numbers from left to right. Do they mostly go up, mostly go down, or jump around?",
-          "As the first number grows, the second number shrinks. Which word names that kind of pattern?"
+          "Which number tells how far right to go?",
+          "Take one student at a time. How many hours? Then how many mistakes up?"
         ]
       },
       {
@@ -107,49 +111,60 @@
         "say": "Sort each pair of variables by the association you would expect.",
         "bins": [{"text": "Positive"}, {"text": "Negative"}, {"text": "None"}],
         "items": [
-          {"text": "Hours of typing practice and typing speed", "bin": 0},
-          {"text": "A car's age and its resale value", "bin": 1},
-          {"text": "Shoe size and birth month", "bin": 2},
-          {"text": "Outdoor temperature in winter and the heating bill", "bin": 1},
           {"text": "Number of people in a family and the weekly grocery bill", "bin": 0},
-          {"text": "Height and the last digit of a phone number", "bin": 2}
+          {"text": "A car's age and what it is worth", "bin": 1},
+          {"text": "Height and the last digit of a phone number", "bin": 2},
+          {"text": "Outdoor temperature in winter and the heating bill", "bin": 1},
+          {"text": "Hours of typing practice and typing speed", "bin": 0},
+          {"text": "An adult's shoe size and birth month", "bin": 2}
         ],
         "hints": [
-          "For each pair, ask: when the first one goes up, does the second tend to go up, go down, or do nothing in particular?",
-          "Older cars are worth less, and colder days need more heat. Birth months and phone digits have nothing to do with size."
+          "When the first one goes up, what does the second one tend to do?",
+          "Would knowing the first one help you guess the second at all?"
         ]
       },
       {
         "type": "choose",
-        "say": "The temperature and ice pop data show a positive association. Which sentence describes it correctly?",
-        "options": [{"text": "On hotter days, the snack bar tended to sell more ice pops"}, {"text": "Every hotter day sold more ice pops than every cooler day"}, {"text": "Selling ice pops makes the weather hotter"}],
-        "answer": 0,
+        "say": "Which scatter plot shows a negative association?",
+        "options": [
+          {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 1, "y": 2}, {"x": 2, "y": 1}, {"x": 3, "y": 4}, {"x": 5, "y": 5}, {"x": 7, "y": 7}]}},
+          {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 1, "y": 7}, {"x": 2, "y": 5}, {"x": 3, "y": 6}, {"x": 5, "y": 3}, {"x": 7, "y": 2}]}},
+          {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 1, "y": 3}, {"x": 2, "y": 7}, {"x": 4, "y": 1}, {"x": 5, "y": 7}, {"x": 7, "y": 4}]}}
+        ],
+        "answer": 1,
         "hints": [
-          "Look for a day that broke the pattern: the 84° day sold 38 pops and the 86° day sold 36. Can the pattern say every?",
-          "An association describes what tends to happen. It doesn't promise every case, and it doesn't say which one causes the other."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "On a cool day the snack bar sold 25 ice pops, and on a hot day it sold 48. How many more did it sell on the hot day?",
-        "a": 48,
-        "b": 25,
-        "op": "-",
-        "options": [13, 23, 73],
-        "answer": 23,
-        "hints": [
-          "To find how many more, do you add the two amounts or find the difference?",
-          "Subtract the smaller number of pops from the larger number."
+          "Read each cloud from left to right. What do the dots tend to do?",
+          "In a negative association, what goes with bigger numbers across: bigger numbers up, or smaller ones?"
         ]
       },
       {
         "type": "choose",
-        "say": "Two students both studied for 1 hour, and one scored 60 while the other scored 68. How do they show up on a scatter plot of hours and scores?",
-        "options": [{"text": "As one dot halfway between them"}, {"text": "They can't both be shown, so one must be left out"}, {"text": "As two dots, one straight above the other"}],
+        "say": "Which sentences are fair to say about a positive association between temperature and ice pops sold? Tap every one.",
+        "options": [
+          {"text": "On hotter days, the snack bar tended to sell more ice pops."},
+          {"text": "Every hotter day sold more than every cooler day."},
+          {"text": "Selling more ice pops makes the day hotter."},
+          {"text": "Some hotter days may sell fewer than some cooler ones."}
+        ],
+        "answer": [0, 3],
+        "hints": [
+          "Does a trend promise what every single dot will do?",
+          "Does a plot tell you which thing causes the other?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kids who own more books tend to run faster. What is the best explanation?",
+        "options": [
+          {"text": "Owning books makes your legs stronger."},
+          {"text": "Running fast makes people buy books."},
+          {"text": "Older kids tend to have both more books and faster legs."},
+          {"text": "The data must be wrong, because books and running have nothing in common."}
+        ],
         "answer": 2,
         "hints": [
-          "Each student is one pair, and each pair gets its own dot. Where does each of these dots go across?",
-          "Both dots are at the same place across, but at different heights."
+          "Could a third thing make both numbers bigger?",
+          "What changes as a child goes from 5 to 13?"
         ]
       },
       {

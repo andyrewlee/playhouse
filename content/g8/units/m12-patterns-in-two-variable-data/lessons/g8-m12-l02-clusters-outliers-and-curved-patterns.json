@@ -83,12 +83,12 @@
       {"type": "show", "say": "To describe a scatter plot, give its direction, its form, its strength, and any clusters or outliers. A linear pattern changes by about the same amount for each equal step; a curved one doesn't.", "show": [{"text": "Direction: positive, negative or none"}, {"text": "Form: linear or nonlinear"}, {"text": "Strength: strong or weak"}, {"text": "Unusual: clusters and outliers"}]},
       {
         "type": "choose",
-        "say": "These pairs show a strong positive pattern except for one point: (1, 12), (2, 15), (3, 17), (4, 21), (5, 4), (6, 27). Which point is the outlier?",
-        "options": [{"text": "(5, 4)"}, {"text": "(6, 27)"}, {"text": "(1, 12)"}],
-        "answer": 0,
+        "say": "The dots climb steadily except for one: (1, 12), (2, 15), (3, 17), (4, 21), (5, 4), (6, 27). About where would the outlier be if it followed the pattern?",
+        "options": [{"text": "(5, 4)"}, {"text": "(5, 17)"}, {"text": "(5, 24)"}, {"text": "(4, 21)"}],
+        "answer": 2,
         "hints": [
-          "The second numbers go up by about 3 each time. Which one breaks that steady climb?",
-          "Between the point at 4 and the point at 6, the second number should be about 24. Which point is far from that?"
+          "Which dot is far from the rest?",
+          "What comes just before it and just after it? What is halfway between?"
         ]
       },
       {
@@ -110,45 +110,56 @@
       },
       {
         "type": "choose",
-        "say": "A geyser's plot has two clusters: short eruptions with waits near 55 minutes, and long eruptions with waits near 85 minutes. An eruption that lasted 4 and a half minutes just ended. What wait should a ranger predict?",
-        "options": [{"text": "About 55 minutes"}, {"text": "About 20 minutes"}, {"text": "About 85 minutes"}],
-        "answer": 2,
-        "hints": [
-          "Is a 4 and a half minute eruption a short one or a long one?",
-          "Long eruptions belong to the cluster on the right. What waits does that cluster have?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Plot A's dots all sit within 1 unit of a straight line. Plot B's dots rise overall but sit up to 10 units away from the line. Which sentence is right?",
-        "options": [{"text": "Plot B shows a stronger association than plot A"}, {"text": "Plot A shows a stronger association than plot B"}, {"text": "Both are equally strong because both rise"}],
+        "say": "A geyser's eruptions make two clusters: short ones, then waits near 55 minutes, and long ones, then waits near 85 minutes. A long eruption just ended. Why is \"about 70 minutes\" a poor prediction?",
+        "options": [
+          {"text": "70 is too long for any geyser."},
+          {"text": "Almost no real wait is near 70."},
+          {"text": "70 is the average, and averages are never right."},
+          {"text": "The waits have nothing to do with the eruptions."}
+        ],
         "answer": 1,
         "hints": [
-          "Strength is about how close the dots are to the pattern. Which plot's dots hug the line?",
-          "Dots packed tightly around a line make a strong association. Dots scattered far away make a weak one."
+          "Where are the dots on the plot? Are there any in the gap?",
+          "Which cluster does this eruption belong to?"
         ]
       },
       {
         "type": "choose",
-        "say": "A student lives 2 miles from school, but the commute takes 40 minutes, far above everyone else. What should you do with that point?",
-        "options": [{"text": "Erase it, because it doesn't fit the pattern"}, {"text": "Move it closer to the other dots"}, {"text": "Keep it, point it out as an outlier, and look for a reason"}],
-        "answer": 2,
+        "say": "Which plot shows the strongest association?",
+        "options": [
+          {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 1}, {"x": 2, "y": 6}, {"x": 4, "y": 3}, {"x": 5, "y": 9}, {"x": 7, "y": 6}, {"x": 8, "y": 10}]}},
+          {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 7}, {"x": 2, "y": 6}, {"x": 4, "y": 5}, {"x": 5, "y": 5}, {"x": 7, "y": 4}, {"x": 8, "y": 3}]}},
+          {"model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 1, "y": 9}, {"x": 2, "y": 2}, {"x": 4, "y": 8}, {"x": 5, "y": 1}, {"x": 7, "y": 6}, {"x": 8, "y": 3}]}}
+        ],
+        "answer": 1,
         "hints": [
-          "Is the point a real student's real commute? What might explain it?",
-          "An outlier is information. Only fix a point if you find it was recorded wrongly."
+          "Is strength about how steep the dots are, or how closely they follow a pattern?",
+          "Lay a strand of spaghetti on each. In which plot do all the dots hug it?"
         ]
       },
       {
-        "type": "equation",
-        "say": "Braking from a slower speed takes about 20 feet, and braking from a faster speed takes about 45 feet. How many more feet does the faster stop take?",
-        "a": 45,
-        "b": 20,
-        "op": "-",
-        "options": [15, 25, 65],
-        "answer": 25,
+        "type": "choose",
+        "say": "In a class survey, one student lives 2 miles from school but takes 40 minutes to get there. Everyone else at 2 miles takes about 12. What should you do with that dot?",
+        "options": [
+          {"text": "Erase it, because it doesn't fit the pattern."},
+          {"text": "Move it down to 12, to match the others."},
+          {"text": "Keep it, name it as an outlier and look for a reason."},
+          {"text": "Draw the pattern again so that it goes through that dot."}
+        ],
+        "answer": 2,
         "hints": [
-          "To compare the two braking distances, do you add them or find the difference?",
-          "Subtract the shorter distance from the longer one."
+          "Could it be a real trip? What might explain it?",
+          "What would have to be true before you could change a number?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Braking distances at 10, 20, 30, 40 and 50 mph are 5, 20, 45, 80 and 125 feet. If the pattern goes on, about how far is it at 60 mph?",
+        "options": [{"text": "170 feet"}, {"text": "145 feet"}, {"text": "250 feet"}, {"text": "180 feet"}],
+        "answer": 3,
+        "hints": [
+          "Write the jumps from one distance to the next. Are they the same?",
+          "How does each jump compare with the one before? So what is the next jump?"
         ]
       },
       {
