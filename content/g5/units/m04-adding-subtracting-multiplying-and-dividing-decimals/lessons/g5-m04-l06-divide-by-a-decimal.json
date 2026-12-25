@@ -5,7 +5,7 @@
   "strand": "math",
   "domain": "Math",
   "standards": ["5.NBT.B.7", "MP2"],
-  "objective": "Your child divides by a decimal in tenths or hundredths, such as 1.2 ÷ 0.3 or 2 ÷ 0.25. They read each division as 'how many groups of this size fit?', model it with disks, coins or hops on a number line, and rename both numbers in the same unit (12 tenths ÷ 3 tenths, 200 hundredths ÷ 25 hundredths). They check each quotient with multiplication.",
+  "objective": "Your child divides by a decimal in tenths or hundredths, such as 1.2 ÷ 0.3 or 2 ÷ 0.25. They read each division as 'how many groups of this size fit?', model it with scoops of rice, coins or hops on a number line, and rename both numbers in the same unit (12 tenths ÷ 3 tenths, 200 hundredths ÷ 25 hundredths). They check each quotient with multiplication.",
   "objectiveChild": "I can divide by a decimal by finding how many groups of that size fit, using tenths or hundredths.",
   "durationMin": 30,
   "sessions": 2,
@@ -98,6 +98,15 @@
         "hints": [
           "Each 0.25 is a quarter of a dollar. Count quarters up to 2 dollars.",
           "4 quarters make each dollar. How many quarters are in 2 dollars?"
+        ]
+      },
+      {
+        "type": "model",
+        "say": "Start at 0 and hop by 0.3. Put the point where you land after 4 hops.",
+        "model": {"kind": "number-line", "from": 0, "to": 2, "parts": 10, "point": 1.2},
+        "hints": [
+          "Each small step is one tenth. How many small steps are in one hop of 0.3?",
+          "Say each landing spot: 0.3, 0.6, 0.9. Where does the fourth hop land?"
         ]
       },
       {

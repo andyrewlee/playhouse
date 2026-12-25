@@ -141,7 +141,7 @@
       {
         "type": "choose",
         "say": "Zoe says 5 × 0.6 = 0.30. What do you think?",
-        "options": [{"text": "Zoe is wrong. 5 groups of 6 tenths is 30 tenths, which is 3."}, {"text": "Zoe is right."}, {"text": "Zoe is wrong. It is 0.11."}],
+        "options": [{"text": "Zoe is wrong. 5 groups of 6 tenths is 30 tenths, which is 3."}, {"text": "Zoe is right."}, {"text": "Zoe is wrong. It is 30."}],
         "answer": 0,
         "hints": [
           "0.6 is more than half. What is 5 groups of a half?",

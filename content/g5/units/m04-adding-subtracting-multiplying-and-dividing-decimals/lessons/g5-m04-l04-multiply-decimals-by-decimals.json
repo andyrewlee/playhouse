@@ -88,6 +88,15 @@
         ]
       },
       {
+        "type": "model",
+        "say": "Now shade 0.6 × 0.7 yourself: 6 rows down and 7 columns across. Each small box is one hundredth.",
+        "model": {"kind": "array", "rows": 6, "columns": 7},
+        "hints": [
+          "Each row is a tenth and each column is a tenth. How many rows do you need for 0.6?",
+          "Go 6 rows down and 7 columns across. How many small boxes is that, and how many hundredths?"
+        ]
+      },
+      {
         "type": "choose",
         "say": "Each small box is one hundredth. So what is 0.3 × 0.4?",
         "options": [{"text": "1.2"}, {"text": "0.12"}, {"text": "0.7"}],
@@ -100,7 +109,7 @@
       {
         "type": "choose",
         "say": "What is 0.5 × 0.6?",
-        "options": [{"text": "0.3"}, {"text": "3.0"}, {"text": "0.11"}],
+        "options": [{"text": "0.3"}, {"text": "3.0"}, {"text": "0.03"}],
         "answer": 0,
         "hints": [
           "Think 5 × 6 first. Then: a tenth times a tenth makes what size piece?",
