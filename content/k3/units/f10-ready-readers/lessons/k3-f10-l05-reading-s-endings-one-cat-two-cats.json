@@ -98,8 +98,8 @@
         "options": [{"picture": "fin"}, {"picture": "fish"}, {"picture": "dish"}],
         "answer": 1,
         "hints": [
-          "What one sound do the two letters in the team make?",
-          "Slide all the sounds together."
+          "Which team is it: a sneeze, a shh or a tongue peek?",
+          "Say the team as one sound, then slide the rest."
         ]
       },
       {
@@ -109,8 +109,8 @@
         "options": [{"picture": "fish"}, {"picture": "dish"}, {"picture": "dig"}],
         "answer": 1,
         "hints": [
-          "What one sound do the two letters in the team make?",
-          "Slide all the sounds together."
+          "Which team is it: a sneeze, a shh or a tongue peek?",
+          "Say the team as one sound, then slide the rest."
         ]
       },
       {
@@ -118,21 +118,30 @@
         "say": "Read the words. Which one means more than one? Tap the word that means more than one.",
         "options": [{"text": "cats"}, {"text": "cat"}],
         "answer": 0,
-        "hints": ["What is at the end of each word?", "Which one ends with an s?"]
+        "hints": [
+          "Which word has a tail that means more?",
+          "Cover the tail with your thumb, read the word, then add the tail."
+        ]
       },
       {
         "type": "choose",
         "say": "Tap the word that means more than one.",
         "options": [{"text": "pigs"}, {"text": "pig"}],
         "answer": 0,
-        "hints": ["What is at the end of each word?", "Which one ends with an s?"]
+        "hints": [
+          "Which word has a tail that means more?",
+          "Cover the tail with your thumb, read the word, then add the tail."
+        ]
       },
       {
         "type": "choose",
         "say": "Tap the word that means more than one.",
         "options": [{"text": "ship"}, {"text": "ships"}],
         "answer": 1,
-        "hints": ["What is at the end of each word?", "Which one ends with an s?"]
+        "hints": [
+          "Which word has a tail that means more?",
+          "Cover the tail with your thumb, read the word, then add the tail."
+        ]
       },
       {"type": "say-aloud", "say": "Say the word for more than one. One cup, two..."},
       {"type": "say-aloud", "say": "One bug, three..."},
@@ -160,14 +169,20 @@
         "say": "Quick check: read the words. Which one means more than one? Tap the word that means more than one.",
         "options": [{"text": "kites"}, {"text": "kite"}],
         "answer": 0,
-        "hints": ["What is at the end of each word?", "Which one ends with an s?"]
+        "hints": [
+          "Which word has a tail that means more?",
+          "Cover the tail with your thumb, read the word, then add the tail."
+        ]
       },
       {
         "type": "choose",
         "say": "Tap the word that means more than one.",
         "options": [{"text": "bug"}, {"text": "bugs"}],
         "answer": 1,
-        "hints": ["What is at the end of each word?", "Which one ends with an s?"]
+        "hints": [
+          "Which word has a tail that means more?",
+          "Cover the tail with your thumb, read the word, then add the tail."
+        ]
       },
       {
         "type": "done",

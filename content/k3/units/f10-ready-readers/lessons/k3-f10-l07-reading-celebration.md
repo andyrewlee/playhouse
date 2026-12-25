@@ -32,13 +32,13 @@ Lay out all your child's mini-books from the 'Short a' unit to this unit like a 
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Review sounds: guess, then parade (3 min)
+### Step 1. Review sounds: the heart word parade (3 min)
 
-**Do:** Hold up the stack of 34 heart word cards and ask for a guess first. Write your child's guess down. Then flash the cards in mixed order. Each one they read joins a parade line across the floor; misses go in a small pile to try again at the end.
+**Do:** Hold up the stack of 34 heart word cards. Your child picks where the parade should start and where it is marching to. Then flash the cards in mixed order. Each one they read joins a parade line across the floor; misses go in a small pile to try again at the end.
 
-> **Say:** “There are 34 heart words in this stack. How many do you think you can read? Guess! Now let's find out. Read it and put it in the parade.”
+> **Say:** “There are 34 heart words in this stack. When you started, they were all new. Read it and put it in the parade. How far across the room will it reach?”
 
-**Your child says or does:** Guesses are often small ("ten!") or huge ("a hundred!"). Count the parade together at the end: "You guessed ten. Look how long it is!" Then try the small pile once more.
+**Your child says or does:** They read, and the line grows. Walk along it together at the end: "Look how long it is! You read every one of these." Then try the small pile once more.
 
 ### Step 2. New today: choose favorites (2 min)
 
