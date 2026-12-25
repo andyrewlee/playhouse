@@ -85,9 +85,9 @@ About 5 minutes.
 
 *Words to know: a vessel here is a tube that carries blood; density is how much matter is packed into a space; a decade is ten years; a treadmill is a machine for walking or running in place; to adapt is to change in a way that suits new conditions; a volunteer agrees to do something without being forced.*
 
-In the summer of 1966 five healthy young men in Dallas, Texas, agreed to do something that sounds easy. They went to bed. For three weeks they weren't allowed to stand up or put any weight on their legs. They were all 20 years old.
+In the summer of 1966 five healthy young men in Dallas, Texas, all of them 20 years old, agreed to do something that sounds easy. They went to bed. For three weeks they weren't allowed to stand up or put any weight on their legs.
 
-The scientists who ran the study wanted to know what rest does to a body. At the time, doctors often told people who were ill to stay in bed for weeks. It seemed kind, and it seemed safe, but nobody had measured very carefully what it did.
+The scientists who ran the study wanted to know what rest does to a body. At the time, doctors often told people who were ill to stay in bed for weeks, because it seemed kind and it seemed safe. Few people had measured very carefully what it did.
 
 Before the bed rest, each man ran as hard as he could while scientists measured the most oxygen his body could use in a minute. That one number reveals a great deal, because so many parts have to do their share to reach it. The lungs have to take the oxygen in, the heart has to pump the blood that carries it, the vessels have to deliver it, and the muscle cells have to use it. If any one of them falls short, the number drops.
 
@@ -95,15 +95,15 @@ Three weeks later they were tested again, and the number had fallen by more than
 
 This was why the choice of healthy volunteers mattered. When a sick patient grows weak in bed, it is hard to tell whether the cause is the illness or the bed. These five had no illness, so the bed rest itself was the likely cause.
 
-In the second half of the study, the men trained hard for eight weeks. Their bodies came back to where they had been, and some of them became fitter than before. The damage had not been permanent. The same hearts that had shrunk from lack of work grew again to meet it.
+In the second half of the study the men trained hard for eight weeks, and the damage turned out not to be permanent. The hearts that had shrunk from lack of work grew again to meet it, and some of the men became fitter than they had been before they went to bed.
 
-Thirty years later the scientists found all five men, who were now 50, and tested them again. After three *decades* of getting older, they had lost less than they had lost in those three *weeks* in bed.
+The strangest result came thirty years later, when the scientists found all five men, who were now 50, and tested them again. After three *decades* of getting older, the amount of oxygen their bodies could use had fallen by less than it had fallen in those three *weeks* in bed.
 
-It was a study of only five people, all of them young men, and so small a group can't tell us what will happen to everyone. But many later studies have pointed the same way, and together they helped to change what hospitals do. Today, after most operations, a nurse will have you up and walking as soon as it's safe, sometimes on the same day.
+It was a study of only five people, all of them young men, and so small a group can't tell us what will happen to everyone. But many later studies have pointed the same way, and together they helped to change what hospitals do. Today, after most operations, a nurse will have you up and walking as soon as it's safe, sometimes on the same day, however much you would rather stay where you are.
 
-There is one place where people live almost as if they were in bed, and that is in space. On the International Space Station the legs have no weight to hold up, and the heart doesn't have to push blood uphill. The results are similar to those in Dallas. Muscles weaken, and bones that carry weight on Earth lose about 1 percent of their density each month if nothing is done. To prevent this, astronauts exercise for about two hours a day, strapped to a treadmill or pulling against a machine.
+There is one place where people live almost as if they were in bed, and that is in space. On the International Space Station the legs have no weight to hold up, and the heart doesn't have to push blood uphill, so the results are similar to those in Dallas. Muscles weaken, and bones that carry weight on Earth lose about 1 percent of their density each month if nothing is done. To prevent this, astronauts exercise for about two hours a day, strapped to a treadmill or pulling against a machine.
 
-A bed in Texas and a station in orbit seem to have little in common, and yet they lead to the same conclusion. Your heart, your muscles and your bones aren't finished objects, like a pump or a steel beam. A steel beam doesn't become stronger because it carries a load. Living organs are made of cells that build more when there is work to do and less when there isn't. This can look like a weakness, but it is also what makes training possible. When you ran on the spot this week, every system in you sped up to serve the muscles. If you do that often, those systems adapt, so that next time they will be ready.
+A bed in Texas and a station in orbit seem to have little in common, and yet they lead to the same conclusion. Your heart, your muscles and your bones aren't finished objects. A steel beam doesn't become stronger because it carries a load, but living organs are made of cells that build more when there is work to do and less when there isn't. This can look like a weakness, although it is also what makes training possible. When you ran on the spot this week, every system in you sped up to serve the muscles, and if you do that often, those systems adapt, so that next time they will be ready.
 
 ## Day 2: Read and explain
 

@@ -86,13 +86,13 @@ About 15 minutes, some of it the evening before.
 
 *Words to know: a lodger is someone who rents a room in another person's home; bacteria are tiny living things made of one simple cell; DNA is the material that carries a cell's instructions; a journal is a magazine in which scientists publish their work; to digest is to break down food; a descendant is a child, grandchild and so on.*
 
-Every cell in your body, apart from a few kinds such as red blood cells, has lodgers. They live in the space around the nucleus. They have their own outer skin, and they split in two when they need more of themselves. They even carry their own small loop of DNA, which is different from the DNA in your nucleus. They are your mitochondria, and without them you couldn't lift a finger.
+Every cell in your body, apart from a few kinds such as red blood cells, has lodgers. They live in the space around the nucleus, wrapped in an outer skin of their own, and they split in two when they need more of themselves. They even carry their own small loop of DNA, which is different from the DNA in your nucleus. They are your mitochondria, and without the energy that they release from food, you couldn't lift a finger.
 
-Why would a part of a cell have DNA of its own? In the 1960s that question took hold of a young American biologist named Lynn Margulis. She thought that mitochondria looked remarkably like bacteria, and that chloroplasts, the green parts of plant cells, did too. Perhaps, she thought, this wasn't an accident.
+Why would a part of a cell have DNA of its own? In the 1960s that question took hold of a young American biologist named Lynn Margulis. Mitochondria, she thought, looked remarkably like bacteria. So did chloroplasts, the green parts of plant cells, and she suspected that this was no accident.
 
-She proposed that very long ago there were no cells like ours, only smaller, simpler ones. Then one cell took in another and didn't digest it. The one inside had a safe home and went on living, and because it was good at getting energy from food, the one outside gained plenty of energy. Over a very long time each came to depend on the other, until neither could live alone. The guest had become a part.
+She proposed that very long ago there were no cells like ours, only smaller, simpler ones, until one of them took in another and didn't digest it. The one inside had found a safe home, and because it was good at getting energy from food, the one outside gained more energy than it could have produced alone. Over a very long time each came to depend on the other, until neither could live by itself. The guest had become a part.
 
-Margulis wasn't the first to think of this. A few scientists had suggested something like it decades before, and hardly anyone had believed them. She gathered all the evidence she could into a long paper, which about fifteen journals turned down before it was printed in 1967. Some of them weren't against it. The paper dealt with bacteria, plants, animals and the history of the Earth all at once, and they had no idea what sort of paper it was.
+Margulis wasn't the first to think of this. A few scientists had suggested something like it decades before, and hardly anyone had believed them. She gathered all the evidence she could into a long paper, which about fifteen journals turned down before it was printed in 1967. Some of them weren't against it. They simply couldn't tell what sort of paper it was, since it dealt with bacteria, plants, animals and the history of the Earth all at once.
 
 Even then, many scientists weren't convinced, and it was fair to ask for more. A resemblance is a reason to ask a question, but it doesn't answer it. A thing can look like a bacterium without being related to one, just as a dolphin can look like a fish. The idea needed a test it could fail.
 
@@ -100,7 +100,7 @@ The test came in the 1970s, when scientists learned to read DNA. The two possibi
 
 This result was convincing because it could have come out the other way. Nobody could have adjusted the DNA to suit the theory, and Margulis had made her claim before anyone was able to check it.
 
-Not every one of her ideas succeeded. She believed that some other parts of the cell had begun as lodgers as well, and for those, the evidence hasn't been found. Being right about one bold idea doesn't make a scientist right about the next. Each has to pass its own test.
+Not every one of her ideas succeeded. She believed that some other parts of the cell had begun as lodgers as well, and for those, the evidence hasn't been found. A scientist who has been right about one bold idea may still be wrong about the next, which has to pass a test of its own.
 
 Today nearly all biologists agree about mitochondria and chloroplasts. When you ran up the stairs this morning, the energy came from the descendants of bacteria that moved in more than a billion years ago and never moved out. In a sense, then, a cell of yours is not one living thing but the result of an old partnership.
 
