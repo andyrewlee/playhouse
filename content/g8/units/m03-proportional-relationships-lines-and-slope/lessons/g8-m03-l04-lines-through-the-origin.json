@@ -84,32 +84,44 @@
       {"type": "show", "say": "On a line through the origin with slope m, a slope triangle from (0, 0) to any point (x, y) has a rise of y and a run of x. So y divided by x is m, and y = mx.", "show": [{"text": "rise = y, run = x"}, {"text": "y ÷ x = m"}, {"text": "y = mx"}]},
       {
         "type": "choose",
-        "say": "A slope triangle goes from (0, 0) to a point (x, y) on a line with slope m. Which equation says that its slope is m?",
-        "options": [{"text": "x ÷ y = m"}, {"text": "y − x = m"}, {"text": "y ÷ x = m"}],
+        "say": "On the line through (0, 0) with slope 5/4, (x, y) is any point. Which statement is always true?",
+        "options": [
+          {"text": "x ÷ y = 5/4"},
+          {"text": "y − x = 5/4"},
+          {"text": "y ÷ x = 5/4, as long as x isn't 0"},
+          {"text": "y = x + 5/4"}
+        ],
         "answer": 2,
         "hints": [
-          "From (0, 0) to (x, y), what is the rise and what is the run?",
-          "Slope is rise divided by run."
+          "Draw a slope triangle from (0, 0) to (x, y). What are its rise and its run?",
+          "Test each statement with a point you know is on the line, such as (4, 5)."
         ]
       },
       {
         "type": "choose",
         "say": "A line goes through (0, 0) and (4, 6). What is its equation?",
-        "options": [{"text": "y = (2/3)x"}, {"text": "y = 1.5x"}, {"text": "y = 6x"}],
+        "options": [{"text": "y = (2/3)x"}, {"text": "y = 1.5x"}, {"text": "y = 6x"}, {"text": "y = x + 2"}],
         "answer": 1,
         "hints": [
-          "Find the slope from (0, 0) to (4, 6).",
-          "Put that slope in place of m in y = mx."
+          "What are the rise and the run from (0, 0) to (4, 6)?",
+          "Test your choice: when x is 4, does it give 6? Does it give 0 when x is 0?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which point is on the line y = −2x?",
-        "options": [{"text": "(3, −6)"}, {"text": "(−6, 3)"}, {"text": "(3, 6)"}],
-        "answer": 0,
+        "say": "Which points are on the line y = −(2/3)x? Tap every one.",
+        "options": [
+          {"text": "(3, −2)"},
+          {"text": "(−2, 3)"},
+          {"text": "(−6, 4)"},
+          {"text": "(6, 4)"},
+          {"text": "(−3, −2)"},
+          {"text": "(0, 0)"}
+        ],
+        "answer": [0, 2, 5],
         "hints": [
-          "Take each point's x-value and multiply it by −2.",
-          "Does the answer match the point's y-value?"
+          "Take each point's x-value and multiply it by −2/3. What do you get?",
+          "On this line, when x is negative, is y positive or negative?"
         ]
       },
       {
@@ -117,26 +129,37 @@
         "say": "Sort the points: on the line y = 0.75x, or not on it?",
         "bins": [{"text": "On the line"}, {"text": "Not on the line"}],
         "items": [
-          {"text": "(4, 3)", "bin": 0},
-          {"text": "(8, 6)", "bin": 0},
           {"text": "(−4, −3)", "bin": 0},
+          {"text": "(2, 1.5)", "bin": 0},
           {"text": "(3, 4)", "bin": 1},
-          {"text": "(10, 7)", "bin": 1},
-          {"text": "(2, 1.5)", "bin": 0}
+          {"text": "(8, 5)", "bin": 1},
+          {"text": "(−8, 6)", "bin": 1},
+          {"text": "(10, 7.5)", "bin": 0},
+          {"text": "(4, 3)", "bin": 0}
         ],
         "hints": [
-          "For each point, multiply x by 0.75.",
-          "Does the answer equal the point's y-value? Watch for points with x and y swapped."
+          "What is x times 0.75 for each point?",
+          "Does the answer equal the point's y-value? Watch for swapped numbers and wrong signs."
         ]
       },
       {
         "type": "choose",
-        "say": "A line goes through (0, 0) and (−2, 8). What is its equation?",
-        "options": [{"text": "y = 4x"}, {"text": "y = −4x"}, {"text": "y = −(1/4)x"}],
+        "say": "A line goes through (0, 0) and (−2, 8). Where is it when x is 3?",
+        "options": [{"text": "(3, 12)"}, {"text": "(3, −12)"}, {"text": "(3, −0.75)"}, {"text": "(3, 13)"}],
         "answer": 1,
         "hints": [
-          "Does the line go up or down from left to right?",
-          "Divide the y-value of (−2, 8) by its x-value."
+          "Does the line go up or down from left to right? So what sign does m have?",
+          "What is 8 ÷ (−2)? How do you use that to get y from x?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A mix for pink paint uses 2 cups of red for every 5 cups of white. With white as x and red as y, which equation gives the red for any amount of white?",
+        "options": [{"text": "y = 2.5x"}, {"text": "y = 2x + 5"}, {"text": "y = 5x"}, {"text": "y = 0.4x"}],
+        "answer": 3,
+        "hints": [
+          "Write the recipe as a point (x, y). Which number is x?",
+          "How much red goes with just 1 cup of white? Is it more than a cup or less?"
         ]
       },
       {

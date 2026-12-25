@@ -82,41 +82,61 @@
       {"type": "show", "say": "To compare two proportional relationships, find the unit rate of each in the same units. The greater unit rate is the greater slope.", "show": [{"text": "graph"}, {"text": "equation"}, {"text": "table"}, {"text": "words"}]},
       {
         "type": "choose",
-        "say": "Two hikers, with hours on the x-axis and miles on the y-axis. Hiker A's graph goes through (0, 0) and (4, 10). Hiker B walks d = 3t. Who is faster?",
-        "options": [{"text": "Hiker B"}, {"text": "Hiker A"}, {"text": "They are equally fast."}],
+        "say": "Two hikers start together, with hours on the x-axis and miles on the y-axis. Hiker A's graph goes through (0, 0) and (4, 10). Hiker B walks d = 3t. Who is ahead after 6 hours, and by how much?",
+        "options": [
+          {"text": "Hiker B, by 3 miles"},
+          {"text": "Hiker A, by 7 miles"},
+          {"text": "Hiker B, by half a mile"},
+          {"text": "Hiker A, by 42 miles"}
+        ],
         "answer": 0,
         "hints": [
-          "What is the slope of Hiker A's line?",
-          "Compare that slope with the number in front of t."
+          "What is the slope of Hiker A's line? Which number in d = 3t can you compare it with?",
+          "How far has each hiker gone after 6 hours?"
         ]
       },
       {
         "type": "choose",
-        "say": "A table shows 2 hours and 9 kilometers, and 6 hours and 27 kilometers. A description says 20 kilometers in 5 hours. Which is faster?",
-        "options": [{"text": "The description"}, {"text": "The table"}, {"text": "They are the same."}],
+        "say": "A table shows 2 hours and 9 kilometers, and 6 hours and 27 kilometers. A description says 23 kilometers in 5 hours. Which is faster?",
+        "options": [
+          {"text": "The table, because 27 kilometers is more than 23"},
+          {"text": "The description, because 4.6 kilometers per hour beats 4.5"},
+          {"text": "They are the same, because both go about 4.5 kilometers per hour"},
+          {"text": "The table, because it shows more hours"}
+        ],
         "answer": 1,
         "hints": [
-          "Find the kilometers per hour in the table.",
-          "Find the kilometers per hour in the description, then compare."
+          "How many kilometers per hour does the table show? Do both rows agree?",
+          "How many kilometers per hour is 23 kilometers in 5 hours?"
         ]
       },
       {
         "type": "choose",
-        "say": "Bus A goes 1.2 kilometers per minute. Bus B goes 66 kilometers per hour. Which bus is faster?",
-        "options": [{"text": "Bus B"}, {"text": "They are the same."}, {"text": "Bus A"}],
+        "say": "Bus A goes 1.2 kilometers per minute. Bus B goes 66 kilometers per hour. Which is true?",
+        "options": [
+          {"text": "Bus B is faster, because 66 is more than 1.2."},
+          {"text": "They go at the same speed."},
+          {"text": "Bus A is faster, by 6 kilometers per hour."},
+          {"text": "Bus A is faster, by 64.8 kilometers per hour."}
+        ],
         "answer": 2,
         "hints": [
           "Are the two rates in the same units?",
-          "How far does Bus A go in a whole hour of minutes?"
+          "How many minutes are in an hour? How far does Bus A go in that time?"
         ]
       },
       {
         "type": "order",
         "say": "Each runner's distance is in meters and time is in seconds. Put the runners in order from slowest to fastest.",
-        "items": [{"text": "d = 3.2t"}, {"text": "Graph through (0, 0) and (2, 7)"}, {"text": "Table: 4 seconds, 15 meters"}, {"text": "4 meters every second"}],
+        "items": [
+          {"text": "d = 3.2t"},
+          {"text": "Graph through (0, 0) and (2, 7)"},
+          {"text": "Table: 4 seconds, 15 meters"},
+          {"text": "4 meters every second"}
+        ],
         "hints": [
-          "Find the meters per second for each runner.",
-          "The speeds are 3.2, 3.5, 3.75 and 4 meters per second, but not in that order. Which is smallest?"
+          "What one number could you find for every runner, so the comparison is fair?",
+          "How far does each runner go in exactly 1 second? Write the four speeds side by side."
         ]
       },
       {
@@ -137,16 +157,19 @@
         ]
       },
       {
-        "type": "equation",
-        "say": "Pump B fills 150 liters in 10 minutes. How many liters a minute is that?",
-        "a": 150,
-        "b": 10,
-        "op": "÷",
-        "options": [15, 140, 160],
-        "answer": 15,
+        "type": "debug",
+        "say": "Pump A fills 45 liters in 3 minutes. Pump B's rule is y = 0.3x, with x in seconds and y in liters. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "Pump A: 45 ÷ 3 = 15 liters per minute"},
+          {"text": "Pump B: 0.3 liters per second"},
+          {"text": "Pump B: 0.3 ÷ 60 = 0.005 liters per minute"},
+          {"text": "Pump A is faster."}
+        ],
+        "wrong": 2,
+        "fix": {"text": "Pump B: 0.3 × 60 = 18 liters per minute, so Pump B is faster"},
         "hints": [
-          "Divide the liters by the minutes.",
-          "How many 10s make 150?"
+          "Which pump's rate needs a change of units? Look at what each line does to the numbers.",
+          "Does a pump move more water in 1 second or in 1 minute?"
         ]
       },
       {

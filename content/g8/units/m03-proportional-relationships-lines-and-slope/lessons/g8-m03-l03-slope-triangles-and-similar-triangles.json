@@ -93,62 +93,63 @@
       },
       {
         "type": "choose",
-        "say": "A slope triangle on a line has a run of 2 and a rise of 3. A bigger slope triangle on the same line has a run of 8. What is its rise?",
-        "options": [{"text": "12"}, {"text": "9"}, {"text": "11"}],
-        "answer": 0,
+        "say": "A slope triangle on a line has a run of 6 and a rise of 9. Another slope triangle on the same line has a run of 10. What is its rise?",
+        "options": [{"text": "13"}, {"text": "15"}, {"text": "19"}, {"text": "6 2/3"}],
+        "answer": 1,
         "hints": [
-          "The two triangles are similar. How many times longer is the new run than the old run?",
-          "Multiply the old rise by that same scale factor."
+          "The two triangles are similar. Does a scaled copy add the same amount to each side, or multiply each side?",
+          "How much does the line rise for a run of just 1?"
         ]
       },
       {
         "type": "choose",
         "say": "Why are two slope triangles on the same line similar?",
-        "options": [{"text": "Their sides are the same lengths."}, {"text": "They both touch the origin."}, {"text": "Their angles match: each has a right angle and the same angle where it meets the line."}],
+        "options": [
+          {"text": "Their sides are the same lengths, because they lie on the same line."},
+          {"text": "They both start at the origin, so they share a corner."},
+          {"text": "Each has a right angle, and the line meets every flat side at the same angle."},
+          {"text": "The bigger one has a bigger slope, so it is a scaled copy."}
+        ],
         "answer": 2,
         "hints": [
           "Similar triangles are scaled copies. Do the sides have to be equal, or the angles?",
-          "Every slope triangle has a square corner. Which other angle do the triangles share?"
+          "Picture two triangles stacked with their slanted sides along one line. Which corners match?"
         ]
       },
       {
-        "type": "equation",
-        "say": "A slope triangle has a rise of 12 and a run of 4. What is the slope?",
-        "a": 12,
-        "b": 4,
-        "op": "÷",
-        "options": [3, 8, 16],
-        "answer": 3,
+        "type": "model",
+        "say": "A line goes through (−4, 6) and has a slope of −3/2. Plot the points on it where x is −4, −2, 0 and 2.",
+        "model": {"kind": "coordinate-plane", "min": -6, "max": 8, "points": [{"x": -4, "y": 6}, {"x": -2, "y": 3}, {"x": 0, "y": 0}, {"x": 2, "y": -3}]},
         "hints": [
-          "The slope is rise divided by run.",
-          "How many 4s make 12?"
+          "A slope of −3/2 means that for a run of 2, how far does the line move, and which way?",
+          "Start at (−4, 6) and draw one slope triangle. Where does it end?"
         ]
       },
       {
         "type": "choose",
         "say": "What is the slope of the line through (−2, 5) and (4, −4)?",
-        "options": [{"text": "3/2"}, {"text": "−3/2"}, {"text": "−2/3"}],
+        "options": [{"text": "3/2"}, {"text": "−3/2"}, {"text": "−2/3"}, {"text": "−9/2"}],
         "answer": 1,
         "hints": [
           "Picture the two points. Does the line go up or down from left to right?",
-          "Find the change in y and the change in x, then divide the change in y by the change in x."
+          "How many steps is it from −2 to 4? How many steps down from 5 to −4?"
         ]
       },
       {
         "type": "sort",
-        "say": "Sort each line by its slope: positive, negative or zero. Each line goes through the two points shown.",
-        "bins": [{"text": "Positive"}, {"text": "Negative"}, {"text": "Zero"}],
+        "say": "Each line goes through the two points shown. Sort it by its slope.",
+        "bins": [{"text": "Positive"}, {"text": "Negative"}, {"text": "Zero"}, {"text": "No slope"}],
         "items": [
-          {"text": "(1, 2) and (3, 6)", "bin": 0},
+          {"text": "(6, 1) and (2, −3)", "bin": 0},
           {"text": "(0, 5) and (5, 0)", "bin": 1},
-          {"text": "(−3, 4) and (2, 4)", "bin": 2},
-          {"text": "(−1, −1) and (2, 5)", "bin": 0},
-          {"text": "(2, 7) and (6, 3)", "bin": 1},
-          {"text": "(−4, −2) and (3, −2)", "bin": 2}
+          {"text": "(4, −2) and (4, 3)", "bin": 3},
+          {"text": "(−1, −4) and (2, 5)", "bin": 0},
+          {"text": "(3, −2) and (−1, 4)", "bin": 1},
+          {"text": "(−3, 4) and (2, 4)", "bin": 2}
         ],
         "hints": [
-          "Read the points from left to right. Does y go up, go down or stay the same?",
-          "If y stays the same, the rise is 0. What is 0 divided by the run?"
+          "Read each pair from left to right, starting with the smaller x. Does y go up, go down or stay the same?",
+          "What if x stays the same? What would you have to divide by?"
         ]
       },
       {

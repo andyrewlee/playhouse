@@ -99,7 +99,7 @@ Before any arithmetic, your child sketches the two points in the work space and 
 
 **Answer key:** 1. 6 ÷ 2 = 3. 2. 3 ÷ 6 = 1/2: the trail climbs half of 100 meters, 50 meters, for each kilometer. 3. 8 ÷ 4 = 2. 4. −6 ÷ 3 = −2: the candle gets 2 centimeters shorter each hour. 5. −6 ÷ 8 = −3/4. 6. 0, because the rise is 0: the temperature stayed the same. 7. 8 feet, because the scale factor is 12 ÷ 3 = 4 and 2 × 4 = 8. 8. −4: a drop of 4 meters. 9. It has no slope: the line is vertical, so the run is 0 and you can't divide by 0. 10. Farah took the y-values in one order and the x-values in the other. The slope is (6 − 4) ÷ (5 − 1) = 1/2.
 
-The app game (about 9 minutes) sorts lines into positive, negative and zero slope. Ask your child to tilt a pencil to match each line before answering, the way the ramp tilted in Step 4.
+The app game (about 9 minutes) sorts lines into positive, negative, zero and no slope. Ask your child to tilt a pencil to match each line before answering, the way the ramp tilted in Step 4.
 
 ## If your child needs more support
 

@@ -14,7 +14,7 @@ About 15 minutes.
 
 - A tall, straight-sided glass or jar, a ruler and a 1/4-cup measure. Tape the ruler upright to the glass with its 0 level with the inside bottom. Pour in water to about 4 centimeters.
 - On grid paper, draw axes: the x-axis "scoops added", numbered 0 to 6, and the y-axis "water height in centimeters", numbered 0 to 14.
-- On a second sheet, draw the same axes and the line y = 1.5x through (0, 0) and (4, 6). Have tracing paper or baking paper ready to lay over it.
+- On a second sheet, draw the same axes and leave them empty for Step 4. Have tracing paper or baking paper ready to lay over it.
 - On a third sheet, draw axes with x and y from −6 to 10 and two lines: one through (0, 5) and (4, 3), and one through (0, −4) and (2, 2).
 - Colored pencils, a pencil, a dish towel for spills and a calculator.
 
@@ -64,7 +64,7 @@ About 15 minutes.
 
 ### Step 4. Slide: the empty-glass line moved up (7 min)
 
-**Do:** On the second sheet, lay tracing paper over y = 1.5x and trace it. Slide the tracing straight up 4 squares and lay it over the water graph.
+**Do:** On the second sheet, your child draws a line through (0, 0) with the slope they just found for your glass (here y = 1.5x, through (0, 0) and (4, 6)). They trace it, slide the tracing straight up by the starting 4 centimeters and lay it over the water graph.
 
 **Say:** "This is the same glass if it had started empty. What happened when we slid it up? Did the slope change?"
 
@@ -99,7 +99,7 @@ Your child tests every equation on one point from the problem before moving on, 
 
 **Answer key:** 1. Slope 5, y-intercept −2. 2. y = 3x + 1: the seedling grows 3 centimeters a week from 1 centimeter. 3. y = −2x + 6: the water drops 2 centimeters a minute. 4. y = 0.5x − 2. 5. y = −5x + 80; 50% at 6 PM. 6. Yes: 4 × 3 − 2 = 10. 7. No: −(−2) + 3 = 5, not 1. 8. y = 2x + 3; y = 2x − 5. 9. y = 6x + 20; 62 liters. 10. 3; −2; −2x; −2x + 3.
 
-The app game (about 9 minutes) asks for rises, slopes and intercepts, and which line is parallel. When it asks for the rise from (0, b), have your child point to the water glass's triangle and say "y minus where it started".
+The app game (about 9 minutes) asks for slopes and intercepts, points to plot, and a line that slides. When it asks about the slope triangle from (0, 4), have your child point to the water glass's triangle and say "y minus where it started".
 
 ## If your child needs more support
 

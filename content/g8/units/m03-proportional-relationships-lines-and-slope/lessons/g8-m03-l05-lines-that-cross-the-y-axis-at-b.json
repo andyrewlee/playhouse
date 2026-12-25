@@ -84,32 +84,41 @@
       {"type": "show", "say": "A line with slope m that crosses the y-axis at (0, b) has the equation y = mx + b. A slope triangle from (0, b) to (x, y) has a run of x and a rise of y minus b.", "show": [{"text": "rise = y − b, run = x"}, {"text": "(y − b) ÷ x = m"}, {"text": "y = mx + b"}]},
       {
         "type": "choose",
-        "say": "A slope triangle goes from (0, b) to a point (x, y) on a line. What is its rise?",
-        "options": [{"text": "y − b"}, {"text": "y"}, {"text": "x − b"}],
+        "say": "A slope triangle goes from (0, 4) to a point (x, y) on a line. What is its slope?",
+        "options": [
+          {"text": "(y − 4) ÷ x"},
+          {"text": "y ÷ x"},
+          {"text": "(x − 4) ÷ y"},
+          {"text": "(y + 4) ÷ x"}
+        ],
         "answer": 0,
         "hints": [
           "The rise is the change in y. Where does the triangle start, and where does it end?",
-          "Subtract the starting y-value from the ending y-value."
+          "How far across does it go from x = 0?"
         ]
       },
       {
         "type": "choose",
         "say": "A line goes through (0, 2) and (3, 8). What is its equation?",
-        "options": [{"text": "y = 3x + 2"}, {"text": "y = 2x + 2"}, {"text": "y = 2x + 3"}],
+        "options": [
+          {"text": "y = 3x + 2"},
+          {"text": "y = 2x + 2"},
+          {"text": "y = 2x + 3"},
+          {"text": "y = (8/3)x"}
+        ],
         "answer": 1,
         "hints": [
-          "Where does the line cross the y-axis? That is b.",
-          "Find the slope from (0, 2) to (3, 8): rise divided by run."
+          "Where does the line cross the y-axis? Which letter is that?",
+          "From (0, 2) to (3, 8), what is the run? What is the rise, starting from 2 and not from 0?"
         ]
       },
       {
-        "type": "choose",
-        "say": "In the equation y = −3x + 7, what are the slope and the y-intercept?",
-        "options": [{"text": "Slope 7, y-intercept −3"}, {"text": "Slope 3, y-intercept 7"}, {"text": "Slope −3, y-intercept 7"}],
-        "answer": 2,
+        "type": "model",
+        "say": "Plot the points on y = −2x + 5 where x is 0, 1, 2 and 3.",
+        "model": {"kind": "coordinate-plane", "min": -4, "max": 8, "points": [{"x": 0, "y": 5}, {"x": 1, "y": 3}, {"x": 2, "y": 1}, {"x": 3, "y": -1}]},
         "hints": [
-          "In y = mx + b, m is the number multiplying x. Watch its sign.",
-          "b is the number added on by itself. What is y when x is 0?"
+          "Which number tells you where the line crosses the y-axis?",
+          "Each time you go 1 to the right, how far do you move, and which way?"
         ]
       },
       {
@@ -132,21 +141,46 @@
       {
         "type": "choose",
         "say": "A line crosses the y-axis at (0, 5) and goes through (4, 3). What is its equation?",
-        "options": [{"text": "y = −0.5x + 5"}, {"text": "y = 0.5x + 5"}, {"text": "y = −2x + 5"}],
+        "options": [
+          {"text": "y = −0.5x + 5"},
+          {"text": "y = 0.5x + 5"},
+          {"text": "y = −2x + 5"},
+          {"text": "y = 0.75x + 5"}
+        ],
         "answer": 0,
         "hints": [
           "From (0, 5) to (4, 3), does the line go up or down?",
-          "The rise is 3 − 5 and the run is 4. Divide."
+          "What is the rise from 5 to 3? What is the run? Which one goes on top?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which line is parallel to y = 4x − 1?",
-        "options": [{"text": "y = −4x − 1"}, {"text": "y = x − 1"}, {"text": "y = 4x + 6"}],
+        "say": "Slide the line y = 4x − 1 straight up 3 squares. What is the new line's equation?",
+        "options": [
+          {"text": "y = 7x − 1"},
+          {"text": "y = 4x + 3"},
+          {"text": "y = 4x + 2"},
+          {"text": "y = 4x − 4"}
+        ],
         "answer": 2,
         "hints": [
-          "Parallel lines never meet. What must be the same about them?",
-          "Find the line with the same slope as y = 4x − 1."
+          "When a line slides straight up, does it get steeper? Which letter changes, m or b?",
+          "The old line crossed the y-axis at −1. Where does the new one cross?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which story fits y = −3x + 60?",
+        "options": [
+          {"text": "A jar starts with 3 coins and gains 60 each day."},
+          {"text": "A tank holds 60 liters and loses 3 liters every minute."},
+          {"text": "A tank holds 60 liters and gains 3 liters every minute."},
+          {"text": "A taxi charges $60 a mile, with $3 off."}
+        ],
+        "answer": 1,
+        "hints": [
+          "What is y when x is 0? What does that tell you about the start?",
+          "What happens to y each time x grows by 1?"
         ]
       },
       {

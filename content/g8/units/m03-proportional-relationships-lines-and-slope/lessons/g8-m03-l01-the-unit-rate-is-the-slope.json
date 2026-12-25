@@ -83,44 +83,55 @@
       {
         "type": "choose",
         "say": "A drone climbs at a steady rate. After 2, 4 and 6 seconds it is 7, 14 and 21 meters up. With seconds on the x-axis, what is the slope of its graph?",
-        "options": [{"text": "7 meters per second"}, {"text": "3.5 meters per second"}, {"text": "2/7 meter per second"}],
+        "options": [
+          {"text": "7 meters per second"},
+          {"text": "3.5 meters per second"},
+          {"text": "2/7 meter per second"},
+          {"text": "21 meters per second"}
+        ],
         "answer": 1,
         "hints": [
           "The slope is rise ÷ run. Is the rise in meters or in seconds?",
-          "Divide the meters by the seconds in any one row."
+          "The table's rows go up by 2 seconds. How far does the drone climb in just 1?"
         ]
       },
       {
         "type": "choose",
-        "say": "A proportional line goes through (0, 0) and (5, 20), with minutes on the x-axis and liters on the y-axis. When the line runs 1 to the right, how far does it rise?",
-        "options": [{"text": "5"}, {"text": "20"}, {"text": "4"}],
+        "say": "A proportional line goes through (4, 10) and (10, 25), with minutes on the x-axis and liters on the y-axis. What does the slope tell you?",
+        "options": [
+          {"text": "The tank gains 10 liters every minute."},
+          {"text": "The tank gains 6 liters every minute."},
+          {"text": "The tank gains 2.5 liters every minute."},
+          {"text": "The tank gains 0.4 liters every minute."}
+        ],
         "answer": 2,
         "hints": [
-          "From (0, 0) to (5, 20), what is the run, and what is the rise?",
-          "Share the rise equally over each step of the run."
+          "From one point to the other, how far is the run, and how far is the rise?",
+          "Is the slope liters for each minute, or minutes for each liter? Which number goes on top?"
         ]
       },
       {
-        "type": "equation",
-        "say": "A tank fills with 36 liters in 4 minutes. How many liters each minute? That is the slope of its graph.",
-        "a": 36,
-        "b": 4,
-        "op": "÷",
-        "options": [9, 32, 40],
-        "answer": 9,
+        "type": "model",
+        "say": "A line through (0, 0) has a slope of 3/2. Plot the points on it where x is 0, 2, 4 and 6.",
+        "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 0, "y": 0}, {"x": 2, "y": 3}, {"x": 4, "y": 6}, {"x": 6, "y": 9}]},
         "hints": [
-          "The slope is liters divided by minutes.",
-          "How many 4s make 36?"
+          "A slope of 3/2 means a rise of 3 for a run of how many?",
+          "Start at (0, 0) and draw one staircase step. Where does the next step land?"
         ]
       },
       {
         "type": "choose",
-        "say": "Two lines go through (0, 0) on the same grid, with minutes on the x-axis and meters on the y-axis: y = 3x and y = 5x. Which line is steeper?",
-        "options": [{"text": "y = 5x"}, {"text": "y = 3x"}, {"text": "They are equally steep."}],
+        "say": "All four lines go through (0, 0) on the same grid. Which is the steepest?",
+        "options": [
+          {"text": "The line through (2, 7)"},
+          {"text": "y = 3x"},
+          {"text": "The line through (9, 18)"},
+          {"text": "The line through (12, 30)"}
+        ],
         "answer": 0,
         "hints": [
-          "What is the slope of each line?",
-          "For a run of 1, which line rises more?"
+          "Is the line with the biggest numbers always the steepest? What number could you find for each one instead?",
+          "For a run of 1, how far does each line rise?"
         ]
       },
       {
@@ -128,16 +139,31 @@
         "say": "Every line here goes through (0, 0), on the same grid. Sort them: steeper than y = 2x, or less steep?",
         "bins": [{"text": "Steeper than y = 2x"}, {"text": "Less steep than y = 2x"}],
         "items": [
-          {"text": "y = 3x", "bin": 0},
-          {"text": "y = 0.5x", "bin": 1},
-          {"text": "Line through (3, 9)", "bin": 0},
-          {"text": "Line through (4, 4)", "bin": 1},
-          {"text": "Table: x 2, y 5", "bin": 0},
-          {"text": "Table: x 10, y 15", "bin": 1}
+          {"text": "Table: x 4, y 9", "bin": 0},
+          {"text": "Line through (6, 3)", "bin": 1},
+          {"text": "y = 1.9x", "bin": 1},
+          {"text": "Line through (10, 15)", "bin": 1},
+          {"text": "Line through (3, 7)", "bin": 0},
+          {"text": "Line through (0.5, 2)", "bin": 0}
         ],
         "hints": [
-          "Find the slope of each one: y ÷ x, or the number in front of x.",
-          "Is that slope bigger than 2 or smaller than 2?"
+          "What is y ÷ x for each one?",
+          "Is that slope bigger than 2 or smaller than 2? Watch for points where x is bigger than y."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ivy graphs a snail with the y-axis counted by 1s. Omar graphs a bike with the y-axis counted by 100s. On paper the two lines look equally steep. What is true?",
+        "options": [
+          {"text": "The snail and the bike have the same slope."},
+          {"text": "The bike has the greater slope, because each square up is worth more."},
+          {"text": "The snail has the greater slope, because its numbers are smaller."},
+          {"text": "Nothing can be known about the two slopes."}
+        ],
+        "answer": 1,
+        "hints": [
+          "If both lines go up 1 square for 1 square across, how much has each one really gone up?",
+          "What has to be the same about two graphs before you can compare steepness by eye?"
         ]
       },
       {
