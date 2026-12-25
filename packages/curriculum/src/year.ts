@@ -723,8 +723,27 @@ export interface PracticeDay {
 	readonly text: string
 	readonly minutes: number
 }
-function practiceDay(track: Track, level: LevelId): PracticeDay | undefined {
-	const minutes = (gradeOfLevel(level) ?? 0) <= 2 ? 20 : 30
+function practiceDay(track: Track, level: LevelId, over: boolean): PracticeDay | undefined {
+	const grade = gradeOfLevel(level) ?? 0
+	const minutes = grade <= 2 ? 20 : 30
+	const next =
+		grade < 8
+			? " When the year-end check went well, you can go on: in Settings, under “Each subject's grade”, choose the next grade for it."
+			: ""
+	if (over && track.id === "math")
+		return {
+			track: "math",
+			title: "Math practice day",
+			text: `This year's math lessons are done. A little every day keeps it: play a game from the unit that was hardest, or try ${grade >= 2 ? "“Harder problems” at the end of a unit's guide" : "“If your child is ready for more” in a lesson they liked"}.${next}`,
+			minutes,
+		}
+	if (over && track.id === "english" && level !== "k3")
+		return {
+			track: "english",
+			title: "Reading and writing day",
+			text: `This year's lessons are done. Read a longer stretch and talk about it, or make a piece of writing your child is proud of even better.${next}`,
+			minutes,
+		}
 	if (track.id === "math")
 		return {
 			track: "math",
@@ -831,7 +850,11 @@ export function planDay(input: PlanInput): DayPlan {
 		const practice =
 			track.id === "math" && weekly.some((h) => habitKind(h.id) === "mix")
 				? undefined
-				: practiceDay(track, level)
+				: practiceDay(
+						track,
+						(track.id === "math" ? input.math : input.english) ?? level,
+						nextSteps(track, before, 1, input.starts?.[track.id]).length === 0,
+					)
 		const key = `practice:${track.id}`
 		return practice ? [{ kind: "practice", key, practice, done: now.has(key) }] : []
 	})

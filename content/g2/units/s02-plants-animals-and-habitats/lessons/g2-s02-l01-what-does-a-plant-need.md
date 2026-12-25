@@ -18,7 +18,7 @@ Your child's test may bring a surprise. The seedlings in the dark will probably 
 
 ## Prep
 
-About 10 minutes, **four or five days before Day 1**. Then leave about a week between Day 1 and Day 2. You can teach lesson 2 in that week.
+About 10 minutes, **four or five days before Day 1**. Then leave about a week between Day 1 and Day 2. Today will keep offering Day 2. Leave it unticked until the week is up. Meanwhile, teach lesson 2 from the unit's page, and tick its days when Today comes to them.
 
 - Plant 8 radish seeds in each of three clear cups, on damp cotton or in potting soil. Keep all three in the same place and keep them damp until most have sprouted. Bean or cress seeds work too.
 - Tape, a marker, a tablespoon, and a cupboard that stays dark.

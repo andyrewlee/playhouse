@@ -206,6 +206,19 @@ describe("the day", () => {
 		}
 	})
 
+	test("when a year's math is finished early, the practice day says so and says what next", () => {
+		const math = tracks.find((t) => t.id === "math")!
+		const textOf = (log: LogEntry[]) =>
+			plan(log).blocks.flatMap((b) =>
+				b.kind === "practice" && b.practice.track === "math" ? b.practice.text : [],
+			)
+		const finished = textOf(upTo(math, math.steps.length))
+		expect(finished).toHaveLength(1)
+		expect(finished[0]).toContain("This year's math lessons are done")
+		expect(finished[0]).toContain("Each subject's grade")
+		expect(textOf(upTo(math, math.steps.length - 1)).join()).not.toContain("are done")
+	})
+
 	test("ticking a thing ticks it and doesn't change the list", () => {
 		const before = plan([])
 		const key = before.blocks[1]!.key

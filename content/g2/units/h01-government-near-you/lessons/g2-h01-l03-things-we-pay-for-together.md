@@ -22,7 +22,7 @@ People disagree about how much to collect and what to spend it on. That is norma
 
 About 10 minutes.
 
-- 20 pennies and a jar or bowl.
+- 40 pennies and a jar or bowl. The lesson uses 20, and the game uses them all.
 - 10 buttons or small toys, one for each family in town.
 - 8 cards with prices, written out from Step 3.
 - A library book, if you have one.
