@@ -15,6 +15,8 @@ export interface Drawing {
 }
 
 export const n2 = (n: number) => Number(n.toFixed(2))
+/** Negative numbers with a true minus sign (U+2212): −3, not -3. */
+export const signed = (text: string) => text.replace(/(?<![\w-])-(?=\.?\d)/g, "\u2212")
 export const line = (
 	x1: number,
 	y1: number,

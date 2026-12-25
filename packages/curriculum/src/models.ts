@@ -14,6 +14,7 @@ import {
 	isFigure,
 	type Figure,
 } from "./figures"
+import { signed } from "./strokes"
 import * as Schema from "effect/Schema"
 
 export type Model =
@@ -291,16 +292,20 @@ const plural = (n: number, one: string) => `${n} ${one}${n === 1 ? "" : "s"}`
 /** What a mark of a number line is called: "3", "1/4", "3 1/2". */
 export function markName(m: Extract<Model, { kind: "number-line" }>, mark: number): string {
 	const parts = m.parts ?? 1
-	const whole = m.from + Math.floor(mark / parts)
-	const over = mark % parts
-	if (over === 0) return String(whole)
+	const all = m.from * parts + mark
+	const minus = all < 0 ? "\u2212" : ""
+	const whole = Math.floor(Math.abs(all) / parts)
+	const over = Math.abs(all) % parts
+	if (over === 0) return minus + String(whole)
 	const gcd = (a: number, b: number): number => (b === 0 ? a : gcd(b, a % b))
 	const by = gcd(over, parts)
-	return `${whole === 0 ? "" : `${whole} `}${over / by}/${parts / by}`
+	return `${minus}${whole === 0 ? "" : `${whole} `}${over / by}/${parts / by}`
 }
 
 /** What a model shows, in words that don't give the answer's name away: for screen readers and speech. */
-export function modelLabel(model: Model): string {
+export const modelLabel = (model: Model): string => signed(labelOf(model))
+
+function labelOf(model: Model): string {
 	if (isFigure(model)) return figureLabel(model)
 	switch (model.kind) {
 		case "fraction":

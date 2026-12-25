@@ -5,6 +5,7 @@
 import type { Paint, Prim } from "@playhouse/art"
 import { figureArt, isFigure } from "./figures"
 import { markName, type Coin, type Model } from "./models"
+import { signed } from "./strokes"
 
 export interface ModelText {
 	readonly x: number
@@ -268,7 +269,7 @@ export function modelArt(m: Model, spare?: { rows: number; columns: number }): M
 				prims.push(line(x, y - (whole ? 9 : 5), x, y + (whole ? 9 : 5), whole ? 2.5 : 1.5))
 				if (whole && ((value - m.from) % every === 0 || i === ticks))
 					if (i !== ticks || units % every === 0 || every < units)
-						texts.push({ x, y: y + 22, size: 12, text: String(value) })
+						texts.push({ x, y: y + 22, size: 12, text: signed(String(value)) })
 				if (!m.xs) continue
 				if (whole || m.xs[i]) {
 					const text = markName(m, i)
@@ -332,9 +333,9 @@ export function modelArt(m: Model, spare?: { rows: number; columns: number }): M
 				if (v % every !== 0) continue
 				const size = Math.min(7, cell * 0.8)
 				// along the edges, where no point covers them
-				texts.push({ x: at(v, min)[0], y: at(v, min)[1] + 6, size, text: String(v) })
+				texts.push({ x: at(v, min)[0], y: at(v, min)[1] + 6, size, text: signed(String(v)) })
 				if (v !== 0 || min < 0)
-					texts.push({ x: at(min, v)[0] - 6, y: at(min, v)[1], size, text: String(v) })
+					texts.push({ x: at(min, v)[0] - 6, y: at(min, v)[1], size, text: signed(String(v)) })
 			}
 			const joined = (points: typeof m.points, stroke: Paint, closed: boolean) => {
 				for (let i = closed ? 0 : 1; i < points.length; i++) {
@@ -570,7 +571,7 @@ export function modelSpots(m: Model): ModelSpot[] {
 				const [px, py] = at(x, y)
 				const had = m.points.some((p) => p.x === x && p.y === y)
 				return {
-					label: `(${x}, ${y})`,
+					label: signed(`(${x}, ${y})`),
 					x: (px - cell / 2) / GRID.size,
 					y: (py - cell / 2) / GRID.size,
 					w: cell / GRID.size,

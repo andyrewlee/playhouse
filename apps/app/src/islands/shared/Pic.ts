@@ -89,11 +89,11 @@ export function numberWord(n: number): string {
 	return NUMBER_WORDS[n] ?? String(n)
 }
 
-/** A whole number as it is written: "1,000,000". */
+/** A number as it is written: "1,000,000", and "−4" with a true minus sign. */
 export function digits(n: number | string): string {
-	return typeof n === "number" && Number.isInteger(n) && Math.abs(n) >= 1000
-		? String(n).replace(/\B(?=(\d{3})+$)/g, ",")
-		: String(n)
+	if (typeof n === "string") return n
+	const text = String(n).replace("-", "−")
+	return Number.isInteger(n) && Math.abs(n) >= 1000 ? text.replace(/\B(?=(\d{3})+$)/g, ",") : text
 }
 
 /** "0.2272727..., with the bar over 27" in the parts it is drawn from: 0.2, and 27 under a bar. */

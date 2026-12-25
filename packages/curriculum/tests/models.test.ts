@@ -3,6 +3,7 @@ import { describe, expect, test } from "bun:test"
 import {
 	blankModel,
 	LINES_SHOWN,
+	markName,
 	modelArt,
 	modelLabel,
 	modelMatches,
@@ -211,4 +212,20 @@ test("a line plot draws an X for each measurement above its mark, and says so", 
 	expect(art.prims.length).toBe(modelArt(line).prims.length + 8 - 1)
 	expect(art.texts.map((t) => t.text)).toContain("3 1/4")
 	expect(modelProblem({ ...plot, xs: [1, 2] })).toContain("9 marks")
+})
+
+test("negative numbers on a drawing, and in its words, have a true minus sign", () => {
+	const grid: Model = { kind: "coordinate-plane", min: -4, max: 4, points: [{ x: -3, y: 1 }] }
+	const marks = modelArt(grid).texts.map((t) => t.text)
+	expect(marks).toContain("\u22124")
+	expect(marks.join(" ")).not.toContain("-")
+	expect(modelLabel(grid)).toBe("a grid with a point at (\u22123, 1)")
+	const line: Model = { kind: "number-line", from: -3, to: 0, parts: 2, point: -2.5 }
+	expect(modelLabel(line)).toBe("a number line from \u22123 to 0, with a point at \u22122.5")
+	expect([0, 1, 5, 6].map((i) => markName(line, i))).toEqual([
+		"\u22123",
+		"\u22122 1/2",
+		"\u22121/2",
+		"0",
+	])
 })

@@ -13,7 +13,7 @@ import {
 	solidLabel,
 	solidProblem,
 } from "./solids"
-import { box, type Drawing, dot, line, long, n2, path, type Text, wide } from "./strokes"
+import { box, type Drawing, dot, line, long, n2, path, signed, type Text, wide } from "./strokes"
 
 export interface Spot {
 	x: number
@@ -443,7 +443,7 @@ export function figureArt(m: Figure): Drawing {
 	const prims: Prim[] = []
 	const texts: Text[] = []
 	const write = (text: string | undefined, x: number, y: number, size: number) => {
-		if (text) texts.push({ x: n2(x), y: n2(y), size, text })
+		if (text) texts.push({ x: n2(x), y: n2(y), size, text: signed(text) })
 	}
 	switch (m.kind) {
 		case "scatter": {
@@ -558,7 +558,7 @@ export function figureArt(m: Figure): Drawing {
 			)
 			all.forEach((v, i) => {
 				prims.push(line(at(v), y - 5, at(v), y + 5, 1.4))
-				if ((i - first) % every === 0) write(String(v).replace("-", "−"), at(v), y + 16, 9)
+				if ((i - first) % every === 0) write(String(v), at(v), y + 16, 9)
 			})
 			const way = m.side === "right" ? 1 : -1
 			const end = way > 0 ? right + 14 : left - 14
