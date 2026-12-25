@@ -35,7 +35,7 @@ import { stepsLeft, type Equation } from "./solving"
 import { builds, equations, moves, patterns, points, turns } from "./places"
 import type { Pace, Visual } from "../engine/types"
 import { choicesToRead, namesToSay, spokenLine } from "../islands/player/rules"
-import { captionOf, visualLabel } from "../islands/shared/Pic"
+import { captionOf, COLORS, SHAPES, visualLabel } from "../islands/shared/Pic"
 
 /** One thing to get: what is drawn, and what it is called. */
 export interface Item {
@@ -177,14 +177,34 @@ const widthOf = (words: string): number =>
 	Array.from(words).reduce(
 		(sum, c) =>
 			sum +
-			(/[mwMW%]/.test(c) ? 0.98 : /[iljtfrI.,:;'!|()]/.test(c) ? 0.42 : c === " " ? 0.3 : 0.66),
+			(/[mwMW%]/.test(c)
+				? 0.98
+				: /[iljtfrI.,:;'!|()]/.test(c)
+					? 0.42
+					: c === " " || c === "\u00a0"
+						? 0.3
+						: 0.66),
 		0,
 	)
 const LINE = 1.08
 
+/**
+ * Words with a sum in them, as they may break: "8 + 8" stays on one line, and a longer one breaks
+ * before a sign, never after it, so "663 − 447" is written as it is worked out on paper.
+ */
+export function kept(words: string): string {
+	const signed = words.replace(/ ([+−×÷=<>]) (?=\S)/g, " $1\u00a0")
+	return signed.length <= 7 && signed !== words ? signed.replaceAll(" ", "\u00a0") : signed
+}
+/** The parts of some words that stay together on a line. */
+const partsOf = (words: string): readonly string[] =>
+	kept(words)
+		.split(/[ \n\t]+/)
+		.filter((part) => part !== "")
+
 /** How wide some words are, of their height, on one line, on two and on three: as even as they break. */
 function widthOn(words: string, lines: number): number {
-	const each = words.split(/\s+/).map(widthOf)
+	const each = partsOf(words).map(widthOf)
 	const linesAt = (room: number) => {
 		let [count, used] = [1, 0]
 		for (const width of each) {
@@ -214,10 +234,25 @@ export function boxSize(names: readonly string[]): string {
 	return `min(${["8cqh", ...each].join(", ")})`
 }
 
+/**
+ * The size of the answers on the cards of a whole-body game, as CSS: every one fits the room its card
+ * has for it, `--wide` by `--high`, on up to four lines.
+ */
+export function cardSize(names: readonly string[]): string {
+	const each = names.map((name) => {
+		const fits = [1, 2, 3, 4].map(
+			(lines) =>
+				`min(var(--high) / ${(lines * LINE).toFixed(2)}, var(--wide) / ${widthOn(name, lines).toFixed(2)})`,
+		)
+		return `max(${fits.join(", ")})`
+	})
+	return `max(15px, min(${["4rem", ...each].join(", ")}))`
+}
+
 /** How big words can be drawn in a thing, as a share of its radius: as big as all of them fit. */
 export function wordSize(words: string, on: Holder = "bubble"): number {
 	const [across, down] = ROOM[on]
-	const each = words.split(/\s+/).map(widthOf)
+	const each = partsOf(words).map(widthOf)
 	const fits = (size: number) => {
 		let lines = 1
 		let used = 0
@@ -238,7 +273,26 @@ export function wordSize(words: string, on: Holder = "bubble"): number {
 export const LONGEST = 34
 export const ROUNDS_PER_GAME = 5
 
-const item = (v: CourseVisual): Item => ({ visual: { t: "course", v }, label: visualLabel(v) })
+/** A coloured shape by its name as it is said: "red circle" for the token circle-red. */
+function nameOf(v: CourseVisual): string {
+	const label = visualLabel(v)
+	const words = label.split(" ")
+	return v.token !== undefined &&
+		words.length === 2 &&
+		SHAPES.has(words[0]!) &&
+		COLORS.has(words[1]!)
+		? `${words[1]} ${words[0]}`
+		: label
+}
+/** "a red circle", "an oval": a shape in a sentence takes an article. Anything else is as it was. */
+export function inSentence(label: string): string {
+	const words = label.split(" ")
+	const shape = COLORS.has(words[0]!) ? words.slice(1) : words
+	if (!SHAPES.has(shape.join("-"))) return label
+	return `${/^[aeiou]/.test(label) ? "an" : "a"} ${label}`
+}
+
+const item = (v: CourseVisual): Item => ({ visual: { t: "course", v }, label: nameOf(v) })
 const text = (value: string | number): Item => ({
 	visual: { t: "text", text: String(value) },
 	label: String(value),
@@ -336,6 +390,9 @@ const things = (q: Question): readonly Item[] =>
 			: q.aim === "order" || q.aim === "sort"
 				? q.items
 				: []
+
+/** The biggest group among the things of a question: all of its groups are drawn to the same measure. */
+export const biggestGroup = (q: Question): number => Math.max(0, ...things(q).map(groupIn))
 
 /** Whether what has to be counted can be, in this game: a big group only where things hold still. */
 export const countsHere = (spec: PlaySpec, q: Question): boolean =>

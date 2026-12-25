@@ -2,7 +2,15 @@ import { describe, expect, test } from "bun:test"
 import type { CourseLesson, PlaySpec } from "@playhouse/curriculum"
 import { makeRng } from "../engine/rng"
 import { fewAtOnce, longestIn, placeByPlace, spelled } from "./puts"
-import { boxSize, type Item, type Question } from "./questions"
+import {
+	biggestGroup,
+	boxSize,
+	fromRound,
+	inSentence,
+	kept,
+	type Item,
+	type Question,
+} from "./questions"
 
 const thing = (label: string): Item => ({ visual: { t: "text", text: label }, label })
 const sort = (counts: readonly number[]): Question => ({
@@ -59,5 +67,25 @@ describe("what is sorted and put in order", () => {
 	test("names on boxes are smaller the longer they are", () => {
 		const size = (name: string) => Number(/ ([\d.]+)cqw\)/.exec(boxSize([name, "no"]))![1])
 		expect(size("Trees give animals a home")).toBeLessThan(size("yes"))
+	})
+
+	test("a short sum stays on one line, and a longer one breaks before its sign", () => {
+		expect(kept("8 + 8")).toBe("8\u00a0+\u00a08")
+		expect(kept("663 − 447")).toBe("663 −\u00a0447")
+		expect(kept("Trees give shade")).toBe("Trees give shade")
+	})
+
+	test("a shape is named as it is said", () => {
+		const round = fromRound({
+			aim: "order",
+			say: "",
+			items: [{ token: "circle-red" }, { picture: "apple", dots: 3 }, { shape: "oval" }],
+		})
+		const [circle, , oval] = round.aim === "order" ? round.items : []
+		expect(inSentence(circle!.label)).toBe("a red circle")
+		expect(inSentence(oval!.label)).toBe("an oval")
+		expect(inSentence("blue")).toBe("blue")
+		expect(inSentence("3 apples")).toBe("3 apples")
+		expect(biggestGroup(round)).toBe(3)
 	})
 })

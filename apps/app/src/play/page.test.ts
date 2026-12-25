@@ -595,7 +595,7 @@ describe("the moving games", () => {
 		const run = () => all(".play-run").map((each) => each.textContent)
 		const right = () => {
 			const [a, , b] = (host().querySelector(".play-show")?.textContent ?? "")
-				.split(" ")
+				.split(/\s/)
 				.map(Number)
 			return all(".play-thing").find((each) => each.getAttribute("aria-label") === String(a! + b!))
 		}

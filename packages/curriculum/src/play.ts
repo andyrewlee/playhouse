@@ -1011,7 +1011,10 @@ const HEAVY_LIGHT: PlayRound[] = [
 ]
 const groups = (picture: string, ...sizes: number[]): PlayRound => ({
 	aim: "order",
-	say: "Get the one with the fewest first. Then more. Then the most!",
+	say:
+		sizes.length === 2
+			? "Get the one with fewer first. Then the one with more!"
+			: "Get the one with the fewest first. Then more. Then the most!",
 	items: sizes.map((dots) => ({ picture, ...(dots > 1 && { dots }) })),
 })
 const ONE_MORE_EACH: PlayRound[] = [

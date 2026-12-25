@@ -40,7 +40,14 @@ import {
 	type Spot,
 } from "./board"
 import { equationText, isSolved, stepsFrom, stepsLeft, type Equation } from "./solving"
-import { spokenQuestion, wordSize, wordsOf, type Item, type Question } from "./questions"
+import {
+	inSentence,
+	spokenQuestion,
+	wordSize,
+	wordsOf,
+	type Item,
+	type Question,
+} from "./questions"
 
 export const HEIGHT = 1000
 
@@ -1831,7 +1838,7 @@ export class Play {
 		if (this.binOf(thing.key) === bin) this.right(thing.key, thing.item.label, thing.item.label)
 		else {
 			this.slip(q.items[Number(thing.key.slice(1))], q.bins[bin]?.label ?? "")
-			this.miss(thing.key, thing.item.label, `Not ${q.bins[bin]?.label ?? "there"}.`)
+			this.miss(thing.key, thing.item.label, `Not ${inSentence(q.bins[bin]?.label ?? "there")}.`)
 		}
 	}
 
@@ -1907,7 +1914,11 @@ export class Play {
 				// what was wrong is where it was put, or the yes or no it was given
 				const item = q.aim === "sort" ? this.nextOf(q.items) : this.judged(q)?.item
 				this.slip(item, label)
-				this.miss(key, item?.label ?? label, q.aim === "sort" ? `Not ${label}.` : "Look again.")
+				this.miss(
+					key,
+					item?.label ?? label,
+					q.aim === "sort" ? `Not ${inSentence(label)}.` : "Look again.",
+				)
 				return
 			}
 			this.wrongs.push(label)

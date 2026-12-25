@@ -527,16 +527,21 @@
 		max-width: 100%;
 		height: clamp(70px, 15vh, 130px);
 	}
-	/* In a thing to get, a group is in the middle, in rows of five all the same. */
+	/* In a thing to get, a group is in the middle, and --cell makes each of it as big as each in the others. */
 	.play .pic:has(> .pic-group) {
 		align-items: center;
 	}
 	.play .pic-group:not(:has(> :nth-child(6))) {
 		display: flex;
+		flex-wrap: wrap;
 		justify-content: center;
+		column-gap: 2%;
 	}
 	.play .pic-group:not(:has(> :nth-child(6))) > span {
-		width: 18%;
+		width: calc(var(--cell, 18) * 1%);
+	}
+	.play .pic-group:not(:has(> :nth-child(6))) .pic-emoji {
+		font-size: calc(var(--cell, 18) * 0.83cqw);
 	}
 	.play-show .pic-model {
 		width: min(92vw, 460px);

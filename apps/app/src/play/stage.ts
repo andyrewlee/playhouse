@@ -16,7 +16,7 @@ import { Bodies, type Fit } from "./bodies"
 import type { CameraTrouble } from "./camera"
 import type { Board, Spot } from "./board"
 import { HEIGHT, NUDGES, Play, type Hand, type Input, type PlayEvent } from "./engine"
-import type { Question } from "./questions"
+import { biggestGroup, type Question } from "./questions"
 
 /** A picture for the page to draw; the engine passes it through. */
 const Drawn = Schema.Unknown as unknown as Schema.Codec<Visual>
@@ -77,6 +77,8 @@ export const Snap = Schema.Struct({
 			glow: Schema.Boolean,
 		}),
 	),
+	/** How many are in the biggest group there is to get; 0 or 1 when there are no groups. */
+	most: Schema.Finite,
 	heroes: Schema.Array(Schema.Finite),
 	board: Schema.NullOr(Schema.Unknown as unknown as Schema.Codec<BoardNow>),
 	scale: Schema.NullOr(Schema.Unknown as unknown as Schema.Codec<ScaleNow>),
@@ -155,6 +157,7 @@ export const snapOf = (play: Play): Snap => {
 			wrong: option.wrong,
 			glow: option.glow,
 		})),
+		most: play.question ? biggestGroup(play.question) : 0,
 		heroes: play.heroes.map((hero) => hero.player),
 		board: boardOf(play),
 		scale: play.question?.aim === "weigh" ? { said: play.weighed, has: play.onScale } : null,

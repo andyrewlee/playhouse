@@ -31,7 +31,16 @@ import { goalPast, runOf, type Run } from "../../engine/run"
 import { REVIEW_NOTE } from "../../parent/plan"
 import type { Fit } from "../../play/bodies"
 import type { Missed, PlayEvent } from "../../play/engine"
-import { boxSize, questionsFor, wordSize, wordsOf, type Question } from "../../play/questions"
+import {
+	boxSize,
+	cardSize,
+	inSentence,
+	kept,
+	questionsFor,
+	wordSize,
+	wordsOf,
+	type Question,
+} from "../../play/questions"
 import { Snap, Stage, type StageReport } from "../../play/stage"
 import { addAttemptsAtom } from "../../state/atoms"
 import { Done, KeepRun, MarkDone, Settings } from "../atoms"
@@ -357,7 +366,7 @@ const racedWords = (props: PlayProps, partner: Partner | null, by: number | null
 
 /** What was got, said back: a word or a number, or a whole sentence with a full stop of its own. */
 const heardBack = (label: string) =>
-	/[.!?]["”']?$/.test(label) ? `You picked: ${label}` : `That's ${label}.`
+	/[.!?]["”']?$/.test(label) ? `You picked: ${label}` : `That's ${inSentence(label)}.`
 
 /** What an event says aloud and shows, or nothing. */
 const wordsFor = (event: PlayEvent): string => {
@@ -773,7 +782,17 @@ interface FaceFit {
 	readonly on?: Holder
 	/** The size its words have, when it has to be that of others beside it. */
 	readonly size?: number | undefined
+	/** Some of the things beside it are groups, so one alone is drawn as big as each of theirs. */
+	readonly amongGroups?: boolean | undefined
 }
+/** One picture as a group of one. */
+const One = (h: H, name: string) =>
+	h.span
+		.class("pic")
+		.children(h.span.class("pic-group").children(h.span.children(PictureArt(h, name))))
+/** How wide each of a group is, of the group's own width, when the biggest beside it has `most`. */
+const cellOf = (most: number): number => (most <= 4 ? 42 : most === 5 ? 28 : 18)
+
 /** Pictures that need more room above the game than a word or one thing does. */
 const tall = (show: Visual) =>
 	show.t === "course" ? show.v.model !== undefined : show.t === "group" && show.n > 10
@@ -788,13 +807,17 @@ function showSize(visual: Visual): number | undefined {
 	return Math.min(0.95, 2.5 / Math.max(longest, Math.sqrt(words.length * 2.4)))
 }
 
-const Face = (h: H, visual: Visual, { unit = "var(--r)", on, size }: FaceFit = {}) => {
+const Face = (h: H, visual: Visual, { unit = "var(--r)", on, size, amongGroups }: FaceFit = {}) => {
 	const words = wordsOf(visual)
+	if (amongGroups && words === null && visual.t === "course" && visual.v.picture) {
+		const { picture, dots = 1 } = visual.v
+		if (dots === 1) return sx(h.span, undefined, s.picture).children(One(h, picture))
+	}
 	return words === null
 		? sx(h.span, undefined, s.picture).children(Art(h, visual, { place: "choice" }))
 		: sx(h.span, undefined, s.words)
 				.style({ fontSize: `calc(${unit} * ${(size ?? wordSize(words, on)).toFixed(3)})` })
-				.children(words)
+				.children(kept(words))
 }
 
 function Game(
@@ -820,6 +843,7 @@ function Game(
 	const sorting = (snap?.bins.length ?? 0) > 0
 	/** The boxes stand in a row, so their names are all of one size. */
 	const binSize = boxSize((snap?.bins ?? []).flatMap(({ visual }) => wordsOf(visual) ?? []))
+	const amongGroups = (snap?.most ?? 0) > 1
 	return sx(h.div, "play", s.page).children(
 		sx(h.div, undefined, s.top).children(
 			HoldButton(h, {
@@ -892,6 +916,7 @@ function Game(
 				tabindex: "-1",
 				"data-paused": paused ? "" : undefined,
 			})
+			.style({ "--cell": String(cellOf(snap?.most ?? 0)) })
 			.onMount(
 				Stage({
 					spec,
@@ -946,7 +971,13 @@ function Game(
 										"aria-label": `Put it in ${bin.label}`,
 									})
 									.style({ left: `${bin.left * 100}%`, width: `${bin.width * 100}%` })
-									.children(Face(h, bin.visual, { unit: binSize, size: 1 })),
+									.children(
+										wordsOf(bin.visual) === null
+											? sx(h.span, undefined, s.binPicture)
+													.style({ "--wide": `${(76 / snap.bins.length).toFixed(1)}cqw` })
+													.children(Face(h, bin.visual))
+											: Face(h, bin.visual, { unit: binSize, size: 1 }),
+									),
 							),
 							snap?.board && BoardView(h, snap.board, snap.say),
 							snap &&
@@ -973,7 +1004,7 @@ function Game(
 									})
 									.children(
 										sx(h.span, undefined, s.face, on === "star" && s.faceInStar).children(
-											Face(h, thing.visual, { on }),
+											Face(h, thing.visual, { on, amongGroups }),
 										),
 									),
 							),
@@ -1056,31 +1087,41 @@ const Paused = (h: H, how: string, quiet: boolean) =>
 		)
 
 /** The answers of a whole-body game: each a card with its move, which can be tapped too. */
-const Options = (h: H, snap: Snap, moveWords: Readonly<Record<Move, string>>) =>
-	sx(h.div, undefined, s.options).children(
-		snap.options.map((option) =>
-			sx(
-				h.button,
-				"play-option",
-				s.option,
-				option.wrong && s.wrong,
-				option.glow && s.glow,
-				kidFocus.ring,
-			)
-				.key(option.key)
-				.attrs({
-					type: "button",
-					"data-move": option.move,
-					"aria-label": `${option.label}: ${moveWords[option.move as Move]}`,
-				})
-				.children(
-					sx(h.span, undefined, s.optionFace).children(Face(h, option.visual, { unit: "4.4rem" })),
-					sx(h.span, undefined, s.moveSign)
-						.attr("aria-hidden", "true")
-						.children(`${MOVE_SIGNS[option.move as Move]} ${moveWords[option.move as Move]}`),
-				),
-		),
-	)
+const Options = (h: H, snap: Snap, moveWords: Readonly<Record<Move, string>>) => {
+	const unit = cardSize(snap.options.flatMap(({ visual }) => wordsOf(visual) ?? []))
+	const wide = `clamp(110px, ${(100 / snap.options.length).toFixed(1)}cqw - 52px, 300px)`
+	return sx(h.div, undefined, s.options)
+		.style({ "--wide": wide })
+		.children(
+			snap.options.map((option) =>
+				sx(
+					h.button,
+					"play-option",
+					s.option,
+					option.wrong && s.wrong,
+					option.glow && s.glow,
+					kidFocus.ring,
+				)
+					.key(option.key)
+					.attrs({
+						type: "button",
+						"data-move": option.move,
+						"aria-label": `${option.label}: ${moveWords[option.move as Move]}`,
+					})
+					.children(
+						sx(
+							h.span,
+							undefined,
+							s.optionFace,
+							wordsOf(option.visual) !== null && s.optionWords,
+						).children(Face(h, option.visual, { unit, size: 1, amongGroups: snap.most > 1 })),
+						sx(h.span, undefined, s.moveSign)
+							.attr("aria-hidden", "true")
+							.children(`${MOVE_SIGNS[option.move as Move]} ${moveWords[option.move as Move]}`),
+					),
+			),
+		)
+}
 
 /** Where the pictures behind the game sit. */
 const DECOR = [
@@ -1244,6 +1285,11 @@ const s = stylex.create({
 		"--r": "7vh",
 		"--tap": "10vh",
 	},
+	/** A picture is a square that fits its box, whichever way round the phone is. */
+	binPicture: {
+		width: "min(18cqh - 14px, 15cqh, var(--wide))",
+		height: "min(18cqh - 14px, 15cqh, var(--wide))",
+	},
 	inFront: { zIndex: 1, backgroundColor: "#fff" },
 	hero: {
 		position: "absolute",
@@ -1324,7 +1370,11 @@ const s = stylex.create({
 		cursor: "pointer",
 		color: "#1f2b2d",
 		"--r": "4.4rem",
+		// what is left for the answer over its move, which can take two lines
+		"--high": { default: "calc(46cqh - 98px)", [SIDEWAYS]: "calc(100cqh - 98px)" },
 	},
+	/** Words have the whole width of their card, and one too long for it sticks out on both sides. */
+	optionWords: { maxWidth: "none", gridTemplateColumns: "minmax(0, 1fr)" },
 	optionFace: {
 		flexGrow: 1,
 		width: "100%",
