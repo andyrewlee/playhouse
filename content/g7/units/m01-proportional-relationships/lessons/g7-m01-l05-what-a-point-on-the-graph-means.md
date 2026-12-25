@@ -142,7 +142,7 @@ Tell the story: a lemonade stand's app uses the model "cost = 0.5 × cups" to pr
 4. "Is (5, 140) on that line? Why?" **Answer:** No: 5 gallons go 150 miles
 5. Bonus: "A graph of minutes (x) and laps swum (y) goes through (0, 0) and (4, 3). What is (1, r), and what does it mean?" **Answer:** (1, 0.75): 3/4 lap per minute
 
-**Mastery:** 3 of 4 correct, with units in every answer.
+**Mastery:** 3 of 4 correct, with units in every answer. If not yet, point to each number in the pair and ask, "What does this one count?" Read across, then up, and say both units. Play Graph Bluff this week and ask again.
 
 ## Hands-on activities
 

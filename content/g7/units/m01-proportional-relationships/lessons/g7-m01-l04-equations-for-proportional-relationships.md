@@ -137,7 +137,7 @@ Write a tiny program on a card with poor names: "a = 1.25, b = 6, c = a × b, sh
 4. "Using w = 45m, how many minutes does Yuki need to type 360 words?" **Answer:** 8 minutes
 5. Bonus: "Which is proportional: y = 3x + 0 or y = 3(x + 1)?" **Answer:** y = 3x + 0, which is just y = 3x; y = 3(x + 1) is 3x + 3
 
-**Mastery:** 3 of 4 correct, with the letters explained.
+**Mastery:** 3 of 4 correct, with the letters explained. If not yet, make a table for 1, 2 and 3 pounds and ask, "What do you multiply by every time?" Then write it with letters and test one row. Play Exactly Ten Dollars this week.
 
 ## Hands-on activities
 

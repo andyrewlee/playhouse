@@ -143,7 +143,7 @@ Together, write a procedure on a card: "unitRate(amount, per): 1. Flip the per f
 4. "Who is faster: Beatriz, who walks 1/3 mile in 1/6 hour, or Arjun, who walks 3/8 mile in 1/4 hour?" **Answer:** Beatriz, at 2 miles per hour; Arjun goes 1 1/2 miles per hour
 5. Bonus: "A slug slides 3/8 foot in 3/4 minute. Feet per minute? Minutes per foot?" **Answer:** 1/2 foot per minute; 2 minutes per foot
 
-**Mastery:** 3 of 4 correct, with the units named each time.
+**Mastery:** 3 of 4 correct, with the units named each time. If not yet, ask, "For one whole hour, more or less than that?" Then draw a double number line and fill it in one quarter hour at a time up to 1. Play Relay Team Draft and ask again.
 
 ## Hands-on activities
 

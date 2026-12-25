@@ -145,7 +145,7 @@ Tell the story: a student wrote a program that decides whether a table is propor
 4. "A plumber charges $50 for a visit plus $40 an hour. Is the cost proportional to the hours?" **Answer:** No: 1 hour costs $90 and 2 hours cost $130, which is not double
 5. Bonus: "Can a graph go through (0, 0) and still not be proportional? Give an example." **Answer:** Yes, a curve, such as the area of a square and its side
 
-**Mastery:** 3 of 4 correct, each with a reason.
+**Mastery:** 3 of 4 correct, each with a reason. If not yet, write y ÷ x beside every row, down to the last one, and ask what y is when x is 0. Do one table or story a day, play Origin Lines and check again.
 
 ## Hands-on activities
 

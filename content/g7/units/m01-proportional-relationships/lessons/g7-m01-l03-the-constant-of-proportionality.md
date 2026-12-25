@@ -142,7 +142,7 @@ Together, draw a flowchart that starts with "Look at the relationship" and ends 
 4. "Leilani earns $78 for 6 hours of lifeguarding at the same rate. What is the constant, with units?" **Answer:** $13 per hour
 5. Bonus: "A runner covers 3/4 mile in 1/3 hour. What is the constant in miles per hour?" **Answer:** 2 1/4 miles per hour
 
-**Mastery:** 3 of 4 correct, with units where the problem has them.
+**Mastery:** 3 of 4 correct, with units where the problem has them. If not yet, write the names over y ÷ x, dollars ÷ hours, and ask, "How much for just 1?" On a graph, go up from x = 1. Then play Three of a k and try again.
 
 ## Hands-on activities
 
