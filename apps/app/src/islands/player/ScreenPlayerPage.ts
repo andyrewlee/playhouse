@@ -60,6 +60,7 @@ import {
 	withChoices,
 	capChoices,
 	boxesToRead,
+	writtenLine,
 	choicesToRead,
 	withAnswer,
 	type Of,
@@ -1034,7 +1035,7 @@ export const ScreenPlayerNoDeps = Html.component({
 							? storyPage.text
 								? CuedText(h, storyPage.text, cues)
 								: storyPage.say
-							: screen.say,
+							: writtenLine(screen as Screen),
 					),
 				h.p.key("feedback").class("sp-feedback").attr("role", "status").children(model.caption),
 				h.div

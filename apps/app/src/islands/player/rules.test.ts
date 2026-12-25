@@ -3,6 +3,7 @@ import type { Screen } from "@playhouse/curriculum"
 import { COURSE } from "../../course/data"
 import {
 	boxesToRead,
+	writtenLine,
 	choicesToRead,
 	ladderLine,
 	lineRowMax,
@@ -13,6 +14,12 @@ import {
 	withChoices,
 } from "./rules"
 
+const worded = (say: string, ...texts: string[]): Screen => ({
+	type: "choose",
+	say,
+	options: texts.map((text) => ({ text })),
+	answer: 0,
+})
 const choose = (say: string, ...pictures: string[]): Screen => ({
 	type: "choose",
 	say,
@@ -102,6 +109,23 @@ describe("what the app says aloud", () => {
 			"sun",
 		])
 		expect(namesToSay(choose("Which one starts like bird?", "ball", "sun"))).toHaveLength(2)
+	})
+
+	test("a screen can say for itself whether its choices are read out", () => {
+		const fits = worded("Which word fits: We ate ___ the movie.", "during", "beyond")
+		expect(choicesToRead(fits, "g1")).toEqual([])
+		expect(choicesToRead({ ...fits, aloud: true }, "g1")).toEqual(["during", "beyond"])
+		const long = worded("What next?", "Eat one.", "Walk away.")
+		expect(choicesToRead(long, "k3")).toHaveLength(2)
+		expect(choicesToRead({ ...long, aloud: false }, "k3")).toEqual([])
+	})
+
+	test("a sentence to hear doesn't show the mark that is asked for", () => {
+		expect(writtenLine(worded("Listen: Where is the cat?", ".", "?", "!"))).toBe(
+			"Listen: Where is the cat __",
+		)
+		expect(writtenLine(worded("Which one is a question mark?", ".", "?"))).toContain("mark?")
+		expect(writtenLine(worded("Listen: Who is it?", "Mom", "Dad"))).toContain("it?")
 	})
 
 	test("letters are only called sounds when they are: not in bike, pie or explain", () => {

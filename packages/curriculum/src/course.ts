@@ -90,6 +90,11 @@ interface ScreenBase {
 	parentCard?: string
 	/** A picture kept in sight above the task: the graph, the coins or the shape the question is about. */
 	look?: Visual
+	/**
+	 * Whether worded choices are read out after the line. Left out, the app does so for children who
+	 * can't read yet when a choice is more than one word. false: reading them is the task.
+	 */
+	aloud?: boolean
 }
 
 /** The shared interactive screen types every level's lessons are converted into. */

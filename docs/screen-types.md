@@ -16,6 +16,7 @@ K2 today) writes its screens in exactly these shapes.
 | `hints`      | string[]?  | The hint ladder: narrower questions first. The answer shows after the last hint. |
 | `praise`     | string?    | Praise that names what the child did.                                |
 | `parentCard` | string?    | A question for the grown-up to ask off screen.                       |
+| `aloud`      | boolean?   | Worded choices are read aloud up to Grade 1 when one is longer than a word and the question isn't about reading. `true` reads them anyway, `false` never does. |
 | `look`       | Visual?    | A picture kept in sight above the task: the graph, coins or shape the question is about. |
 
 When a question is about a picture, put the picture in `look` and leave what it shows out of `say` and

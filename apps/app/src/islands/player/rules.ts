@@ -314,14 +314,15 @@ const READING_TASK =
 /**
  * Choices in words, read to a child who can't read them yet: "Help pick them up. Eat one. Walk away."
  * None when a choice is only a picture, a number or a single word to read, or when the question says
- * them itself. An order screen gives its items in the order they are shown, never the right one.
+ * them itself. A screen's own `aloud` decides otherwise. An order screen gives its items in the order they are shown, never the right one.
  */
 export function choicesToRead(
 	screen: Screen,
 	level: string,
 	shown?: ReadonlyArray<number>,
 ): string[] {
-	if (!READ_TO.has(level) || READING_TASK.test(screen.say)) return []
+	if (screen.aloud === false) return []
+	if (!screen.aloud && (!READ_TO.has(level) || READING_TASK.test(screen.say))) return []
 	const all: ReadonlyArray<Visual> =
 		screen.type === "choose" || screen.type === "next-word"
 			? screen.options
@@ -334,7 +335,8 @@ export function choicesToRead(
 	// "Dads hat" and "Dad's hat" sound the same
 	const heard = new Set(words.map((w) => w.toLowerCase().replace(/[^a-z0-9]/g, "")))
 	if (heard.size < words.length) return []
-	const needed = visuals.some((v, i) => captionOf(v) !== undefined || /\s/.test(words[i]!))
+	const needed =
+		screen.aloud || visuals.some((v, i) => captionOf(v) !== undefined || /\s/.test(words[i]!))
 	const said = screen.say.toLowerCase()
 	return needed && !words.every((w) => said.includes(w.toLowerCase())) ? words : []
 }
@@ -381,6 +383,16 @@ function saysItsNumbers(screen: Of<"equation">): boolean {
 		.filter((slot) => slot !== (screen.unknown ?? "result"))
 		.map((slot) => (slot === "result" ? equationResult(screen) : screen[slot]))
 		.every((n) => heard.has(String(n)) || heard.has(NUMBER_WORDS[n] ?? ""))
+}
+
+/**
+ * A screen's line as it is written. "Listen: Where is the cat?" with the end marks to choose from
+ * leaves its own mark out, or a child could match it instead of hearing it.
+ */
+export function writtenLine(screen: Screen): string {
+	const marks =
+		screen.type === "choose" && screen.options.every((v) => /^[.?!]$/.test(v.text?.trim() ?? ""))
+	return marks && /\bListen: /.test(screen.say) ? screen.say.replace(/[.?!]$/, " __") : screen.say
 }
 
 /** What a screen says aloud: a story page's line, the done screen's goodbye, a build-word's word. */
