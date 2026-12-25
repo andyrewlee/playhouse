@@ -53,6 +53,7 @@ Some items are mixed (49, 51, 54, 80, 99, 119, 128, 156, 157 and 166). They put 
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right, or a right answer without the reason the item asks for) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 8 prints a record sheet with every item.
 - Item 142 (writing over long and short stretches) looks at all the writing, so mark it at the end. Items 102 and 103 watch how your child takes part in a discussion.
 - Sit beside your child for any online search in items 139 and 140. If you share a document online in item 138, do it yourself through your own account and share it only with family you choose. In items 106 and 107, hold any recording device yourself.
+- If your child stutters, is new to English or freezes at a clock, items 29, 53 and 56 can mark the voice and not the skill. Before those, see "When talking, or the clock, is the hard part" at the start of this guide.
 - **Stop rule:** stop the moment your child is tired, frustrated or upset, even in the middle. A tired teenager shows you less than they know.
 
 ## What the results mean
