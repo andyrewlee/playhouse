@@ -72,7 +72,7 @@ At the party, Grandma turned the pot around and around in her hands. "This is th
 
 **Say:** "How do you get a turn without interrupting? What does listening look like? What do we do if someone wanders off the topic?"
 
-**Your child:** Suggests rules such as "One person talks at a time," "Wait for a pause, or raise your hand," "Look at the person talking," "Stay on the topic" and "Say 'Can I add something?'" If they only give "Don't interrupt," ask "Then what do you do instead?" A rule that says what to do is easier to follow.
+**Your child:** Suggests rules such as "One person talks at a time," "Wait for a pause, or raise your hand," "Look at the person talking," "Stay on the topic" and "Say 'Can I add something?'" If they only give "Don't interrupt," ask "Then what do you do instead?" A rule that says what to do is easier to follow. If your child listens better while looking down or drawing, let the rule be "Show you're listening" and agree on how.
 
 ### Step 3. Prepare: read and flag the story (10 min)
 
@@ -126,6 +126,7 @@ The app game asks your child to choose polite ways to get a turn and to spot com
 
 ## If your child needs more support
 
+- If reading alone is what stops them, read the text to them the evening before, or use an audiobook. They still choose the parts to flag. Coming prepared means knowing the story, however it got in.
 - Keep preparation to one star and one question for the first few discussions.
 - Use the token every time, so taking turns doesn't depend on hearing pauses.
 - Put three phrases on a card by their plate: "Can I add something?", "Can you say that again?" and "Can we get back to the topic?"
