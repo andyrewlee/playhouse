@@ -136,7 +136,8 @@
       {
         "type": "model",
         "say": "Each X is one beaker of water, in liters. If you share all the water evenly, how much is in each beaker? Put the point there.",
-        "model": {"kind": "number-line", "from": 0, "to": 1, "parts": 8, "point": 0.375, "xs": [0, 2, 0, 0, 1, 0, 1, 0, 0]},
+        "look": {"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 8, "point": 0, "xs": [0, 2, 0, 0, 1, 0, 1, 0, 0]}},
+        "model": {"kind": "number-line", "from": 0, "to": 1, "parts": 8, "point": 0.375},
         "hints": [
           "Write each X in eighths: 1, 1, 4 and 6. How many eighths is that in all?",
           "There are 12 eighths and 4 beakers. How many eighths does each beaker get?"
