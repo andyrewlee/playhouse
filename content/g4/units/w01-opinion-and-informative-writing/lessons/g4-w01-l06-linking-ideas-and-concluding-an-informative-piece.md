@@ -101,7 +101,7 @@ From their sand-proof eyes and feet to their fat-filled humps, camels are made f
 
 ## Day 2: Practice
 
-Your child works the printed page, with the six cards on the table. Problem 9 can run over two sittings.
+Your child works the printed page, with the six cards on the table. Problem 9 can run over two sittings. When the piece is finished, your child gives it to the reader they picked in lesson 4, in person, by mail or read aloud on a call, and asks what was new to them.
 
 1. Which word tells why: also or because?
 2. Fill the blank: "Owls hunt at night. They ___ have soft feathers that make their flight almost silent."

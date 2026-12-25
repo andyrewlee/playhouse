@@ -90,7 +90,7 @@ Planning ahead, patience and time with people you love are three big reasons to 
 
 ## Day 2: Practice
 
-Your child works the printed page with the four cards on the table. Problem 9 can stretch over two sittings.
+Your child works the printed page with the four cards on the table. Problem 9 can stretch over two sittings. When the piece is finished, your child hands it to the person it was written for, and gets a real answer, yes or no, with a reason.
 
 1. Which phrase gives an example: in addition or for instance?
 2. Which phrase tells what happened because of something: as a result or in order to?

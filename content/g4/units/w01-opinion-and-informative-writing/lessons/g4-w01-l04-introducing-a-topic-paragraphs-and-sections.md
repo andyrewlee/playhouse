@@ -77,7 +77,7 @@ From the queen laying eggs to the workers dancing directions, every honeybee in 
 
 **Do:** Read Honeybees: A Busy Team aloud. On the second read, your child draws a box around each section, numbers the paragraphs inside each box and writes each paragraph's main idea in the margin in two or three words.
 
-**Say:** "What three things did the introduction promise? Point to the section that keeps each promise. What does the diagram show that the words don't?"
+**Say:** "If you know these bee facts already, good. Today we look at how Ana built it. What three things did the introduction promise? Point to the section that keeps each promise. What does the diagram show that the words don't?"
 
 **Your child:** A common slip is writing "bees" as every main idea. Ask "Bees doing what? What's new in this paragraph?" Push for "three kinds of bees" or "young workers' jobs."
 
