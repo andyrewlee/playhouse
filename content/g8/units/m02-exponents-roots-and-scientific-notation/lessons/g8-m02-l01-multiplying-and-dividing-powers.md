@@ -152,7 +152,7 @@ Together, write a procedure in plain steps: "power(base, count): set answer to 1
 4. "Explain why 5³ × 5⁴ is not 25⁷." **Answer:** Written out it is seven factors of 5, so 5⁷; the bases are not multiplied
 5. Bonus: "What is (−1)¹⁰¹?" **Answer:** −1
 
-**Mastery:** 3 of 4 correct, with a reason given for item 4.
+**Mastery:** 3 of 4 correct, with a reason given for item 4. If not yet, write each power out as a row of factors, one color for each power, and count: "How many 5s are there?" Play Power Target this week and ask item 4 again.
 
 ## Hands-on activities
 

@@ -151,7 +151,7 @@ Your child lists how many patterns 1, 2 and 3 bits can make (2, 4 and 8) to see 
 4. "Which is greater, 4 × 10⁻³ or 9 × 10⁻⁴? How do you know?" **Answer:** 4 × 10⁻³, because −3 is greater than −4 (it is 40 × 10⁻⁴, about 4 times as great)
 5. Bonus: "About how many times as many seconds are in a year (3 × 10⁷) as in a day (9 × 10⁴)?" **Answer:** About 3 × 10², or about 300 (the exact answer is 365)
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, put a finger on the first digit that isn't 0 and count the places from there to the ones place. Play The Powers of 10 Line and ask items 1 and 2 with new numbers.
 
 ## Hands-on activities
 

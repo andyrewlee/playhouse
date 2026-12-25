@@ -150,7 +150,7 @@ Together, write the steps as pseudocode: "Set low to 1 and high to 2. Repeat: se
 4. "Is √2 rational? Explain." **Answer:** No. No whole number squares to 2, and a fraction in lowest terms with a bottom bigger than 1 still has a bottom bigger than 1 when squared, so it can't equal 2. Its decimal never ends or repeats.
 5. Bonus: "What is ∛0.027?" **Answer:** 0.3
 
-**Mastery:** 3 of 4 correct, with a reason given for item 4.
+**Mastery:** 3 of 4 correct, with a reason given for item 4. If not yet, multiply each answer out to check it: "Is (−8)(−8) equal to 64? Is (−7)(−7)(−7) equal to 343?" Play Mystery Square Hunt and ask items 1 and 2 with new numbers.
 
 ## Hands-on activities
 

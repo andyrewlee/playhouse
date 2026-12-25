@@ -151,7 +151,7 @@ Write the pretend program: "power(base, exponent): set answer to 1. Repeat expon
 4. "Convince me that 3⁰ = 1." **Answer:** 3² ÷ 3² = 9 ÷ 9 = 1, and the dividing rule gives 3⁰; or the ladder 9, 3, then 3 ÷ 3 = 1
 5. Bonus: "What is (2/3)⁻²?" **Answer:** 9/4
 
-**Mastery:** 3 of 4 correct, with a real argument for item 4.
+**Mastery:** 3 of 4 correct, with a real argument for item 4. If not yet, write a ladder that starts at 5³ and divide by 5 at each step down, saying the values: 125, 25, 5, 1, 1/5. Play High or Low Powers and ask item 2 again.
 
 ## Hands-on activities
 

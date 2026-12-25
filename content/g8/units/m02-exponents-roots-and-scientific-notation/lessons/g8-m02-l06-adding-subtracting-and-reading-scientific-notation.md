@@ -166,7 +166,7 @@ Your child is a computer whose decimal variables can hold only 3 digits in the f
 4. "A sheet of paper is about 1 × 10⁻⁴ meters thick. Which unit fits best: kilometers, meters or millimeters? Write the thickness in that unit." **Answer:** Millimeters: 0.1 millimeter
 5. Bonus: "Find (4.2 × 10⁻³) − (5 × 10⁻⁴)." **Answer:** 3.7 × 10⁻³
 
-**Mastery:** 3 of 4 correct, with each answer in true scientific notation where one is asked for.
+**Mastery:** 3 of 4 correct, with each answer in true scientific notation where one is asked for. If not yet, write both numbers out in full, line up the places, add or subtract, then change back. Do one a day beside the short way, play Calculator Code and ask item 2 again.
 
 ## Hands-on activities
 
