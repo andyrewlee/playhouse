@@ -2,11 +2,11 @@
 
 ## How to run the check
 
-Do the check after lesson 5, on a day when your child is rested. It takes about 40 minutes, one-on-one, and works well split over two days (items 1 to 7, then items 8 to 14).
+Do the check after lesson 5, on a day when your child is rested. It takes 40 minutes to over an hour, one-on-one, so plan on two days (items 1 to 7, then items 8 to 14).
 
 - Call it a challenge: "Let's see everything you can do with ratios and rates now."
 - Have on the table: beans in two colors, a paper plate, grid paper, a ruler, index cards, paper, a pencil and a calculator. Your child may draw, build or use the calculator for any item unless the item says otherwise, but must show how they set up each problem.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Repeat it whenever they ask, and let them see the numbers. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the units, table, graph or reason the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they name the units and check their work tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

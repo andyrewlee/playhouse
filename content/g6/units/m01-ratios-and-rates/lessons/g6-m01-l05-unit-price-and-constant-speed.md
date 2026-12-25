@@ -10,8 +10,9 @@ This lesson brings the unit together in problems people really meet: which packa
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m01-l05-cards-to-cut.pdf), or write them by hand.
 - Two index cards that look like shelf tags: "Granola bars, box of 6, $3.00" and "Granola bars, box of 10, $6.00". If you have a box of granola bars, set it beside the cards.
 - Two packages from the pantry of the same kind of food in different sizes (two cereal boxes, two bags of pasta), with their prices from a receipt or the store's website. Find the net weight on each label.
 - A course in a hallway, driveway or yard: measure 10 meters (about 33 feet) with a tape measure and mark the start and the end with tape or a shoe.

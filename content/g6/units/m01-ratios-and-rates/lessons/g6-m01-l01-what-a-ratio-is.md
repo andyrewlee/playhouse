@@ -10,9 +10,10 @@ Ratios are the big new idea of Grade 6, and they run through middle school: unit
 
 ## Prep
 
-About 10 minutes, mostly counting beans.
+About 8 minutes if you print the cards, 10 if you write them, mostly counting beans.
 
-- About 60 dry beans, 30 in each of two colors (such as kidney and white beans), or buttons, in a bowl. This lesson calls them red and white.
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m01-l01-cards-to-cut.pdf), or write them by hand.
+- About 60 dry beans, 30 in each of two colors, or buttons, in a bowl. Choose one dark and one light (such as kidney and white beans), so nobody has to tell them apart by color alone. This lesson calls them red and white.
 - Four paper plates, set out before your child sits down: Plate A with 6 red and 4 white, Plate B with 3 red and 2 white, Plate C with 4 red and 6 white, Plate D with 12 red and 8 white.
 - Index cards and a marker. Write "red to white", "white to red" and "red to all the beans" on three cards.
 - Paper, a pencil and colored pencils.

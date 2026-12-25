@@ -4,7 +4,7 @@
 
 1. Read Day 1 of the first math lesson and the first English lesson. It takes about 15 minutes. For math, read "Learn it yourself first" too, on the unit's page.
 2. **Fill a box.** Most lessons draw on the same things: index cards, sticky notes, lined and grid paper, pencils, colored pencils, highlighters, tape, scissors, a ruler, a calculator, two dice, a deck of cards and a folder for writing.
-3. **For the first week,** add about 60 dry beans in two colors, 4 paper plates, a measuring cup, 4 glasses of the same size, a grocery receipt, a wet umbrella, and, for science, kitchen foil, salt, sugar, about 20 toothpicks and play dough in five colors.
+3. **For the first week,** add about 60 dry beans in two colors (one dark, one light), 4 paper plates, a measuring cup, 4 glasses of the same size, a grocery receipt, a wet umbrella, and, for science, kitchen foil, salt, sugar, about 20 toothpicks and play dough in five colors.
 4. **No printer?** Copy the problems out by hand, and read the passage from the screen or write it out in big letters.
 
 In week 1, do one math lesson, one English lesson and a book you read together. Add the other parts of the day one at a time. In a lesson, leave out "Computer science twist" and "If your child is ready for more" until you want them.
@@ -63,6 +63,7 @@ Some checks ask for speed, or for a talk. If your child stutters, is new to Engl
 - **Reading aloud.** A stutter or an accent isn't a mistake, in a check or in the one-minute count on the page about slow reading. If the voice is what's slow, they read a new page silently for one minute, put a finger on the last word, and tell you what it said. Silent reading often runs a little faster, so it's a rough count.
 - **Timed writing.** Put the timer out of sight. If the hand is slow, let them type, or add time and write down how much. Then judge the writing.
 - **Talks.** Telling only you counts, and so does a recording. The minutes are a guide to how much to say. "Clear" means you can follow it, with a stutter or an accent.
+- **Checking everything again and again.** A second look is a good habit, so don't hurry it. Ask for one check, done another way, then say, "That's enough. Next one." The minutes for a check are a guide. Stop when they tire, and finish another day.
 - **A clock that scares.** Time it out of sight and don't say a number. If they still freeze, do it with no clock, look at how they get there, and time a few on a calm day.
 - **New to English.** Let them think in any language, and in math, science and history let them answer in it too. A low count in reading may be the English. Do the practice either way.
 

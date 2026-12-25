@@ -2,11 +2,11 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 40 minutes, one-on-one, and works well split over two days (items 1 to 8, then items 9 to 16).
+Do the check after lesson 6, on a day when your child is rested. It takes 40 minutes to over an hour, one-on-one, so plan on two days (items 1 to 8, then items 9 to 16).
 
 - Call it a challenge: "Let's see everything you can do with exponents and expressions now."
 - Have on the table: paper, a pencil, grid paper and index cards. No calculator, except to check an answer after your child has given it.
-- Read each item in your own voice. Write the expression on paper when the item says to. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Write the expression on paper when the item says to. Repeat it whenever they ask, and let them see the numbers. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the step, property or proof the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they write steps and prove things tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

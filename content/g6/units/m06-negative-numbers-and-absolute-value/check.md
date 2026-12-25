@@ -2,11 +2,11 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 45 minutes, one-on-one, and works well split over two days (items 1 to 8, then items 9 to 16).
+Do the check after lesson 6, on a day when your child is rested. It takes 45 minutes to over an hour, one-on-one, so plan on two days (items 1 to 8, then items 9 to 16).
 
 - Call it a challenge: "Let's see everything you can do with negative numbers now."
 - Have on the table: the paper number line from −10 to 10, string, 2 coins, grid paper, a ruler, index cards, paper and a pencil. Your child may draw a number line or use the coins and string for any item unless the item says otherwise.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Repeat it whenever they ask, and let them see the numbers. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the explanation or meaning the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they reason with position, distance from 0 and the meaning of 0 tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

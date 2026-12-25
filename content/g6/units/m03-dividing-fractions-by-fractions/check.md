@@ -2,11 +2,11 @@
 
 ## How to run the check
 
-Do the check after lesson 5, on a day when your child is rested. It takes about 45 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 12).
+Do the check after lesson 5, on a day when your child is rested. It takes 45 minutes to over an hour, one-on-one, so plan on two days (items 1 to 6, then items 7 to 12).
 
 - Call it a challenge: "Let's see how many kinds of fraction division you can handle now."
 - Have on the table: paper strips, a ruler, colored pencils, grid paper, measuring cups, paper and a pencil. Your child may draw or use the strips for any item unless the item says otherwise.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Repeat it whenever they ask, and let them see the numbers. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the diagram, estimate, check or meaning the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; whether they can say what the division means tells you more than the number alone.
 - Play the items in the order below. It mixes the lessons on purpose.

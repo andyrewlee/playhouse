@@ -2,11 +2,11 @@
 
 ## How to run the check
 
-Do the check after lesson 5, on a day when your child is rested. It takes about 40 minutes, one-on-one, and works well split over two days (items 1 to 6, then items 7 to 12).
+Do the check after lesson 5, on a day when your child is rested. It takes 40 minutes to over an hour, one-on-one, so plan on two days (items 1 to 6, then items 7 to 12).
 
 - Call it a challenge: "Let's see everything you can do with percents and units now."
 - Have on the table: a 10 by 10 grid, colored pencils, paper, a pencil, a ruler and the conversion card from lesson 4 (1 ft = 12 in, 1 yd = 3 ft, 1 L = 1,000 mL and so on). Your child may draw tapes, double number lines or ratio tables for any item. Keep the calculator away until the check is done.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Repeat it whenever they ask, and let them see the numbers. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the check, units or model the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; the way they reason about the whole and the units tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

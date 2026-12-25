@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check a few days after lesson 4, when the details have had time to fade. It takes about 40 minutes, one-on-one, and splits well over two days (items 1 to 5, then 6 to 10).
+Do the check a few days after lesson 4, when the details have had time to fade. It takes 40 minutes to over an hour, one-on-one, so plan on two days (items 1 to 5, then 6 to 10).
 
 - Say what it's for: "I want to find out which ideas have stuck, so we know what to look at again."
 - Have ready: play dough in two or three colors, toothpicks, a capped plastic bottle, paper, a pencil and a ruler. Copy the numbers in item 4 onto paper first.

@@ -10,8 +10,9 @@ The unit rate is the most useful number a ratio has. Once you know the amount fo
 
 ## Prep
 
-About 10 minutes, at the kitchen counter with a towel down.
+About 6 minutes if you print the cards, 10 if you write them, at the kitchen counter with a towel down.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m01-l02-cards-to-cut.pdf), or write them by hand.
 - A 1-cup liquid measuring cup, a pitcher of water, and 4 drinking glasses that are all the same size, with straight sides if you have them (in a glass that narrows, the levels in Step 3 look off).
 - A strip of masking tape or a marker that writes on glass.
 - A phone stopwatch.
@@ -64,7 +65,7 @@ About 10 minutes, at the kitchen counter with a towel down.
 
 ### Step 4. Sketch: from glasses to a fraction (8 min)
 
-**Do:** Draw 3 long boxes for the 3 cups. Your child splits each box into 4 equal pieces and shares the 12 pieces among 4 glasses, coloring each glass's share.
+**Do:** Draw 3 long boxes for the 3 cups. Your child splits each box into 4 equal pieces and shares the 12 pieces among 4 glasses, writing the glass's number, 1 to 4, in each piece it gets.
 
 **Say:** "How many pieces does each glass get? What is each piece worth?"
 

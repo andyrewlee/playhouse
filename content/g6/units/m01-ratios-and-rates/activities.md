@@ -42,6 +42,6 @@ Each player draws a 3 by 3 grid and fills each square with any ordered pair they
 
 Players take turns being the store owner and the shopper. The store owner writes two offers for the same product on cards, made up or taken from the flyer, trying to make them close: "8 batteries for $6.00" and "12 batteries for $8.40". The shopper has 10 seconds to point at the better buy, with no calculator. Then both find the unit prices and say them with per ($0.75 and $0.70 per battery, so the 12-pack). A right point scores 1 for the shopper; a wrong one scores 1 for the store owner, and so does a tie the shopper didn't call. Switch roles each round. First to 5 points wins. Every few rounds, switch to speeds ("a car going 150 miles in 3 hours, or a train going 200 miles in 4 hours?" They are the same: 50 miles per hour).
 
-**Make it easier:** Use prices that divide evenly, such as 4 for $8 and 5 for $9, and give the shopper 30 seconds.
+**Make it easier:** Use prices that divide evenly, such as 4 for $8 and 5 for $9, and leave out the 10 seconds.
 
 **Make it harder:** Allow a coupon or a "buy 2, get 1 free" deal, so the unit price has to be found after the deal.

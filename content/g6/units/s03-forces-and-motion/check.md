@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check a few days after lesson 4. It takes about 40 minutes, one-on-one, and splits well over two days (items 1 to 5, then 6 to 10).
+Do the check a few days after lesson 4. It takes 40 minutes to over an hour, one-on-one, so plan on two days (items 1 to 5, then 6 to 10).
 
 - Tell your child that you're interested in the *because*: "A short answer with a good reason beats a long one without."
 - Have ready: paper, a pencil and two coins. Copy the tables for items 3 and 5 onto paper first.

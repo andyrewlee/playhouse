@@ -12,6 +12,7 @@ A graph shows a whole ratio table at once, and more: every point on the line, ev
 
 About 15 minutes, most of it drawing the big grid.
 
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m01-l04-cards-to-cut.pdf), or write them by hand.
 - The big grid: on a cut-open cereal box or two sheets of paper taped together, draw 1-inch squares, 6 across and 10 up. Label the bottom "cups of rice (x)", numbered 0 to 6, and the left side "cups of water (y)", numbered 0 to 10. Number the lines, not the spaces.
 - About 30 coins of one size (pennies work), or LEGO bricks or buttons. One coin fits one square.
 - Your mistake, on grid paper: axes "bananas" (x) and "cups of milk" (y), with (2, 1), (4, 2) and (6, 3) plotted and joined. Beside it, the table: 1 banana, 2 cups; 2 bananas, 4 cups; 3 bananas, 6 cups.
@@ -65,7 +66,7 @@ About 15 minutes, most of it drawing the big grid.
 
 **Your child:** "The ruler misses the corner: at x = 0 it's at 2." Push further: "Is 1:3 the same mix as 2:4?" "No. Doubling 1:3 gives 2:6. These columns added 1 each time instead of a batch."
 
-**Do:** On grid paper, your child makes a table for 2 cups of rice to 3 cups of water, plots (2, 3), (4, 6) and (6, 9) in a second color, and draws the line.
+**Do:** On grid paper, your child makes a table for 2 cups of rice to 3 cups of water, plots (2, 3), (4, 6) and (6, 9), draws the line, and writes "2 to 3" on it (and "1 to 2" on the first line).
 
 **Say:** "Use the line to find the water for 5 cups of rice. Is (4, 7) on this line?"
 
@@ -73,7 +74,7 @@ About 15 minutes, most of it drawing the big grid.
 
 ### Step 5. Race: two clappers, two lines (10 min)
 
-**Do:** Your child claps as fast as they can for 5 seconds while you time and count. Then swap. On fresh grid paper, label x "seconds" (0 to 10) and y "claps" (by 5s, up to 60). Each of you plots your point at x = 5 and rules a line from (0, 0) through it in your own color.
+**Do:** Your child claps as fast as they can for 5 seconds while you time and count. Then swap. On fresh grid paper, label x "seconds" (0 to 10) and y "claps" (by 5s, up to 60). Each of you plots your point at x = 5 and rules a line from (0, 0) through it, with your name on it.
 
 **Say:** "Whose line is steeper, and what does steeper mean here? Use the lines to predict each of our claps in 10 seconds."
 
@@ -83,7 +84,7 @@ About 15 minutes, most of it drawing the big grid.
 
 ## Day 2: Practice
 
-Your child works the printed page with a ruler and two colored pencils.
+Your child works the printed page with a ruler and two colored pencils, and writes "fair" and "carnival" on the lines.
 
 The county fair sells 4 ride tickets for $6. Tickets go on the x-axis and dollars on the y-axis.
 
@@ -147,9 +148,9 @@ A cooking app learned how much water to use from five cooks, who reported (cups 
 
 ### Ratio Line Battle (10 min)
 
-**You need:** grid paper numbered 0 to 12 on both axes, a ruler, a colored pencil for each player, index cards with the ratios 1:2, 1:3, 2:3, 3:2, 2:5, 1:4, 3:4 and 5:2
+**You need:** grid paper numbered 0 to 12 on both axes, a ruler, a pencil for each player, index cards with the ratios 1:2, 1:3, 2:3, 3:2, 2:5, 1:4, 3:4 and 5:2
 
-Circle ten target points on a shared grid: (2, 6), (4, 12), (2, 3), (4, 6), (6, 9), (3, 2), (6, 4), (5, 10), (4, 10) and (1, 4). Lay the ratio cards face up; each is x to y, so 2:3 means "2 across for every 3 up". On your turn, choose a card, draw its line from (0, 0) in your color, and color in every unclaimed target it passes through. To keep them, say the line's unit rate at x = 1 ("1 1/2 up for each 1 across"). Each card is used once. When no target is left, the player with more wins. The choice is the order: 2:3 grabs three targets, and some cards grab nothing.
+Circle ten target points on a shared grid: (2, 6), (4, 12), (2, 3), (4, 6), (6, 9), (3, 2), (6, 4), (5, 10), (4, 10) and (1, 4). Lay the ratio cards face up; each is x to y, so 2:3 means "2 across for every 3 up". On your turn, choose a card, draw its line from (0, 0), and write your initial in every unclaimed target it passes through. To keep them, say the line's unit rate at x = 1 ("1 1/2 up for each 1 across"). Each card is used once. When no target is left, the player with more wins. The choice is the order: 2:3 grabs three targets, and some cards grab nothing.
 
 ### Staircase Graph (12 min)
 

@@ -2,11 +2,11 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 45 minutes, one-on-one, and works well split over two days (items 1 to 7, then items 8 to 14).
+Do the check after lesson 6, on a day when your child is rested. It takes 45 minutes to over an hour, one-on-one, so plan on two days (items 1 to 7, then items 8 to 14).
 
 - Call it a challenge: "Let's see everything you can do with equations and inequalities now."
 - Have on the table: index cards, sticky notes, paper strips for tape diagrams, a ruler, paper and a pencil. Your child may draw, use sticky notes or make a tape diagram for any item.
-- Read each item in your own voice. You can repeat it once. Wait at least five seconds before helping.
+- Read each item in your own voice. Repeat it whenever they ask, and let them see the numbers. Wait at least five seconds before helping.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or a right answer without the check, definition or graph the item asks for) or **Not yet**.
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down how your child explains each answer; how they define variables, check by substitution and test edge values tells you more than the answer alone.
 - Play the items in the order below. It mixes the lessons on purpose.

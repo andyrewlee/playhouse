@@ -12,7 +12,8 @@ A ratio table is the main tool of this unit. It turns "2 drops of color for ever
 
 About 10 minutes.
 
-- Food coloring (any dark color; a powdered drink mix also works), a 1/4-cup measure to use as the "scoop", water, and a pitcher or large jar.
+- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m01-l03-cards-to-cut.pdf), or write them by hand.
+- Food coloring (blue is easiest to see; a dark drink mix also works), a 1/4-cup measure to use as the "scoop", water, and a pitcher or large jar.
 - Four clear drinking glasses of the same size, each holding at least 1 1/2 cups, and a sheet of white paper to hold behind them.
 - Before your child sits down, make Glass A: 2 drops of coloring in 3 scoops of water, and Glass B: 4 drops in 6 scoops. Stir both.
 - Two empty tables on paper, each with a "drops" row and a "scoops of water" row.
