@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. Step 5, about sensible units, makes a good start tomorrow.
+
 ### Step 1. Hook: catch my mistake (4 min)
 
 **Do:** Write (3 × 10⁵) + (4 × 10⁴) = 7 × 10⁹ on paper, confidently, like you're sure.

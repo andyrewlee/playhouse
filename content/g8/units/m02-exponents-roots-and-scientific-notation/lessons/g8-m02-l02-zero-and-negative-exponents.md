@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. By then your child knows what 2⁰ and 2⁻³ mean and why. Steps 5 and 6 start tomorrow.
+
 ### Step 1. Hook: the calculator's strange answers (4 min)
 
 **Do:** Hand your child the calculator. They type 2³, 2², 2¹, 2⁰, 2⁻¹, 2⁻² and 2⁻³ (use the +/− key for the negatives) and write each answer in a column: 8, 4, 2, 1, 0.5, 0.25, 0.125.

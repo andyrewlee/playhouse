@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Keep it for Steps 3 to 6. Steps 1 and 2 are a riddle and a pile of blocks, and small brothers and sisters can help with those earlier in the day.
+
 ### Step 1. Hook: which one doesn't belong? (4 min)
 
 **Do:** Lay the cards 16, 27, 64 and 50 in a square.

@@ -28,6 +28,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. Steps 5 and 6 take 12 minutes tomorrow, before the practice page.
+
 ### Step 1. Hook: a square of 50 pennies? (3 min)
 
 **Do:** Pour the 50 pennies on the table and ask the warm-up question. Write down the guess for the side.

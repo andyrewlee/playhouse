@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Measure the book in Step 2 at any time of day. Then do Steps 1, 3, 4 and 5 in the quiet, and Step 6 tomorrow.
+
 ### Step 1. Hook: a sheet for every person on Earth (3 min)
 
 **Do:** Hold up one sheet of paper.
@@ -158,7 +160,7 @@ Give your child these counts: there are about 2.1 × 10¹¹ passwords of 8 lower
 4. "Is 23 × 10⁵ in scientific notation? If not, rewrite it." **Answer:** No; 2.3 × 10⁶
 5. Bonus: "Find 0.00045 × (2 × 10⁶) in standard form." **Answer:** 900
 
-**Mastery:** 3 of 4 correct, with each answer in true scientific notation.
+**Mastery:** 3 of 4 correct, with each answer in true scientific notation. If not yet, do the front numbers first and the powers of 10 second, in two colors, and write the answer out in full to see that it makes sense. Play Coefficient Clash this week and ask items 2 and 4 with new numbers.
 
 ## Hands-on activities
 

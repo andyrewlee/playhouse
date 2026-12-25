@@ -23,6 +23,8 @@ Today, in the app, makes the list. Most days have a math lesson (about 40 minute
 
 That is four to five hours, with the moving counted in, and not all in one go. Short of time? Do math, reading and the read-aloud.
 
+**Only half an hour of quiet in the day?** Spend it on teaching, just the two of you. In math and science, a line at the top of Day 1 says which steps to do in it and what can wait. The practice page, the game in the app, card games and anything with string or water can be done with brothers and sisters around. A lesson that takes four days instead of two is still a whole lesson.
+
 English takes turns between reading, writing and grammar, so several units are open at once and one can last for months. The weeks in a unit's own guide are for doing that unit by itself. Follow Today and you don't need them.
 
 Teaching more than one child? [How to fit two or three into one day](#/help?at=help-more).

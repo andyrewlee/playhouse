@@ -8,7 +8,7 @@ Start with the friendly numbers. A **rational number** can be written as one int
 
 Turn any fraction into a decimal by dividing, and only two things can happen. It might end, like 3/8 = 0.375. Or it repeats, like 3/11 = 0.272727... Here's why. When you divide by 11, the remainder is always less than 11. There are only so many remainders to use, so sooner or later one comes back. From that point on, the same digits come around again.
 
-You can even predict which it will be. Put the fraction in lowest terms and break the bottom into primes. If there's nothing but 2s and 5s, the decimal ends, because 10 is made of a 2 and a 5. Any other prime makes it repeat. So 3/8 ends, since 8 is 2 × 2 × 2. But 5/12 repeats, since 12 is 2 × 2 × 3.
+You can even predict which it will be. Put the fraction in lowest terms and break the bottom into primes, the numbers such as 2, 3, 5, 7 and 11 that nothing but 1 and themselves divides. If there's nothing but 2s and 5s, the decimal ends, because 10 is made of a 2 and a 5. Any other prime makes it repeat. So 3/8 ends, since 8 is 2 × 2 × 2. But 5/12 repeats, since 12 is 2 × 2 × 3.
 
 It works backward as well. Every repeating decimal can be turned into a fraction, using a trick you'll see below. So there's a complete test: **a number is rational exactly when its decimal ends or repeats.**
 

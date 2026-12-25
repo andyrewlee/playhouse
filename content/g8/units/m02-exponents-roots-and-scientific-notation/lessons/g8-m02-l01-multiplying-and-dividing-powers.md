@@ -27,6 +27,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4, which give the adding rule and the subtracting rule. Steps 5 and 6 are 13 minutes, tomorrow, before the practice page.
+
 ### Step 1. Hook: how many layers after five folds? (4 min)
 
 **Do:** Hold up a sheet of printer paper. Fold it in half three times, pressing each fold flat. Don't count the layers yet.

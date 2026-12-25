@@ -29,6 +29,8 @@ About 15 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1, 3, 4 and 5. The clothesline in Step 2 doesn't need quiet. Anybody in the family can hold an end.
+
 ### Step 1. Hook: the 22-inch ribbon (3 min)
 
 **Do:** Ask the warm-up question. Draw a circle and write "7 inches across" beside it.

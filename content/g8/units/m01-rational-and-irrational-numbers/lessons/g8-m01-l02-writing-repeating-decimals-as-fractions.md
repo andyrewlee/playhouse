@@ -28,6 +28,8 @@ About 15 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1 to 4. The vote in Step 5 can wait for tomorrow, and it is better after a night of arguing.
+
 ### Step 1. Hook: vote on 0.999... (3 min)
 
 **Do:** Write 0.999... and 1 side by side, and ask the warm-up vote.
@@ -70,7 +72,7 @@ About 15 minutes.
 
 **Do:** Show the card 0.135135.... No strips this time: your child writes x = 0.135135... and decides on paper how far to slide.
 
-**Your child:** "The block is 3 digits, so 1000x = 135.135135.... Then 999x = 135, x = 135/999. Both divide by 27, so 5/37."
+**Your child:** "The block is 3 digits, so 1000x = 135.135135.... Then 999x = 135, x = 135/999. Both divide by 27, so 5/37." Dividing both by 3, three times, gets there too.
 
 ### Step 4. Slide twice: when the repeat starts late (10 min)
 

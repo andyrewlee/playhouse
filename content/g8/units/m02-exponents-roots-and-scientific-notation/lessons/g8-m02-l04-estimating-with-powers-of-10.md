@@ -26,6 +26,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Count the rice in Steps 1 and 2 earlier, with anybody who wants to help. Steps 3 to 6 are the quiet half hour.
+
 ### Step 1. Hook: how many grains in the bag? (3 min)
 
 **Do:** Set the bag of rice on the table.

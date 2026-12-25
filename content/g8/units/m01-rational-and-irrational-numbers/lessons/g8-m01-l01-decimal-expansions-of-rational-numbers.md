@@ -29,6 +29,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 1, 2, 3 and 5, with 11/40 in Step 5 and without 12 and 14. That is 28 minutes. Begin tomorrow with Steps 4 and 6.
+
 ### Step 1. Hook: the pizza bill that won't split (3 min)
 
 **Do:** Tell the story and write 10 ÷ 3 = 3.333333333, the way a calculator shows it.
@@ -75,7 +77,7 @@ About 10 minutes.
 
 ### Step 5. Sort: which denominators end? (8 min)
 
-**Do:** Your child divides 11/40 (0.275), factors every denominator so far (3, 4, 7, 12, 14, 40) and sorts the fractions onto the two-column card. Then show 0.36, 1.125 and −4.
+**Do:** Your child divides 11/40 (0.275), breaks every denominator so far into primes (3, 4 = 2 × 2, 7, 12 = 2 × 2 × 3, 14 = 2 × 7, 40 = 2 × 2 × 2 × 5) and sorts the fractions onto the two-column card. Then show 0.36, 1.125 and −4.
 
 **Say:** "Why would only 2s and 5s make a decimal end? Think about what an ending decimal is."
 

@@ -30,6 +30,8 @@ About 10 minutes.
 
 ## Day 1: Teach
 
+**Only half an hour?** Do Steps 2, 3 and 5, and keep the cards 22/7, π and 3.14 back. The string in Step 4 can go around plates at supper, with everybody.
+
 ### Step 1. Hook: which one doesn't belong? (4 min)
 
 **Do:** Show the 2-by-2 box of numbers and ask the warm-up question. Write every reason your child gives next to its number.
