@@ -9,7 +9,7 @@ This is the last history check of the year. Plan about 50 minutes, or do items 1
 - Mark **Got it** for a right answer with a reason, **Almost** if it needed a hint or the reason is missing, and **Not yet** otherwise.
 - On items about causes there's no fixed ranking. Mark the reasoning, and not whether you agree.
 - On items about Judaism or Christianity, listen for a fair "believe". Your own family's words are welcome.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with two of its items marked Not yet. If something is missing, open the lesson named for that item in the app, spend a few short sessions on it, and put the question again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as D2.Civ.5.6-8, names the skill it tests. If something is missing, open the lesson named for that item in the app, spend a few short sessions on it, and put the question again.
 
 ## The check
 

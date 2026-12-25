@@ -10,7 +10,7 @@ Give the check a few days after lesson 4. It takes about 35 minutes with one chi
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right with one hint, or right with no reason) or **Not yet**.
 - For predictions, any answer with links that make sense is a Got it, even if it isn't the one printed here.
 - For drawings, the arrows matter more than the art. Ask, "What is moving here, and which way?"
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask just that item again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as 5-LS1-1, names the skill it tests. For a skill that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask just that item again.
 
 ## The check
 

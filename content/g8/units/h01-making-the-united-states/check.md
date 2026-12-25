@@ -9,7 +9,7 @@ Do this a few days after lesson 4, so that you see what has stayed. It takes abo
 - Mark each one on the record sheet: **Got it** (right, with a reason, no help), **Almost** (right after one hint, or no reason) or **Not yet**.
 - Dates are a bonus. What counts is causes, reasons and who gained or lost.
 - For opinions, mark the reasoning. You don't have to agree with the ruling.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with both of its items marked Not yet. For anything else, go back to the lesson named for that item in the app, work on it for a few days, and ask that item again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with both of its items marked Not yet. The code after each item, such as D2.His.1.6-8, names the skill it tests. For anything else, go back to the lesson named for that item in the app, work on it for a few days, and ask that item again.
 
 ## The check
 

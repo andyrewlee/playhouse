@@ -8,7 +8,7 @@ Do the check a few days after lesson 4, so that you see what has stuck. It takes
 - Read each item aloud, slowly. Your child may ask to hear it again or to read it for themselves.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or right with no reason) or **Not yet**.
 - "We can't know that" is sometimes the best answer in this unit. Ask "What makes you say so?" and give full credit for a good reason.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with both of its items marked Not yet. For anything that isn't there yet, go back to the lesson named for that item in the app for about a week, then ask just that question again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with both of its items marked Not yet. The code after each item, such as D2.His.10.6-8, names the skill it tests. For anything that isn't there yet, go back to the lesson named for that item in the app for about a week, then ask just that question again.
 
 ## The check
 

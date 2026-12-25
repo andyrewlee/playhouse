@@ -9,7 +9,7 @@ Do it a few days after lesson 4. Allow about 45 minutes, in two sittings (items 
 - Let your child draw arrows for any item. Thinking on paper isn't cheating.
 - When they predict something, ask "Why?" once. If they give one link only, ask "And because of that?" once.
 - Mark each item: **Got it** (right, with links or reasons), **Almost** (right after a hint, or a right answer with no reason) or **Not yet**.
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For the rest, use that item's idea for a week and ask again on a new day.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as MS-LS1-6, names the skill it tests. For the rest, use that item's idea for a week and ask again on a new day.
 
 ## The check
 

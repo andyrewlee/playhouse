@@ -8,7 +8,7 @@ Do this a day or two after lesson 4, in about 20 minutes. Break it in half if yo
 - Read each question slowly. If they say "I don't know", wait, and then ask "What do you remember about that person?" That counts as a hint.
 - Mark **Got it** (right, without help), **Almost** (right after one hint, or no reason given) or **Not yet**.
 - When a question asks for possible reasons, take any that make sense and fit the facts.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with every one of its items marked Not yet. For anything else, go back to the lesson named for that item in the app for about a week, then ask just that question again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no skill with every one of its items marked Not yet. The code after each item, such as D2.His.3.K-2, names the skill it tests. For anything else, go back to the lesson named for that item in the app for about a week, then ask just that question again.
 
 ## The check
 

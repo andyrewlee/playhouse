@@ -8,7 +8,7 @@ Use two sittings of about 20 minutes, items 1 to 6 and then 7 to 12, in the week
 - Read each item aloud. Let your child see the ones with numbers in them, and don't hurry a silence.
 - On the record sheet, mark **Got it** (right, with a reason, without help), **Almost** (right after one hint, or with a thin reason) or **Not yet**.
 - For item 7, let your child pick the cause. You're checking the comparison, not the opinion.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with both of its items marked Not yet. Otherwise go back to the lesson named for the item in the app, do a little of it for a few days, and ask again with new details.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with both of its items marked Not yet. The code after each item, such as D2.Eco.4.6-8, names the skill it tests. Otherwise go back to the lesson named for the item in the app, do a little of it for a few days, and ask again with new details.
 
 ## The check
 

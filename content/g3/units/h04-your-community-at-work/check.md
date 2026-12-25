@@ -10,7 +10,7 @@ Do it a day or two after lesson 4, in about 30 minutes. If the project is under 
 - Say each item as you'd say it at dinner. If your child asks a question back, that's often a good sign. Answer it if it doesn't give the item away.
 - Mark each item: **Got it** (complete, with reasons, no help), **Almost** (needed one hint, or left out part) or **Not yet**.
 - There's no one right plan in items 8, 9 and 10. Listen for whose job it is, who's affected and what comes next.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with all of its items marked Not yet. The code D2.Civ.7.3-5 is about how your child treats people, so use what you've seen in the past weeks as well. For anything not there yet, go back to the lesson named for that item in the app for about a week, and ask only that item again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no skill with all of its items marked Not yet. The code after each item, such as D2.Civ.1.3-5, names the skill it tests. The code D2.Civ.7.3-5 is about how your child treats people, so use what you've seen in the past weeks as well. For anything not there yet, go back to the lesson named for that item in the app for about a week, and ask only that item again.
 
 ## The check
 

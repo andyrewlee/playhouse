@@ -9,7 +9,7 @@ Choose a calm morning in the week after lesson 4. Allow about 40 minutes, or two
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or right with no reason) or **Not yet**.
 - If your child gives one cause where the item asks for two, ask "What else?" once. That doesn't count as a hint.
 - Items 8 and 11 touch on enslaved people and on war. If your child wants to stop and talk, do that first.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with two of its items marked Not yet. For anything that isn't there yet, go back to the lesson named for that item in the app for about a week, then ask just that question again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as D2.Geo.5.6-8, names the skill it tests. For anything that isn't there yet, go back to the lesson named for that item in the app for about a week, then ask just that question again.
 
 ## The check
 

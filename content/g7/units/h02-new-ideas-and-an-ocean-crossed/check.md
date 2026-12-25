@@ -9,7 +9,7 @@ Wait three or four days after lesson 4 before you begin. Plan on 40 minutes, and
 - On the record sheet mark **Got it** (right, with a reason, unaided), **Almost** (right after one nudge, or no reason given) or **Not yet**.
 - In items about faith, you're listening for fairness: could a person of that faith nod at the answer?
 - Items 7, 8 and 12 are about people being enslaved. Ask them quietly, one at a time, and leave room to talk. They may be done on another day.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with both of its items at Not yet. For any others, return to the lesson that the item names, follow its suggestion, and ask again in a week.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with both of its items at Not yet. The code after each item, such as D2.Geo.7.6-8, names the skill it tests. For any others, return to the lesson that the item names, follow its suggestion, and ask again in a week.
 
 ## The check
 

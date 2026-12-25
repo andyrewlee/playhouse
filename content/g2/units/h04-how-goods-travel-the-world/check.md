@@ -8,7 +8,7 @@ Do this a day or two after lesson 4. Plan on two sittings of about 15 minutes: i
 - Read each question as you'd ask it in the kitchen, and give time to think.
 - Mark **Got it** (right, without help), **Almost** (right after one hint, or missing a part) or **Not yet**.
 - Many of these have more than one right answer. The answer line shows what a good one includes.
-- **Ready to move on:** 11 or more of 13 marked Got it, and no code with every one of its items marked Not yet. For anything else, go back to the lesson named for that item in the app for about a week, then ask just that question again.
+- **Ready to move on:** 11 or more of 13 marked Got it, and no skill with every one of its items marked Not yet. The code after each item, such as D2.Eco.4.K-2, names the skill it tests. For anything else, go back to the lesson named for that item in the app for about a week, then ask just that question again.
 
 ## The check
 

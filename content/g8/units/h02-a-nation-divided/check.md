@@ -9,7 +9,7 @@ Choose two quiet sittings of about 20 minutes (items 1 to 6, then items 7 to 12)
 - Mark each on the record sheet: **Got it** (right, with evidence or a reason, no help), **Almost** (right after one hint, or without a reason) or **Not yet**.
 - There is more than one good answer to most of these. Mark how well it's supported.
 - If your child gets upset, stop. The conversation is worth more than the check.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with both of its items marked Not yet. For the rest, return to the lesson named for that item in the app for several days, then ask the item again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with both of its items marked Not yet. The code after each item, such as D2.Geo.12.6-8, names the skill it tests. For the rest, return to the lesson named for that item in the app for several days, then ask the item again.
 
 ## The check
 

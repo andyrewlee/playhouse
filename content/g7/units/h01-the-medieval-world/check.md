@@ -9,7 +9,7 @@ Do the check a few days after lesson 4, so that your child has to reach for the 
 - Mark each item on the record sheet: **Got it** (right, with a reason, no help), **Almost** (right after one nudge, or right without a reason) or **Not yet**.
 - A date that is a few years off doesn't matter here. A missing "because" does. Ask once: "How do you know?"
 - Items 8 and 11 touch on plague and on people being harmed. Keep them brief and calm.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with both of its items marked Not yet. For the rest, go back to the lesson that the item names, do its suggestion for a week, and ask that one item again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with both of its items marked Not yet. The code after each item, such as D2.Geo.6.6-8, names the skill it tests. For the rest, go back to the lesson that the item names, do its suggestion for a week, and ask that one item again.
 
 ## The check
 

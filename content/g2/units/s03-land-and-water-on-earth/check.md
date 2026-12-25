@@ -9,7 +9,7 @@ Leave a few days after lesson 4 before you do this. It takes 25 to 30 minutes, a
 - Three items ask for a drawing or a model. Judge what it shows and not how neat it is, and ask, "Tell me about this part."
 - Mark each item: **Got it** (right, no help), **Almost** (needed one hint) or **Not yet**.
 - If your child changes their mind as they talk, use the last answer. That's thinking, not guessing.
-- **Ready to move on:** 7 or more of 9 marked Got it. If two items with the same code are marked Not yet, spend another week on that idea, using the "If not yet" ideas (they are with the unit check in the app), and then ask those two again.
+- **Ready to move on:** 7 or more of 9 marked Got it. The code after each item names the skill it tests. If two items with the same code are marked Not yet, spend another week on that idea, using the "If not yet" ideas (they are with the unit check in the app), and then ask those two again.
 
 ## The check
 

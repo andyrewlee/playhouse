@@ -70,7 +70,7 @@ Ben's is bigger. You can tell, because 6 squares are only 2/3 of his but 3/4 of 
 - **Hint 2:** Write the names of the stops. Which place has two names, one in fourths and one in sixths?
 - **Hint 3:** They meet at 1/2. How many jumps did each one take? When will they meet again?
 
-**Answer:** They both land on 0, 1/2, 1, 1 1/2 and 2.
+**Answer:** They both land on 0, 1/2, 1, 3/2 and 2. (3/2 is one whole and a half, so "one and a half" is right too.)
 
 The frog lands on 1/2 after 2 jumps, because 2/4 = 1/2. The toad lands there after 3 jumps, because 3/6 = 1/2. From there it all happens again, so they meet every 1/2. In between, the frog stops at 1/4 and the toad at 1/6 and 2/6, and none of those match.
 

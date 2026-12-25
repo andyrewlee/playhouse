@@ -9,7 +9,7 @@ Wait a few days after lesson 4, so that you see what has stayed. The check takes
 - Read each item aloud. Let your child draw or write instead of talking whenever they like.
 - When an answer is short, ask "What's your evidence?" or "Why?" once. That isn't a hint.
 - Mark each item on the record sheet: **Got it** (right, with a reason), **Almost** (right after one hint, or right with no reason) or **Not yet**.
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For anything that isn't there yet, use that item's idea for about a week and ask again on a new day.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as MS-LS1-1, names the skill it tests. For anything that isn't there yet, use that item's idea for about a week and ask again on a new day.
 
 ## The check
 

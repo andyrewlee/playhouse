@@ -59,7 +59,7 @@ About 10 minutes, plus a read-through of the passage on your own.
 
 - **Abigail Adams**, to her husband John, a member of Congress, March 31, 1776: "I desire you would Remember the Ladies, and be more generous and favourable to them than your ancestors." John replied, "As to your extraordinary Code of Laws, I cannot but laugh."
 - **Prince Hall and seven other Black men**, petition to the Massachusetts lawmakers, January 1777 (spelling made modern): they have "in common with all other men a natural and unalienable right to that freedom" and ask for an end to slavery. (Thomas Jefferson, who wrote most of the Declaration, enslaved people himself.)
-- **The Oneida Nation**, as Oneida historians tell it: during a hungry winter, Oneida people carried hundreds of bushels of corn more than 200 miles to Washington's army. After the war, they still lost most of their land.
+- **The Oneida Nation**, as Oneida historians tell it: many Oneida people had American neighbors and friends, and they hoped to keep their land. During a hungry winter, Oneida people carried hundreds of bushels of corn more than 200 miles to Washington's army. After the war, they still lost most of their land.
 - **Loyalists**, colonists who stayed loyal to the king: some believed that breaking the law and starting a war was wrong. Tens of thousands left their homes for Canada, Britain or other places.
 
 **Say:** "*Desire* means want. *Code of laws* means a set of laws. Where have you seen the word *unalienable*?"

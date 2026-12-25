@@ -9,7 +9,7 @@ Do the check a few days after lesson 4 or after the project. It takes about 25 m
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or a right answer with no reason) or **Not yet**.
 - Plain words are fine. "The part that makes laws" is as good as "legislative".
 - Your child's opinion isn't being marked. Listen for how well they explain it.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with all of its items marked Not yet. For anything that isn't there yet, spend a week on the lesson named for it in the app, then ask just that question again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with all of its items marked Not yet. The code after each item, such as D2.Civ.3.3-5, names the skill it tests. For anything that isn't there yet, spend a week on the lesson named for it in the app, then ask just that question again.
 
 ## The check
 

@@ -8,7 +8,7 @@ Wait a few days after lesson 4. The check takes about 50 minutes, and it's bette
 - Items 5 and 6 are about the Holocaust and its sources. Ask them quietly, and don't let them be the last thing in the day.
 - Many of these have more than one good answer. Listen for the reason, and for evidence that would convince someone who disagrees.
 - Mark the record sheet: **Got it** (right, with a reason, on their own), **Almost** (right after one nudge, or missing the reason) or **Not yet**.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with both of its items at Not yet. Otherwise go back to the lesson the item names, try its suggestion for a few days, and ask that item again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with both of its items at Not yet. The code after each item, such as D2.His.15.6-8, names the skill it tests. Otherwise go back to the lesson the item names, try its suggestion for a few days, and ask that item again.
 
 ## The check
 

@@ -9,7 +9,7 @@ Wait a few days after lesson 4, so that you find out what has stayed. It takes a
 - Ask each item in your own words. Then wait, and count to five in your head before you help.
 - Mark each item: **Got it** (right, with a reason, and no help), **Almost** (right after one hint, or right with no reason) or **Not yet**.
 - Don't correct as you go. "Thanks, tell me why" works for every answer, and the why shows you more than the answer does.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two items marked Not yet. For anything else, go back to that lesson for about a week, using that item's "If not yet" idea (it is with the unit check in the app), then ask only that item again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no skill with two items marked Not yet. The code after each item, such as 2-PS1-1, names the skill it tests. For anything else, go back to that lesson for about a week, using that item's "If not yet" idea (it is with the unit check in the app), then ask only that item again.
 
 ## The check
 

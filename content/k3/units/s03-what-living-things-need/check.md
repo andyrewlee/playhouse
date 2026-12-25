@@ -10,7 +10,7 @@ Do the check a few days after lesson 4. It takes about 25 minutes. Do items 1 to
 - Wait a slow count of five before you help. Pointing, acting and drawing all count.
 - Mark each item on the record sheet: **Got it** (without help), **Almost** (with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "Thanks for telling me!" and write down their words. Many of these have lots of right answers, so listen for the reason.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea for that item in the app for about a week, then ask just that item again on a new day.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as K-LS1-1, names the skill it tests. For a skill that isn't there yet, use the "if not yet" idea for that item in the app for about a week, then ask just that item again on a new day.
 
 ## The check
 

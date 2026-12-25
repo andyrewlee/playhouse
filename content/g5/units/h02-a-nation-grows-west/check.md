@@ -9,7 +9,7 @@ Do the check after lesson 4, on a calm day. It takes about 30 minutes, just the 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or a right answer with no reason) or **Not yet**.
 - Listen for people's names and nations. If your child says "they", ask "Who?" That isn't a hint.
 - Items 5, 6, 10 and 12 touch on removal and unfair treatment. Take them gently, and stop to talk if your child wants to.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with every one of its items marked Not yet. For anything that isn't there yet, go back to the lesson named for that item in the app for about a week, then ask just that question again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with every one of its items marked Not yet. The code after each item, such as D2.His.1.3-5, names the skill it tests. For anything that isn't there yet, go back to the lesson named for that item in the app for about a week, then ask just that question again.
 
 ## The check
 

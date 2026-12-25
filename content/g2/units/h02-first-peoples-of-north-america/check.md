@@ -8,7 +8,7 @@ Do this a day or two after lesson 4. It takes about 25 minutes, and it's easiest
 - Ask each question in your own words. Give it ten slow seconds before you help.
 - Mark **Got it** (right, without help), **Almost** (right after one hint, or missing the reason) or **Not yet**.
 - If your child says "Native Americans" where a nation's name belongs, ask "Which nation?" That doesn't count as a hint.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with both of its items marked Not yet. For anything else, go back to the lesson named for that item in the app for about a week, then ask just that question again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with both of its items marked Not yet. The code after each item, such as D2.Geo.4.K-2, names the skill it tests. For anything else, go back to the lesson named for that item in the app for about a week, then ask just that question again.
 
 ## The check
 

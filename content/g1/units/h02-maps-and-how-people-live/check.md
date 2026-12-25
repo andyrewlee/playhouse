@@ -10,7 +10,7 @@ Do the check a few days after lesson 4. It takes about 25 minutes. Split it into
 - Read each item in your own voice, one question at a time.
 - Mark each item on the record sheet: **Got it** (right, with a reason, without help), **Almost** (right after one question from you) or **Not yet**.
 - For any answer, ask "What on the map, or in the place, makes you think so?"
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask again about a new place.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as D2.Geo.2.K-2, names the skill it tests. For a skill that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask again about a new place.
 
 ## The check
 

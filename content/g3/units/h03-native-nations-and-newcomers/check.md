@@ -9,7 +9,7 @@ Leave a day or two after lesson 4. The check is a conversation of about 30 minut
 - Read each item twice, slowly. The people in items 6 and 10 are made up, and your child should know that.
 - Mark each item: **Got it** (true facts and a reason, without help), **Almost** (after one hint, or with the reason missing) or **Not yet**.
 - If your child says something that stings or stereotypes, don't scold. Ask, "Which nation do you mean? How do we know?"
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with all of its items marked Not yet. For the others, go back in the app to the lesson named for that item for about a week, and then ask only that item.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no skill with all of its items marked Not yet. The code after each item, such as D2.Geo.4.3-5, names the skill it tests. For the others, go back in the app to the lesson named for that item for about a week, and then ask only that item.
 
 ## The check
 

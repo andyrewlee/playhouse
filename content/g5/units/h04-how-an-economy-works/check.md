@@ -9,7 +9,7 @@ Do this after lesson 4. It has 18 short items, so split it over three sittings o
 - On the record sheet, mark **Got it** (right, without help), **Almost** (right after one hint, or a right answer with no reason) or **Not yet**.
 - The words can be your child's own. "What you missed out on" is fine for opportunity cost.
 - A slip in arithmetic with the right idea counts as **Almost**. Let your child find it.
-- **Ready to move on:** 15 or more of 18 marked Got it, and no code with both of its items marked Not yet. For the rest, open the lesson named for that item in the app, work on it for about a week, and ask just that item again.
+- **Ready to move on:** 15 or more of 18 marked Got it, and no skill with both of its items marked Not yet. The code after each item, such as D2.Eco.1.3-5, names the skill it tests. For the rest, open the lesson named for that item in the app, work on it for about a week, and ask just that item again.
 
 ## The check
 

@@ -9,7 +9,7 @@ Leave a few days between lesson 4 and this check, so that you find out what last
 - Ask in your own words and repeat as often as your child likes. Count to five silently before you say anything more.
 - On the record sheet write **Got it** (right with no help), **Almost** (right after one hint, or right with no reason) or **Not yet**.
 - Whatever the answer, say "Tell me more" once. Children often know more than their first sentence. Note down their words.
-- **Ready to move on:** 9 or more of 11 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask that one item again.
+- **Ready to move on:** 9 or more of 11 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as 4-PS3-1, names the skill it tests. For a skill that isn't there, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask that one item again.
 
 ## The check
 

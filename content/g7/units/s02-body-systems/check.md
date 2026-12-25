@@ -9,7 +9,7 @@ Leave a few days after lesson 4. The check takes about 40 minutes and works well
 - For item 3, do the drop first and explain afterward.
 - If an answer names parts but not links, ask "And what does that do for the next one?" once. It doesn't count as a hint.
 - Mark each item: **Got it** (right, with the links or the reason), **Almost** (right after a hint, or parts with no links) or **Not yet**.
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. Otherwise use the idea for that item for a week, and ask again.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as MS-LS1-3, names the skill it tests. Otherwise use the idea for that item for a week, and ask again.
 
 ## The check
 

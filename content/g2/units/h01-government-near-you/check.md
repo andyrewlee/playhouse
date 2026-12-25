@@ -8,7 +8,7 @@ Wait a day or two after lesson 4, then sit down together for about 20 minutes. S
 - Say each question in your own voice, and give it time. Repeat it once if you need to.
 - Mark **Got it** (right, without help), **Almost** (right after one hint, or no reason given) or **Not yet**.
 - Don't say "wrong". Say "What makes you think so?" and write down their words.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with both of its first two items marked Not yet. For anything else, go back to the lesson named for that item in the app for a few days, then ask just that question again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no skill with both of its first two items marked Not yet. The code after each item, such as D2.Civ.5.K-2, names the skill it tests. For anything else, go back to the lesson named for that item in the app for a few days, then ask just that question again.
 
 ## The check
 

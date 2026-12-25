@@ -10,7 +10,7 @@ Do the check a few days after lesson 4, so that you see what has stayed. It take
 - Wait a slow count of five before you help.
 - Mark each item on the record sheet: **Got it** (without help), **Almost** (with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "Thanks! Here's the next one," and write down their words.
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the "if not yet" idea for that item in the app for about a week, then try just that item again on a new day.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as K-PS2-1, names the skill it tests. For a skill that isn't there yet, use the "if not yet" idea for that item in the app for about a week, then try just that item again on a new day.
 
 ## The check
 

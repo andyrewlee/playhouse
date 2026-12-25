@@ -20,7 +20,7 @@
   "vocabulary": [
     { "word": "perspective", "meaning": "How a person sees something because of their life and what they know." },
     { "word": "enslaved", "meaning": "Forced to work without pay and not allowed to leave." },
-    { "word": "loyalist", "meaning": "A colonist who stayed on the side of the king." },
+    { "word": "Loyalist", "meaning": "A colonist who stayed on the side of the king." },
     { "word": "petition", "meaning": "A written request to people in charge, signed by many people." },
     { "word": "jury", "meaning": "A group of ordinary people who listen in court and decide a case." }
   ],
@@ -124,7 +124,7 @@
       },
       {
         "type": "choose",
-        "say": "Which is the strongest history question about a loyalist family?",
+        "say": "Which is the strongest history question about a Loyalist family?",
         "options": [
           { "text": "How many children did they have, and how old were they?" },
           { "text": "Why did they stay loyal, and what did it cost them?" },

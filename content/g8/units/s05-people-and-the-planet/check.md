@@ -9,7 +9,7 @@ Wait a few days after lesson 4. Eight items take about 45 minutes, in one or two
 - Accept any design problem that has a number, a date and real limits. Yours doesn't have to match ours.
 - If your child gets upset about the subject, stop and talk. The check can wait.
 - Mark each item on the record sheet: **Got it** (right, with a reason), **Almost** (right after one hint) or **Not yet**.
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, and then ask it again.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as MS-ESS3-5, names the skill it tests. For a skill that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, and then ask it again.
 
 ## The check
 

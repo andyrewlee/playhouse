@@ -9,7 +9,7 @@ Do the check a day or two after lesson 4. It takes about 30 minutes, just the tw
 - Read each item in your own voice, twice if needed. Then wait. Ten quiet seconds feels long, and it's when the thinking happens.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or a right answer with no reason) or **Not yet**.
 - Instead of "wrong", say "Tell me how you got that." Write down their words.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with all of its items marked Not yet. For anything that isn't there yet, go back to the lesson named for that item in the app for about a week, then ask just that item again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no skill with all of its items marked Not yet. The code after each item, such as D2.Geo.1.3-5, names the skill it tests. For anything that isn't there yet, go back to the lesson named for that item in the app for about a week, then ask just that item again.
 
 ## The check
 

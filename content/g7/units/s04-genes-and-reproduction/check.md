@@ -9,7 +9,7 @@ Do it a few days after lesson 4, in two sittings of about 25 minutes (items 1 to
 - Items 2, 5, 6, 7 and 8 have many good answers. Mark the reasons.
 - Use guinea pigs and moths, not relatives.
 - Mark each item: **Got it** (right, with the reason), **Almost** (right after a hint, or with a step missing) or **Not yet**.
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For the rest, use that item's idea for a week and ask again.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as MS-LS3-2, names the skill it tests. For the rest, use that item's idea for a week and ask again.
 
 ## The check
 

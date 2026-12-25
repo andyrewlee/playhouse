@@ -10,7 +10,7 @@ Do this a few days after lesson 4. It takes about 20 minutes, and it's best over
 - Mark each item on the record sheet: **Got it** (without help), **Almost** (with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "Tell me more," and write down what they say. Their reasons are worth keeping.
 - There are many right answers here. Look for a reason that has to do with other people, not only with getting in trouble.
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, go back to the lesson named for that item in the app, use it for about a week, and then ask just that item again.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as D2.Civ.3.K-2, names the skill it tests. For a skill that isn't there yet, go back to the lesson named for that item in the app, use it for about a week, and then ask just that item again.
 
 ## The check
 

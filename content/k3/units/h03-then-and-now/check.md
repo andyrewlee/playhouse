@@ -10,7 +10,7 @@ Wait a few days after lesson 4, so that you find out what has stuck. It takes ab
 - Wait a slow count of five before you help.
 - Mark each item on the record sheet: **Got it** (without help), **Almost** (with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "What makes you think so?" and write down the answer. You'll love reading these later.
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, go back to the lesson named for that item in the app for about a week, and then ask that item again.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as D2.His.1.K-2, names the skill it tests. For a skill that isn't there yet, go back to the lesson named for that item in the app for about a week, and then ask that item again.
 
 ## The check
 

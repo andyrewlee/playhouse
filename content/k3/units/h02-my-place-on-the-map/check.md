@@ -9,7 +9,7 @@ Do this a few days after lesson 4, over two short sittings of about 10 minutes: 
 - Read each item aloud. Pointing, drawing and telling all count. Messy lines are fine. Look at where things are, not at how neat they are.
 - Mark each item on the record sheet: **Got it** (without help), **Almost** (with one hint, or right with no reason) or **Not yet**.
 - Don't say "wrong". Say "Show me how you worked that out."
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For a code that isn't there yet, use the lesson named for that item in the app for about a week, and then try only that item again.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as D2.Geo.1.K-2, names the skill it tests. For a skill that isn't there yet, use the lesson named for that item in the app for about a week, and then try only that item again.
 
 ## The check
 

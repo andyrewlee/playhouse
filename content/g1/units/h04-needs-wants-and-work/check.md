@@ -10,7 +10,7 @@ Do the check a few days after lesson 4. It takes about 25 minutes, so split it i
 - Your child may talk, draw or act. Nothing has to be written.
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one question from you) or **Not yet**.
 - These are questions about reasons. A choice that you wouldn't make is still right if your child can say what is gained and what is given up.
-- **Ready to move on:** 6 or more of 7 marked Got it, and no code with both of its items marked Not yet. For a code that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask again with a new story.
+- **Ready to move on:** 6 or more of 7 marked Got it, and no skill with both of its items marked Not yet. The code after each item, such as D2.Eco.1.K-2, names the skill it tests. For a skill that isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for about a week, then ask again with a new story.
 
 ## The check
 

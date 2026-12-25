@@ -9,7 +9,7 @@ Do the check after lesson 4, on a day when your child is rested. It takes about 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or a right answer with no reason) or **Not yet**.
 - Don't say "wrong". Say "Tell me more" or "Thanks, next one." Write down their own words. A reason matters more than a date.
 - Items 3, 7, 9 and 11 are about slavery. Ask them calmly, and stop to talk if your child wants to.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with both of its items marked Not yet. For anything that isn't there yet, go back to the lesson named for that item in the app for about a week, then ask just that question again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with both of its items marked Not yet. The code after each item, such as D2.His.14.3-5, names the skill it tests. For anything that isn't there yet, go back to the lesson named for that item in the app for about a week, then ask just that question again.
 
 ## The check
 

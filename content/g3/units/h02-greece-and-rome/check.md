@@ -9,7 +9,7 @@ Wait a day or two after lesson 4, then sit down together for about 30 minutes. I
 - This check is mostly talk. Read each item aloud, let your child think, and write down a few of their own words.
 - Mark each item on the record sheet: **Got it** (right, with a reason, and no help), **Almost** (right after one hint, or no reason) or **Not yet**.
 - Several items have more than one good answer. What you're listening for is a true fact and a *because*.
-- **Ready to move on:** 8 or more of 10 marked Got it, and no code with all of its items marked Not yet. For anything else, return to the lesson named for that item in the app for about a week. Then ask only that item again.
+- **Ready to move on:** 8 or more of 10 marked Got it, and no skill with all of its items marked Not yet. The code after each item, such as D2.His.1.3-5, names the skill it tests. For anything else, return to the lesson named for that item in the app for about a week. Then ask only that item again.
 
 ## The check
 

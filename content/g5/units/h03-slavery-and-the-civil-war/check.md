@@ -9,7 +9,7 @@ Do this after lesson 4, in a quiet place with no one listening in. Plan on two s
 - On the record sheet, mark **Got it** (right, without help), **Almost** (right after one hint, or a claim with no evidence) or **Not yet**.
 - Accept different opinions. Look for a reason and a fact, not for your own view.
 - If your child is upset by a question, leave it. Come back to it another day, or not at all.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with every one of its items marked Not yet. For the rest, open the lesson named for that item in the app and work on it for about a week. Then ask that one item again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with every one of its items marked Not yet. The code after each item, such as D2.His.6.3-5, names the skill it tests. For the rest, open the lesson named for that item in the app and work on it for about a week. Then ask that one item again.
 
 ## The check
 

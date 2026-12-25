@@ -8,7 +8,7 @@ Do it a few days after lesson 4, in two sittings of about 25 minutes (items 1 to
 - Say: "I'll ask you why a lot. It doesn't mean that you're wrong."
 - In items 4 and 8, if your child says *wanted* or *needed*, say, "Tell me again without that word." If they can, mark it Got it.
 - Mark each item: **Got it** (right, with evidence or a reason), **Almost** (right after a hint, or a part missing) or **Not yet**.
-- **Ready to move on:** 6 or more of 8 marked Got it, and no code with two of its items marked Not yet. For the rest, use that item's idea for a week and ask again.
+- **Ready to move on:** 6 or more of 8 marked Got it, and no skill with two of its items marked Not yet. The code after each item, such as MS-LS4-1, names the skill it tests. For the rest, use that item's idea for a week and ask again.
 
 ## The check
 

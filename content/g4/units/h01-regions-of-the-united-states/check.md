@@ -9,7 +9,7 @@ Do the check a few days after lesson 4. It takes about 25 minutes, just the two 
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or a right answer with no reason) or **Not yet**.
 - Many items have more than one good answer. Listen for a reason that fits, not for these exact words.
 - If an answer is short, say "What makes you think so?" That is not a hint.
-- **Ready to move on:** 9 or more of 11 marked Got it, and no code with all of its items marked Not yet. For anything that isn't there yet, spend a week on the lesson named for it in the app, then ask just that question again.
+- **Ready to move on:** 9 or more of 11 marked Got it, and no skill with all of its items marked Not yet. The code after each item, such as D2.Geo.3.3-5, names the skill it tests. For anything that isn't there yet, spend a week on the lesson named for it in the app, then ask just that question again.
 
 ## The check
 

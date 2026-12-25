@@ -69,7 +69,7 @@ About 15 minutes.
 
 **Do:** Your child says what they expect. Then you fan from the front with the cardboard, always from the same distance, and they time the lift or measure how high the cup gets. Then they change **one** thing and test again: blade tilt, blade size or number of blades.
 
-**Say:** "What did you see? Where is energy getting lost? What's the one thing you'll change?"
+**Say:** "What did you see? Where is some of the energy turning into noise or warmth that nobody wanted? What's the one thing you'll change?"
 
 **Your child:** May want to change everything. "If it works, how will you know which change did it?" If the skewer spins and the thread doesn't wind, tape the thread more tightly. If nothing turns, look for something rubbing. If the skewer slides out of the straw, wrap a bit of tape around it on each side. If the windmill turns but the cup won't rise, take out two clips, or use a stronger wind: a desk fan, or a hair dryer on its cool setting that you hold.
 

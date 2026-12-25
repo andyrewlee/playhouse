@@ -9,7 +9,7 @@ Do the check a few days after lesson 4, once the newspaper has been delivered. I
 - Mark each item on the record sheet: **Got it** (right, without help), **Almost** (right after one hint, or a right answer with no reason) or **Not yet**.
 - You are listening for reasons and evidence, not for opinions you share. A claim you disagree with can still be well proved.
 - If an answer is short, say "How do you know?" That is not a hint.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with all of its items marked Not yet. For anything that isn't there yet, spend a week on the lesson named for it in the app, then ask just that question again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with all of its items marked Not yet. The code after each item, such as D2.His.14.3-5, names the skill it tests. For anything that isn't there yet, spend a week on the lesson named for it in the app, then ask just that question again.
 
 ## The check
 

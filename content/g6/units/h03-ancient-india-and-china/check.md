@@ -9,7 +9,7 @@ Do this a few days after lesson 4. It takes about 45 minutes. Many families spli
 - Write down the key words of the answer, and mark **Got it** (right and explained), **Almost** (right after one nudge, or not explained) or **Not yet**.
 - When an answer is about a religion, listen for "believe". If it's missing, ask, "Who believes that?" This isn't a hint.
 - An answer that says "we don't know, but it suggests..." may be better than a sure one. Give it full marks if the reasoning fits.
-- **Ready to move on:** at least 10 of 12 Got it, with no code missed both times. For the rest, return to the lesson named for that item in the app, use it for a few days, and ask the item again.
+- **Ready to move on:** at least 10 of 12 Got it, with no skill missed both times. The code after each item, such as D2.His.10.6-8, names the skill it tests. For the rest, return to the lesson named for that item in the app, use it for a few days, and ask the item again.
 
 ## The check
 

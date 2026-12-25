@@ -9,7 +9,7 @@ Leave a few days between lesson 4 and this check. It takes about 45 minutes in o
 - Mark the record sheet: **Got it** (right, with a reason, on their own), **Almost** (right after one nudge, or missing the reason) or **Not yet**.
 - For causes, there is often more than one good order. Mark the reasoning, not whether you agree.
 - Items 3, 4 and 8 touch on slavery and colonial rule. Ask them plainly and leave time.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no code with both of its items at Not yet. Otherwise go back to the lesson the item names, try its suggestion for a few days, and ask that item again.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no skill with both of its items at Not yet. The code after each item, such as D2.Civ.8.6-8, names the skill it tests. Otherwise go back to the lesson the item names, try its suggestion for a few days, and ask that item again.
 
 ## The check
 
