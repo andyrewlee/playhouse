@@ -118,9 +118,9 @@
         "type": "choose",
         "say": "The word milkweed is underlined and blue. What will probably happen if you click it?",
         "options": [
-          {"text": "The page will be deleted."},
+          {"text": "The word will be erased."},
           {"text": "A new page about milkweed will open."},
-          {"text": "The word will turn into a butterfly."}
+          {"text": "The menu at the top will close."}
         ],
         "answer": 1,
         "hints": [

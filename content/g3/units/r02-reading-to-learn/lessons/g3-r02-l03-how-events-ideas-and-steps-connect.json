@@ -167,8 +167,8 @@
         "type": "choose",
         "say": "Why did the railroad take six years and thousands of workers to build?",
         "options": [
-          {"text": "The golden spike was hard to find."},
-          {"text": "Nobody wanted to ride a train."},
+          {"text": "Covered wagons took five or six months to cross."},
+          {"text": "The two companies started from opposite ends."},
           {"text": "The workers had to cut through mountains and build bridges by hand."}
         ],
         "answer": 2,

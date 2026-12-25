@@ -138,7 +138,7 @@
           {"text": "With less sunlight, the tree stops making chlorophyll.", "bin": 0},
           {"text": "A thin layer cuts the leaf off from the branch.", "bin": 0},
           {"text": "Some people like to jump in piles of leaves.", "bin": 1},
-          {"text": "Bats hang upside down in hollow trees.", "bin": 1}
+          {"text": "Maple trees give sap for making syrup.", "bin": 1}
         ],
         "hints": [
           "Ask about each one: does it help explain how a tree gets ready for winter?",
@@ -166,7 +166,7 @@
         "say": "Why does the author tell us yellow was in the leaf all summer?",
         "options": [
           {"text": "To show that the yellow appears when the green fades away."},
-          {"text": "To tell us yellow is the author's favorite color."},
+          {"text": "To explain how maples make new red colors."},
           {"text": "To explain why leaves fall off."}
         ],
         "answer": 0,
