@@ -66,7 +66,11 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "An array has equal rows. 3 rows of 6 is 3 × 6.", "show": [{"text": "3 rows of 6"}, {"text": "3 × 6"}]},
+      {
+        "type": "show",
+        "say": "An array has equal rows. This one has 3 rows with 6 in each row. We write it 3 × 6.",
+        "show": [{"model": {"kind": "array", "rows": 3, "columns": 6}}]
+      },
       {
         "type": "equation",
         "say": "How many stars in 4 rows of 5?",
@@ -83,7 +87,8 @@
       },
       {
         "type": "choose",
-        "say": "An array has 2 rows with 7 in each row. Which times fact matches it?",
+        "say": "Which times fact matches this array?",
+        "look": {"model": {"kind": "array", "rows": 2, "columns": 7}},
         "options": [{"text": "2 + 7"}, {"text": "2 × 7"}, {"text": "14 × 2"}],
         "answer": 1,
         "hints": [

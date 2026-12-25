@@ -68,55 +68,57 @@
     "screens": [
       {
         "type": "show",
-        "say": "In this picture graph, each picture stands for 2 birds. So a row of 3 pictures shows 2 + 2 + 2, or 6 birds. Half a picture stands for 1 bird.",
-        "show": [{"text": "Key: each picture = 2 birds"}, {"text": "3 pictures = 6 birds"}]
+        "say": "This is a picture graph. Look at the key at the bottom: each circle stands for 2 birds, not 1. So 3 circles show 2 + 2 + 2, or 6 birds. Half a circle stands for 1 bird.",
+        "show": [{"model": {"kind": "graph", "as": "picture", "title": "Birds at the feeder", "step": 2, "bars": [{"label": "Monday", "value": 6}, {"label": "Tuesday", "value": 7}, {"label": "Wednesday", "value": 4}]}}]
       },
       {
         "type": "choose",
-        "say": "The key says each star stands for 2 books. Jada's row has 4 stars. How many books did Jada read?",
+        "say": "How many books did Jada read?",
+        "look": {"model": {"kind": "graph", "as": "picture", "title": "Books read", "step": 2, "bars": [{"label": "Jada", "value": 8}, {"label": "Leo", "value": 5}, {"label": "Mia", "value": 6}]}},
         "options": [{"numeral": 4}, {"numeral": 6}, {"numeral": 8}],
         "answer": 2,
         "hints": [
-          "Look at the key. How many books does one star stand for?",
-          "Count by 2s, one count for each star."
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "Each picture stands for 5 cans. The Monday row has 6 pictures. How many cans were collected on Monday?",
-        "a": 6,
-        "b": 5,
-        "op": "×",
-        "options": [11, 30, 35],
-        "answer": 30,
-        "hints": [
-          "How many cans does one picture stand for?",
-          "Skip count by 5s, one count for each of the 6 pictures."
+          "Find the key at the bottom. How many books does one circle stand for?",
+          "Put a finger on Jada's row. Count by 2s, one count for each circle."
         ]
       },
       {
         "type": "choose",
-        "say": "Each picture stands for 10 votes. The soccer row has 3 whole pictures and 1 half picture. How many votes did soccer get?",
-        "options": [{"numeral": 35}, {"numeral": 30}, {"numeral": 40}],
-        "answer": 0,
-        "hints": [
-          "How many votes do the 3 whole pictures stand for?",
-          "Half a picture stands for half of 10. Add that on."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Each picture stands for 2 children. How should a row look to show 7 children?",
-        "options": [{"text": "3 pictures"}, {"text": "3 and a half pictures"}, {"text": "7 pictures"}],
+        "say": "How many cans were collected on Monday?",
+        "look": {"model": {"kind": "graph", "as": "picture", "title": "Cans collected", "step": 5, "bars": [{"label": "Monday", "value": 30}, {"label": "Tuesday", "value": 15}, {"label": "Wednesday", "value": 20}]}},
+        "options": [{"numeral": 6}, {"numeral": 30}, {"numeral": 35}],
         "answer": 1,
         "hints": [
-          "How many children do 3 whole pictures stand for?",
-          "You need 1 more child. What part of a picture stands for 1 child?"
+          "Find the key first. How many cans does one circle stand for?",
+          "Skip count by 5s along the Monday row, one count for each circle."
         ]
       },
       {
         "type": "choose",
-        "say": "The key says each picture stands for 5 books. Owen's row has 4 pictures and Ana's row has 2 pictures. How many more books did Owen read than Ana?",
+        "say": "How many votes did soccer get?",
+        "look": {"model": {"kind": "graph", "as": "picture", "title": "Favorite sports", "step": 10, "bars": [{"label": "soccer", "value": 35}, {"label": "swimming", "value": 20}, {"label": "tennis", "value": 15}]}},
+        "options": [{"numeral": 35}, {"numeral": 31}, {"numeral": 40}],
+        "answer": 0,
+        "hints": [
+          "Use the key to count the whole circles in the soccer row. What do they stand for together?",
+          "The last one is half a circle. It stands for half of 10. Add that on."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Music club has 7 children, but its row is still empty. How should the row look?",
+        "look": {"model": {"kind": "graph", "as": "picture", "title": "Children in each club", "step": 2, "bars": [{"label": "chess", "value": 8}, {"label": "art", "value": 5}, {"label": "music", "value": 0}]}},
+        "options": [{"text": "3 circles"}, {"text": "3 and a half circles"}, {"text": "7 circles"}],
+        "answer": 1,
+        "hints": [
+          "Look at the key. How many children do 3 whole circles stand for?",
+          "You need 1 more child. What part of a circle stands for 1 child?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "How many more books did Owen read than Ana?",
+        "look": {"model": {"kind": "graph", "as": "picture", "title": "Books read", "step": 5, "bars": [{"label": "Owen", "value": 20}, {"label": "Ana", "value": 10}, {"label": "Kai", "value": 15}]}},
         "options": [{"numeral": 2}, {"numeral": 10}, {"numeral": 20}],
         "answer": 1,
         "hints": [
@@ -126,12 +128,13 @@
       },
       {
         "type": "choose",
-        "say": "Teddy reads a row of 3 pictures as 3 apples. The key says each picture stands for 10 apples. What did Teddy forget?",
-        "options": [{"text": "To use the key"}, {"text": "To count the pictures"}, {"text": "Nothing, Teddy is right"}],
+        "say": "Teddy looks at Sam's row and says, Sam picked 3 apples. What did Teddy forget?",
+        "look": {"model": {"kind": "graph", "as": "picture", "title": "Apples picked", "step": 10, "bars": [{"label": "Sam", "value": 30}, {"label": "Lea", "value": 45}, {"label": "Max", "value": 20}]}},
+        "options": [{"text": "To use the key"}, {"text": "To count the circles"}, {"text": "Nothing, Teddy is right"}],
         "answer": 0,
         "hints": [
-          "Does each picture stand for 1 apple or for more?",
-          "How many apples do 3 pictures stand for when each one means 10?"
+          "Look at the key. Does each circle stand for 1 apple or for more?",
+          "Count along Sam's row by the number in the key. How many apples do you get?"
         ]
       },
       {

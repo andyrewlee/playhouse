@@ -69,10 +69,15 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "When a shape is split into 4 parts with equal areas, each part is 1/4 of the area.", "show": [{"text": "4 equal areas"}, {"text": "each part = 1/4 of the area"}]},
+      {
+        "type": "show",
+        "say": "This rectangle is split into 4 parts with equal areas. Each part is 1/4 of the area, like the colored one.",
+        "show": [{"model": {"kind": "fraction", "parts": 4, "shaded": 1}}]
+      },
       {
         "type": "choose",
-        "say": "A rectangle is split into 6 parts with equal areas. What fraction of the area is each part?",
+        "say": "This rectangle is split into parts with equal areas. What fraction of the area is the colored part?",
+        "look": {"model": {"kind": "fraction", "parts": 6, "shaded": 1}},
         "options": [{"text": "1/6"}, {"text": "1/3"}, {"text": "6/1"}],
         "answer": 0,
         "hints": [
@@ -82,11 +87,12 @@
       },
       {
         "type": "choose",
-        "say": "A rectangle covers 12 squares. It is split into 3 parts with equal areas. How many squares is each part, and what fraction of the area is it?",
+        "say": "Split this rectangle into 3 parts with equal areas. How many squares is each part, and what fraction of the area is it?",
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 4}},
         "options": [{"text": "3 squares, 1/4"}, {"text": "4 squares, 1/4"}, {"text": "4 squares, 1/3"}],
         "answer": 2,
         "hints": [
-          "Share 12 squares equally among 3 parts. How many does each part get?",
+          "Count the squares. Share them equally among 3 parts. How many does each part get?",
           "How many equal parts are there? That number goes on the bottom of the fraction."
         ]
       },
@@ -112,12 +118,13 @@
       },
       {
         "type": "choose",
-        "say": "A rectangle is split into 4 parts. Two parts are big and two parts are small. Is each part 1/4 of the area?",
+        "say": "This rectangle is split into 4 parts. Is each part 1/4 of the area?",
+        "look": {"model": {"kind": "fraction", "parts": 4, "shaded": 0, "uneven": true}},
         "options": [{"text": "No, the areas are not equal"}, {"text": "Yes"}],
         "answer": 0,
         "hints": [
           "What has to be true about the parts for each one to be a fourth?",
-          "Do the big parts and the small parts cover the same amount of space?"
+          "Do the first part and the last part cover the same amount of space?"
         ]
       },
       {

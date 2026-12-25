@@ -74,10 +74,11 @@
       },
       {
         "type": "choose",
-        "say": "A city usually has 53 wet days in winter and 19 in summer. When is an umbrella most useful?",
+        "say": "This graph shows how many wet days Seattle usually has in each season. When is an umbrella most useful there?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Wet days in Seattle", "step": 10, "bars": [{"label": "winter", "value": 53}, {"label": "spring", "value": 43}, {"label": "summer", "value": 19}, {"label": "fall", "value": 41}]}},
         "options": [{ "text": "in summer" }, { "text": "it makes no difference" }, { "text": "in winter" }],
         "answer": 2,
-        "hints": ["Which season has more wet days?", "53 is a lot more than 19."]
+        "hints": ["Which season has more wet days?", "Which bar is the tallest? Read the word under it."]
       },
       {
         "type": "sort",
@@ -100,10 +101,11 @@
       },
       {
         "type": "choose",
-        "say": "On a bar graph each step is 10 days. Where does the top of a bar for 25 days go?",
+        "say": "Fall had 25 wet days, but its bar isn't drawn yet. Where should the top of the bar go?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Wet days", "step": 10, "bars": [{"label": "winter", "value": 30}, {"label": "spring", "value": 40}, {"label": "summer", "value": 10}, {"label": "fall", "value": 0}]}},
         "options": [{ "text": "right on 20" }, { "text": "halfway between 20 and 30" }, { "text": "right on 30" }],
         "answer": 1,
-        "hints": ["Which two steps is 25 between?", "25 is the same distance from 20 and from 30."]
+        "hints": ["What does this scale count by? Which two numbers on it is 25 between?", "25 is the same distance from 20 and from 30."]
       },
       {
         "type": "choose",

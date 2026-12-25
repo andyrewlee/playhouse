@@ -77,7 +77,8 @@
       {"type": "show", "say": "On a number line, the space from 0 to 1 is the whole. Split it into 4 equal parts, and the first part ends at 1/4.", "show": [{"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 4, "point": 0.25}}, {"text": "1/4"}]},
       {
         "type": "choose",
-        "say": "The space from 0 to 1 is split into 3 equal parts. Where does the first part end?",
+        "say": "The space from 0 to 1 is split into equal parts. The red dot is where the first part ends. Which fraction is that?",
+        "look": {"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 3, "point": 0.333333}},
         "options": [{"text": "1/3"}, {"text": "3/1"}, {"text": "1/2"}],
         "answer": 0,
         "hints": [
@@ -87,7 +88,8 @@
       },
       {
         "type": "choose",
-        "say": "A number line from 0 to 1 has marks for 1/4, 2/4 and 3/4. How many equal parts is the space from 0 to 1 split into?",
+        "say": "How many equal parts is the space from 0 to 1 split into?",
+        "look": {"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 4, "point": 0}},
         "options": [{"text": "3"}, {"text": "4"}, {"text": "5"}],
         "answer": 1,
         "hints": [

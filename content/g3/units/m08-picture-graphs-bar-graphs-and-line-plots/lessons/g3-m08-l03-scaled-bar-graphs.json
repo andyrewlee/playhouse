@@ -71,22 +71,23 @@
     "screens": [
       {
         "type": "show",
-        "say": "On this bar graph, the scale counts by 10. A bar that stops halfway between 20 and 30 shows 25.",
-        "show": [{"text": "Scale: 0, 10, 20, 30, 40"}, {"text": "Halfway between 20 and 30 is 25"}]
+        "say": "Look at the scale on the left side of this bar graph. It counts by 10, so each line is 10 more. The zoo bar stops halfway between 20 and 30, so it shows 25 votes.",
+        "show": [{"model": {"kind": "graph", "as": "bar", "title": "Votes for our trip", "step": 10, "bars": [{"label": "zoo", "value": 25}, {"label": "park", "value": 40}, {"label": "museum", "value": 30}]}}]
       },
       {
         "type": "choose",
-        "say": "The scale counts by 10. A bar ends halfway between 40 and 50. How many does it show?",
+        "say": "How many books are in room 1?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Books in each room", "step": 10, "bars": [{"label": "room 1", "value": 45}, {"label": "room 2", "value": 30}, {"label": "room 3", "value": 60}]}},
         "options": [{"numeral": 41}, {"numeral": 45}, {"numeral": 50}],
         "answer": 1,
         "hints": [
-          "Is the bar exactly on a line, or between two lines?",
-          "Count by 1s from 40 to 50. Which number is right in the middle?"
+          "Follow the top of the bar across to the scale. Is it on a line, or between two lines?",
+          "Which two numbers is it between? What number is right in the middle of them?"
         ]
       },
       {
         "type": "number-line",
-        "say": "The scale on this bar graph counts by 2. Which numbers are missing?",
+        "say": "The scale of a bar graph counts by 2. Which numbers are missing?",
         "from": 0,
         "to": 16,
         "step": 2,
@@ -99,11 +100,12 @@
       },
       {
         "type": "choose",
-        "say": "The scale counts by 4: 0, 4, 8, 12, 16, 20. Where does a bar for 18 end?",
+        "say": "Cora ran 18 laps, but her bar isn't drawn yet. Where should it end?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Laps we ran", "step": 4, "bars": [{"label": "Ana", "value": 12}, {"label": "Ben", "value": 20}, {"label": "Cora", "value": 0}]}},
         "options": [{"text": "On the line for 16"}, {"text": "On the line for 20"}, {"text": "Halfway between 16 and 20"}],
         "answer": 2,
         "hints": [
-          "Is 18 one of the numbers on the scale?",
+          "What does this scale count by? Is 18 one of its numbers?",
           "18 is between which two lines? Is it right in the middle of them?"
         ]
       },
@@ -118,16 +120,14 @@
         ]
       },
       {
-        "type": "equation",
-        "say": "On a bar graph, the bar for cats shows 35 votes and the bar for dogs shows 50 votes. How many more votes did dogs get?",
-        "a": 50,
-        "b": 35,
-        "op": "-",
-        "options": [15, 25, 85],
-        "answer": 15,
+        "type": "choose",
+        "say": "How many more votes did dogs get than cats?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Favorite pets", "step": 5, "bars": [{"label": "cats", "value": 35}, {"label": "dogs", "value": 50}, {"label": "fish", "value": 20}]}},
+        "options": [{"numeral": 3}, {"numeral": 85}, {"numeral": 15}],
+        "answer": 2,
         "hints": [
-          "Which bar is longer? Start at the shorter one.",
-          "Count up by 5s from 35 to 50."
+          "Read the two bars. What number on the scale does each one reach?",
+          "Start at the shorter bar and count up by 5s, one count for each line, to the taller one."
         ]
       },
       {

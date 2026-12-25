@@ -70,37 +70,40 @@
     "screens": [
       {
         "type": "show",
-        "say": "Each inch on a ruler can be split into 4 equal parts. The marks are 1/4, 1/2 and 3/4 of the way across the inch. A crayon that ends on the middle mark after 3 is 3 1/2 inches long.",
-        "show": [{"model": {"kind": "number-line", "from": 3, "to": 4, "parts": 4, "point": 3.5}}, {"text": "3 1/2 inches"}]
+        "say": "Each inch on this ruler is split into 4 equal parts. The marks after a whole inch are 1/4, 1/2 and 3/4 of the way to the next one. This crayon ends on the middle mark after 2, so it is 2 1/2 inches long.",
+        "show": [{"model": {"kind": "ruler", "unit": "inches", "length": 5, "to": 2.5, "parts": 4}}]
       },
       {
         "type": "choose",
-        "say": "On a ruler, the space from 0 to 1 inch is split into 4 equal parts. What is the first mark after 0?",
+        "say": "This is one inch of a ruler, made bigger. The red dot is on the first mark after 0. How far is it from 0?",
+        "look": {"model": {"kind": "number-line", "from": 0, "to": 1, "parts": 4, "point": 0.25}},
         "options": [{"text": "1/2 inch"}, {"text": "1/3 inch"}, {"text": "1/4 inch"}],
         "answer": 2,
         "hints": [
-          "How many equal parts is the inch split into?",
+          "Count the spaces from 0 to 1, not the marks. How many equal parts is the inch split into?",
           "What do we call one of 4 equal parts?"
         ]
       },
       {
         "type": "choose",
-        "say": "A crayon starts at 0 and ends on the mark halfway between 3 and 4. How long is the crayon?",
+        "say": "How long is this crayon?",
+        "look": {"model": {"kind": "ruler", "unit": "inches", "length": 5, "to": 3.5, "parts": 4}},
         "options": [{"text": "3 1/2 inches"}, {"text": "3 1/4 inches"}, {"text": "4 1/2 inches"}],
         "answer": 0,
         "hints": [
           "Which whole inch has the crayon gone past?",
-          "The mark exactly in the middle of an inch is which fraction of the inch?"
+          "It ends on the mark in the middle of the inch. Which fraction of the inch is that?"
         ]
       },
       {
         "type": "choose",
-        "say": "A pencil starts at 0 and ends 3 quarter marks past 5 inches. How long is the pencil?",
+        "say": "How long is this pencil?",
+        "look": {"model": {"kind": "ruler", "unit": "inches", "length": 7, "to": 5.75, "parts": 4}},
         "options": [{"text": "5 1/4 inches"}, {"text": "5 3/4 inches"}, {"text": "8 inches"}],
         "answer": 1,
         "hints": [
           "Which whole inch has the pencil gone past?",
-          "Each quarter mark is 1/4 inch. How many fourths past that inch is it?"
+          "Each small space is 1/4 inch. How many fourths past that inch is it?"
         ]
       },
       {
@@ -124,12 +127,13 @@
       },
       {
         "type": "choose",
-        "say": "Teddy lines a toy car up with the 1 on the ruler, not the 0. The car ends at 4. Teddy says it is 4 inches long. How long is it really?",
+        "say": "Teddy put a toy car on the ruler like this and says it is 4 inches long. How long is it really?",
+        "look": {"model": {"kind": "ruler", "unit": "inches", "length": 6, "from": 1, "to": 4, "parts": 4}},
         "options": [{"text": "4 inches"}, {"text": "3 inches"}, {"text": "5 inches"}],
         "answer": 1,
         "hints": [
-          "Count the whole inches the car covers, from 1 to 4.",
-          "Teddy skipped the first inch of the ruler. Does the car cover that inch?"
+          "Where does the car start? Is it at 0?",
+          "Count the whole inches the car covers, from its start to its end."
         ]
       },
       {

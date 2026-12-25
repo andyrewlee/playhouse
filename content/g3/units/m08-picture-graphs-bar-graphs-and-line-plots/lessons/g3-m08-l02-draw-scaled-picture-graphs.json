@@ -68,8 +68,8 @@
     "screens": [
       {
         "type": "show",
-        "say": "To draw a picture graph, first choose a key that fits all your numbers. With a key of 5 votes, 15 votes is 3 pictures, because 15 ÷ 5 = 3.",
-        "show": [{"text": "Key: each picture = 5 votes"}, {"text": "15 votes = 3 pictures"}]
+        "say": "To draw a picture graph, first choose a key that fits all your numbers. In this graph each circle stands for 5 votes. Apples got 15 votes, so that row has 3 circles, because 15 ÷ 5 = 3.",
+        "show": [{"model": {"kind": "graph", "as": "picture", "title": "Favorite snack", "step": 5, "bars": [{"label": "apples", "value": 15}, {"label": "grapes", "value": 25}, {"label": "crackers", "value": 10}]}}]
       },
       {
         "type": "equation",
@@ -119,12 +119,13 @@
       },
       {
         "type": "choose",
-        "say": "Kai drew 3 pictures to show 15 votes, but the key says each picture stands for 10 votes. What should Kai draw?",
-        "options": [{"text": "15 pictures"}, {"text": "1 and a half pictures"}, {"text": "3 pictures is right"}],
+        "say": "Kai drew this graph. Soccer really got 15 votes and tennis got 20. What should Kai draw in the soccer row?",
+        "look": {"model": {"kind": "graph", "as": "picture", "title": "Favorite sports", "step": 10, "bars": [{"label": "soccer", "value": 30}, {"label": "tennis", "value": 20}]}},
+        "options": [{"text": "15 circles"}, {"text": "1 and a half circles"}, {"text": "3 circles is right"}],
         "answer": 1,
         "hints": [
-          "With this key, how many votes do Kai's 3 pictures stand for?",
-          "One whole picture is 10 votes. What part of a picture shows the other 5?"
+          "Look at the key. How many votes do the circles in Kai's soccer row stand for?",
+          "One whole circle is 10 votes. What part of a circle shows the other 5?"
         ]
       },
       {

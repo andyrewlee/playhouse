@@ -77,21 +77,26 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "A fraction names equal parts of a whole. When a whole is split into 4 equal parts, one part is 1/4.", "show": [{"text": "1/4"}, {"text": "1 of 4 equal parts"}]},
+      {
+        "type": "show",
+        "say": "A fraction names equal parts of a whole. This strip is split into 4 equal parts. One part is colored, and that part is 1/4 of the strip.",
+        "show": [{"model": {"kind": "fraction", "parts": 4, "shaded": 1}}]
+      },
       {
         "type": "choose",
-        "say": "A strip is cut into 6 equal parts. What fraction of the strip is one part?",
+        "say": "The parts of this strip are equal. What fraction of the strip is colored?",
+        "look": {"model": {"kind": "fraction", "parts": 6, "shaded": 1}},
         "options": [{"text": "6/1"}, {"text": "1/6"}, {"text": "1/5"}],
         "answer": 1,
         "hints": [
           "How many equal parts make the whole strip? That number goes on the bottom.",
-          "You want just one of those parts. Which fraction has 1 on top and the number of parts on the bottom?"
+          "Just one of those parts is colored. Which fraction has 1 on top and the number of parts on the bottom?"
         ]
       },
       {
         "type": "choose",
         "say": "Which strip shows fourths?",
-        "options": [{"text": "4 equal parts"}, {"text": "4 parts of different sizes"}, {"text": "3 equal parts"}],
+        "options": [{"model": {"kind": "fraction", "parts": 4, "shaded": 0}}, {"model": {"kind": "fraction", "parts": 4, "shaded": 0, "uneven": true}}, {"model": {"kind": "fraction", "parts": 3, "shaded": 0}}],
         "answer": 0,
         "hints": [
           "Fourths means the whole is split into how many parts?",
@@ -100,7 +105,8 @@
       },
       {
         "type": "choose",
-        "say": "A pizza is cut into 8 equal slices. Jo eats one slice. What fraction of the pizza did Jo eat?",
+        "say": "This pizza is cut into equal slices. Jo eats the colored slice. What fraction of the pizza did Jo eat?",
+        "look": {"model": {"kind": "fraction", "parts": 8, "shaded": 1, "as": "circle"}},
         "options": [{"text": "1/7"}, {"text": "8/1"}, {"text": "1/8"}],
         "answer": 2,
         "hints": [
@@ -110,7 +116,8 @@
       },
       {
         "type": "choose",
-        "say": "Ben cut a sandwich into 3 parts. One part is big and two parts are small. Is the big part 1/3 of the sandwich?",
+        "say": "Ben cut a long sandwich into 3 parts like this and ate the colored one. Did Ben eat 1/3 of the sandwich?",
+        "look": {"model": {"kind": "fraction", "parts": 3, "shaded": 1, "uneven": true}},
         "options": [{"text": "No, the parts are not equal"}, {"text": "Yes"}],
         "answer": 0,
         "hints": [

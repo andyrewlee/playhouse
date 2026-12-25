@@ -107,7 +107,8 @@
       },
       {
         "type": "choose",
-        "say": "A triangle has a perimeter of 24 cm. Two sides are 10 cm and 6 cm. How long is the third side?",
+        "say": "The perimeter of this triangle is 24 cm. How long is the side with the question mark?",
+        "look": {"model": {"kind": "triangle", "sides": ["10 cm", "6 cm", "?"]}},
         "options": [{"text": "8 cm"}, {"text": "16 cm"}, {"text": "40 cm"}],
         "answer": 0,
         "hints": [

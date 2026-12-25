@@ -78,7 +78,11 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "A rectangle 3 units by 5 units holds 3 rows of 5 unit squares. Its area is 3 × 5 = 15 square units.", "show": [{"text": "3 rows of 5"}, {"text": "3 × 5 = 15 square units"}]},
+      {
+        "type": "show",
+        "say": "This rectangle is 3 units by 5 units. It holds 3 rows of 5 unit squares, so its area is 3 × 5 = 15 square units.",
+        "show": [{"model": {"kind": "array", "rows": 3, "columns": 5}}]
+      },
       {
         "type": "count",
         "say": "Unit squares tile this rectangle. Count by rows. What is its area in square units?",
@@ -106,11 +110,12 @@
       },
       {
         "type": "choose",
-        "say": "Tiles cover a rectangle in 5 rows of 7. Which equation finds its area?",
+        "say": "Tiles cover this rectangle. Which equation finds its area?",
+        "look": {"model": {"kind": "array", "rows": 5, "columns": 7}},
         "options": [{"text": "5 + 7 = 12"}, {"text": "5 × 7 = 35"}, {"text": "5 × 5 = 25"}],
         "answer": 1,
         "hints": [
-          "Are you putting 5 and 7 together, or counting 5 equal rows of 7?",
+          "How many rows are there? How many tiles are in each row? Are the rows equal?",
           "Equal rows means multiply. Which equation uses both the rows and the number in each row?"
         ]
       },

@@ -69,7 +69,11 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Some quadrilaterals are not rhombuses, rectangles or squares. They have 4 sides, but their sides are not all equal and their corners are not all square.", "show": [{"text": "4 sides: 3 cm, 5 cm, 4 cm, 6 cm"}, {"text": "No square corners"}]},
+      {
+        "type": "show",
+        "say": "Some quadrilaterals are not rhombuses, rectangles or squares. This one has 4 sides, but they are not all equal, and its corners are not all square.",
+        "show": [{"model": {"kind": "coordinate-plane", "max": 6, "points": [{"x": 0, "y": 1}, {"x": 5, "y": 0}, {"x": 6, "y": 4}, {"x": 2, "y": 5}], "join": "shape"}}]
+      },
       {
         "type": "choose",
         "say": "Which quadrilateral is not a rhombus, a rectangle or a square?",
@@ -98,7 +102,8 @@
       },
       {
         "type": "choose",
-        "say": "Teddy drew a shape with 4 sides that are all 6 cm, and leaning corners. Teddy says it is not a rhombus. Is Teddy right?",
+        "say": "Teddy drew this shape. All 4 sides are the same length. Teddy says it is not a rhombus, because it leans. Is Teddy right?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 8, "points": [{"x": 0, "y": 1}, {"x": 5, "y": 1}, {"x": 8, "y": 5}, {"x": 3, "y": 5}], "join": "shape"}},
         "options": [{"text": "Yes, it is not a rhombus"}, {"text": "No, 4 equal sides make it a rhombus"}],
         "answer": 1,
         "hints": [
@@ -108,11 +113,12 @@
       },
       {
         "type": "choose",
-        "say": "A shape has 4 sides of different lengths and exactly 2 square corners. What is the best name for it?",
+        "say": "Check the corners and the sides of this shape. What is the best name for it?",
+        "look": {"model": {"kind": "coordinate-plane", "max": 7, "points": [{"x": 0, "y": 1}, {"x": 6, "y": 1}, {"x": 3, "y": 5}, {"x": 0, "y": 5}], "join": "shape"}},
         "options": [{"text": "a quadrilateral"}, {"text": "a rectangle"}, {"text": "a square"}],
         "answer": 0,
         "hints": [
-          "How many square corners does a rectangle need?",
+          "How many square corners does this shape have? How many does a rectangle need?",
           "Which name needs nothing but 4 sides?"
         ]
       },

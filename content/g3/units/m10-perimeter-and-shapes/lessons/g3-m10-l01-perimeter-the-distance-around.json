@@ -69,15 +69,20 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "Perimeter is the distance all the way around a shape. Add the lengths of all the sides.", "show": [{"text": "3 cm + 4 cm + 5 cm = 12 cm"}]},
+      {
+        "type": "show",
+        "say": "Perimeter is the distance all the way around a shape. Add the lengths of all the sides. For this triangle, 3 + 4 + 5 = 12, so the perimeter is 12 cm.",
+        "show": [{"model": {"kind": "triangle", "right": true, "sides": ["4 cm", "3 cm", "5 cm"]}}]
+      },
       {
         "type": "choose",
-        "say": "A triangle has sides of 5 cm, 6 cm and 7 cm. What is its perimeter?",
+        "say": "What is the perimeter of this triangle?",
+        "look": {"model": {"kind": "triangle", "sides": ["6 cm", "5 cm", "7 cm"]}},
         "options": [{"text": "18 cm"}, {"text": "11 cm"}, {"text": "13 cm"}],
         "answer": 0,
         "hints": [
           "How many sides does a triangle have? You need every one of them.",
-          "Add 5 + 6 first. Then add the last side."
+          "Add two of the sides first. Then add the last side."
         ]
       },
       {
@@ -95,7 +100,7 @@
         "say": "A rectangle is 9 inches long and 4 inches wide. What is its perimeter?",
         "options": [{"text": "13 inches"}, {"text": "26 inches"}, {"text": "36 inches"}],
         "answer": 1,
-        "hints": ["A rectangle has 4 sides. Only two are labeled. How long are the other two?", "The sides across from each other match. Add 9 + 4 + 9 + 4."]
+        "hints": ["A rectangle has 4 sides. The question gives only two. How long are the other two?", "The sides across from each other match. Add 9 + 4 + 9 + 4."]
       },
       {
         "type": "choose",

@@ -74,7 +74,8 @@
       },
       {
         "type": "choose",
-        "say": "A line plot runs from 2 to 4 inches, marked in quarter inches. Which mark comes right after 2 3/4?",
+        "say": "This line is marked in quarter inches. The red dot is at 2 3/4. Which mark comes next?",
+        "look": {"model": {"kind": "number-line", "from": 2, "to": 4, "parts": 4, "point": 2.75}},
         "options": [{"text": "3 inches"}, {"text": "3 1/4 inches"}, {"text": "2 1/2 inches"}],
         "answer": 0,
         "hints": [
@@ -84,7 +85,8 @@
       },
       {
         "type": "choose",
-        "say": "On a crayon line plot, 3 1/4 has 3 Xs, 3 has 2 Xs and 2 3/4 has 2 Xs. Which length is the most common?",
+        "say": "Each X on this line plot is one crayon. Which length is the most common?",
+        "look": {"model": {"kind": "number-line", "from": 2, "to": 4, "parts": 4, "point": 2, "xs": [0, 0, 1, 2, 2, 3, 1, 0, 0]}},
         "options": [{"text": "2 3/4 inches"}, {"text": "3 inches"}, {"text": "3 1/4 inches"}],
         "answer": 2,
         "hints": [
@@ -94,12 +96,13 @@
       },
       {
         "type": "choose",
-        "say": "A line plot has 1 X at 2 1/2 and 2 Xs at 2 3/4. All the other Xs are at 3 inches or more. How many crayons are shorter than 3 inches?",
+        "say": "Each X is one crayon. How many crayons are shorter than 3 inches?",
+        "look": {"model": {"kind": "number-line", "from": 2, "to": 4, "parts": 4, "point": 2, "xs": [0, 0, 1, 2, 2, 3, 1, 0, 0]}},
         "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 5}],
         "answer": 1,
         "hints": [
           "Which marks are to the left of 3 on the line plot?",
-          "Add the Xs on those marks."
+          "Add the Xs on those marks. Leave out the ones right on 3."
         ]
       },
       {
@@ -114,17 +117,19 @@
       },
       {
         "type": "choose",
-        "say": "Teddy put the X for a 2 3/4 inch crayon on the mark for 2 1/4. Is Teddy right?",
+        "say": "Teddy measured a 2 3/4 inch crayon first and drew its X, the first X on the left. Is that X in the right place?",
+        "look": {"model": {"kind": "number-line", "from": 2, "to": 4, "parts": 4, "point": 2, "xs": [0, 1, 0, 0, 2, 1, 0, 0, 0]}},
         "options": [{"text": "Yes"}, {"text": "No, it goes 3 quarter marks past 2"}],
         "answer": 1,
         "hints": [
-          "How many quarter marks past 2 is 2 1/4?",
+          "Put a finger on 2 and count the quarter marks up to Teddy's X. How many are there?",
           "How many quarter marks past 2 should 2 3/4 be?"
         ]
       },
       {
         "type": "choose",
-        "say": "A line plot shows 3 Xs at 3 1/4 and 1 X at 3 1/2. How many more crayons are 3 1/4 inches long than 3 1/2 inches long?",
+        "say": "How many more crayons are 3 1/4 inches long than 3 1/2 inches long?",
+        "look": {"model": {"kind": "number-line", "from": 2, "to": 4, "parts": 4, "point": 2, "xs": [0, 0, 1, 2, 2, 3, 1, 0, 0]}},
         "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 4}],
         "answer": 1,
         "hints": [

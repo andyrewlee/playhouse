@@ -74,7 +74,11 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "To compare fractions, the wholes must be the same size. Then 3/8 < 5/8, because 3 eighths are fewer than 5 eighths.", "show": [{"text": "3/8 < 5/8"}, {"text": "same whole"}]},
+      {
+        "type": "show",
+        "say": "To compare fractions, the wholes must be the same size. These strips are the same length. 3 eighths are fewer than 5 eighths, so 3/8 < 5/8.",
+        "show": [{"model": {"kind": "fraction", "parts": 8, "shaded": 3}}, {"model": {"kind": "fraction", "parts": 8, "shaded": 5}}]
+      },
       {
         "type": "choose",
         "say": "Which sign makes it true? 1/8 ? 6/8",

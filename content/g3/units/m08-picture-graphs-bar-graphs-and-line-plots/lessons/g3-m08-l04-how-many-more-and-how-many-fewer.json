@@ -70,35 +70,35 @@
     "screens": [
       {
         "type": "show",
-        "say": "This bar graph shows cans collected each week. Week 1 had 40, week 2 had 25, week 3 had 55 and week 4 had 30.",
-        "show": [{"text": "Week 1: 40"}, {"text": "Week 2: 25"}, {"text": "Week 3: 55"}, {"text": "Week 4: 30"}]
+        "say": "This bar graph shows the cans a class collected each week. Read every bar before you go on. The scale counts by 10, and some bars stop halfway between two lines.",
+        "show": [{"model": {"kind": "graph", "as": "bar", "title": "Cans collected", "step": 10, "bars": [{"label": "week 1", "value": 40}, {"label": "week 2", "value": 25}, {"label": "week 3", "value": 55}, {"label": "week 4", "value": 30}]}}]
       },
       {
-        "type": "equation",
-        "say": "The tallest bar shows 55 cans and the shortest bar shows 25 cans. How many more cans does the tallest bar show?",
-        "a": 55,
-        "b": 25,
-        "op": "-",
-        "options": [20, 30, 80],
-        "answer": 30,
+        "type": "choose",
+        "say": "How many more cans does the tallest bar show than the shortest bar?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Cans collected", "step": 10, "bars": [{"label": "week 1", "value": 40}, {"label": "week 2", "value": 25}, {"label": "week 3", "value": 55}, {"label": "week 4", "value": 30}]}},
+        "options": [{"numeral": 3}, {"numeral": 80}, {"numeral": 30}],
+        "answer": 2,
         "hints": [
-          "Which bar shows more cans? Start at the smaller number.",
-          "Count up from 25 to 55 by 10s. How many 10s did you add?"
+          "Find the tallest bar and the shortest bar. What number does each one reach on the scale?",
+          "Count up by 10s from the shortest bar to the tallest. How many cans is that?"
         ]
       },
       {
         "type": "choose",
-        "say": "Week 1 had 40 cans and week 4 had 30 cans. How many fewer cans were collected in week 4?",
-        "options": [{"numeral": 10}, {"numeral": 70}, {"numeral": 15}],
+        "say": "How many fewer cans were collected in week 4 than in week 1?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Cans collected", "step": 10, "bars": [{"label": "week 1", "value": 40}, {"label": "week 2", "value": 25}, {"label": "week 3", "value": 55}, {"label": "week 4", "value": 30}]}},
+        "options": [{"numeral": 10}, {"numeral": 70}, {"numeral": 1}],
         "answer": 0,
         "hints": [
-          "Fewer means you find the difference. Do you add or subtract?",
-          "Count up from 30 to 40."
+          "Fewer means you find the difference. Read both bars first.",
+          "Count up from week 4's number to week 1's number. Remember what each line on the scale stands for."
         ]
       },
       {
         "type": "choose",
-        "say": "Weeks 1 and 2 had 40 and 25 cans. Week 3 had 55 cans. How many more cans did weeks 1 and 2 have together than week 3?",
+        "say": "How many more cans did weeks 1 and 2 have together than week 3?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Cans collected", "step": 10, "bars": [{"label": "week 1", "value": 40}, {"label": "week 2", "value": 25}, {"label": "week 3", "value": 55}, {"label": "week 4", "value": 30}]}},
         "options": [{"numeral": 15}, {"numeral": 65}, {"numeral": 10}],
         "answer": 2,
         "hints": [
@@ -108,24 +108,30 @@
       },
       {
         "type": "choose",
-        "say": "The class wanted 120 bottles. The three weeks had 35, 20 and 45 bottles. How many more bottles did they need to reach 120?",
+        "say": "The class wants 120 bottles in all. How many more bottles do they need?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Bottles collected", "step": 5, "bars": [{"label": "week 1", "value": 35}, {"label": "week 2", "value": 20}, {"label": "week 3", "value": 45}]}},
         "options": [{"numeral": 100}, {"numeral": 20}, {"numeral": 30}],
         "answer": 1,
-        "hints": ["First step: find the total for all three weeks.", "Second step: how far is that total from 120?"]
-      },
-      {
-        "type": "choose",
-        "say": "In a picture graph, each picture stands for 2 votes. Pizza has 7 pictures and tacos has 4 pictures. How many more votes did pizza get?",
-        "options": [{"numeral": 3}, {"numeral": 6}, {"numeral": 22}],
-        "answer": 1,
         "hints": [
-          "How many more pictures does pizza have than tacos?",
-          "Each extra picture stands for 2 votes. How many votes do the extra pictures stand for?"
+          "First step: find the total for all three weeks.",
+          "Second step: how far is that total from 120?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which question about the cans graph needs two steps?",
+        "say": "How many more votes did pizza get than tacos?",
+        "look": {"model": {"kind": "graph", "as": "picture", "title": "Lunch votes", "step": 2, "bars": [{"label": "pizza", "value": 14}, {"label": "tacos", "value": 8}, {"label": "soup", "value": 5}]}},
+        "options": [{"numeral": 3}, {"numeral": 6}, {"numeral": 22}],
+        "answer": 1,
+        "hints": [
+          "How many more circles does pizza have than tacos? Then look at the key.",
+          "Each extra circle stands for 2 votes. How many votes do the extra circles stand for?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which question about this graph needs two steps?",
+        "look": {"model": {"kind": "graph", "as": "bar", "title": "Cans collected", "step": 10, "bars": [{"label": "week 1", "value": 40}, {"label": "week 2", "value": 25}, {"label": "week 3", "value": 55}, {"label": "week 4", "value": 30}]}},
         "options": [
           {"text": "How many more cans in weeks 3 and 4 together than in week 1?"},
           {"text": "How many cans in week 3?"},

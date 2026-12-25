@@ -75,7 +75,11 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "Equivalent fractions are the same size and sit at the same point on a number line. 1/2 and 2/4 cover the same part of a strip.", "show": [{"text": "1/2"}, {"text": "="}, {"text": "2/4"}]},
+      {
+        "type": "show",
+        "say": "Equivalent fractions are the same size. These two strips are the same length. 1/2 of one and 2/4 of the other cover the same part, so 1/2 = 2/4.",
+        "show": [{"model": {"kind": "fraction", "parts": 2, "shaded": 1}}, {"model": {"kind": "fraction", "parts": 4, "shaded": 2}}]
+      },
       {
         "type": "choose",
         "say": "Which fraction is equivalent to 1/2?",

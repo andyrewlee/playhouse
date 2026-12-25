@@ -76,20 +76,26 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "From one number to the next on a clock is 5 small jumps of 1 minute each. Count by 5s to the last number the long hand passed, then count on by 1s.", "show": [{"text": "fives"}, {"text": "then ones"}]},
+      {
+        "type": "show",
+        "say": "From one number to the next on a clock is 5 small jumps of 1 minute each. Find the last number the long blue hand passed and count by 5s to it. Then count on by 1s. This clock shows 7:22.",
+        "show": [{"model": {"kind": "clock", "hour": 7, "minute": 22}}]
+      },
       {
         "type": "choose",
-        "say": "The long hand is 3 small marks past the 4. How many minutes after the hour is that?",
+        "say": "How many minutes after the hour does the long blue hand show?",
+        "look": {"model": {"kind": "clock", "hour": 2, "minute": 23}},
         "options": [{"numeral": 7}, {"numeral": 23}, {"numeral": 43}],
         "answer": 1,
         "hints": [
-          "Count by 5s from the 1 to the 4. How many minutes is the 4?",
+          "Which number has the long hand just passed? Count by 5s from the 1 to that number.",
           "The 4 is 20 minutes. Now count on 3 marks by 1s: 21, 22... where do you stop?"
         ]
       },
       {
         "type": "choose",
-        "say": "The short hand is between 6 and 7. The long hand is 2 small marks past the 8. What time is it?",
+        "say": "What time is it?",
+        "look": {"model": {"kind": "clock", "hour": 6, "minute": 42}},
         "options": [{"text": "6:42"}, {"text": "7:42"}, {"text": "6:10"}],
         "answer": 0,
         "hints": [
@@ -100,7 +106,8 @@
       },
       {
         "type": "choose",
-        "say": "The short hand is just past 9. The long hand is 1 small mark past the 1. What time is it?",
+        "say": "What time is it?",
+        "look": {"model": {"kind": "clock", "hour": 9, "minute": 6}},
         "options": [{"text": "9:60"}, {"text": "1:09"}, {"text": "9:06"}],
         "answer": 2,
         "hints": [
@@ -110,23 +117,24 @@
       },
       {
         "type": "choose",
-        "say": "The short hand is almost at 5. The long hand is 2 small marks before the 12. What time is it?",
+        "say": "What time is it? Look closely at the short hand.",
+        "look": {"model": {"kind": "clock", "hour": 4, "minute": 58}},
         "options": [{"text": "5:58"}, {"text": "4:58"}, {"text": "5:02"}],
         "answer": 1,
         "hints": [
-          "Almost at 5 means the short hand has not reached 5 yet. Which hour is it still?",
+          "Has the short hand reached the 5 yet, or is it almost there? Which hour is it still?",
           "At the 11 it is 55 minutes. Count on to the mark 2 before the 12. How many minutes?"
         ],
         "praise": "You read the hour carefully when the short hand was close to the next number."
       },
       {
         "type": "choose",
-        "say": "It is 10:34. Where is the long hand?",
-        "options": [{"text": "4 marks past the 6"}, {"text": "4 marks past the 10"}, {"text": "On the 3"}],
+        "say": "Which clock shows 10:34?",
+        "options": [{"model": {"kind": "clock", "hour": 10, "minute": 34}}, {"model": {"kind": "clock", "hour": 10, "minute": 54}}, {"model": {"kind": "clock", "hour": 6, "minute": 52}}],
         "answer": 0,
         "hints": [
-          "Count by 5s around the clock. Which number is 30 minutes?",
-          "From 30, how many more marks do you need to get to 34?"
+          "Which number is the long blue hand on at 30 minutes? Count by 5s around the clock.",
+          "From 30, count 4 more small marks. Which clock's long hand is there?"
         ]
       },
       {
