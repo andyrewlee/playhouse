@@ -172,7 +172,7 @@ Your child draws a flowchart from Jonah's sorting section: START, then a diamond
 4. "What two things should an informative conclusion never do?" **Answer:** Add new facts and give an opinion.
 5. "Show me where each idea in your conclusion first appeared in your piece." **Answer:** Every section is touched, it says why the topic matters, and nothing is new.
 
-**Mastery:** 4 of 5 correct, including item 5 with every section touched and nothing new.
+**Mastery:** 4 of 5 correct, including item 5 with every section touched and nothing new. If not yet, highlight each idea in the ending in the color of the section it came from. What has no color is new and comes out. Play Last look and try item 5 again.
 
 ## Hands-on activities
 

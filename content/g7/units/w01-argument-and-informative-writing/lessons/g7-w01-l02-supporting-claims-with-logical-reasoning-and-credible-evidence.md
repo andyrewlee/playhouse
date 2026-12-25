@@ -164,7 +164,7 @@ Draw a table: Month, Ice cream sold at the town stand, Sunburns treated at the c
 3. "Why does Marcus explain how CPR works?" **Answer:** It shows the writer understands the topic, so readers trust the argument and can follow the reasoning.
 4. "Read me your body paragraph. Point to the reason, the evidence, the source and the explanation." **Answer:** All four are there, the evidence proves that reason, and each step follows.
 
-**Mastery:** 3 of 4 correct, including item 4 with a named credible source and a logical explanation.
+**Mastery:** 3 of 4 correct, including item 4 with a named credible source and a logical explanation. If not yet, draw an arrow from the fact to the claim and have your child write on it why one leads to the other. Play Trap spotter and try item 4 with a new paragraph.
 
 ## Hands-on activities
 

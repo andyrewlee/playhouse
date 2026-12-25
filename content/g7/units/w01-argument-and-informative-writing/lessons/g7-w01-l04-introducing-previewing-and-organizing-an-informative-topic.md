@@ -187,7 +187,7 @@ Your child writes the sorter: "IF wind is less than 74, THEN not a hurricane. EL
 4. "A recipe card shows a photo of the finished cake and a numbered list of steps. Which one teaches more, and why?" **Answer:** The numbered steps, because they show the order to follow; the photo mostly decorates, though it can show what done looks like.
 5. "Read me your introduction and headings. Show me that your preview matches." **Answer:** The preview names every section in heading order, with no opinion.
 
-**Mastery:** 4 of 5 correct, including item 5 with a preview that matches the headings.
+**Mastery:** 4 of 5 correct, including item 5 with a preview that matches the headings. If not yet, write the headings on cards, touch each one and say it in a few words, in order: that is the preview. Play Strategy scavenger hunt and try item 5 again.
 
 ## Hands-on activities
 

@@ -174,7 +174,7 @@ Write on cards: Owen's full name. Owen's school. Owen's home address. The time O
 3. "How is formal style in informative writing different from formal style in an argument?" **Answer:** An argument states the writer's claim respectfully; informative writing is objective, with no opinions.
 4. "Your soccer coach wants ideas for practice. Rewrite this for an email to the coach: 'Drills are sooo boring, we should just scrimmage the whole time lol.'" **Answer:** Such as "Many players find long drills hard to stay focused on. Would it be possible to end each practice with a 20-minute scrimmage?"
 
-**Mastery:** 3 of 4 correct, including item 4 with a respectful, formal rewrite.
+**Mastery:** 3 of 4 correct, including item 4 with a respectful, formal rewrite. If not yet, read it in a news anchor's voice, stop at each word that sounds wrong and ask, "What fact made you say that?" Play Style switch and try item 4 again.
 
 ## Hands-on activities
 

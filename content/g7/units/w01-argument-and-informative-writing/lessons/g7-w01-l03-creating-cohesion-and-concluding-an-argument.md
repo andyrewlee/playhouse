@@ -155,7 +155,7 @@ Your child writes the procedure: "CONCLUDE(claim, reasons, worry, action). Step 
 3. "A friend's argument for a longer recess ends: 'Also, recess helps kids make friends. The end.' What's wrong?" **Answer:** It adds a new reason with no proof and never restates the claim, the reasons or a call to action.
 4. "Read me your conclusion. Show me where each idea first appeared in your argument." **Answer:** Every idea traces back to the body, every reason is touched and nothing is new.
 
-**Mastery:** 3 of 4 correct, including item 4 with every reason wrapped up and nothing new.
+**Mastery:** 3 of 4 correct, including item 4 with every reason wrapped up and nothing new. If not yet, draw a line from each idea in the ending back to where it was proved. No line? Move it or cut it. Play Ending swap this week and try item 4 again.
 
 ## Hands-on activities
 

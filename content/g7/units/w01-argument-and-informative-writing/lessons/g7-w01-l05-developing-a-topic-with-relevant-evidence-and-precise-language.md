@@ -174,7 +174,7 @@ Write a pretend program comment: "# Sorting code borrowed from the open library 
 4. "Use an expert word in a sentence and explain it with an appositive." **Answer:** Such as "Fossils, the remains or traces of ancient living things, are found in sedimentary rock."
 5. "Point to three kinds of information and two explained expert words in your section." **Answer:** All are there, relevant and correctly explained.
 
-**Mastery:** 4 of 5 correct, including item 5 with three kinds of information and two explained expert words.
+**Mastery:** 4 of 5 correct, including item 5 with three kinds of information and two explained expert words. If not yet, highlight each kind of information in its own color. If one color fills the page, look for what's missing. Play Five-card section this week and try item 5 again.
 
 ## Hands-on activities
 

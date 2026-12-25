@@ -164,7 +164,7 @@ Your child draws three columns: User, Complaint, What I'll change. You play thre
 4. "Name two logical places to answer the other side." **Answer:** After the reasons, once the reader knows the benefits; or right after the introduction, for a reader who disagrees from the start.
 5. "Point to your claim, the opposing claim, the concession and the response in your own draft." **Answer:** All four are there, the opposing claim is fair and the response gives a reason.
 
-**Mastery:** 4 of 5 correct, including item 5 with a fair opposing claim and a response with a reason.
+**Mastery:** 4 of 5 correct, including item 5 with a fair opposing claim and a response with a reason. If not yet, argue the other side yourself until your child can say your best reason back to you. That goes in the draft, then "However". Play Strongest objection and try item 5 again.
 
 ## Hands-on activities
 
