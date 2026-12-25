@@ -115,144 +115,91 @@
       },
       {
         "type": "choose",
-        "say": "A triangle has a 40 degree angle and a side of 5 cm. It is dilated with a scale factor of 3. What happens to that angle and that side?",
+        "say": "A triangle has a 40° angle and a side of 5 cm. It is dilated with a scale factor of 3. What happens to that angle and that side?",
         "options": [
-          {
-            "text": "angle becomes 120°, side becomes 15 cm"
-          },
-          {
-            "text": "angle stays 40°, side becomes 8 cm"
-          },
-          {
-            "text": "angle stays 40°, side becomes 15 cm"
-          }
+          {"text": "The angle becomes 120°, and the side becomes 15 cm."},
+          {"text": "The angle stays 40°, and the side becomes 8 cm."},
+          {"text": "The angle stays 40°, and the side becomes 15 cm."},
+          {"text": "The angle becomes 120°, and the side stays 5 cm."}
         ],
         "answer": 2,
         "hints": [
-          "A dilation changes the size, not the shape. Which measurement tells you the shape?",
-          "Angles stay the same. Lengths are multiplied by the scale factor, not added to."
+          "Which measurement tells you the shape, and which tells you the size?",
+          "Think of the rubber bands. Was the pencil 3 more away, or a number of times as far?"
         ]
       },
       {
         "type": "choose",
-        "say": "The point (4, 6) is dilated about the origin with a scale factor of 1/2. Where does it land?",
-        "options": [
-          {
-            "text": "(8, 12)"
-          },
-          {
-            "text": "(2, 3)"
-          },
-          {
-            "text": "(4.5, 6.5)"
-          }
-        ],
+        "say": "The point (−4, 6) is dilated about the origin and lands on (−6, 9). Where does (10, −2) land under the same dilation?",
+        "options": [{"text": "(8, 1)"}, {"text": "(15, −3)"}, {"text": "(20, −4)"}, {"text": "(12, −5)"}],
         "answer": 1,
         "hints": [
-          "A dilation about the origin multiplies both coordinates by the scale factor. What do you multiply by here?",
-          "Take half of the x coordinate and half of the y coordinate."
+          "What do you multiply −4 by to get −6? Does it also take 6 to 9?",
+          "Use that same number on 10 and on −2. Which signs stay?"
         ]
       },
       {
         "type": "sort",
         "say": "Sort each rectangle: is it similar to a 4 by 6 rectangle or not?",
-        "bins": [
-          {
-            "text": "similar to 4 by 6"
-          },
-          {
-            "text": "not similar"
-          }
-        ],
+        "bins": [{"text": "Similar to 4 by 6"}, {"text": "Not similar"}],
         "items": [
-          {
-            "text": "2 by 3",
-            "bin": 0
-          },
-          {
-            "text": "6 by 9",
-            "bin": 0
-          },
-          {
-            "text": "10 by 15",
-            "bin": 0
-          },
-          {
-            "text": "5 by 7",
-            "bin": 1
-          },
-          {
-            "text": "6 by 8",
-            "bin": 1
-          },
-          {
-            "text": "4 by 4",
-            "bin": 1
-          }
+          {"text": "6 by 8", "bin": 1},
+          {"text": "6 by 9", "bin": 0},
+          {"text": "5 by 7", "bin": 1},
+          {"text": "8 by 10", "bin": 1},
+          {"text": "5 by 7.5", "bin": 0},
+          {"text": "3 by 5", "bin": 1},
+          {"text": "10 by 15", "bin": 0},
+          {"text": "2 by 3", "bin": 0}
         ],
         "hints": [
-          "Every rectangle has four right angles, so the angles always match. What else has to match?",
-          "Divide the long side by the short side. A 4 by 6 rectangle gives 1.5. Which others give 1.5?"
+          "Every rectangle has four right angles. So what else has to match?",
+          "In the 4 by 6, how many times the short side is the long side?"
         ]
       },
       {
         "type": "choose",
-        "say": "Triangle P has sides of 6, 8 and 10 cm. Triangle Q is a dilation of P with a scale factor of 2.5. What are the sides of Q?",
+        "say": "A triangle has sides of 6, 8 and 10 cm. Which triangles are similar to it? Tap every one.",
         "options": [
-          {
-            "text": "15, 20 and 25 cm"
-          },
-          {
-            "text": "8.5, 10.5 and 12.5 cm"
-          },
-          {
-            "text": "12, 16 and 20 cm"
-          }
+          {"text": "sides of 15, 20 and 25 cm"},
+          {"text": "sides of 8, 10 and 12 cm"},
+          {"text": "sides of 3, 4 and 5 cm"},
+          {"text": "sides of 12, 16 and 18 cm"}
         ],
-        "answer": 0,
+        "answer": [0, 2],
         "hints": [
-          "Does a dilation add the scale factor or multiply by it?",
-          "Multiply each side by 2.5. Half of 6 is 3, so 2.5 times 6 is 12 plus 3."
+          "For each triangle, what do you multiply 6 by? What about 8 and 10?",
+          "If two pairs of sides agree, is that enough? What about the third?"
         ]
       },
       {
         "type": "choose",
-        "say": "A square and a rhombus both have sides of 5 cm. The rhombus has a 60 degree angle. Are they similar?",
+        "say": "A square and a rhombus both have sides of 5 cm. The rhombus has a 60° angle. Are they similar?",
         "options": [
-          {
-            "text": "Yes: all their sides are equal"
-          },
-          {
-            "text": "Yes: the scale factor is 1"
-          },
-          {
-            "text": "No: their angles don't match"
-          }
+          {"text": "Yes, because all their sides are equal."},
+          {"text": "Yes, with a scale factor of 1."},
+          {"text": "Not yet, but a dilation could make them match."},
+          {"text": "No, because their angles don't match."}
         ],
-        "answer": 2,
+        "answer": 3,
         "hints": [
-          "Can a dilation, a turn, a flip or a slide change a 90 degree angle into a 60 degree angle?",
-          "Similar figures need matching angles as well as matching side ratios. Check the angles."
+          "What are the angles of the square? And of the rhombus?",
+          "Can a slide, a flip, a turn or a dilation change an angle?"
         ]
       },
       {
         "type": "choose",
-        "say": "A dilation turns a 12 cm segment into a 9 cm segment. What is the scale factor?",
+        "say": "A 12 cm by 20 cm drawing is copied with a scale factor of 3/4. What size is the copy?",
         "options": [
-          {
-            "text": "4/3"
-          },
-          {
-            "text": "3/4"
-          },
-          {
-            "text": "3"
-          }
+          {"text": "16 cm by 26 2/3 cm"},
+          {"text": "9 cm by 15 cm"},
+          {"text": "11.25 cm by 19.25 cm"},
+          {"text": "9 cm by 20 cm"}
         ],
         "answer": 1,
         "hints": [
-          "The segment got shorter. Is the scale factor more than 1 or less than 1?",
-          "Divide the new length by the original length: image over original."
+          "Is the copy bigger or smaller than the drawing?",
+          "What is three quarters of 12? Does the other side change in the same way?"
         ]
       },
       {

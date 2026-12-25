@@ -71,22 +71,27 @@
       {"type": "show", "say": "These coordinate rules help you describe a similarity sequence. Dilate about the origin, then use rigid motions to move the figure into place.", "show": [{"text": "dilate by k: (x, y) to (kx, ky)"}, {"text": "reflect across the x-axis: (x, y) to (x, −y)"}, {"text": "reflect across the y-axis: (x, y) to (−x, y)"}, {"text": "rotate 90° counterclockwise: (x, y) to (−y, x)"}]},
       {
         "type": "choose",
-        "say": "A triangle with vertices (1, 2), (3, 2) and (1, 5) turns into a triangle with vertices (2, 4), (6, 4) and (2, 10). Which one transformation does that?",
-        "options": [{"text": "a dilation about the origin, scale factor 2"}, {"text": "a translation 1 right and 2 up"}, {"text": "a dilation about the origin, scale factor 1/2"}],
-        "answer": 0,
+        "say": "A triangle with corners (1, 2), (3, 2) and (1, 5) turns into (2, 4), (6, 4) and (2, 10). Which one move does that?",
+        "options": [
+          {"text": "a translation 1 right and 2 up"},
+          {"text": "a dilation about the origin, scale factor 1/2"},
+          {"text": "a dilation about the origin, scale factor 2"},
+          {"text": "a translation 3 right and 2 up"}
+        ],
+        "answer": 2,
         "hints": [
-          "Compare (3, 2) with (6, 4). Was something added to the coordinates, or were they multiplied?",
-          "A translation adds the same amount to every point. Check whether adding 1 and 2 works for (3, 2) as well as for (1, 2)."
+          "Compare (3, 2) with (6, 4). Was something added, or multiplied?",
+          "A translation that works for one corner has to work for all three. Does it?"
         ]
       },
       {
         "type": "choose",
         "say": "The point (3, −1) is dilated about the origin with a scale factor of 2, then reflected across the x-axis. Where does it end up?",
-        "options": [{"text": "(6, −2)"}, {"text": "(−6, −2)"}, {"text": "(6, 2)"}],
-        "answer": 2,
+        "options": [{"text": "(6, −2)"}, {"text": "(−6, −2)"}, {"text": "(−6, 2)"}, {"text": "(6, 2)"}],
+        "answer": 3,
         "hints": [
-          "Do the dilation first. Where does (3, −1) go when both coordinates are doubled?",
-          "Reflecting across the x-axis keeps x the same and changes the sign of y."
+          "Do the dilation first. Where is the point now?",
+          "When you fold along the x-axis, does the point move sideways, or up and down?"
         ]
       },
       {
@@ -106,32 +111,52 @@
       },
       {
         "type": "choose",
-        "say": "A rectangle with corners (0, 0), (2, 0), (2, 1) and (0, 1) turns into the rectangle (3, 1), (9, 1), (9, 4) and (3, 4). Which sequence works?",
-        "options": [{"text": "translate 3 right and 1 up, then dilate about the origin by 3"}, {"text": "dilate about the origin by 3, then translate 3 right and 1 up"}, {"text": "dilate about the origin by 3, then translate 1 right and 3 up"}],
+        "say": "The rectangle (0, 0), (2, 0), (2, 1), (0, 1) turns into (3, 1), (9, 1), (9, 4), (3, 4). Which sequence works?",
+        "options": [
+          {"text": "translate 3 right and 1 up, then dilate about the origin by 3"},
+          {"text": "dilate about the origin by 3, then translate 3 right and 1 up"},
+          {"text": "dilate about the origin by 3, then translate 1 right and 3 up"},
+          {"text": "translate 1 right and 3 up, then dilate about the origin by 3"}
+        ],
         "answer": 1,
         "hints": [
           "Follow the corner (0, 0) through each sequence. Where must it end up?",
-          "Dilating (0, 0) leaves it at (0, 0). Which translation then takes it to (3, 1)? Check the translate first sequence on (2, 0) too."
+          "What does a dilation do to a slide that came before it?"
         ]
       },
       {
         "type": "choose",
-        "say": "Triangle (2, 0), (4, 0), (2, 2) turns into triangle (0, 1), (0, 2), (−1, 1). The side from (2, 0) to (4, 0) matches the side from (0, 1) to (0, 2). What is the scale factor?",
-        "options": [{"text": "2"}, {"text": "1"}, {"text": "1/2"}],
+        "say": "Triangle (2, 0), (4, 0), (2, 2) turns into (0, 1), (0, 2), (−1, 1), with the corners in that order. What is the scale factor?",
+        "options": [{"text": "2"}, {"text": "1"}, {"text": "1/2"}, {"text": "1/4"}],
         "answer": 2,
         "hints": [
-          "How long is the side from (2, 0) to (4, 0)? How long is the side from (0, 1) to (0, 2)?",
-          "The scale factor is the image length divided by the original length."
+          "How long is the side from (2, 0) to (4, 0)? How long is its match?",
+          "Did the triangle grow or shrink? Which length goes on top when you divide?"
         ]
       },
       {
-        "type": "choose",
-        "say": "After dilating triangle (2, 0), (4, 0), (2, 2) by 1/2, you get (1, 0), (2, 0), (1, 1). Which rotation about the origin finishes the job, landing on (0, 1), (0, 2), (−1, 1)?",
-        "options": [{"text": "90° counterclockwise"}, {"text": "90° clockwise"}, {"text": "180°"}],
-        "answer": 0,
+        "type": "model",
+        "say": "Dilating the triangle (2, 0), (4, 0), (2, 2) by 1/2 gives (1, 0), (2, 0), (1, 1). Now rotate that one 90° counterclockwise about the origin and plot its corners.",
+        "model": {"kind": "coordinate-plane", "min": -4, "max": 4, "points": [{"x": 0, "y": 1}, {"x": 0, "y": 2}, {"x": -1, "y": 1}]},
         "hints": [
-          "Follow the point (1, 0). It has to end up at (0, 1). Is that a quarter turn or a half turn?",
-          "Starting on the positive x-axis and ending on the positive y-axis, which way did the point turn?"
+          "Start with (1, 0). Which way does a counterclockwise quarter turn send it?",
+          "The corner (1, 1) is 1 right and 1 up. After the turn, which way does each of those steps go?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Priya wants one sequence for (1, 1), (3, 1), (1, 4) to (−2, 2), (−6, 2), (−2, 8). Tap the line with the first mistake.",
+        "steps": [
+          {"text": "The bottom sides are 2 and 4 long, so the scale factor is 2."},
+          {"text": "Dilating by 2 gives (2, 2), (6, 2), (2, 8)."},
+          {"text": "The x-values have the wrong sign, so reflect across the x-axis."},
+          {"text": "Check: every corner lands on its match."}
+        ],
+        "wrong": 2,
+        "fix": {"text": "Flipping the sign of every x is a reflection across the y-axis. Across the x-axis, the y-values would change."},
+        "hints": [
+          "Work out what each line does to one corner. Where does (6, 2) have to land?",
+          "When a figure folds across an axis, which numbers change sign?"
         ]
       },
       {

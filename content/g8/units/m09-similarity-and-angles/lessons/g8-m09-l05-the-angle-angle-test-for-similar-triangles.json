@@ -75,69 +75,79 @@
       {"type": "show", "say": "If two angles of one triangle equal two angles of another triangle, the third angles are equal too, and the triangles are similar.", "show": [{"text": "two pairs of equal angles"}, {"text": "the third angles match (180°)"}, {"text": "similar triangles: sides in one ratio"}]},
       {
         "type": "choose",
-        "say": "Triangle 1 has angles of 50 degrees and 60 degrees. Triangle 2 has angles of 60 degrees and 70 degrees. Are they similar?",
-        "options": [{"text": "Yes: both have 50°, 60° and 70° angles"}, {"text": "No: the angles given don't match"}, {"text": "You can't tell without the sides"}],
-        "answer": 0,
+        "say": "Triangle 1 has angles of 50° and 60°. Which triangles are similar to it for sure? Tap every one.",
+        "options": [
+          {"text": "one with angles of 60° and 70°"},
+          {"text": "one with angles of 50° and 80°"},
+          {"text": "one with angles of 70° and 50°"},
+          {"text": "one with a 50° angle"}
+        ],
+        "answer": [0, 2],
         "hints": [
-          "Find the third angle of each triangle first. What do the angles of a triangle add to?",
-          "Triangle 1's third angle is 180 minus 110. Now list all three angles of each triangle and compare."
+          "What is Triangle 1's third angle?",
+          "Write all three angles for each of the others. Which lists match?"
         ]
       },
       {
         "type": "choose",
-        "say": "Triangle 1 has angles of 40 degrees and 80 degrees. Triangle 2 has angles of 40 degrees and 70 degrees. Are they similar?",
-        "options": [{"text": "Yes: they both have a 40° angle"}, {"text": "No: their third angles are 60° and 70°"}, {"text": "Yes: all triangles are similar"}],
-        "answer": 1,
-        "hints": [
-          "One matching angle isn't enough. Find each third angle.",
-          "Write out all three angles of each triangle. Do the lists match?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A pole 2 meters tall casts a shadow 3 meters long. At the same time, a flagpole casts a shadow 12 meters long. How tall is the flagpole?",
-        "options": [{"text": "18 m"}, {"text": "11 m"}, {"text": "8 m"}],
+        "say": "A fence post 2 m tall has a 3 m shadow. At the same time, a flagpole has a 12 m shadow. How tall is the flagpole?",
+        "options": [{"text": "18 m"}, {"text": "11 m"}, {"text": "8 m"}, {"text": "6 m"}],
         "answer": 2,
         "hints": [
-          "The pole and its shadow make a right triangle, and so do the flagpole and its shadow. The sun makes the same angle with the ground for both. Why does that make them similar?",
-          "The flagpole's shadow is 4 times as long as the pole's shadow. What does that tell you about the flagpole's height?"
+          "Is the post taller or shorter than its shadow? So what about the flagpole?",
+          "How many times as long is the flagpole's shadow?"
         ]
       },
       {
         "type": "choose",
-        "say": "In triangle ABC, segment DE is parallel to side BC, with D on side AB and E on side AC. AD is 3, AB is 9 and BC is 12. How long is DE?",
-        "options": [{"text": "DE = 4"}, {"text": "DE = 6"}, {"text": "DE = 36"}],
-        "answer": 0,
+        "say": "In triangle ABC, D is on AB, E is on AC and DE is parallel to BC. AD is 3, DB is 6 and BC is 12. How long is DE?",
+        "options": [{"text": "6"}, {"text": "4"}, {"text": "36"}, {"text": "9"}],
+        "answer": 1,
         "hints": [
-          "Triangle ADE and triangle ABC share angle A, and DE is parallel to BC. Which angles are corresponding angles?",
-          "The triangles are similar. AD is one third of AB, so DE is what fraction of BC?"
+          "Which is the big triangle's side: DB, or the whole side AB?",
+          "What fraction of AB is AD? So what fraction of BC is DE?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You stand 3 m from a mirror on the floor, and your eyes are 1.5 m high. You see the top of a tree in the mirror. The tree is 14 m from the mirror. How tall is it?",
+        "options": [{"text": "28 m"}, {"text": "12.5 m"}, {"text": "9.3 m"}, {"text": "7 m"}],
+        "answer": 3,
+        "hints": [
+          "Which two triangles have a right angle on the ground and the same angle at the mirror?",
+          "How does your eye height compare with your distance from the mirror? The tree does the same."
         ]
       },
       {
         "type": "sort",
         "say": "Sort each pair: similar for sure, or not necessarily similar?",
-        "bins": [{"text": "similar for sure"}, {"text": "not necessarily similar"}],
+        "bins": [{"text": "Similar for sure"}, {"text": "Not necessarily"}],
         "items": [
-          {"text": "two triangles that each have a 30° angle and a 90° angle", "bin": 0},
-          {"text": "two right triangles that each have a 25° angle", "bin": 0},
-          {"text": "two equilateral triangles", "bin": 0},
           {"text": "two rectangles", "bin": 1},
-          {"text": "two triangles that each have one 50° angle", "bin": 1},
-          {"text": "two isosceles triangles", "bin": 1}
+          {"text": "two isosceles triangles", "bin": 1},
+          {"text": "two triangles with all sides equal", "bin": 0},
+          {"text": "two triangles that each have a 30° angle and a 90° angle", "bin": 0},
+          {"text": "two right triangles that each have two equal sides", "bin": 0},
+          {"text": "two triangles that each have one 50° angle", "bin": 1}
         ],
         "hints": [
-          "For triangles, how many pairs of equal angles do you need to be sure?",
-          "Two pairs of equal angles is enough for triangles, but not for four-sided shapes. Do two isosceles triangles always share two angles?"
+          "Can you draw two that fit the words but have different shapes?",
+          "For which pairs do you know all the angles?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why do two pairs of equal angles make two triangles similar?",
-        "options": [{"text": "Equal angles always mean equal sides"}, {"text": "Any two triangles are similar"}, {"text": "The third angles match too, so a dilation and rigid motions fit one onto the other"}],
-        "answer": 2,
+        "say": "Why do two pairs of equal angles make two triangles similar, when four pairs don't make two rectangles similar?",
+        "options": [
+          {"text": "Triangles have straight sides, and rectangles have right angles."},
+          {"text": "Equal angles always mean equal sides in a triangle."},
+          {"text": "Rectangles have too many sides to have a scale factor."},
+          {"text": "A triangle's angles lock its shape, but a rectangle can still stretch."}
+        ],
+        "answer": 3,
         "hints": [
-          "If you know two angles of a triangle, what can you work out about the third?",
-          "Dilate the small triangle until one side matches its partner in the big one. With all the angles equal, will the other sides fit?"
+          "Draw a side and the angles at its two ends. How many triangles can you finish?",
+          "Can you make a rectangle longer without changing an angle?"
         ]
       },
       {

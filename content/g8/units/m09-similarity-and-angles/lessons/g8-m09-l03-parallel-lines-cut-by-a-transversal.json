@@ -74,69 +74,84 @@
       {"type": "show", "say": "When a transversal cuts two parallel lines, corresponding angles are equal, alternate interior angles are equal, and same-side interior angles add to 180 degrees.", "show": [{"text": "corresponding: equal"}, {"text": "alternate interior: equal"}, {"text": "same-side interior: add to 180°"}]},
       {
         "type": "choose",
-        "say": "Two parallel lines are cut by a transversal. One angle is 72 degrees. What is the corresponding angle at the other crossing?",
-        "options": [{"text": "108°"}, {"text": "72°"}, {"text": "18°"}],
-        "answer": 1,
+        "say": "Two parallel lines are cut by a transversal. Angles 1 to 4 are at the top crossing (top left, top right, bottom left, bottom right), and 5 to 8 sit the same way at the bottom. Angle 1 is 72°. Which angles are 72° too? Tap every one.",
+        "options": [{"text": "angle 4"}, {"text": "angle 5"}, {"text": "angle 3"}, {"text": "angle 6"}],
+        "answer": [0, 1],
         "hints": [
-          "Corresponding angles sit in the same position at each crossing. If you slid one crossing along the transversal onto the other, where would the angle land?",
-          "The slide doesn't change any angle, so corresponding angles are equal."
+          "Which angle is straight across the crossing from angle 1? Would the wedge fit?",
+          "Slide the wedge down the transversal. Which angle does it land in?"
         ]
       },
       {
         "type": "choose",
-        "say": "Two parallel lines are cut by a transversal. A same-side interior angle is 118 degrees. What is the other same-side interior angle?",
-        "options": [{"text": "118°"}, {"text": "28°"}, {"text": "62°"}],
+        "say": "Two parallel lines are cut by a transversal. One same-side interior angle is 118°. What is the other one?",
+        "options": [{"text": "118°"}, {"text": "28°"}, {"text": "62°"}, {"text": "72°"}],
         "answer": 2,
         "hints": [
-          "Same-side interior angles are not equal. What do they add to when the lines are parallel?",
-          "They add to 180 degrees. What do you add to 118 to get 180?"
+          "Trace a C through the two angles. Are they the same size?",
+          "What do the two wedges make when they lie side by side?"
         ]
       },
       {
         "type": "sort",
-        "say": "Two parallel lines are cut by a transversal, and angle 1 is 70 degrees. Sort each angle by its size.",
+        "say": "Two parallel lines are cut by a transversal, and angle 1 is 70°. Sort each angle by its size.",
         "bins": [{"text": "70°"}, {"text": "110°"}],
         "items": [
-          {"text": "the angle vertical to angle 1", "bin": 0},
-          {"text": "the angle corresponding to angle 1", "bin": 0},
-          {"text": "the angle alternate exterior to angle 1", "bin": 0},
-          {"text": "the angle next to angle 1 along the same line", "bin": 1},
+          {"text": "the alternate exterior angle to angle 1", "bin": 0},
           {"text": "the angle corresponding to the one next to angle 1", "bin": 1},
+          {"text": "the angle next to angle 1 along the same line", "bin": 1},
+          {"text": "the angle corresponding to angle 1", "bin": 0},
+          {"text": "the angle vertical to angle 1", "bin": 0},
           {"text": "the angle vertical to the one next to angle 1", "bin": 1}
         ],
         "hints": [
-          "At each crossing there are only two sizes of angle. Which relationships give an equal angle, and which give a supplementary one?",
-          "Vertical, corresponding and alternate angles are equal. An angle next to another along a straight line makes 180 with it."
+          "How many sizes of angle are there at one crossing?",
+          "Which wedge would fit here: the angle 1 wedge or the other one?"
         ]
       },
       {
         "type": "choose",
-        "say": "Two parallel lines are cut by a transversal. Alternate interior angles measure (3x + 10) degrees and 85 degrees. What is x?",
-        "options": [{"text": "x = 25"}, {"text": "x = 35"}, {"text": "x = 95"}],
-        "answer": 0,
+        "say": "Two parallel lines are cut by a transversal. Two same-side interior angles measure (3x + 10)° and (2x + 20)°. How big are they?",
+        "options": [
+          {"text": "both 40°"},
+          {"text": "30° and 150°"},
+          {"text": "both 90°"},
+          {"text": "100° and 80°"}
+        ],
+        "answer": 3,
         "hints": [
-          "Alternate interior angles are equal when the lines are parallel. What equation does that give you?",
-          "Solve 3x + 10 = 85: subtract 10 from both sides, then divide by 3."
+          "Are these two angles equal, or do they add to something?",
+          "Write the equation. When you know x, is that the angle, or is there one more step?"
         ]
       },
       {
         "type": "choose",
-        "say": "Two lines are cut by a transversal. A pair of corresponding angles measure 80 degrees and 82 degrees. What can you say about the two lines?",
-        "options": [{"text": "They are parallel"}, {"text": "The transversal is perpendicular to them"}, {"text": "They are not parallel"}],
-        "answer": 2,
+        "say": "A board crosses two shelves. Which findings prove that the shelves are not parallel? Tap every one.",
+        "options": [
+          {"text": "Two corresponding angles are 80° and 82°."},
+          {"text": "Two same-side interior angles are 75° and 105°."},
+          {"text": "Two alternate interior angles are 60° and 120°."},
+          {"text": "Two angles at the same shelf are 80° and 100°."}
+        ],
+        "answer": [0, 2],
         "hints": [
-          "If the lines were parallel, what would be true about corresponding angles?",
-          "Parallel lines always give equal corresponding angles. Are these equal?"
+          "For parallel shelves, which pairs must be equal, and which must add to 180°?",
+          "Do two angles at one shelf tell you anything about the other shelf?"
         ]
       },
       {
         "type": "choose",
         "say": "Why are alternate interior angles equal when the lines are parallel?",
-        "options": [{"text": "One is vertical to the angle that corresponds to the other"}, {"text": "They sit next to each other along a straight line"}, {"text": "Every angle a transversal makes is 90 degrees"}],
+        "options": [
+          {"text": "One is vertical to the angle that corresponds to the other."},
+          {"text": "They sit next to each other along a straight line."},
+          {"text": "They add to 180°, so each one is half of it."},
+          {"text": "They are both between the lines, and all of those are equal."}
+        ],
         "answer": 0,
         "hints": [
-          "Pick one alternate interior angle. Which angle at the same crossing is equal to it?",
-          "Its vertical angle is in the same position as the other alternate interior angle, just at the other crossing. What do we call angles in the same position?"
+          "Pick one of them. Which angle at the same crossing is equal to it?",
+          "Where does that angle land when you slide it to the other crossing?"
         ]
       },
       {

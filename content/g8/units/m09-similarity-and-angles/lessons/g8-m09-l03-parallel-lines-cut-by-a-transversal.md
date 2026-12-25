@@ -40,7 +40,7 @@ About 10 minutes.
 
 **Say:** "The diagonal strip is a transversal. Angles in the same spot at each crossing, like 1 and 5, are corresponding. Between the strips is the interior. Angles 3 and 6 are inside and on opposite sides of the transversal: alternate interior. Stand in another pair."
 
-**Your child:** Steps into 4 and 5. Then: "3 and 5 are inside and on the same side." Say "Those are same-side interior angles. Find the other pair." ("4 and 6.")
+**Your child:** Steps into 4 and 5. Then: "3 and 5 are inside and on the same side." Say "Those are same-side interior angles. Find the other pair." ("4 and 6.") Last, stand in 1 and 8: "Outside the strips, on opposite sides: alternate exterior angles."
 
 ### Step 3. Fit: cut a wedge and test every corner (9 min)
 

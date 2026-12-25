@@ -67,74 +67,105 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "The angles of every triangle add to 180 degrees. An exterior angle equals the sum of the two interior angles that are not next to it.", "show": [{"text": "a + b + c = 180°"}, {"text": "exterior angle = sum of the two remote interior angles"}]},
       {
         "type": "choose",
-        "say": "A triangle has angles of 48 degrees and 67 degrees. What is the third angle?",
-        "options": [{"text": "75°"}, {"text": "115°"}, {"text": "65°"}],
+        "say": "The front of a tent is an isosceles triangle. The angle at the top is 48°. How big is each angle at the bottom?",
+        "options": [{"text": "48°"}, {"text": "132°"}, {"text": "66°"}, {"text": "84°"}],
         "answer": 2,
         "hints": [
-          "What do the three angles of every triangle add up to?",
-          "Add the two angles you know, then subtract that total from 180."
+          "What do the three angles add up to? How much is left for the bottom two?",
+          "What does \"isosceles\" tell you about those two angles?"
         ]
       },
       {
         "type": "choose",
-        "say": "Triangle ABC has angle A = 40 degrees and angle B = 75 degrees. Side BC is extended past C. What is the exterior angle at C?",
-        "options": [{"text": "65°"}, {"text": "115°"}, {"text": "140°"}],
+        "say": "In triangle ABC, angle A is 40° and angle B is 75°. Side BC is extended past C. What is the exterior angle at C?",
+        "options": [{"text": "65°"}, {"text": "115°"}, {"text": "140°"}, {"text": "105°"}],
         "answer": 1,
         "hints": [
-          "Which two interior angles are not next to the exterior angle at C?",
-          "The exterior angle equals the sum of those two remote interior angles. You could also find angle C first and subtract it from 180."
+          "Which two corners, torn off, would fill the outside angle?",
+          "Could you check it by finding angle C first? What do C and the outside angle make together?"
         ]
       },
       {
         "type": "choose",
-        "say": "An exterior angle of a triangle is 130 degrees. One of the two remote interior angles is 72 degrees. What is the other remote interior angle?",
-        "options": [{"text": "58°"}, {"text": "50°"}, {"text": "108°"}],
-        "answer": 0,
+        "say": "An exterior angle of a triangle is 130°. One of the two remote interior angles is 72°. What are the triangle's other two angles?",
+        "options": [
+          {"text": "58° and 72°"},
+          {"text": "50° and 58°"},
+          {"text": "50° and 72°"},
+          {"text": "108° and 50°"}
+        ],
+        "answer": 1,
         "hints": [
-          "The two remote interior angles add up to what?",
-          "They add up to the exterior angle. What do you add to 72 to get 130?"
+          "Which interior angle sits next to the 130°? What do they make together?",
+          "What do the two remote angles add to?"
         ]
       },
       {
         "type": "sort",
         "say": "Could these three angles be the angles of one triangle?",
-        "bins": [{"text": "yes, a triangle"}, {"text": "no"}],
+        "bins": [{"text": "Yes, a triangle"}, {"text": "No"}],
         "items": [
-          {"text": "50°, 60°, 70°", "bin": 0},
-          {"text": "90°, 45°, 45°", "bin": 0},
-          {"text": "30°, 30°, 120°", "bin": 0},
           {"text": "100°, 50°, 40°", "bin": 1},
           {"text": "60°, 60°, 50°", "bin": 1},
-          {"text": "90°, 90°, 20°", "bin": 1}
+          {"text": "28°, 31°, 121°", "bin": 0},
+          {"text": "50°, 60°, 70°", "bin": 0},
+          {"text": "90°, 90°, 20°", "bin": 1},
+          {"text": "90°, 45°, 45°", "bin": 0}
         ],
         "hints": [
-          "Add the three angles in each set. What total do you need?",
-          "Only sets that add to exactly 180 degrees can be a triangle's angles."
+          "Would the three torn corners make a straight line?",
+          "Can you spot any that are too big before you add all three?"
         ]
       },
       {
         "type": "choose",
-        "say": "The angles of a triangle are x degrees, 2x degrees and 3x degrees. What is the largest angle?",
-        "options": [{"text": "90°"}, {"text": "30°"}, {"text": "60°"}],
-        "answer": 0,
+        "say": "A triangle's angles are x°, (2x)° and (3x)°. What kind of triangle is it?",
+        "options": [
+          {"text": "acute: every angle is less than 90°"},
+          {"text": "right: one angle is 90°"},
+          {"text": "obtuse: one angle is more than 90°"},
+          {"text": "isosceles: two angles are equal"}
+        ],
+        "answer": 1,
         "hints": [
-          "Write an equation: the three angles add to 180. How many x's are there in all?",
-          "6x = 180, so find x first. The largest angle is 3x, not x."
+          "How many x's are there in all, and what do they add to?",
+          "Which angle is the biggest? How big is it when you know x?"
         ]
       },
       {
         "type": "choose",
-        "say": "You extend one side at each corner of a triangle, going around in the same direction, to make three exterior angles. What do the three exterior angles add up to?",
-        "options": [{"text": "180°"}, {"text": "540°"}, {"text": "360°"}],
+        "say": "A robot drives around a triangle and turns at each corner to face along the next side. How far does it turn in all?",
+        "options": [
+          {"text": "180°, because that is what a triangle's angles add to"},
+          {"text": "540°, because three straight angles make 540°"},
+          {"text": "360°, because it ends facing the way it started"},
+          {"text": "It depends on the triangle."}
+        ],
         "answer": 2,
         "hints": [
-          "Each exterior angle and its interior angle make a straight line. What do the three straight lines add to together?",
-          "Three straight lines are 3 × 180 = 540 degrees. Take away the triangle's own angles."
+          "Is the robot's turn the angle inside the corner, or the one outside?",
+          "Which way does it face at the end, compared with the start?"
+        ]
+      },
+      {
+        "type": "debug",
+        "say": "Lena proves that a triangle's angles add to 180°. She draws a line through A parallel to BC. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "The three angles at A along the new line add to 180°."},
+          {"text": "The angle on the left equals angle B because they are corresponding angles."},
+          {"text": "The angle on the right equals angle C for the same reason."},
+          {"text": "So A + B + C = 180°."}
+        ],
+        "wrong": 1,
+        "fix": {"text": "They are alternate interior angles: AB crosses both parallel lines, and the two angles are between the lines on opposite sides of it."},
+        "hints": [
+          "Sketch it. Is each angle between the parallel lines or outside them?",
+          "Trace the shape through the left angle and angle B. Is it a Z or an F?"
         ]
       },
       {
