@@ -35,7 +35,7 @@ Practice reading Puddle Day aloud twice so you can give it a bouncy beat. Copy t
 
 ### Step 2. Listen and stomp: Puddle Day (4 min)
 
-**Do:** Read Puddle Day with a strong beat while your child stomps their feet in time. Read it again, stopping before the last word of each verse.
+**Do:** Read Puddle Day with a strong beat while your child stomps their feet in time. Then read only the first three verses again, stopping before the last word of each.
 
 > **Say:** “Rain is falling on the town, and it will not...? ... Poppy watches from the glass in her cozy...?”
 

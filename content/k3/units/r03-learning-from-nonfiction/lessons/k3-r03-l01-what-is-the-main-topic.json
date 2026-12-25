@@ -194,7 +194,7 @@
       },
       {
         "type": "choose",
-        "say": "Look at the pictures from a book. What is the main topic? A book shows a big gray animal with a long trunk, its huge ears and its baby. What is the main topic?",
+        "say": "Listen to what is in a book. What is the main topic? A book shows a big gray animal with a long trunk, its huge ears and its baby. What is the main topic?",
         "options": [{"picture": "elephant"}, {"picture": "tree"}, {"picture": "water"}],
         "answer": 0,
         "hints": [

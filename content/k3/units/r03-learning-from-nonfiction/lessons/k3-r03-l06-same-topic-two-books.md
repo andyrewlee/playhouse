@@ -18,19 +18,19 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Earlier in the day, read 'From Egg to Frog' to your child so it is familiar. Set two paper plates side by side with a paper strip between them, labeled 'Book 1', 'Book 2' and 'Both'. Have the egg, frog, water, bug and plant picture cards ready. Line up four round things: an apple, an orange, a lemon and a ball.
+Earlier in the day, read 'From Egg to Frog' to your child so it is familiar. Set two paper plates side by side with a paper strip between them, labeled 'Book 1', 'Book 2' and 'Both'. Have the egg, frog, water, bug and plant picture cards ready. Find one of your shoes and one of your child's.
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Both frog texts are in the Read-alouds section; Book 1 is 'From Egg to Frog' and Book 2 is 'Hop, Croak, Gulp!'.*
 
-### Step 1. Odd one out: four round things (3 min)
+### Step 1. Same and different: two shoes (3 min)
 
-**Do:** Point to the apple, orange, lemon and ball.
+**Do:** Put one of your shoes next to one of your child's. Take turns: your child says one thing that's the same, then you say one thing that's different. Then swap.
 
-> **Say:** "Which one doesn't belong? There's no wrong answer if you can tell me why. ... Now pick a different one and tell me why that one doesn't belong."
+> **Say:** "How are these two shoes the same? ... My turn: mine is longer. Now let's swap. You find what's different."
 
-**Your child says or does:** "The ball, because you can't eat it." With a nudge: "The lemon, because it's sour." Say, "You just compared: how things are the same and different. Today we compare two books."
+**Your child says or does:** "Yours is a giant!" Different comes fast. For the same, they may stop at "they're both shoes". Ask, "What do they both have? What do we both do with them?" Say, "You just compared: how things are the same and different. Today we compare two books."
 
 ### Step 2. Ask it: Book 1 with a stop signal (3 min)
 

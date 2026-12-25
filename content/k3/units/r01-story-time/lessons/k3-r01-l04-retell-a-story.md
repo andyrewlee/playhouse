@@ -60,9 +60,9 @@ Five minutes. Read Poppy and the Lost Teddy once to yourself. Print the retell f
 
 ### Step 5. Tell it new: someone who wasn't here (2 min)
 
-**Do:** Call over another family member, line up a stuffed-animal audience, or phone a grandparent. Your child retells the whole story with the cards in front of them; you only point to the next card.
+**Do:** Call over another family member, line up a stuffed-animal audience, or phone someone who loves to hear from your child. Your child retells the whole story with the cards in front of them; you only point to the next card.
 
-> **Say:** "Grandpa hasn't heard this story. Tell him, using the cards to help you remember."
+> **Say:** "[Name] hasn't heard this story. Tell it, using the cards to help you remember."
 
 **Your child says or does:** A retell with one or two details for each part. Afterwards name one thing they did well: "You told the problem clearly."
 
@@ -142,7 +142,7 @@ Two players: the walker and the finder. The finder covers their eyes. The walker
 
 ### Retell on the Phone (5 min)
 
-**You need:** a phone or video call with a grandparent or friend, the retell cards
+**You need:** a phone or video call with a relative or friend, the retell cards
 
 Your child practices once with the cards, then retells the story on the call to someone who has never heard it. Ask the listener ahead of time to save one question for the end, such as "Who found Buttons first?"
 
@@ -186,7 +186,7 @@ Your child practices once with the cards, then retells the story on the call to 
 
 ## Connect to life
 
-After a trip to the library or a playdate, ask your child to retell it to someone who wasn't there: "Tell Grandma what happened at the library." When something goes missing at home, ask "Where did you have it last?" and let them retell their steps, just like Poppy and Grandma did.
+After a trip to the library or a playdate, ask your child to retell it to someone who wasn't there: "Tell them what happened at the library." When something goes missing at home, ask "Where did you have it last?" and let them retell their steps, just like Poppy and Grandma did.
 
 ## Questions to ask
 

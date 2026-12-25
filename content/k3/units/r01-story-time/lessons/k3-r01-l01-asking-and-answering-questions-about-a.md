@@ -85,6 +85,7 @@ On day 2, reread Poppy and the Red Kite (or a suggested book), play Kite Tails, 
 
 ## If your child needs more support
 
+- If sitting is hard, let your child be the kite while you read: up when it flies, stuck when it catches in the tree. Read it once today and save the second reading for tomorrow.
 - Offer two choices from the story: "Was it Grandma or Ollie who gave Poppy the kite?"
 - Play the mystery bag again with a new object and only who and where cards, so your child has fewer kinds of question to juggle.
 
