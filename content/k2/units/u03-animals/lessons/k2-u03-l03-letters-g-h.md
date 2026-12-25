@@ -73,7 +73,7 @@ Naming all the letters (RF.K.1d) and giving the main sound for every consonant (
 - **Ask, don't tell:** "Hand on your throat: what do you think you will feel when you say goat?" and "Why do you think fogging the mirror is a good trick for h?" Then the toy goat bleats "I start with /k/: koat!" Ask "Is Goat right?"
 - **If your child is stuck:** "Hand in front of your mouth. Did you feel warm air? Then it's /h/." Then a choice: "Hen: /g/ or /h/?" Carry that card to its plate together, then let your child take the next order alone.
 - **When they get it right:** "How do you know this is h and not n? Show me the tall back of the chair." Then hunt at home: "Find something that starts like hen" (hat, hand, hair).
-- **Come back to it:** In a day or two, fog the bathroom mirror after a bath and draw an h: "Who is this? What does it say?" Later, at the park, ask "Grass starts with which sound?"
+- **Come back to it:** In a day or two, fog the bathroom mirror after a bath and draw an h: "Who is this? What does it say?" Later, at a gate, ask "Gate starts with which sound?"
 
 ## Day 2: practice in a new format
 

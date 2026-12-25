@@ -60,12 +60,7 @@
         "pictures": ["cake", "boat", "goat"],
         "answer": ["boat"]
       },
-      {
-        "type": "picture_choice_row",
-        "prompt": "The computer guessed this. Who do you check with? Circle a grown-up.",
-        "pictures": ["robot", "teacher", "mom"],
-        "answer": ["teacher", "mom"]
-      },
+      {"type": "draw_box", "prompt": "The computer guessed. Who do you check with? Draw your grown-up.", "lines": 0},
       {"type": "draw_box", "prompt": "Draw the end of your favorite rhyme.", "lines": 0}
     ]
   },
