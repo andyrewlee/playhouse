@@ -120,7 +120,7 @@ Lay the three pictures out in story order. Reread together, a paragraph each, th
 2. He doesn't wave and squeezes his Comets cap tight.
 3. No. He is sad to leave and misses his old home and team; nothing says he is angry at Mom.
 4. Rainy, at night (the streetlight is on in the dark).
-5. Theo would not unpack; he isn't ready to feel at home.
+5. Theo would not unpack; he isn't ready to feel at home. "They only just got there" is true too: ask what Theo told Mom that night.
 6. He wants to say hi, but his words feel stuck.
 7. He draws a moon beside her rocket, so the drawing says hi for him.
 8. No. It shows Rosa's dog on the porch, Mom smiling with a cup, or Theo smiling.

@@ -85,7 +85,7 @@ Jada smiled. "Dad and I did," she said. "Sometimes a mess is the start of a new 
 
 **Say:** "At the beginning, Jada wanted enough to sell for new books. Does the ending finish that? Which sentence shows it?"
 
-**Your child:** Points to "By lunchtime every cup was gone" and "enough money for six new books." A common answer is that only the last sentence is the ending. Say "The ending is the whole last part, from the bake sale on. Which part tells how it all turned out?"
+**Your child:** Points to "By lunchtime every cup was gone" and "enough money for six new books." If they say "No, she never had twenty-four muffins," they're right. Ask, "What did she want the muffins for?" A common answer is that only the last sentence is the ending. Say "The ending is the whole last part, from the bake sale on. Which part tells how it all turned out?"
 
 ### Step 5. Test: an ending that doesn't fit (3 min)
 
