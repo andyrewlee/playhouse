@@ -8,7 +8,7 @@ Your child will find out that water on Earth can be solid or liquid, and where e
 
 Your child already knows that ice melts and freezes again. This week's question is a bigger one: *where on Earth is water solid, and what does that change?*
 
-Water is **solid** wherever it stays cold enough, below 32 degrees Fahrenheit (0 Celsius). Near the North and South Poles, ice covers both land and sea. High mountains keep ice all year, even in hot countries, because the air is colder up there. Where snow piles up year after year, it gets pressed into thick ice that slides slowly downhill. That's a **glacier**. When the end of a glacier breaks off into the sea, the piece that floats away is an **iceberg**. In cold winters, lakes and rivers get a solid lid, too.
+Water is **solid** wherever it stays cold enough, below 32 degrees Fahrenheit (0 Celsius). Near the North and South Poles, ice covers both land and sea. High mountains keep ice all year, even in hot countries, because the air is colder up there. Where snow piles up year after year, it gets pressed into thick ice that slides slowly downhill. That's a **glacier**. When the end of a glacier breaks off into the sea, the piece that floats away is an **iceberg**.
 
 Ice has an odd habit. Nearly everything shrinks when it goes from liquid to solid. Water swells. A bottle filled to the top and frozen may split. Because the same water takes up more room as ice, ice is a little lighter for its size, and so it floats. It floats low, though: about nine tenths of an iceberg is under the water.
 
@@ -29,7 +29,7 @@ About 10 minutes, the **day before**, plus freezer time.
 ## Questions to ask
 
 - **Warm-up:** "What's the biggest piece of ice you've ever seen? Where was it?"
-- **Ask, don't tell:** "How much do you think is hiding under there? How could we measure?" "Did anybody add water to this bottle?"
+- **Ask, don't tell:** "How much do you think is hiding under there? How could we measure?"
 - **If your child is stuck:** Put a flat hand on the block and push it down, then let go. "What does the water do to it?"
 - **When they get it right:** "What if ice sank? What would happen to a lake in winter, and to the fish?"
 - **Come back to it:** When there's ice in a drink, ask, "How much of it is above the water? Is that like the iceberg?"
@@ -147,7 +147,7 @@ Put the map and drawings away. For problem 3, let your child draw first and talk
 
 ## If your child needs more support
 
-- Float a plain ice cube in a clear glass first. It's quicker to see, and there is no measuring.
+- Float a plain ice cube in a clear glass first.
 - Use two words only at first, *solid* and *liquid*, and have your child sort things from the kitchen.
 
 ## If your child is ready for more
@@ -186,7 +186,7 @@ How fast can your child free the toy without hitting the ice? They pick three wa
 
 ## Connect to life
 
-Water changes form all around you: frost on the windshield, a drip from an icicle, a puddle with a skin on it. Next time your child has ice in a drink, ask them to find the captain's problem in the glass.
+Water changes form all around you: frost on the windshield, a drip from an icicle, a puddle with a skin on it.
 
 ## Sources
 

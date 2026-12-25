@@ -14,7 +14,7 @@ It works like a snack bar with a dusty doorway. The flower has a sweet drink, **
 
 So colors, stripes and smells are signs over the door. Bees see blue and yellow well. Flowers that open for bats and moths are often white and smell strongest at night.
 
-**What many adults get wrong:** that pollination and seed spreading are the same, since animals do both jobs. They come at opposite ends of the story. Pollen travels *first*, from flower to flower, and helps a seed get made. *Later* the finished seed travels away. If your child mixes them up, ask, "Has the seed been made yet?" People also mix up pollen and nectar. Nectar is the sweet drink, and pollen is the dust.
+**What many adults get wrong:** that pollination and seed spreading are the same, since animals do both jobs. Pollen travels *first*, from flower to flower, and helps a seed get made. *Later* the finished seed travels away. If your child mixes them up, ask, "Has the seed been made yet?"
 
 ## Prep
 
@@ -33,7 +33,7 @@ About 10 minutes.
 - **Warm-up:** "Why do you think flowers are so bright, when most leaves are plain green?"
 - **Ask, don't tell:** "What did the bee come for? What did it take away without noticing?" "How did cocoa get into the cornmeal flower?"
 - **If your child is stuck:** Look at the glove together. "Where did that come from? Where has it been? Where will it go next?"
-- **When they get it right:** "What if the bee only ever visited one flower?" "What if all the bees slept for a month?"
+- **When they get it right:** "What if the bee only ever visited one flower?"
 - **Come back to it:** When you eat an apple or a cucumber, ask, "Who visited the flower before this was here?"
 
 ## Day 1: Explore
@@ -153,7 +153,6 @@ Put away the model, the drawing and the story. If your child gets pollen and nec
 ## If your child is ready for more
 
 - Design a flower for one visitor: a hummingbird with a long beak, a bat at night, or a beetle that likes to crawl. What color, shape and opening time does it have?
-- Sit by a flower bed for ten minutes and count the visits. Which flower is the busiest? What might be the reason?
 - "The bee isn't trying to help. Does it count as helping?" See what they think, and why.
 
 ## Common mistakes and fixes
