@@ -6,7 +6,7 @@ In second grade your child learned to read words with prefixes and suffixes, tri
 
 The last two lessons put the word work into real reading. Your child reads a nonfiction article about octopuses with a question in mind, stops to check understanding and rereads when something doesn't make sense, and uses context to fix words and to work out new ones. Then your child reads a story and a poem aloud several times, getting smoother and more expressive with each reading, and charts the progress.
 
-Each lesson runs over two days of about 30 minutes: day 1 teaches, day 2 practices. Each one has a short game in the app, a hands-on activity away from the screen and an optional computer science twist.
+Each lesson runs over two days of about 30 minutes: day 1 teaches, day 2 practices. If short words such as *shaking* or *paint* are still hard work, start with [When reading is slow to come](#/level/g3?at=slow-reading). "Catching up" in [Settings](#/settings) can add a daily word lesson from a lower grade beside this one. Each one has a short game in the app, a hands-on activity away from the screen and an optional computer science twist.
 
 ## Lessons at a glance
 
