@@ -19,6 +19,7 @@ import {
 	isDay,
 	LEVEL_NAMES,
 	mergeLogs,
+	momentFor,
 	MOST_MINUTES,
 	minutesOf,
 	nextSteps,
@@ -78,7 +79,8 @@ const dayIn = (now: Date, zone: string | undefined): string => {
 			day: "2-digit",
 		}).format(now)
 	} catch {
-		return now.toISOString().slice(0, 10)
+		// a zone there is none of, or a time that can't be read
+		return Number.isNaN(now.getTime()) ? "" : now.toISOString().slice(0, 10)
 	}
 }
 
@@ -114,7 +116,8 @@ const read = (course: Course, kid: SchoolKid) => {
 		lessons,
 		log,
 		child: {
-			...childOf(kid.level, { ...kid.state, log }),
+			// a day ends when the family's does, not when UTC's does
+			...childOf(kid.level, { ...kid.state, log }, (at) => dayIn(new Date(at), kid.zone)),
 			apart: apartOf(course, kid),
 			levels: course.levels,
 		},
@@ -357,6 +360,7 @@ export function recordsFor(
 	const year = schoolYearOf(askedDay(range.to, now, kid.zone))
 	const from = askedDay(range.from ?? year.from, now, kid.zone)
 	const to = askedDay(range.to ?? year.to, now, kid.zone)
+	if (from > to) throw new NotSaved(`${from} is after ${to}. Give the earlier date as from.`)
 	const { log, lessons, units, strandOf } = read(course, kid)
 	const kept = recorded(ticked(log)).filter((e) => e.day >= from && e.day <= to)
 	const hours = hoursOf(kept, from, to, strandOf)
@@ -404,7 +408,7 @@ export function againFor(
 	const { tracks } = schoolDayOf(level, child, today)
 	const days = tracks.flatMap((t) => t.steps).filter((s) => s.lessonId === id).length
 	const stands = standing(tracks, id, ticked(log), child.touchedBefore(dayAfter(today, 1)))
-	const at = now.toISOString()
+	const at = momentFor(log, { day: today, key: againKey(id) }, now.toISOString())
 	const kept = ticked(log).some((e) => e.key.startsWith(`${id}:`))
 	const record = kept
 		? "The days it was done before stay in the school record."
@@ -412,7 +416,9 @@ export function againFor(
 	if (remove) {
 		if (!stands?.note) throw new NotSaved(`"${title}" isn't waiting to be done again.`)
 		return {
-			log: mergeLogs(log, [{ ...stands.note, at, off: true }]),
+			log: mergeLogs(log, [
+				{ ...stands.note, at: momentFor(log, stands.note, now.toISOString()), off: true },
+			]),
 			said: `Took "${title}" off ${kid.name}'s list again. The plan goes on from it, as before.${kept ? "" : ` ${record}`}`,
 		}
 	}
@@ -454,7 +460,7 @@ export function markFor(
 		throw new NotSaved(`${day} hasn't come yet. Mark it once it is done.`)
 	const { level, child, log, lessons, units } = read(course, kid)
 	const save = (entry: LogEntry): { log: LogEntry[]; said: string } => {
-		const at = now.toISOString()
+		const at = momentFor(log, entry, now.toISOString())
 		const next = given.remove ? { ...entry, at, off: true as const } : { ...entry, at }
 		return {
 			log: mergeLogs(log, [next]),
@@ -488,5 +494,8 @@ export function markFor(
 	const subject = (given.subject ?? "other") as SubjectId
 	if (!SUBJECT_IDS.includes(subject))
 		throw new NotSaved(`There is no subject "${subject}". Subjects: ${SUBJECT_IDS.join(", ")}.`)
-	return save({ day, key: `other:${now.getTime()}`, minutes, title, subject })
+	// two things added in the same moment are two things
+	let n = now.getTime()
+	while (log.some((e) => e.day === day && e.key === `other:${n}`)) n++
+	return save({ day, key: `other:${n}`, minutes, title, subject })
 }

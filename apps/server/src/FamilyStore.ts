@@ -52,10 +52,22 @@ export interface PictureBytes {
 type KidBefore = Partial<Pick<Kid, "name" | "level" | "interests" | "notes">> & {
 	readonly subjects?: SubjectLevels
 	readonly timers?: boolean
-	readonly catchUp?: CatchUp
+	readonly catchUp?: SubjectLevels
 }
 const CATCH_UP = ["math", "extraMath", "reading"] as const
 type SubjectLevels = Readonly<Record<string, unknown>>
+/** Of `had`, what `next` changes, so that undoing it leaves the rest as it has become. Null: it had none. */
+const changedIn = (
+	had: SubjectLevels,
+	next: SubjectLevels,
+	names: ReadonlyArray<string>,
+): SubjectLevels =>
+	Object.fromEntries(
+		names.filter((each) => had[each] !== next[each]).map((each) => [each, had[each] ?? null]),
+	)
+/** `now` with what a change replaced put back. */
+const withBack = (now: SubjectLevels, was: SubjectLevels): SubjectLevels =>
+	Object.fromEntries(Object.entries({ ...now, ...was }).filter(([, value]) => value !== null))
 /** A picture as history keeps it. */
 interface PictureBefore {
 	readonly label: string
@@ -333,7 +345,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 	}
 	const writeSetup = (
 		kid: string,
-		patch: { readonly subjects?: SubjectLevels; readonly catchUp?: CatchUp },
+		patch: { readonly subjects?: SubjectLevels; readonly catchUp?: CatchUp | SubjectLevels },
 	) => {
 		const settings = stateOf(kid, "settings") as { setup?: object } | undefined
 		changeSettings(kid, { setup: { ...settings?.setup, ...patch } })
@@ -419,8 +431,10 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				if (last.kind === "kid") {
 					const { subjects, timers, catchUp, ...was } = before as KidBefore
 					writeKid(kid, { ...kidOf(kid), ...was })
-					if (subjects !== undefined) writeSetup(kid, { subjects })
-					if (catchUp !== undefined) writeSetup(kid, { catchUp })
+					if (subjects !== undefined)
+						writeSetup(kid, { subjects: withBack(subjectsOf(kid), subjects) })
+					if (catchUp !== undefined)
+						writeSetup(kid, { catchUp: withBack({ ...catchUpFor(kidOf(kid)) }, catchUp) })
 					if (timers !== undefined) changeSettings(kid, { timers })
 				} else if (last.kind === "picture") {
 					const was = before as PictureBefore | null
@@ -472,11 +486,11 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				...(next.notes === kid.notes ? {} : { notes: kid.notes }),
 				...(subjects === undefined || SUBJECTS_APART.every((each) => subjects[each] === had[each])
 					? {}
-					: { subjects: had }),
+					: { subjects: changedIn(had, subjects, SUBJECTS_APART) }),
 				...(timers === undefined || timers === timersOf(kid.id) ? {} : { timers: !timers }),
 				...(catchUp === undefined || CATCH_UP.every((each) => catchUp[each] === caught[each])
 					? {}
-					: { catchUp: caught }),
+					: { catchUp: changedIn({ ...caught }, { ...catchUp }, CATCH_UP) }),
 			}
 			const what = [
 				before.name !== undefined && "the name",
@@ -596,13 +610,27 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 
 		changes: (kid: string, titles: ReadonlyMap<string, string>): ReadonlyArray<Change> => {
 			// what still differs, each named once: by its latest change
-			const standing = new Set(
-				rows<{ id: string }>("SELECT id FROM edits WHERE kid = ?", kid).map((row) => row.id),
+			const edited = rows<{ kind: OwnerKind; id: string; at: string | null }>(
+				"SELECT kind, id, edit ->> '$.updatedAt' AS at FROM edits WHERE kid = ? ORDER BY at DESC",
+				kid,
 			)
+			const standing = new Set(edited.map(({ kind, id }) => `${kind} ${id}`))
 			const now = edits(kid)
 			const labels = new Map(pictures().map(({ name, label }) => [name, label]))
 			const { name } = kidOf(kid)
-			return recent(kid, 100).map(({ at, kind, id, summary, by }) => ({
+			const latest = recent(kid, 100)
+			const listed = new Set(latest.map(({ kind, id }) => `${kind} ${id}`))
+			// changed too long ago to be among them, and still to be put back
+			const older = edited
+				.filter(({ kind, id }) => !listed.has(`${kind} ${id}`))
+				.map(({ kind, id, at }) => ({
+					at: at ?? new Date(0).toISOString(),
+					kind,
+					id,
+					summary: "Changed some time ago",
+					by: null,
+				}))
+			return [...latest, ...older].map(({ at, kind, id, summary, by }) => ({
 				at,
 				kind,
 				id,
@@ -618,7 +646,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 				// the title says which; agents get the id in the same words
 				summary: summary.replace(new RegExp(` (?:of|for|in) ${RegExp.escape(id)}`), ""),
 				by,
-				stands: standing.delete(id),
+				stands: standing.delete(`${kind} ${id}`),
 			}))
 		},
 
