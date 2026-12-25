@@ -1,11 +1,19 @@
 # Beginning of Kindergarten diagnostic (one page)
-*About 30 minutes in two to four short sittings, one-on-one, in the first days of Kindergarten. It checks the skills Pre-K 4 ends with ([entry-skills.md](../../entry-skills.md)) and tells you which warm-up lessons to compress, cut to quick review or stretch.*
+*About 30 minutes in two to four short sittings, one-on-one, in the first days of Kindergarten. It checks the skills Pre-K 4 ends with ([entry-skills.md](../../entry-skills.md)) and tells you which warm-up lessons to go through faster, which to cut to a quick review, and which to give more time.*
 
 Child's name: ____________________   Date: __________
 
 **Did you just do the end-of-Pre-K 4 readiness check?** Then you know most of this. Copy what you saw and play only the rest.
 
 **How:** math one day (about 12 min), letters the next (about 18 min). The letters are long for a 5-year-old. Do the big letters one day, the small letters the next, and l5 to l14 on another. Play it as a getting-to-know-you game. Never say wrong; keep it quick; stop if they're tired. Write down every missed letter, sound and number.
+
+**Words in this check:**
+
+- **Blend**: slide sounds together to make a word. **Segment**: pull a word apart into its sounds, like a robot talking.
+- **Onset and rime**: a word's first sound and the rest of it, as in /k/ and /at/ for cat.
+- **CVC word**: a short word made of a consonant, a vowel and a consonant, such as sat or map.
+- **A letter between slashes**, such as /m/: the sound, not the letter's name. Say it short and clean.
+- **m1, l1**: the numbers of the math and the letter items. **k3-m01-l01**: Kindergarten, math unit 1, lesson 1.
 
 **Shared tasks save time:** m1 and m2 come from one count; m7 and m8 go back to back; m13 and m14 use the same blocks; l1 to l4 come from one pass through the letter cards (uppercase names, then lowercase names and sounds); l12 to l14 go on one sheet of paper.
 
@@ -35,10 +43,10 @@ Child's name: ____________________   Date: __________
 | l5 | Hears the short vowel in the middle of a spoken word (the /a/ in cat). | 'What sound do you hear in the middle of cat? pig? hot? bug? red?' | /a/, /i/, /o/, /u/, /e/. *Top: 4 or 5.* | ☐2 ☐1 ☐0 | k3-f01-l03, k3-f02-l05 |
 | l6 | Produces rhymes (cat, hat, bat). | 'Tell me a word that rhymes with cat. With bed. With pig.' Made-up words count. | Any rhyme: hat, red, wig. *Top: All 3.* | ☐2 ☐1 ☐0 | k3-f01-l04 |
 | l7 | Isolates the first sound of a spoken word (sun starts with /s/). | 'What's the first sound in sun? map? fish? top?' | /s/, /m/, /f/, /t/. *Top: All 4.* | ☐2 ☐1 ☐0 | k3-f02-l05 |
-| l8 | Blends onset and rime (/k/ + /at/ is cat). | 'What word is /m/...op? /s/...un? /k/...at?' | mop, sun, cat. *Top: All 3.* | ☐2 ☐1 ☐0 | k3-f02-l04 |
+| l8 | Slides a first sound and the rest of a word together (/k/ + /at/ is cat). | 'What word is /m/...op? /s/...un? /k/...at?' | mop, sun, cat. *Top: All 3.* | ☐2 ☐1 ☐0 | k3-f02-l04 |
 | l9 | Blends 2 or 3 spoken sounds into a word (/u/ /p/ is up; /s/ /a/ /t/ is sat), out loud only; they do not read print yet. | Robot talk, no pictures or letters: '/u/ /p/. What word?' Then /a/ /t/, /s/ /a/ /t/, /m/ /o/ /p/, /f/ /i/ /n/. | up, at, sat, mop, fin. *Top: 4 or 5, with at least 2 of the 3-sound words.* | ☐2 ☐1 ☐0 | k3-f02-l06 |
-| l10 | Segments a 3-sound spoken word into its sounds (sat is /s/ /a/ /t/). | 'Now you be the robot. Say sat in robot talk.' Then mop, then pig. | /s/ /a/ /t/; /m/ /o/ /p/; /p/ /i/ /g/. *Top: All 3.* | ☐2 ☐1 ☐0 | k3-f02-l06 |
-| l11 | Builds a CVC word they hear with letter tiles (sat, map). | Put out letter tiles m, s, a, t, p. 'Make sat.' Mix them up. 'Make map.' Skip this one (score 0) if l3 was 0. | s-a-t; m-a-p. *Top: Both.* | ☐2 ☐1 ☐0 | k3-f03-l02 |
+| l10 | Pulls a 3-sound spoken word apart into its sounds (sat is /s/ /a/ /t/). | 'Now you be the robot. Say sat in robot talk.' Then mop, then pig. | /s/ /a/ /t/; /m/ /o/ /p/; /p/ /i/ /g/. *Top: All 3.* | ☐2 ☐1 ☐0 | k3-f02-l06 |
+| l11 | Builds a short word they hear with letter tiles (sat, map). | Put out letter tiles m, s, a, t, p. 'Make sat.' Mix them up. 'Make map.' Skip this one (score 0) if l3 was 0. | s-a-t; m-a-p. *Top: Both.* | ☐2 ☐1 ☐0 | k3-f03-l02 |
 | l12 | Writes their first name. | Give them paper and a pencil. 'Write your name for me.' | Their name, readable, capital first. *Top: Readable, all letters, capital first.* | ☐2 ☐1 ☐0 | k3-f01-l01 |
 | l13 | Writes the letter for a word's first sound when they know that sound (s for sun). | On the same paper: 'Write the letter for the first sound in sun.' Then map, then top. | s, m, t (reversals are fine). *Top: All 3.* | ☐2 ☐1 ☐0 | k3-f01-l02 |
 | l14 | Copies a cross and a square. | On the same paper, draw a cross (+) and a square while they watch. 'Make one just like mine.' | A cross with the lines crossing near the middle; a square with 4 corners. *Top: Both.* | ☐2 ☐1 ☐0 | handwriting routine |
@@ -51,19 +59,21 @@ Child's name: ____________________   Date: __________
 
 ## Where to start
 
-**Math, M01 (deciding items m1, m3, m5, m6):**
-- ☐ **Compress:** all four 2 (usual after Pre-K 4). M01 takes about a week: play the M01 check as a game, quick review only what they miss, start M02 in week 2.
+For each unit below, look at the scores of the items named beside it, then tick the one line that fits.
+
+**Math, M01 (look at m1, m3, m5 and m6):**
+- ☐ **Go faster:** all four scored 2 (usual after Pre-K 4). M01 takes about a week: play the M01 check as a game, quick review only what they miss, start M02 in week 2.
 - ☐ **Mostly review:** some 1s, no 0. Lessons whose item scored 2 are quick review; teach the rest (about 2 weeks).
-- ☐ **Stretch:** any 0, or three or more 1s. M01 takes 4 to 5 weeks, a 5-minute game daily, then the M01 check before M02.
+- ☐ **Take more time:** any 0, or three or more 1s. M01 takes 4 to 5 weeks, a 5-minute game daily, then the M01 check before M02.
 
 **Math, M02 and M03:** ☐ m3, m7, m8 all 2: k3-m02-l01 and k3-m02-l04 are quick review. ☐ m4 = 2: k3-m02-l06 is quick review. The rest of M02 is new; if m8 is 0 or 1, teach k3-m02-l01 as written. ☐ m6 = 2: k3-m03-l01 is quick review; teach l02 to l05 (groups to 10, written numbers). With m1 and m3 to m8 at 2, M01 to M03 shrink from 10 weeks to about 6 or 7.
 
 **Math, later:** ☐ m10 = 2: k3-m05-l02. ☐ m11 = 2: k3-m04-l02. ☐ m12 = 2: k3-m04-l05. ☐ m15 = 2: k3-m10-l02. **k3-m08-l01** (count to 30, week 25) is taught as written for everyone; m1 and m2 only set where the daily counting routine starts. Position words (k3-m04-l01) are taught as written. Patterns (m13, m14) have no lesson: play them, including ABC, on game day.
 
-**Phonics, F01 (deciding items l2, l4, l5, l6).** Most Pre-K 4 graduates land on "Full": Pre-K 4 secures only part of the alphabet.
-- ☐ **Compress:** all four 2 (uncommon after Pre-K 4). F01 takes about a week: play the F01 check as a game, quick review only what they miss, teach k3-f01-l05 (syllables), start F02 in week 2.
-- ☐ **Full:** no 0 on l2 or l4. Teach F01 as written (about 3 weeks), missed letters in Pre-K 4's order. l6 = 2: k3-f01-l04 is quick review; l5 = 2: k3-f01-l03 is quick review.
-- ☐ **Stretch:** any 0 on l1, l2, l3 or l4. F01 takes 4 to 6 weeks with daily letter and sound games, a few new letters a week in Pre-K 4's order; F02's listening lessons can run alongside. F01 check before F03. (A 0 on l5 or l6 alone: teach that lesson as written and play its game daily.)
+**Phonics, F01 (look at l2, l4, l5 and l6).** Most Pre-K 4 graduates land on "As written": Pre-K 4 secures only part of the alphabet.
+- ☐ **Go faster:** all four scored 2 (uncommon after Pre-K 4). F01 takes about a week: play the F01 check as a game, quick review only what they miss, teach k3-f01-l05 (syllables), start F02 in week 2.
+- ☐ **As written:** no 0 on l2 or l4. Teach F01 as written (about 3 weeks), missed letters in Pre-K 4's order. l6 = 2: k3-f01-l04 is quick review; l5 = 2: k3-f01-l03 is quick review.
+- ☐ **Take more time:** any 0 on l1, l2, l3 or l4. F01 takes 4 to 6 weeks with daily letter and sound games, a few new letters a week in Pre-K 4's order; F02's listening lessons can run alongside. F01 check before F03. (A 0 on l5 or l6 alone: teach that lesson as written and play its game daily.)
 
 **Phonics, F02 and F03:** Teach k3-f02-l01 to l03 (print concepts) as written. ☐ l8 = 2: k3-f02-l04 is quick review. ☐ l5 and l7 = 2: k3-f02-l05 in one session. ☐ l9 and l10 = 2: k3-f02-l06 in one session (if l10 is 0 or 1, teach it as written). F01 and F02 normally take 6 weeks; with everything at 2 they shrink to about 4, and F03 can start around week 5. l11 never changes where you start: k3-f03-l02 is where tiles become secure.
 
