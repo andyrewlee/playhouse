@@ -33,7 +33,7 @@ About 10 minutes.
 
 **Say:** "A neighbor is seeding this lawn. The plan is 6 cm by 4 cm, at 1 cm represents 2 m. One bag of seed covers 25 square meters. The neighbor said: the plan is 24 square centimeters, times 2 is 48 square meters, so 2 bags. How many bags would you buy?"
 
-**Your child:** Usually "2 bags, the neighbor is right." Don't correct it. Write their guess on the card. "Let's find out with something we can count."
+**Your child:** Usually "2 bags, the neighbor is right." Don't correct it. Write their guess on the card. "Let's find out with something we can count." If yours says 4 bags and can say why, ask "What would you show the neighbor to convince them?" and let the tiles be that proof.
 
 ### Step 2. Build: tile rectangles that grow (9 min)
 

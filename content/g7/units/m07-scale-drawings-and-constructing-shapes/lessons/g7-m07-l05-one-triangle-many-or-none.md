@@ -33,7 +33,7 @@ About 10 minutes.
 
 **Say:** "My triangle has angles of 40°, 60° and 80°. Draw one with those angles, any way you like. I bet it matches mine exactly."
 
-**Your child:** Draws a base, then 40° and 60° at its ends with the protractor, and extends the sides until they meet. Most children pick a longer base than 4 cm. If their protractor reading is off, ask "Should 40° look narrower or wider than a square corner?"
+**Your child:** Draws a base, then 40° and 60° at its ends with the protractor, and extends the sides until they meet. Most children pick a longer base than 4 cm. If yours won't take the bet, because nobody said how long the sides are, ask them to draw one you're sure to lose to. If their protractor reading is off, ask "Should 40° look narrower or wider than a square corner?"
 
 **Do:** Lay your triangle on theirs against a window.
 

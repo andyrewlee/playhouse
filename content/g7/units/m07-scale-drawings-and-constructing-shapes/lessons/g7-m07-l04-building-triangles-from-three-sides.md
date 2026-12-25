@@ -34,7 +34,7 @@ About 12 minutes.
 
 **Say:** "Snap it into three pieces anywhere you like. Can you always make a triangle from the three pieces? Predict, then try."
 
-**Your child:** Most predict "yes, always". Snap two or three sticks. Often one piece is so long the other two can't reach: "This one won't work!"
+**Your child:** Most predict "yes, always". If yours says no, ask them to snap one that can't work. Snap two or three sticks. Often one piece is so long the other two can't reach: "This one won't work!"
 
 **Say:** "So some sets of three lengths make a triangle and some don't. Let's find the rule with straws we can measure."
 
