@@ -25,8 +25,8 @@
     {"word": "predicate", "meaning": "The part of a sentence that tells what the subject does or is. It always has a verb."},
     {"word": "fragment", "meaning": "A piece of a sentence written as if it were whole. It is missing a subject, a verb or a complete thought."},
     {"word": "run-on", "meaning": "Two or more sentences crammed together without the right punctuation or joining word."},
-    {"word": "compound sentence", "meaning": "Two complete sentences joined by a comma and a joining word such as and, but or or."},
-    {"word": "coordinating conjunction", "meaning": "A joining word that links two equal parts, such as and, but, or, so and yet."}
+    {"word": "compound sentence", "meaning": "Two complete sentences joined by a comma and a joining word such as 'and', 'but' or 'or'."},
+    {"word": "coordinating conjunction", "meaning": "A joining word that links two equal parts: 'and', 'but', 'or', 'so' and 'yet'."}
   ],
   "prerequisites": ["g3-l01-l05", "g4-w01-l03"],
   "checks": [

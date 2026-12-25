@@ -69,10 +69,11 @@
   "interactive": {
     "screenMin": 8,
     "screens": [
-      {"type": "show", "say": "When an angle is split into parts that don't overlap, the whole angle is the sum of the parts. 30° and 60° side by side make 90°.", "show": [{"text": "30° + 60°"}, {"text": "= 90°"}]},
+      {"type": "show", "say": "When an angle is split into parts that don't overlap, the whole angle is the sum of the parts. 30° and 60° side by side make 90°.", "show": [{"model": {"kind": "split-angle", "degrees": [30, 60], "angles": ["30°", "60°"]}}, {"text": "30° + 60° = 90°"}]},
       {
         "type": "equation",
         "say": "An angle is split into two parts that don't overlap: 30° and 45°. How big is the whole angle?",
+        "look": {"model": {"kind": "split-angle", "degrees": [30, 45], "angles": ["30°", "45°"]}},
         "a": 30,
         "b": 45,
         "op": "+",
@@ -86,6 +87,7 @@
       {
         "type": "equation",
         "say": "A wedge of 40° and a wedge of 25° sit side by side with no gap. What does the whole angle measure?",
+        "look": {"model": {"kind": "split-angle", "degrees": [40, 25], "angles": ["40°", "25°"]}},
         "a": 40,
         "b": 25,
         "op": "+",
@@ -133,6 +135,7 @@
       {
         "type": "equation",
         "say": "A gate opens 35°, then opens 50° more. How far open is the gate now?",
+        "look": {"model": {"kind": "split-angle", "degrees": [35, 50], "angles": ["35°", "50°"]}},
         "a": 35,
         "b": 50,
         "op": "+",

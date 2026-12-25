@@ -147,6 +147,7 @@
       {
         "type": "choose",
         "say": "An angle turns through 25 one-degree angles, and then 25 more. How many degrees does it measure in all?",
+        "look": {"model": {"kind": "split-angle", "degrees": [25, 25], "angles": ["25°", "25°"]}},
         "options": [{"text": "50°"}, {"text": "25°"}, {"text": "52°"}],
         "answer": 0,
         "hints": [

@@ -103,6 +103,7 @@
       {
         "type": "equation",
         "say": "Kai wanted to draw a 120° angle. Kai measures the drawing and it is 105°. How many more degrees should it open?",
+        "look": {"model": {"kind": "split-angle", "degrees": [105, 15], "angles": ["105°", "?"]}},
         "a": 105,
         "b": 15,
         "op": "+",
@@ -127,6 +128,7 @@
       {
         "type": "choose",
         "say": "You fold a square corner exactly in half. What angle does the fold make with an edge?",
+        "look": {"model": {"kind": "split-angle", "degrees": [45, 45], "angles": ["?", "?"]}},
         "options": [{"text": "30°"}, {"text": "45°"}, {"text": "90°"}],
         "answer": 1,
         "hints": [

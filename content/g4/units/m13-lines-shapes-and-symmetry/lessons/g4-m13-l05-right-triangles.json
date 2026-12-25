@@ -66,7 +66,7 @@
   "interactive": {
     "screenMin": 7,
     "screens": [
-      {"type": "show", "say": "A right triangle has one right angle, like this one. The other two angles are acute.", "show": [{"model": {"kind": "angle", "degrees": 90}}, {"text": "right triangle: one square corner"}]},
+      {"type": "show", "say": "A right triangle has one right angle, like this one. The other two angles are acute.", "show": [{"model": {"kind": "triangle", "right": true}}, {"text": "right triangle: one square corner"}]},
       {"type": "show", "say": "An obtuse triangle has one obtuse angle, like this one. If all three angles are acute, it is an acute triangle.", "show": [{"model": {"kind": "angle", "degrees": 120}}, {"text": "obtuse triangle: one obtuse angle"}]},
       {
         "type": "choose",

@@ -80,6 +80,7 @@
       {
         "type": "equation",
         "say": "A right angle of 90° is split into two parts. A part is 25°. What is the other part?",
+        "look": {"model": {"kind": "split-angle", "degrees": [25, 65], "angles": ["25°", "?"]}},
         "a": 90,
         "b": 25,
         "op": "-",
@@ -93,6 +94,7 @@
       {
         "type": "equation",
         "say": "A straight angle is 180°. A part of it is 48°. What is the missing part?",
+        "look": {"model": {"kind": "split-angle", "degrees": [48, 132], "angles": ["48°", "?"]}},
         "a": 48,
         "b": 132,
         "op": "+",
@@ -120,6 +122,7 @@
       {
         "type": "choose",
         "say": "A door was open 25°. Now it is open 70°. How many degrees did it turn?",
+        "look": {"model": {"kind": "split-angle", "degrees": [25, 45], "angles": ["25°", "?"]}},
         "options": [{"text": "45°"}, {"text": "55°"}, {"text": "95°"}],
         "answer": 0,
         "hints": [
@@ -144,6 +147,7 @@
       {
         "type": "choose",
         "say": "Angle a and a 35° angle together make a right angle. Which equation finds angle a?",
+        "look": {"model": {"kind": "split-angle", "degrees": [35, 55], "angles": ["35°", "a"]}},
         "options": [{"text": "a + 35 = 90"}, {"text": "a + 35 = 180"}, {"text": "a = 35 + 90"}],
         "answer": 0,
         "hints": [
