@@ -182,7 +182,7 @@ const wipeDevice = Effect.gen(function* () {
 		localStorage.removeItem(DEVICE_KEY)
 	})
 	// the grown-up's own voice too; a browser that won't answer must not hold up the rest
-	yield* Effect.tryPromise(clearClips).pipe(Effect.timeout("3 seconds"), Effect.ignore)
+	yield* Effect.promise(clearClips).pipe(Effect.timeout("3 seconds"), Effect.ignore)
 })
 
 /**

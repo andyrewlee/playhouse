@@ -151,7 +151,11 @@ export async function deleteClip(id: string): Promise<void> {
 export async function clearClips(): Promise<void> {
 	const s = currentStore()
 	if (!s) return
-	await Promise.all((await s.list()).map((id) => s.delete(id)))
+	try {
+		await Promise.all((await s.list()).map((id) => s.delete(id)))
+	} catch {
+		// A browser that blocks storage has none to take off.
+	}
 	clips = new Map()
 	changed()
 }

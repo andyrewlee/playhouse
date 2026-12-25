@@ -403,7 +403,7 @@ describe("hand to child, help and old links", () => {
 		expect(document.querySelector(".sp")).not.toBeNull()
 	})
 
-	test("How to teach starts with what a new parent needs, and ends with the app and the printables", async () => {
+	test("How to teach starts with what a new parent needs, and ends with the app, the printables and the family's data", async () => {
 		await goTo("help")
 		expect(document.querySelector("h1")?.textContent).toBe("How to teach")
 		const heads = [...document.querySelectorAll("#main h2")].map((h) => h.textContent)
@@ -412,7 +412,14 @@ describe("hand to child, help and old links", () => {
 			"What is Common Core?",
 			"What a school day looks like",
 		])
-		expect(heads.slice(-3)).toEqual(["Screen time", "Checks, reviews and progress", "Printables"])
+		expect(heads.slice(-4)).toEqual([
+			"Screen time",
+			"Checks, reviews and progress",
+			"Printables",
+			"Your family's data",
+		])
+		// the Kids page links straight to it
+		expect(document.getElementById("help-data")).not.toBeNull()
 		expect(document.querySelectorAll(".printable-units a").length).toBeGreaterThan(0)
 	})
 
