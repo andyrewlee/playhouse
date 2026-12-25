@@ -176,6 +176,28 @@ export const spokenQuestion = (q: Question): string => {
 	return `${q.say} ${names.join(" ")}`
 }
 
+/** More things than this can't be counted while they move: they are counted one by one, and lost. */
+export const COUNTED_MOVING = 6
+
+const groupIn = ({ visual }: Item): number => {
+	if (visual.t === "group" || visual.t === "dots" || visual.t === "frames") return visual.n
+	return visual.t === "course" ? (visual.v.dots ?? 0) : 0
+}
+const things = (q: Question): readonly Item[] =>
+	q.aim === "pick"
+		? q.choices
+		: q.aim === "every"
+			? [...q.fits, ...q.others]
+			: q.aim === "order" || q.aim === "sort"
+				? q.items
+				: []
+
+/** Whether what has to be counted can be, in this game: a big group only where things hold still. */
+export const countsHere = (spec: PlaySpec, q: Question): boolean =>
+	spec.you === "body" ||
+	spec.things?.path === "still" ||
+	things(q).every((each) => groupIn(each) <= COUNTED_MOVING)
+
 /** A lesson's own screens as questions: those that ask for something a moving thing can be. */
 export function fromScreens(lesson: CourseLesson): Question[] {
 	const out: Question[] = []
@@ -273,6 +295,9 @@ function resultOf(s: { a: number; b: number; op: "+" | "-" | "×" | "÷" }): num
 	return s.op === "+" ? s.a + s.b : s.op === "-" ? s.a - s.b : s.op === "×" ? s.a * s.b : s.a / s.b
 }
 
+/** What the practice page lets a child do and a moving game doesn't: its picture can't be tapped or hidden. */
+const ON_ITS_OWN_PAGE = / (Tap each one to count\.|Look quickly, no counting!)$/
+
 /** A practice game's rounds as questions. */
 export function fromGame(spec: GameSpec, pace: Pace, seed: number): Question[] {
 	return generateRounds(spec, { pace, seed }).flatMap((round): Question[] => {
@@ -281,7 +306,15 @@ export function fromGame(spec: GameSpec, pace: Pace, seed: number): Question[] {
 		// a round with one choice only meets the thing; there is nothing to find
 		// (nor can sizes be told apart on things that come and go, so choices with one name are left out)
 		return answer >= 0 && choices.length > 1 && reads(choices) && once(choices)
-			? [{ aim: "pick", say: round.say ?? round.prompt, show: round.stimulus, choices, answer }]
+			? [
+					{
+						aim: "pick",
+						say: (round.say ?? round.prompt).replace(ON_ITS_OWN_PAGE, ""),
+						show: round.stimulus,
+						choices,
+						answer,
+					},
+				]
 			: []
 	})
 }
@@ -543,8 +576,14 @@ const FRESH = { usual: 0.4, most: 0.6 }
  * A lesson's questions: its screens' own, and new ones beside them, so the next game isn't the same
  * again. A short lesson is made up with what came before it in its unit.
  */
-function fromLesson(lesson: CourseLesson, rng: Rng, want: number, context: AskContext): Question[] {
-	const own = shuffle(rng, fromScreens(lesson))
+function fromLesson(
+	lesson: CourseLesson,
+	rng: Rng,
+	want: number,
+	context: AskContext,
+	suits: (question: Question) => boolean,
+): Question[] {
+	const own = shuffle(rng, fromScreens(lesson).filter(suits))
 	const problems = fresh(lesson, rng, context.seed, want)
 	const made = problems.length > 0 ? problems : meanings(context.words(lesson), rng, want)
 	const share = Math.max(
@@ -556,7 +595,7 @@ function fromLesson(lesson: CourseLesson, rng: Rng, want: number, context: AskCo
 	const asked = new Set(out.map((each) => each.say))
 	const add = (more: readonly Question[]) => {
 		for (const each of more)
-			if (out.length < want && !asked.has(each.say)) {
+			if (out.length < want && !asked.has(each.say) && suits(each)) {
 				asked.add(each.say)
 				out.push(each)
 			}
@@ -568,7 +607,9 @@ function fromLesson(lesson: CourseLesson, rng: Rng, want: number, context: AskCo
 				context.games(lesson).flatMap((game) => fromGame(game, context.pace, context.seed)),
 			),
 		)
-	if (out.length > 0 && out.length < want)
+	// a lesson that asks only about its story is played with what its unit taught before it
+	const asks = lesson.interactive?.screens.some(({ type }) => type === "choose" || type === "sort")
+	if ((out.length > 0 || asks) && out.length < want)
 		for (const each of context.before(lesson)) add(shuffle(rng, fromScreens(each)))
 	add(made)
 	return out
@@ -590,10 +631,13 @@ export function questionsFor(spec: PlaySpec, context: AskContext): Question[] {
 			case "numbers":
 				return numbers(ask, rng, want)
 			case "skill":
-				return fromGame(ask.skill, context.pace, context.seed)
+				// enough of them that a game is as long without those it can't ask
+				return [0, 1, 2].flatMap((more) => fromGame(ask.skill, context.pace, context.seed + more))
 			case "lesson": {
 				const lesson = ask.lesson === undefined ? undefined : context.lesson(ask.lesson)
-				return lesson === undefined ? [] : fromLesson(lesson, rng, want, context)
+				return lesson === undefined
+					? []
+					: fromLesson(lesson, rng, want, context, (q) => countsHere(spec, q))
 			}
 			case "sums":
 				return sums(ask, rng, want)
@@ -607,7 +651,8 @@ export function questionsFor(spec: PlaySpec, context: AskContext): Question[] {
 			}
 		}
 	})()
-	return all
+	const counted = all.filter((question) => countsHere(spec, question))
+	return (ask.from === "mine" || counted.length === 0 ? all : counted)
 		.slice(0, want)
 		.map((question) =>
 			question.aim === "pick" && ask.from !== "mine"

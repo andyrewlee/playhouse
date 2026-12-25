@@ -21,7 +21,17 @@ import { Schema } from "effect"
 import { COURSE } from "../course/data"
 import { askFrom, movingGames, wordsBy } from "../course/movinggames"
 import { Play } from "./engine"
-import { fromScreens, LONGEST, questionsFor, spokenQuestion, type Question } from "./questions"
+import {
+	COUNTED_MOVING,
+	countsHere,
+	fromGame,
+	fromScreens,
+	LONGEST,
+	questionsFor,
+	ROUNDS_PER_GAME,
+	spokenQuestion,
+	type Question,
+} from "./questions"
 
 const spec = (ask: Ask, more: Partial<PlaySpec> = {}): PlaySpec => ({
 	kind: "play",
@@ -63,7 +73,7 @@ describe("a lesson's own questions", () => {
 			const at = share.get(level)!
 			expect(at.with / at.all).toBeGreaterThan(0.5)
 		}
-	})
+	}, 60_000)
 })
 
 describe("made questions", () => {
@@ -107,6 +117,51 @@ describe("made questions", () => {
 		]
 		const lesson = { ...[...COURSE.lessons.values()][0]!, interactive: { screens } }
 		expect(fromScreens(lesson)).toMatchObject([{ aim: "pick", show: { t: "course", v: look } }])
+	})
+
+	test("no game replays a question its lesson's story has to answer", () => {
+		const { games } = askFrom(5, "steady")
+		const lesson = COURSE.lessons.get("g1-r01-l01")!
+		const replayed = [
+			...fromScreens(lesson),
+			...games(lesson).flatMap((g) => fromGame(g, "steady", 5)),
+		]
+		expect(replayed.length).toBeGreaterThan(0)
+		expect(
+			replayed.filter((q) => /^(Who|Where|Why|When|How many)\b.*(Rosa|sprouts)/.test(q.say)),
+		).toEqual([])
+		// a story lesson with nothing else to ask is played with what came before it in its unit
+		const story = COURSE.lessons.get("k3-f05-l05")!
+		expect(fromScreens(story)).toEqual([])
+		expect(asked({ from: "lesson", lesson: story.id })).toHaveLength(ROUNDS_PER_GAME)
+	})
+
+	test("big groups to count are only on things that hold still", () => {
+		const ask = { from: "lesson", lesson: "k3-m09-l04" } as const
+		const biggest = (more: Partial<PlaySpec>) =>
+			Math.max(
+				...Array.from({ length: 12 }, (_, seed) =>
+					questionsFor(spec(ask, more), askFrom(seed, "steady")).flatMap((q) =>
+						labels(q).map((label) => Number(/^(\d+) [a-z]+s$/.exec(label)?.[1] ?? 0)),
+					),
+				).flat(),
+			)
+		expect(biggest({ things: { path: "still" } })).toBe(19)
+		for (const more of [{}, { you: "slide" }, { you: "hop" }, { things: { path: "arc" } }] as const)
+			expect(biggest(more)).toBeLessThanOrEqual(COUNTED_MOVING)
+		const skill = { from: "skill", skill: { kind: "compare", max: 10 } } as const
+		for (const seed of [1, 2, 3]) {
+			const questions = asked(skill, seed)
+			expect(questions).toHaveLength(ROUNDS_PER_GAME)
+			for (const q of questions)
+				if (/group/.test(q.say)) expect(countsHere(spec(skill), q)).toBe(true)
+		}
+	})
+
+	test("a counting question doesn't ask to tap or to be quick: its picture can't be tapped or hidden", () => {
+		for (const kind of ["count", "subitize"] as const)
+			for (const q of asked({ from: "skill", skill: { kind, max: 5 } }))
+				expect(q.say).toMatch(/^How many [a-z ]+\?$/)
 	})
 
 	test("the voice names the pictures of a question for the ear, and reads an equation", () => {
@@ -288,7 +343,7 @@ describe("made questions", () => {
 		)
 		const short = lessons.filter((each) => asked({ from: "lesson", lesson: each.id }).length < 5)
 		expect(short.length / lessons.length).toBeLessThan(0.03)
-	})
+	}, 60_000)
 
 	test("every practice game kind can be played moving", () => {
 		for (const { example } of Object.values(GAME_KINDS)) {

@@ -23,6 +23,7 @@ import type {
 	Visual,
 } from "@playhouse/curriculum"
 import { WORDS, type PictureName } from "@playhouse/art"
+import { standsAlone } from "./alone"
 import { ALPHABET, COMMON_SIGHT_WORDS } from "../engine/phonics"
 import {
 	gradeGameSize,
@@ -270,6 +271,8 @@ export function gradeGamesForLesson(
 		answer >= 0 &&
 		answer < options.length &&
 		options.length >= 2
+	// a question about a picture above it, or a story read before, can't be asked without them
+	const alone = (s: { say: string; look?: Visual }) => !s.look && standsAlone(lesson, s.say)
 	for (const s of lesson.interactive?.screens ?? []) {
 		switch (s.type) {
 			case "equation":
@@ -298,16 +301,16 @@ export function gradeGamesForLesson(
 				spell.push({ word: s.word, tiles: s.letters })
 				break
 			case "choose":
-				// a question about a picture above it can't be asked without that picture
-				if (!s.look && typeof s.answer === "number" && pictureChoices(s.options, s.answer))
+				if (alone(s) && typeof s.answer === "number" && pictureChoices(s.options, s.answer))
 					questions.push({ type: "choose", say: s.say, options: s.options, answer: s.answer })
 				break
 			case "sort":
-				if (!s.look && s.bins.length >= 2 && s.items.length)
+				if (alone(s) && s.bins.length >= 2 && s.items.length)
 					questions.push({ type: "sort", say: s.say, bins: s.bins, items: s.items })
 				break
 			case "order":
-				if (s.items.length >= 2) questions.push({ type: "first", say: s.say, items: s.items })
+				if (alone(s) && s.items.length >= 2)
+					questions.push({ type: "first", say: s.say, items: s.items })
 				break
 			default:
 				break
