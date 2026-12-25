@@ -502,6 +502,18 @@ function diceNet(ctx: PageCtx, spec: Spec): void {
 	scissors(doc, x0 + f - 30, y0 - 4, 18)
 }
 
+/** The words a page is asked to show, each looked up: one it can't show stops the page and is named. */
+function each<T>(
+	words: readonly string[] | undefined,
+	find: (word: string) => T | null | undefined,
+): T[] {
+	return (words ?? []).map((word) => {
+		const found = find(word)
+		if (found === null || found === undefined) throw new Error(`there is no picture "${word}"`)
+		return found
+	})
+}
+
 // ------------------------------------------------------------------ feelings wheel
 function feelingsWheel(ctx: PageCtx, spec: Spec): void {
 	const doc = newPage(ctx, spec, MANIPULATIVE_TITLES[spec.item], MANIPULATIVE_TIPS[spec.item], {
@@ -762,9 +774,9 @@ const SORT_GROUPS: { title: string; pictures: PictureName[] }[] = [
 
 function pictureSort(ctx: PageCtx, spec: Spec): void {
 	// Custom cards may name any picture key, a new single picture or a scene ("plate-3-apples").
-	const custom = (spec.words ?? []).flatMap((key) => {
+	const custom = each(spec.words, (key) => {
 		const art = pictureByKey(key)
-		return art ? [{ art, word: pictureWord(key) }] : []
+		return art && { art, word: pictureWord(key) }
 	})
 	type Card = { header?: string; art?: Prim[]; word?: string }
 	const cards: Card[] = custom.length
@@ -797,10 +809,8 @@ function soundBoxes(ctx: PageCtx, spec: Spec): void {
 		noName: true,
 		titleSize: 30,
 	})
-	const fromWords = (spec.words ?? []).map(pictureName).filter((w): w is PictureName => !!w)
-	const pics: PictureName[] = (
-		fromWords.length ? fromWords : (["cat", "sun", "pig", "dog", "bus"] as PictureName[])
-	).slice(0, 5)
+	const fromWords = each(spec.words, pictureName)
+	const [pics = ["cat", "sun", "pig", "dog", "bus"], ...more] = chunk<PictureName>(fromWords, 5)
 	const rowH = 96
 	let y = TOP + 6
 	for (const p of pics) {
@@ -832,6 +842,7 @@ function soundBoxes(ctx: PageCtx, spec: Spec): void {
 			.fillAndStroke(COUNTER_COLORS[i % 2 === 0 ? 1 : 0]!, INK)
 			.restore()
 	}
+	if (more.length > 0) soundBoxes(ctx, { ...spec, words: more.flat() })
 }
 
 /** Rough sound count for a short word: letters minus common digraphs and silent final e. */

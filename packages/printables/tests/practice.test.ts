@@ -210,18 +210,22 @@ describe("pictures by key", () => {
 		expect(pictureByKey("not-a-picture-at-all")).toBeNull()
 	})
 
-	test("sorting cards draw scene keys and skip unknown ones", async () => {
+	test("sorting cards draw scene keys, and an unknown one is an error that names it", async () => {
 		const doc = createDoc("sort")
-		renderSpec(
-			{ doc, level: "k2", seed: "s", label: "test" },
-			{
-				kind: "manipulative",
-				item: "picture-sort-cards",
-				words: ["cat", "plate-3-apples", "not-a-picture-at-all"],
-			},
-		)
+		const draw = (item: "picture-sort-cards" | "sound-boxes", words: string[]) =>
+			renderSpec(
+				{ doc, level: "k2", seed: "s", label: "test" },
+				{ kind: "manipulative", item, words },
+			)
+		draw("picture-sort-cards", ["cat", "plate-3-apples"])
+		// five to a page, and the sixth on the next one
+		draw("sound-boxes", ["cat", "sun", "pig", "dog", "bus", "fish"])
+		for (const item of ["picture-sort-cards", "sound-boxes"] as const)
+			expect(() => draw(item, ["cat", "not-a-picture-at-all"])).toThrow(
+				'there is no picture "not-a-picture-at-all"',
+			)
 		const pdf = await finish(doc)
-		expect(await pages(pdf)).toBe(1)
+		expect(await pages(pdf)).toBeGreaterThanOrEqual(3)
 	})
 })
 
