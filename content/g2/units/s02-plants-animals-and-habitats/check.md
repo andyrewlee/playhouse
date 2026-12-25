@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-This check works best a few days after lesson 4. It takes about 25 minutes. If your child gets tired, stop after item 5 and do the rest tomorrow.
+This check works best a few days after lesson 4. It takes 25 to 40 minutes, with the building and the acting out. If your child gets tired, stop after item 5 and do the rest tomorrow.
 
 - Start with something like, "You've been a bee, a fox and a scientist. Let's see what you remember."
 - Have ready: a bean, tape, twist ties, a fuzzy sock, the glove and paper flowers from lesson 3, some cocoa, paper and a pencil. Copy the table for item 5 on to paper.

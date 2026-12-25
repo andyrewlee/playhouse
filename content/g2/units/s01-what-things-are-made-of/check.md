@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Wait a few days after lesson 4, so that you find out what has stayed. It takes about 25 minutes one-on-one. Two days is better than one: items 1 to 5, then 6 to 10.
+Wait a few days after lesson 4, so that you find out what has stayed. It takes 25 to 40 minutes one-on-one, with the building and the boats. Two days is better than one: items 1 to 5, then 6 to 10.
 
 - Tell your child, "I want to see what you can show me about materials."
 - Have ready: a coin, a sock, a sponge, a pencil, 8 blocks, two small paper boats (one wrapped in foil) and a bowl of water.
