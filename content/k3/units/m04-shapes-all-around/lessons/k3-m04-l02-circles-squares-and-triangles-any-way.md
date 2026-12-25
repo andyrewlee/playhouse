@@ -22,7 +22,7 @@ Ten minutes, mostly cutting. Cut a palm-sized triangle and square from a cereal 
 ## Questions to ask
 
 - **Warm-up:** Point to the four drawn shapes: "Which one doesn't belong? Why?" Any answer with a reason counts. Listen for whether your child talks about corners and sides or only about which way it points.
-- **Ask, don't tell:** "The triangle spun around. What changed? What stayed the same?" "Some people call this a diamond. Count its sides and corners. Is it still a square?" Then a mistake to catch: "Teddy says this is not a square anymore, it's a diamond. Is Teddy right?"
+- **Ask, don't tell:** "The triangle spun around. What changed? What stayed the same?" "Some people call this a diamond. Count its sides and corners. Is it still a square?" Then a mistake to catch: turn a square onto its point. "Teddy says this is not a square anymore, it's a diamond. Is Teddy right?"
 - **If your child is stuck:** Put their finger on one side and slide it along: "One straight side. Keep going." Then tap each corner and count out loud with them. Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know it's a triangle, even upside down?" Then try it somewhere new: "Is a slice of round pizza really a triangle? Run your finger along the crust." (The crust curves, so not quite.)
 - **Come back to it:** Two days later, hold a cracker at a slant and ask what shape it is now. Next week, ask your child to draw a square that looks like it's standing on tiptoe.

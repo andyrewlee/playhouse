@@ -22,7 +22,7 @@ Five minutes. Pull these card pairs: a big triangle and a small upside-down tria
 ## Questions to ask
 
 - **Warm-up:** Hold up the big triangle and the small upside-down one: "These are different shapes, because one is big and one is upside down. Right?" Let your child argue with you.
-- **Ask, don't tell:** "How many dots on this one? On that one? So what's the same?" "The can rolled and the box didn't. What part of the can did that?" Then a mistake to catch: "Teddy says they are different shapes because one is bigger. Is Teddy right? How do you know?"
+- **Ask, don't tell:** "How many dots on this one? On that one? So what's the same?" "The can rolled and the box didn't. What part of the can did that?" Then a mistake to catch, with a big square and a small one: "Teddy says they are different shapes because one is bigger. Is Teddy right? How do you know?"
 - **If your child is stuck:** Give them the start of the sentence, "Both have...", and point to the dots. Then "But this one...", and point to a side. Show them, then let them do the next one themselves.
 - **When they get it right:** "Is there another way they're different?" Then try it somewhere new: "How is your plate like your napkin? How is it different?"
 - **Come back to it:** Two days later at the toy box, ask your child to find two blocks that are different and tell you how. Next week, put a cube beside a square card and ask how they are the same.

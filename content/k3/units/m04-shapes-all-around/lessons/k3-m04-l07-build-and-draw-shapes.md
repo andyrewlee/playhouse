@@ -23,7 +23,7 @@ Ten minutes. Roll about 16 pea-sized balls of playdough. Cut drinking straws int
 ## Questions to ask
 
 - **Warm-up:** Hand your child just 2 sticks and 3 clay balls: "Can you make a triangle with these?" Let them try for real before you say anything.
-- **Ask, don't tell:** "Teddy drew this triangle, but one corner doesn't touch. Is it a triangle? What would you tell him?" "Your square came out squished. What's different about its corners?" Then a mistake to catch: "Teddy says this is a triangle. Is Teddy right? How do you know?"
+- **Ask, don't tell:** Draw a triangle with a gap at one corner. "Teddy drew this. Is it a triangle? What would you tell him?" "Your square came out squished. What's different about its corners?" Then a mistake to catch: point to your child's finished square. "Teddy says this is a triangle. Is Teddy right? How do you know?"
 - **If your child is stuck:** Lay the shape card flat and build right on top of it, one stick on each side of the picture, counting out loud. Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you know you needed 2 long and 2 short?" Then try it somewhere new: "Can you make a rectangle out of 4 of your crayons?"
 - **Come back to it:** Two days later, draw shapes in flour on a baking tray and ask your child to make a triangle with a corner pointing down. Next week, ask them to draw a hexagon with chalk outside and count its sides.

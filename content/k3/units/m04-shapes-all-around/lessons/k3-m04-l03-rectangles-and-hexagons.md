@@ -22,7 +22,7 @@ Five minutes. Cut out the paper pattern blocks: the yellow hexagon, a few square
 ## Questions to ask
 
 - **Warm-up:** "All six things on this table have 4 sides. How many are rectangles? Guess." Write your child's guess where they can see it.
-- **Ask, don't tell:** "The card fits this corner. Does it fit all four? Why does that matter?" "This one is tall and skinny. Does that change its corners?" Then a mistake to catch: "Teddy says it's not a rectangle because it's too thin. Is Teddy right?"
+- **Ask, don't tell:** "The card fits this corner. Does it fit all four? Why does that matter?" "This one is tall and skinny. Does that change its corners?" Then a mistake to catch: hold up the long, skinny rectangle card. "Teddy says it's not a rectangle because it's too thin. Is Teddy right?"
 - **If your child is stuck:** Put the index card in their hand and guide it into one corner of the book: "See how it fits right in, no gap?" Then try the trapezoid together: "Gap or no gap?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know the trapezoid isn't a rectangle?" Then send your child off: "Bring me two rectangles from your room and test them."
 - **Come back to it:** Two days later, hold up a cereal box and ask how many rectangles are on it. Next week, point to the head of a bolt or a floor tile and ask your child to count its sides.
@@ -144,7 +144,7 @@ Your child is a robot whose only sensor is the card's corner. For each shape the
 
 **You need:** the rectangle cards, hexagon cards, a trapezoid and a rhombus card (and any other fakes from the set), shuffled face down; an index card
 
-Two players. On your turn, flip cards one at a time. Every rectangle or hexagon you prove (card in each corner, or count to 6) goes in front of you. After each one you choose: stop and bank your cards, or flip again. If you flip a fake, your turn ends and the cards you haven't banked go back under the pile. When every rectangle and hexagon has been won, the player with more banked cards wins. The more cards in front of you, the harder it gets to keep flipping.
+Two players. On your turn, flip cards one at a time. Every rectangle or hexagon you prove (card in each corner, or count to 6) goes in front of you. After each one you choose: stop and bank your cards, or flip again. If you flip a fake, your turn ends, and the fake and any cards you haven't banked go back under the pile. When every rectangle and hexagon has been won, the player with more banked cards wins. The more cards in front of you, the harder it gets to keep flipping.
 
 ### Six-Side Garden (6 min)
 

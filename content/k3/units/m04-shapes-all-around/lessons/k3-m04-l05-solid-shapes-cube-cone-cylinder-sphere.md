@@ -22,7 +22,7 @@ Five minutes. In a grocery bag put one of each solid: an orange or ball (sphere)
 ## Questions to ask
 
 - **Warm-up:** Pull each thing out of the grocery bag: "What do you notice about its shape? What do you wonder?" Jot down one wonder to answer at the end.
-- **Ask, don't tell:** "I laid the can on its side. Is it still a cylinder? What stayed the same?" "The cereal box has flat faces like the die. Is it a cube? Check its faces." Then a mistake to catch: "Teddy says it's a cone only when the point is up. Is Teddy right?"
+- **Ask, don't tell:** "I laid the can on its side. Is it still a cylinder? What stayed the same?" "The cereal box has flat faces like the die. Is it a cube? Check its faces." Then a mistake to catch: hold the party hat point down. "Teddy says it's a cone only when the point is up. Is Teddy right?"
 - **If your child is stuck:** Hand them one solid and ask about one part at a time: "Is there a point? Any flat circles? Squares all over?" Then give two names to choose from. Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know it's a cone, even upside down?" Then try it somewhere new: "Find me a cylinder in the bathroom."
 - **Come back to it:** Two days later at the store: "What shape is the oatmeal container? The paper towel roll?" Next week, put the ball behind the can and ask your child to tell you where the sphere is.

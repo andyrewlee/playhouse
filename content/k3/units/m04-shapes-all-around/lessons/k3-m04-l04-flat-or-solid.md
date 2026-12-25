@@ -22,7 +22,7 @@ Ten minutes. Make a mailbox: cut a thin slot, about as long as your hand, in the
 ## Questions to ask
 
 - **Warm-up:** "This mailbox only takes flat mail. Which of these can we mail?" Let your child guess for every thing before anything goes near the slot.
-- **Ask, don't tell:** "I think the paper square is solid, because I can pick it up. Am I right? Can you hold the square drawn on it all the way around?" "What flat shape do you think the can will print?" Then a mistake to catch: "Teddy says this is solid because I can hold it. Is Teddy right?"
+- **Ask, don't tell:** "I think the paper square is solid, because I can pick it up. Am I right? Can you hold the square drawn on it all the way around?" "What flat shape do you think the can will print?" Then a mistake to catch: hold up a picture of a ball. "Teddy says this is solid because he can hold it. Is Teddy right?"
 - **If your child is stuck:** Put one pair in their hands, the circle card and the ball: "Which one could you wrap your hand all the way around? Which one lies on the table like a drawing?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know the box is solid?" Then try it somewhere new: "Is the tissue box flat or solid? What flat shape is on its side?"
 - **Come back to it:** Two days later while sorting the mail: "Flat or solid?" about a letter and a package. Next week, at bath time, ask about the sponge and a sticker on the tub.

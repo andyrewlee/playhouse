@@ -23,7 +23,7 @@ Five minutes. Before your child comes in, hide one cracker under a kitchen chair
 ## Questions to ask
 
 - **Warm-up:** "Teddy says his snack is over there. Where is 'over there'?" Your child's puzzled face is the point: fuzzy words don't find snacks.
-- **Ask, don't tell:** "You said behind. Can you still see all of Teddy? What does that tell you?" "Teddy is floating over the box, not touching it. Is he still above it?" Then a mistake to catch: "Teddy says he is above the chair, but he is under it. Is Teddy right? How do you know?"
+- **Ask, don't tell:** "You said behind. Can you still see all of Teddy? What does that tell you?" "Teddy is floating over the box, not touching it. Is he still above it?" Then a mistake to catch: sit Teddy under the chair. "Teddy says he is above the chair. Is Teddy right? How do you know?"
 - **If your child is stuck:** Go back to their own body: "Hands above your head. Now put Teddy where your hands were." Then offer just two words: "Is Teddy above the box or below it?" Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you know it was beside and not in front?" Then move off the box: "Tell me where the lamp is. Use one of our words."
 - **Come back to it:** Two days later at clean-up: "Shoes below the bench, book next to the lamp." Next week, play Hide the Teddy and let your child give every clue.
