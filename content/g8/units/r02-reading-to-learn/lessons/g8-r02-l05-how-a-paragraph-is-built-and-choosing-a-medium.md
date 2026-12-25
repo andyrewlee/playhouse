@@ -199,7 +199,7 @@ Your child shades one "star" in the center square of a 5 by 5 grid and encodes i
 3. "Why does the paragraph end with the eyeglasses comparison?" **Answer:** It sums up the idea (precise but wrong) in a familiar picture and sets up the next section about "glasses" for the telescope.
 4. "Give one advantage of the video and one disadvantage, compared with the article." **Answer:** Advantage: it shows the blur and the before-and-after images, with music and silence for feeling. Disadvantage: it leaves out the cause of the error and the ignored tests, and is hard to reread.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, cover one sentence, read the rest aloud and ask, "What is missing now?" The answer is that sentence's job. Play Paragraph puzzle and ask items 2 and 3 again.
 
 ## Hands-on activities
 

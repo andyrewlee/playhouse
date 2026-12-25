@@ -165,7 +165,7 @@ Write this table: Report A, 30 kilometers away, written 1908, "flash and blast."
 3. "The article doesn't say Kulik was wrong. Infer it, with the strongest evidence." **Answer:** He expected "a huge crater" and metal "worth mining," but "There was no crater" and "he never found a large piece of meteorite."
 4. "Read the first paragraph of An explosion in the air aloud and explain it." **Answer:** Two or three words of help at most; a space rock probably burst in the air, the blast hit trees from the side and from above, and no crater formed.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, ask of each quote, "Would this also fit a rock that hit the ground?" If it would, it goes down a step. Play Evidence ladder this week and ask item 2 again.
 
 ## Hands-on activities
 

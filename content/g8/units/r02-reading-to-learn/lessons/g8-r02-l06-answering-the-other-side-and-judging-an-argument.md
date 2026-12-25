@@ -171,7 +171,7 @@ Describe a simple alarm program: "Every day, ring at the time the user sets." Yo
 3. "Which evidence is irrelevant, and why?" **Answer:** The Benjamin Franklin joke: whether he was serious in 1784 says nothing about which time is better now.
 4. "Is the crash statistic sufficient to support choosing standard time over daylight time?" **Answer:** No. It shows the switch is dangerous, but permanent daylight time would also end the switch.
 
-**Mastery:** 3 of 4 correct, including item 2 or item 4.
+**Mastery:** 3 of 4 correct, including item 2 or item 4. If not yet, ask of each fact, "Would this still be true if the other side won?" If so, it doesn't settle the question. Play Answer the other side and ask items 2 and 4 again.
 
 ## Hands-on activities
 

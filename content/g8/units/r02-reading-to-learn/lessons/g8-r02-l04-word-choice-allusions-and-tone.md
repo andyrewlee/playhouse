@@ -176,7 +176,7 @@ Your child makes a "training set" of ten cards, each with one word from the arti
 3. "Why does the author use army words like 'marching' and 'invasion'? What tone do they create?" **Answer:** They make the toads' spread seem like an unstoppable conquest, creating an alarmed, threatening tone.
 4. "Read A poisoned meal aloud and explain it." **Answer:** Two or three words of help at most; the toads' glands release a toxin that kills native predators that never learned to avoid them, so their numbers dropped.
 
-**Mastery:** 3 of 4 correct, including item 2.
+**Mastery:** 3 of 4 correct, including item 2. If not yet, tell the horse story in two sentences and ask, "What is the gift? What is hidden inside? So what is the toad?" Play Allusion match this week and ask item 2 again.
 
 ## Hands-on activities
 

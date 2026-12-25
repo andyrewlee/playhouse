@@ -176,7 +176,7 @@ Your child writes a rule in this style: "IF the power must travel far AND it is 
 3. "How does the author distinguish Tesla from Westinghouse?" **Answer:** Tesla was the inventor who designed the AC motor and system; Westinghouse was the businessman who bought the patents and built AC systems.
 4. "How do the categories in the last section change the conclusion?" **Answer:** Sorting uses into AC (outlets, delivering power) and DC (batteries, electronics, solar panels, some long cables) shows each current fits different jobs, so the answer is "It depends on the job," not simply "AC won."
 
-**Mastery:** 3 of 4 correct, including item 2 or item 4.
+**Mastery:** 3 of 4 correct, including item 2 or item 4. If not yet, draw a pipe and a wire side by side, join the parts that match and ask, "Does water in a pipe ever turn around and go back?" Play Analogy builder and ask items 1 and 2 again.
 
 ## Hands-on activities
 

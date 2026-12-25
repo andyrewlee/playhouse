@@ -174,7 +174,7 @@ Your child draws a flowchart that takes in one sentence of the article at a time
 3. "Is the HFC problem a cause, evidence, complication or result? Explain." **Answer:** A complication: the fix brought a new problem, which shows the job is not finished.
 4. "Is this summary sentence objective? 'Thankfully, the brilliant Montreal Protocol saved us all.' Fix it." **Answer:** No; thankfully, brilliant and saved us all are opinions. For example: "In 1987 countries signed the Montreal Protocol to cut the production of CFCs."
 
-**Mastery:** 3 of 4 correct, including item 1.
+**Mastery:** 3 of 4 correct, including item 1. If not yet, give each section a headline, read them in order and ask for one sentence that covers them all, first to last. Play Pillar and roof and ask items 1 and 2 again.
 
 ## Hands-on activities
 

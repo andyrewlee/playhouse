@@ -171,7 +171,7 @@ Your child picks something digital the family would hate to lose, such as family
 3. "What is the strongest evidence that the library survived Caesar's fire, and why?" **Answer:** Strabo, who lived in Alexandria about twenty years later, described the Museum as a working community of scholars and mentioned no destruction; he was there after the fire.
 4. "How do the passages disagree about 642 CE?" **Answer:** A tells the bathhouse burning as fact; B says the story first appears more than five hundred years later and is considered a legend.
 
-**Mastery:** 3 of 4 correct, including item 1.
+**Mastery:** 3 of 4 correct, including item 1. If not yet, copy one sentence from each passage about the fire, side by side, and ask, "Could a camera there have settled this?" Yes means a clash of fact. Play Two witnesses and ask items 1 and 2 again.
 
 ## Hands-on activities
 

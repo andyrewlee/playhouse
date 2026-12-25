@@ -197,7 +197,7 @@ Your child writes each part of the extended piece on its own card (a research qu
 4. "Name two things that put a text at the top of the range." **Answer:** Any two: irony, subtext, layered structure, needed background, long sentences, specialized words.
 5. "Show me this week's on-demand piece and where the extended piece stands." **Answer:** A finished one-sitting piece and an extended piece on its planned step.
 
-**Mastery:** 4 of 5 correct, including items 1 and 2.
+**Mastery:** 4 of 5 correct, including items 1 and 2. If not yet, have your child stop at each break and write the gist in five words, and read the stage directions once by themselves. Play Double or Nothing and try item 1 again with a new page.
 
 ## Hands-on activities
 
