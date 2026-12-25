@@ -350,12 +350,7 @@ describe("room on a phone", () => {
 	test("held upright, a hero starts on nothing, and nothing wanders onto it", () => {
 		for (const width of [650, 760, 900]) {
 			const game = new Play({
-				spec: {
-					kind: "play",
-					title: "",
-					you: "steer",
-					ask: { from: "sums", values: [1, 10, 100] },
-				},
+				spec: { you: "steer" },
 				questions: [
 					fromRound({ aim: "make", say: "Make 311.", target: 311, values: [1, 10, 100] }),
 				],
