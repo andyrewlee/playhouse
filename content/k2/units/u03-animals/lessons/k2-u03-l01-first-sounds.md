@@ -141,4 +141,4 @@ first sound, beginning, sound catcher, stretch, bounce, starts with, same sound,
 ## Off-screen and everyday
 
 - **Car or walk:** "I spy something that starts with /s/" (sign, sun, sidewalk). Then your child is the spy.
-- **Snack time:** "Do you want some /p/... (pause) ...pretzels?" Your child says the word, then the sound.
+- **Snack time:** "Do you want some /p/... (pause) ...peas?" Your child says the word, then the sound.

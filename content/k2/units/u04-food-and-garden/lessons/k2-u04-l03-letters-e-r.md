@@ -18,7 +18,7 @@ By the end of Kindergarten your child should name all upper- and lowercase lette
 - Letter cards **E, e, R, r** (from `letter-cards`), plus review cards **f, l, g, h, i, a, t**. The e card shows an egg and is red (vowels are red). The r card shows a rabbit.
 - Picture cards (from `picture-cards`): **e** egg, elephant, elf, envelope; **r** rabbit, ring, robot, rocket, rose, rainbow.
 - A small mirror.
-- An egg (raw in its carton, hard-boiled, or a plastic one). A toy rabbit or the rabbit card.
+- An egg, hard-boiled or plastic, because your child will hold it. (Only a raw one? Keep it in your own hand, and wash hands after.) A toy rabbit or the rabbit card.
 - Playdough (homemade is fine) or a shallow tray of rice.
 - `handwriting-paper` (one sheet), if your child wants paper.
 - Day 2: a pot or bowl of dry rice or beans, and 8 craft sticks or straws with tape. (Rice and beans are choking hazards for children under 3.)
@@ -84,7 +84,7 @@ By the end of Kindergarten your child should name all upper- and lowercase lette
 2. **Say:** "Welcome to the Letter Garden! I'll say a sound. Pick the flower that makes it." Start with /r/: your child pulls r, says "R, /r/," and replants it.
 3. Keep going, old and new mixed: /e/, /l/, /f/, /i/, /a/, /r/, /e/. Put /e/ and /i/ close together a few times, because those two vowels sound alike. That mix is the real practice.
 4. **Switch:** Your child calls a sound and you pull a flower. Pull the wrong vowel once ("eh... is it i?") and let your child fix it.
-5. Finish with the printable page (circle the /e/ and /r/ pictures, find every little e and r, and make a big E or R beside an egg or rabbit). In the app lesson your child sorts /e/ and /r/ pictures and traces both letters; sit beside them and do the jaw-drop "eh" with them.
+5. Finish with the printable page (circle the /e/ and /r/ pictures, find every little e and r, and make a big E or R beside an egg or rabbit). In the app lesson your child sorts /e/ and /r/ pictures and traces little e; sit beside them and do the jaw-drop "eh" with them.
 
 Day 3: choose **Feed the Garden Rabbit** or **Salt Tray Letters** from the unit's Activities.
 

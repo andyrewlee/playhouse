@@ -2,7 +2,7 @@
 
 ## At a glance
 
-Eyes closed, mouth open: your child tastes a mystery snack and guesses what it is. Then the real job begins. Your child becomes a **food judge**, tastes three snacks, picks a favorite and says **why**: "I like apples because they are sweet." That is an **opinion** with a **reason**. Your child draws the winner and tells you the words, and you write them under the drawing. On Day 2 your child does the same for a favorite page in a book.
+Eyes closed, hand out: your child tastes a mystery snack and guesses what it is. Then the real job begins. Your child becomes a **food judge**, tastes three snacks, picks a favorite and says **why**: "I like apples because they are sweet." That is an **opinion** with a **reason**. Your child draws the winner and tells you the words, and you write them under the drawing. On Day 2 your child does the same for a favorite page in a book.
 
 ## Objective
 
@@ -30,9 +30,9 @@ Kindergarten writers use "a combination of drawing, dictating, and writing" to n
 ## Lesson script
 
 ### Warm-up: quick review (2 min)
-**Say:** "Close your eyes and open your mouth. Mystery snack!" Pop in the hidden piece. "What is it? How can you tell without looking?"
+**Say:** "Sit down, close your eyes and hold out your hand. Mystery snack!" Put the hidden piece in their hand and let them take a bite. "What is it? How can you tell without looking?"
 **Listen for:** a guess and a clue: "Apple! It's crunchy." That clue is a reason, and it's exactly what today is about. If your child just says "Yummy," ask "Is it crunchy or soft? Sweet or salty?"
-**Do:** Quick review while the snack is chewed. **Say:** "Remember Pip's story? What happened at the beginning? At the end?" (k2-u04-l04) Then show the drawing paper: "Where will you write your name on your picture?" (k2-u01-l04)
+**Do:** Quick review once the snack is chewed and swallowed. **Say:** "Remember Pip's story? What happened at the beginning? At the end?" (k2-u04-l04) Then show the drawing paper: "Where will you write your name on your picture?" (k2-u01-l04)
 
 ### I do: show (3 min)
 **Say:** "Today you're a food judge. A judge tastes things and tells which one is best, and why. Watch me first."

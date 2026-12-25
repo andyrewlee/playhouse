@@ -32,9 +32,9 @@ In Kindergarten your child describes what can be measured about an object, such 
 
 ### Warm-up: quick review (2 min)
 **Do:** Point to the two pencils. **Say:** "Quick! Which pencil is longer? Point."
-**Listen for:** your child pointing to the one that sticks out ahead. Nearly every 4-year-old does. **Say:** "Are you sure? Let's check." Slide the back pencil forward so both ends sit on the starting line. "Look now."
+**Listen for:** your child pointing to the one that sticks out ahead. Nearly every 4-year-old does. **Say:** "Are you sure? Let's check." Slide the pencils until both ends sit on the starting line. "Look now."
 **Listen for:** "They're the same!" or a puzzled face. **Say:** "Same length! It only looked longer because it started ahead. Today we learn the trick that tells the truth."
-**Do:** Quick review: "Put the carrot **under** the bowl. Now **next to** it." (k2-u03-l08) Then "Move and count these crayons. How many?" (k2-u04-l05)
+**Do:** Quick review: "Put the carrot **next to** the basket. Now **behind** it." (k2-u03-l08) Then "Move and count these blocks. How many?" (k2-u04-l05)
 
 ### I do: show (3 min)
 **Do:** Put the carrot on the starting line. Put the celery down so it starts **past** the line and sticks out farther. **Say:** "The celery looks longer... but wait. They don't start at the same place. Not fair!"

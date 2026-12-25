@@ -50,7 +50,7 @@ A few reminders for every game:
 1. **Say:** "We're racing to fill our garden beds. Every clap plants one seed."
 2. On your turn, take the top 2 cards and say both words. Choose one to plant. Clap it and plant one seed in your bed for each clap: for *tomato*, three seeds, "to (bean), ma (bean), to (bean)."
 3. **Blend it back:** touch your new seeds and say their parts, "to... ma... to," then slide a hand across them: "Tomato!" Put both cards at the bottom of the pile.
-4. The choice is real: a 3-clap word plants more seeds, but near the end you need an exact fit. If you have only 1 empty cup left, only a 1-clap word will do.
+4. The choice is real: a 3-clap word plants more seeds, but near the end you need an exact fit. If you have only 1 empty cup left, only a 1-clap word will do. If neither word fits, put both cards back and wait for your next turn.
 5. The first player to fill every cup exactly wins and gets to shout "Harvest!"
 
 **Make it easier:** Use only the 1- and 2-clap cards and a 6-cup bed. Clap together, hand over hand, while you both say each part.
@@ -166,12 +166,12 @@ A few reminders for every game:
 **Skill:** seeing numbers to 10 on a ten frame as 5 and some more; more and fewer (k2-u04-l07)
 **Standards:** K.CC.B.5, K.CC.B.4.b, K.OA.A.3, K.OA.A.4, K.CC.C.6, MP7
 **Time:** 8 to 10 minutes
-**You need:** the egg carton ten frame from lesson l07 (a 12-cup carton with 2 cups cut off, with a lid that closes) or the `ten-frame` mat with a small box, 10 two-color `counters` (red on one side, yellow on the other) or 10 dried beans with one side colored with a marker
+**You need:** the egg carton ten frame from lesson l07 (a 12-cup carton with 2 cups cut off, with a lid that closes) or the `ten-frame` mat with a small box, 10 two-color `counters` (red on one side, yellow on the other) or 10 dried beans with one side colored with a marker; 6 more beans or pennies for keeping score
 **How to play:**
 1. Before each shake, each player calls a color: red or yellow. That's your color this round.
 2. Put 6 to 10 counters in a cup. **Say:** "Shake, shake, shake... spill!" Your child spills them onto the table.
 3. Put them in the egg carton, top row first, reds first, then yellows. **Say:** "How many in all? How do you see it?" **Listen for:** "8: a full row and 3 more" or "5 red and 3 yellow."
-4. **Say:** "Are there more red or more yellow?" Whoever called the color with more wins the round and takes a bean for their pile. The same number of each? Shake again.
+4. **Say:** "Are there more red or more yellow?" Whoever called the color with more wins the round and takes a scoring bean for their pile. The same number of each? Shake again.
 5. **Say:** "How many empty cups? How many more to make 10?"
 6. Play 5 or 6 shakes. The player with the bigger bean pile at the end does the last, extra-loud shake.
 
