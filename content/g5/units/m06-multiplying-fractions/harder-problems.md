@@ -80,7 +80,7 @@ A rectangle 1/5 longer must be 1/6 narrower, because 6/5 × 5/6 = 1. The pattern
 - **Hint 2:** Cut the half that is left into 5 equal parts. How many of them go to the neighbor? How many go home?
 - **Hint 3:** Now cut the other half the same way. How many of those parts make the whole bar?
 
-**Answer:** 3/10 of the cheese goes home. After lunch 1/2 is left. The neighbor gets 2/5 of that half, so 3/5 of that half goes home, and 3/5 × 1/2 = 3/10.
+**Answer:** 3/10 of the cheese goes home. After the family eats, 1/2 is left. The neighbor gets 2/5 of that half, so 3/5 of that half goes home, and 3/5 × 1/2 = 3/10.
 
 In pounds, that is 3/10 × 5/6 = 15/60 = 1/4 pound.
 

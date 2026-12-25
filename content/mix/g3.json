@@ -3246,8 +3246,8 @@
 					"check": "60-7*8 = 4"
 				},
 				{
-					"ask": "A cook pours 36 liters of soup equally into 4 pots. Each pot has a mark at every 3 liters. How many liters are in each pot, and which mark does the soup reach?",
-					"answer": "9 liters, at the third mark",
+					"ask": "A cook pours 36 liters of soup equally into 4 pots. Each pot has a mark at every 3 liters. How many liters are in each pot? How many marks up does the soup reach?",
+					"answer": "9 liters, and 3 marks up",
 					"from": "g3-m07-l06",
 					"how": "36 ÷ 4 = 9. Then count the marks: 3, 6, 9.",
 					"check": "36/4/3 = 3"

@@ -4997,7 +4997,7 @@
 					"check": "25+6 = 34-0.5*6"
 				},
 				{
-					"ask": "Of 80 students, 50 play a sport, and 30 of those walk to school. Of the other 30, 12 walk. If you pick a student at random, what is the probability that they walk? Which group is more likely to walk?",
+					"ask": "Of 80 students, 50 play a sport, and 30 of those walk to school. Of the 30 who don't play a sport, 12 walk. If you pick a student at random, what is the probability that they walk? Which group is more likely to walk?",
 					"answer": "42/80, or 21/40. The ones who play a sport: 60% of them walk, and 40% of the others do.",
 					"from": "g8-m12-l06",
 					"how": "Compare each group with its own total: 30 out of 50 and 12 out of 30.",
