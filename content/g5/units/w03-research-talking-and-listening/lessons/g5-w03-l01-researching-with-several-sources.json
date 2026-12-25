@@ -88,7 +88,11 @@
       {
         "type": "choose",
         "say": "Your topic is honeybees. Which set of aspects would build the fullest knowledge of the topic?",
-        "options": [{"text": "Bodies, jobs in the hive, making honey, helping plants"}, {"text": "Honeybees, bees, more bees, bees again"}, {"text": "Honeybees, butterflies, ants, spiders"}],
+        "options": [
+          {"text": "Bodies, jobs in the hive, making honey, helping plants"},
+          {"text": "Honeybees, facts about bees, bee facts, all about bees"},
+          {"text": "Honeybees, butterflies, ants, spiders and other bugs"}
+        ],
         "answer": 0,
         "hints": [
           "An aspect is one part of the same topic. Which set stays on honeybees and gives different parts?",
@@ -138,7 +142,11 @@
       {
         "type": "choose",
         "say": "One source says a hive has about 20 thousand bees. Another says a hive can have 60 thousand bees in summer. What should a careful researcher do?",
-        "options": [{"text": "Pick the bigger number because it sounds more exciting."}, {"text": "Look in a third trusted source, and write that the number of bees can change."}, {"text": "Leave out the whole aspect."}],
+        "options": [
+          {"text": "Pick the bigger number, because it's more exciting."},
+          {"text": "Check a third trusted source before deciding."},
+          {"text": "Leave out everything about how many bees there are."}
+        ],
         "answer": 1,
         "hints": [
           "When two sources seem to disagree, how could you find out which is right, or whether both could be right?",
@@ -149,7 +157,11 @@
       {
         "type": "choose",
         "say": "You are searching for bee facts with a grown-up. A pop-up says: Type your name and home address to win a free jar of honey. What do you do?",
-        "options": [{"text": "Type it in, because honey is a good prize."}, {"text": "Type only your first name and your street."}, {"text": "Type nothing, close the pop-up with your grown-up and keep using a trusted site."}],
+        "options": [
+          {"text": "Type it in, because a jar of honey is a good prize."},
+          {"text": "Type only your first name and the street you live on."},
+          {"text": "Type nothing, and close the pop-up with your grown-up."}
+        ],
         "answer": 2,
         "hints": [
           "Your name and address are private information. Does a prize make it safe to share them?",

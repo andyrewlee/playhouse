@@ -102,7 +102,11 @@
       {
         "type": "choose",
         "say": "Which opinion sentence is the clearest?",
-        "options": [{"text": "I believe the town should turn the Maple Street lot into a community garden."}, {"text": "There is a lot on Maple Street."}, {"text": "Gardens are kind of nice, maybe."}],
+        "options": [
+          {"text": "The town should turn the lot into a garden."},
+          {"text": "There is an empty lot on Maple Street."},
+          {"text": "Gardens are kind of nice, maybe, I think."}
+        ],
         "answer": 0,
         "hints": [
           "An opinion tells what the writer thinks should happen. Which sentence is only a fact?",
@@ -143,7 +147,11 @@
       {
         "type": "choose",
         "say": "Which introduction would help a reader who has never been to Maple Street?",
-        "options": [{"text": "The lot is gross. Fix it."}, {"text": "The town should turn it into a garden. It would be better."}, {"text": "I walk past an empty lot full of weeds, glass and trash every day. The town should turn it into a garden."}],
+        "options": [
+          {"text": "The lot is gross, and it has been gross for a long, long time. Somebody has to fix it."},
+          {"text": "The town should turn it into a garden. That would be so much better than it is now."},
+          {"text": "Every day I pass a lot full of weeds and glass. The town should make it a garden."}
+        ],
         "answer": 2,
         "hints": [
           "A new reader needs to picture the place. Which introduction tells what the lot is like?",
@@ -154,7 +162,11 @@
       {
         "type": "choose",
         "say": "Which sentence introduces a book clearly for a friend who hasn't read it?",
-        "options": [{"text": "It was so good, you have to read it."}, {"text": "The ending is when the barn burns down."}, {"text": "The book is about a girl who saves her family's farm after a terrible storm, and I think every kid should read it."}],
+        "options": [
+          {"text": "It was so good that I read it twice, and you have to read it before anyone else does."},
+          {"text": "The ending is when the barn burns down, and that part is the best thing in the book."},
+          {"text": "It's about a girl who saves her family's farm, and I think every kid should read it."}
+        ],
         "answer": 2,
         "hints": [
           "A friend who hasn't read it needs to know what the book is about. Which sentence tells that?",

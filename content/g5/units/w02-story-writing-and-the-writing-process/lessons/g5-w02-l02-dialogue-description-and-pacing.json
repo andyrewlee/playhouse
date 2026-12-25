@@ -102,9 +102,9 @@
         "type": "choose",
         "say": "Which sentences slow down a big moment?",
         "options": [
-          {"text": "Sofia jumped off the high dive, and it was scary."},
+          {"text": "Sofia jumped off the high dive, and it was scary, and it was the scariest thing that she had ever done in her whole life, and she was proud."},
           {"text": "Sofia curled her toes over the edge of the board. Below, the water glittered, so far away. Don't look down, she told herself. She looked down."},
-          {"text": "Sofia went to the pool and jumped off the high dive and swam to the side."}
+          {"text": "Sofia went to the pool with her friends on Saturday, jumped off the high dive, swam to the side, dried off, ate a snack and went home."}
         ],
         "answer": 1,
         "hints": [
@@ -117,9 +117,9 @@
         "type": "choose",
         "say": "Which line of dialogue moves the story forward?",
         "options": [
-          {"text": "\"Hi, Bea.\" \"Hi, Owen.\" \"How are you?\" \"Fine.\""},
+          {"text": "\"Hi, Bea.\" \"Hi, Owen.\" \"How are you today?\" \"Fine. How are you?\" \"Fine.\""},
           {"text": "\"If we miss this train, Grandma waits at the station alone for an hour.\""},
-          {"text": "\"I like trains a lot.\""}
+          {"text": "\"I like trains a lot, and I like buses too, but not quite as much.\""}
         ],
         "answer": 1,
         "hints": [
@@ -130,10 +130,10 @@
       },
       {
         "type": "choose",
-        "say": "Which sentence shows that Owen is nervous without using the word nervous?",
+        "say": "Which sentence shows that Owen is nervous instead of just naming his feeling?",
         "options": [
-          {"text": "Owen was very nervous."},
-          {"text": "Owen felt nervous and worried."},
+          {"text": "Owen was very scared and worried at the station that day."},
+          {"text": "Owen felt more upset than he had ever felt in his life."},
           {"text": "Owen's voice cracked on her name, and his face went hot."}
         ],
         "answer": 2,
@@ -148,8 +148,8 @@
         "say": "Owen panics when his ticket is missing. Which line shows that his sister Bea responds in a different way?",
         "options": [
           {"text": "His sister didn't even look up from her book. \"Did you check your back pocket?\""},
-          {"text": "Bea screamed and dropped her book on the floor."},
-          {"text": "\"Oh no, oh no, oh no!\" Bea cried."}
+          {"text": "Bea screamed, dropped her book on the floor and ran up and down the platform."},
+          {"text": "\"Oh no, oh no, oh no!\" Bea cried. \"What are we going to do now, Owen?\""}
         ],
         "answer": 0,
         "hints": [

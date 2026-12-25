@@ -93,7 +93,11 @@
       {
         "type": "choose",
         "say": "Which sentence is a general observation that leads into Sam's octopus piece?",
-        "options": [{"text": "Most sea animals that get hunted have some way to protect themselves."}, {"text": "An octopus has eight arms."}, {"text": "I think octopuses are the coolest animals."}],
+        "options": [
+          {"text": "Most hunted sea animals have some way to stay safe."},
+          {"text": "An octopus has eight arms and no bones at all."},
+          {"text": "I think octopuses are the coolest animals in the sea."}
+        ],
         "answer": 0,
         "hints": [
           "A general observation is a big, true statement about the world, not just about octopuses. Which sentence is about many animals?",
@@ -104,7 +108,11 @@
       {
         "type": "choose",
         "say": "Which sentence states Sam's focus?",
-        "options": [{"text": "Crabs have hard shells."}, {"text": "In this piece, you'll learn the three main tricks an octopus uses to escape."}, {"text": "An octopus can change color in less than a second."}],
+        "options": [
+          {"text": "An octopus can change color in less than a second."},
+          {"text": "You'll learn three tricks an octopus uses to escape."},
+          {"text": "Crabs have hard shells, and so do sea turtles."}
+        ],
         "answer": 1,
         "hints": [
           "The focus tells the reader exactly what this piece will explain. Which sentence tells you what you'll learn?",
@@ -143,7 +151,11 @@
       {
         "type": "choose",
         "say": "Which would help a reader understand the color-changing section the most?",
-        "options": [{"text": "A cartoon octopus wearing sunglasses"}, {"text": "A short video of an octopus changing color as it moves"}, {"text": "A photo of a beach"}],
+        "options": [
+          {"text": "A cartoon of an octopus wearing sunglasses"},
+          {"text": "A short video of an octopus changing color"},
+          {"text": "A photo of an octopus inside a small crack"}
+        ],
         "answer": 1,
         "hints": [
           "Color changing is hard to picture from words alone. Which choice shows it happening?",

@@ -163,9 +163,9 @@
         "type": "choose",
         "say": "The Ticket ends: 'On the train, he watched the fields blur past and didn't read the schedule even once.' What does this conclusion show?",
         "options": [
-          {"text": "Owen has relaxed after his scare and isn't worrying anymore."},
+          {"text": "Owen has stopped worrying after his scare."},
           {"text": "Owen is about to lose his ticket again."},
-          {"text": "Owen doesn't like trains."}
+          {"text": "Owen has decided he doesn't like trains."}
         ],
         "answer": 0,
         "hints": [

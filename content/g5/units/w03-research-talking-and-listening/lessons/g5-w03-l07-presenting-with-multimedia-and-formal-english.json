@@ -80,11 +80,15 @@
       {
         "type": "choose",
         "say": "Which is the strongest opening for a report about honeybees?",
-        "options": [{"text": "My report is about bees, and, um, I hope you like it."}, {"text": "Imagine a city of 60,000 workers where everyone has a job and no one gives orders. That city is a beehive, and today I will explain how it works."}, {"text": "Bees have five eyes."}],
+        "options": [
+          {"text": "My report is about bees, and, um, I hope you like it, because I worked on it for a long time."},
+          {"text": "Imagine a city of 60,000 workers. That city is a beehive, and today I'll explain how it works."},
+          {"text": "Bees have five eyes. They also have six legs, and they make honey, and some of them can sting."}
+        ],
         "answer": 1,
         "hints": [
           "A strong opening hooks the listener and tells what the whole talk is about. Which one does both?",
-          "One sounds unsure, and one jumps straight to a single fact. Which one previews the whole report?"
+          "One sounds unsure, and one lists facts with no plan. Which one previews the whole report?"
         ],
         "praise": "Yes! It catches interest with a surprising picture and tells the audience what's coming."
       },
@@ -106,7 +110,11 @@
       {
         "type": "choose",
         "say": "Your main idea is that bees build their comb from six-sided wax cells. Which visual display helps most?",
-        "options": [{"text": "A sticker of a smiling cartoon bee"}, {"text": "A photo of a jar of honey on a table"}, {"text": "A close-up diagram of a piece of comb with one six-sided cell labeled"}],
+        "options": [
+          {"text": "A sticker of a smiling cartoon bee with big eyes"},
+          {"text": "A photo of a jar of golden honey on a kitchen table"},
+          {"text": "A close-up diagram with one six-sided cell labeled"}
+        ],
         "answer": 2,
         "hints": [
           "A helpful visual shows something about the main idea that is hard to picture from words alone.",
@@ -117,11 +125,15 @@
       {
         "type": "choose",
         "say": "You could play one short sound during your bee report. Which one helps a main idea?",
-        "options": [{"text": "A few seconds of buzzing recorded at Rosa's hives, with her permission, while you explain how bees fan their wings to make honey"}, {"text": "Loud music playing through the whole talk"}, {"text": "A recording of you saying your full name and your school"}],
+        "options": [
+          {"text": "Real buzzing, while you explain how bees fan their wings"},
+          {"text": "Loud, cheerful music that plays through the whole talk"},
+          {"text": "You saying your full name, your age and your school"}
+        ],
         "answer": 0,
         "hints": [
           "Which sound is about bees and fits a main idea, without distracting?",
-          "Music distracts, and your name and school are private information that never goes in a recording. Which one helps?"
+          "Which one would help a listener understand bees better, and is safe to share?"
         ],
         "praise": "Yes. A short, real sound brings the main idea to life and keeps private information out."
       },
@@ -145,7 +157,11 @@
       {
         "type": "choose",
         "say": "You are explaining pollination to your 5-year-old cousin. Which sentence fits that listener best?",
-        "options": [{"text": "When a bee visits flowers, yellow dust sticks to its fuzzy body, and that dust helps the flowers grow fruit, like apples!"}, {"text": "Pollination is the transfer of pollen grains between flowers, which allows fertilization."}, {"text": "Bees do pollen stuff, whatever."}],
+        "options": [
+          {"text": "Yellow dust sticks to a bee's fuzzy body. That dust helps flowers grow into fruit, like apples!"},
+          {"text": "Pollination is the transfer of pollen grains between flowers, which allows fertilization."},
+          {"text": "Bees do pollen stuff, and flowers do other stuff, and then there's some fruit or whatever."}
+        ],
         "answer": 0,
         "hints": [
           "A young child needs short, simple words and a picture they can imagine. Which sentence gives that?",
@@ -156,7 +172,11 @@
       {
         "type": "choose",
         "say": "Which way of speaking helps listeners follow your report?",
-        "options": [{"text": "Read your whole paper fast, looking down the whole time."}, {"text": "Speak clearly at a steady pace, look up at your audience and pause between sections."}, {"text": "Whisper so you don't get nervous."}],
+        "options": [
+          {"text": "Read your whole paper fast, looking down all the time."},
+          {"text": "Speak at a steady pace, and look up at your audience."},
+          {"text": "Speak in a whisper, so that you don't feel nervous."}
+        ],
         "answer": 1,
         "hints": [
           "Listeners need to hear every word and have time to think. Which choice gives them that?",

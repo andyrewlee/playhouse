@@ -86,9 +86,9 @@
         "type": "choose",
         "say": "Which opening sets up a situation for the reader?",
         "options": [
-          {"text": "This story is about a camping trip. It has a good ending."},
-          {"text": "Camping is a fun thing that many families do in the summer."},
-          {"text": "Marcus had begged for a week to sleep in the tent by himself, and now, at midnight, something was scratching at the zipper."}
+          {"text": "This story is about a camping trip, and it has a really good ending, I promise."},
+          {"text": "Camping is a fun thing that many families like to do together in the summer."},
+          {"text": "Marcus begged to camp alone. Now, at midnight, something scratched at his zipper."}
         ],
         "answer": 2,
         "hints": [
@@ -131,13 +131,13 @@
         "type": "choose",
         "say": "In Two Hours to Judging, which early detail is planted so the salt mistake makes sense later?",
         "options": [
-          {"text": "Grandpa says his writing has gotten shaky, so Ruby should read the card twice."},
+          {"text": "Grandpa says his writing has gotten shaky."},
           {"text": "The kitchen smells like cinnamon and butter."},
           {"text": "The fair is in a town called Millbrook."}
         ],
         "answer": 0,
         "hints": [
-          "The mistake happens because Ruby misreads the card. Which early detail is about reading the card?",
+          "What made Ruby put in too much salt? Think about what she misread.",
           "Which detail makes a reader think, 'Oh, that's why!' when the salt goes in?"
         ],
         "praise": "Right. The shaky writing is planted early, so when Ruby misreads the t, the reader believes it."
@@ -162,8 +162,8 @@
         "say": "Your opening feels slow, and your grown-up agrees. Which choice is trying a new approach?",
         "options": [
           {"text": "Fix the spelling in the first sentence."},
-          {"text": "Add more adjectives to the first sentence."},
-          {"text": "Start at the moment the problem hits, and put the background after."}
+          {"text": "Add more adjectives to the first line."},
+          {"text": "Start right when the problem hits."}
         ],
         "answer": 2,
         "hints": [

@@ -80,7 +80,11 @@
       {
         "type": "choose",
         "say": "Which summary uses the talk, the table and the map?",
-        "options": [{"text": "The club picked 15 pounds of lettuce, 21 pounds of green beans and 47 pounds of tomatoes."}, {"text": "Lettuce likes cool weather and fell from 12 pounds in June to none in August, while heat-loving tomatoes in the sunny bed grew to 25 pounds in August."}, {"text": "Lucia said the lettuce turned bitter in July, but the beans gave a good harvest all summer."}],
+        "options": [
+          {"text": "The club picked 15 pounds of lettuce, 21 pounds of green beans and 47 pounds of tomatoes in all."},
+          {"text": "Lettuce likes cool weather and fell to 0 pounds by August, while tomatoes in the sunny bed grew to 25."},
+          {"text": "Lucia said the lettuce turned bitter in July, but the green beans gave a good harvest all summer long."}
+        ],
         "answer": 1,
         "hints": [
           "A good summary pulls ideas from every format. Which choice has an idea from the talk, a number from the table and a place from the map?",
@@ -104,13 +108,17 @@
       {
         "type": "choose",
         "say": "Your friend says: We should just plant the good stuff. Which is the best specific question to ask back?",
-        "options": [{"text": "Which crops do you mean by the good stuff, and what makes them good for our garden?"}, {"text": "What?"}, {"text": "Okay."}],
+        "options": [
+          {"text": "Which crops do you mean by the good stuff?"},
+          {"text": "What? I don't get what you mean at all."},
+          {"text": "Okay, let's plant all of the good stuff."}
+        ],
         "answer": 0,
         "hints": [
           "A specific question asks about exactly what was unclear. Which one names the unclear words?",
-          "One reply is too short to help, and one doesn't ask anything. Which one helps your friend explain?"
+          "One reply doesn't say what was unclear, and one doesn't ask anything. Which one helps your friend explain?"
         ],
-        "praise": "Right. It names the vague words and asks for a reason, so the talk gets deeper."
+        "praise": "Right. It names the vague words, so your friend knows what to explain."
       },
       {
         "type": "sort",
@@ -132,22 +140,30 @@
       {
         "type": "choose",
         "say": "Which comment adds the most to the discussion?",
-        "options": [{"text": "Yeah, I agree."}, {"text": "I like lettuce on sandwiches."}, {"text": "I agree that lettuce needs cool weather, and the table backs it up, so maybe we plant it twice: early spring and late summer."}],
+        "options": [
+          {"text": "Yeah, I agree with that, and I agree with everything else that everyone has said so far."},
+          {"text": "I like lettuce on sandwiches, and I like tomatoes on sandwiches, especially with cheese."},
+          {"text": "I agree lettuce likes cool weather, so maybe we plant it in early spring and late summer."}
+        ],
         "answer": 2,
         "hints": [
           "A comment that adds to the talk links to what was said and brings something new. Which one does both?",
           "One comment only agrees, and one wanders off the question. Which one gives a new idea with a reason?"
         ],
-        "praise": "Yes. It links to an earlier idea, uses the table and adds a plan."
+        "praise": "Yes. It links to an earlier idea, gives a reason and adds a plan."
       },
       {
         "type": "choose",
         "say": "At the end, which conclusion comes from what the group learned?",
-        "options": [{"text": "Gardens are fun."}, {"text": "We should plant lettuce in the cool parts of the year and give tomatoes more space in the sunny bed, because lettuce stopped in the heat and tomatoes grew the most."}, {"text": "We should stop having a garden."}],
+        "options": [
+          {"text": "We should be proud, because gardens are fun and everyone likes them."},
+          {"text": "We should give tomatoes more sunny space, because they grew the most."},
+          {"text": "We should stop having a garden, because the lettuce turned bitter."}
+        ],
         "answer": 1,
         "hints": [
-          "A conclusion puts the facts and the discussion together into a decision. Which one gives a plan and a because?",
-          "One choice is just a feeling, and one ignores what the table showed. Which conclusion uses the evidence?"
+          "A conclusion puts the facts and the discussion together into a decision. Which plan fits the whole harvest table?",
+          "One choice is just a feeling, and one forgets the crops that did well. Which conclusion uses the evidence?"
         ],
         "praise": "Right. A real conclusion is built from the key ideas and the evidence."
       },

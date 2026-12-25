@@ -92,7 +92,11 @@
       {
         "type": "choose",
         "say": "Which sentence is a definition?",
-        "options": [{"text": "A glacier is a huge mass of ice that moves slowly over land."}, {"text": "Glaciers are really cool."}, {"text": "My uncle hiked on a glacier."}],
+        "options": [
+          {"text": "A glacier is a huge mass of slowly moving ice."},
+          {"text": "Glaciers are really cool, and they are huge."},
+          {"text": "My uncle once hiked on a glacier in Alaska."}
+        ],
         "answer": 0,
         "hints": [
           "A definition tells what a word means. Which sentence tells what a glacier is?",
@@ -103,7 +107,11 @@
       {
         "type": "choose",
         "say": "Which sentence gives a concrete detail a reader could picture or measure?",
-        "options": [{"text": "Glaciers are big."}, {"text": "Glacier ice can be hundreds of meters thick."}, {"text": "Glaciers do lots of stuff."}],
+        "options": [
+          {"text": "Glaciers are really, really big and thick."},
+          {"text": "Glacier ice can be hundreds of meters thick."},
+          {"text": "Glaciers do lots of stuff to the land."}
+        ],
         "answer": 1,
         "hints": [
           "A concrete detail is specific. Which sentence gives a size you could measure?",
@@ -142,18 +150,22 @@
       {
         "type": "choose",
         "say": "Which sentence uses a quotation honestly?",
-        "options": [{"text": "Somebody once said glaciers are the best."}, {"text": "My uncle Ray told me, \"We were roped together the whole time, because a crevasse can hide under a thin layer of snow.\""}, {"text": "Uncle Ray said something about snow, I think."}],
+        "options": [
+          {"text": "Uncle Ray said, \"Glaciers are cool, and everybody falls in sometimes.\""},
+          {"text": "Uncle Ray said that \"a crevasse can hide under a thin layer of snow.\""},
+          {"text": "Uncle Ray said something about snow and ropes, but I forget what."}
+        ],
         "answer": 1,
         "hints": [
-          "An honest quotation gives the exact words in quotation marks. Which one has quotation marks?",
-          "Which one names who said it and gives the words exactly?"
+          "An honest quotation gives the exact words in quotation marks. Which ones have quotation marks?",
+          "Find what Uncle Ray says in Nora's piece. Which choice matches it word for word?"
         ],
         "praise": "Yes. Exact words, in quotation marks, with the speaker named."
       },
       {
         "type": "choose",
         "say": "Nora writes that a glacier moves too slowly to see, a bit like the hour hand on a clock. What kind of information is that?",
-        "options": [{"text": "A comparison that helps you picture it"}, {"text": "An opinion"}, {"text": "A quotation"}],
+        "options": [{"text": "A comparison"}, {"text": "An opinion"}, {"text": "A quotation"}],
         "answer": 0,
         "hints": [
           "Nora is putting the glacier side by side with something you already know. Is that a feeling, or something that helps you picture it?",

@@ -122,9 +122,9 @@
         "type": "choose",
         "say": "Your partner reads your story. Which feedback helps you most?",
         "options": [
-          {"text": "It's good."},
-          {"text": "I loved when the wheel bounced into the weeds. Why did your sister want to race so much? Maybe slow down the last hill."},
-          {"text": "Make it better."}
+          {"text": "It's good. I liked it a lot, and I think that other people will like it too."},
+          {"text": "I loved the runaway wheel. Why did she want to race? Slow down the last hill."},
+          {"text": "Make it better. Some parts are good, but some other parts aren't as good."}
         ],
         "answer": 1,
         "hints": [
@@ -138,8 +138,8 @@
         "say": "Your purpose is to make readers laugh. Which revision fits that purpose?",
         "options": [
           {"text": "Add a funny line where the dog steals the last pancake."},
-          {"text": "Add a list of facts about pancakes."},
-          {"text": "Add a sad paragraph about a rainy day."}
+          {"text": "Add a list of true facts about how pancakes are made."},
+          {"text": "Add a sad paragraph about a long, rainy day."}
         ],
         "answer": 0,
         "hints": [

@@ -88,9 +88,9 @@
         "type": "choose",
         "say": "Which sentence uses the most concrete words?",
         "options": [
-          {"text": "The kitchen had a lot of nice stuff in it."},
-          {"text": "Cinnamon and melting butter filled the kitchen, and flour dusted the counter like snow."},
-          {"text": "The kitchen was a really good place to be."}
+          {"text": "The kitchen had a lot of nice stuff in it, and it smelled good too."},
+          {"text": "Cinnamon and butter filled the air, and flour dusted the counter."},
+          {"text": "The kitchen was a really good place to be, and I liked it there."}
         ],
         "answer": 1,
         "hints": [

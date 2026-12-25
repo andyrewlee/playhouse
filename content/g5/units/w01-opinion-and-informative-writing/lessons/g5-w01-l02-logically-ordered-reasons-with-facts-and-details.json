@@ -139,7 +139,11 @@
       {
         "type": "choose",
         "say": "Which sentence best supports the reason 'Cooking gets you to try new foods'?",
-        "options": [{"text": "A tablespoon holds 3 teaspoons."}, {"text": "Cooking is fun."}, {"text": "I refused anything green, but after I chopped spinach for soup, I tried it and now I ask for that soup every week."}],
+        "options": [
+          {"text": "A tablespoon holds 3 teaspoons, so you can use either one."},
+          {"text": "Cooking is fun, and everyone in my family says so."},
+          {"text": "I chopped spinach for soup, tried it, and now I love it."}
+        ],
         "answer": 2,
         "hints": [
           "The reason is about trying new foods. Which sentence is about food at all?",
@@ -150,11 +154,15 @@
       {
         "type": "choose",
         "say": "Mateo's first draft said 'Cooking is the best thing ever.' What's the problem with it as support?",
-        "options": [{"text": "It's a feeling, not a fact or a detail."}, {"text": "It's too long."}, {"text": "It has a number in it."}],
+        "options": [
+          {"text": "It's only a feeling."},
+          {"text": "It's much too long."},
+          {"text": "It has a number in it."}
+        ],
         "answer": 0,
         "hints": [
           "Could you check it or prove it?",
-          "Is it something that can be proved, or something Mateo feels?"
+          "Could two people disagree about it, with no way to settle it?"
         ],
         "praise": "Right. A feeling can't prove a reason. Facts and details can."
       },

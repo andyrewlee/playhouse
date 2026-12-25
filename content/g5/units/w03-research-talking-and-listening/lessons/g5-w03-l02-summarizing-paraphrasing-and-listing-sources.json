@@ -97,7 +97,11 @@
       {
         "type": "choose",
         "say": "Which sentence is the best summary of the whole Bee Basics page?",
-        "options": [{"text": "Bees fan their wings to dry the nectar until it turns into honey."}, {"text": "A hive can hold thousands of bees that make honey from nectar, dance to share where flowers are and carry pollen that helps plants make food."}, {"text": "A strong hive can grow to about 60,000 bees by midsummer, says Bee Basics."}],
+        "options": [
+          {"text": "Bees fan their wings to dry the nectar until it thickens and turns into honey."},
+          {"text": "Thousands of bees share a hive, make honey, dance directions and help plants grow."},
+          {"text": "A strong hive can grow to about 60,000 bees by midsummer, says Bee Basics."}
+        ],
         "answer": 1,
         "hints": [
           "A summary covers the main ideas of the whole page, not just one detail. Which sentence covers the most parts?",
@@ -125,7 +129,11 @@
       {
         "type": "choose",
         "say": "Jamal's report says: The bees fan their wings over the cells to dry the nectar until it thickens into honey. That is the source's exact sentence, with no quotation marks. What is the problem?",
-        "options": [{"text": "He copied the source's words without quotation marks or credit, so it looks like his own writing."}, {"text": "There is no problem, because the fact is true."}, {"text": "He should have changed one or two of the words."}],
+        "options": [
+          {"text": "He used the source's exact words without credit."},
+          {"text": "There is no problem, because the fact is true."},
+          {"text": "He should have changed one or two of the words."}
+        ],
         "answer": 0,
         "hints": [
           "Whose words are these? Does the report show that?",
@@ -136,11 +144,15 @@
       {
         "type": "choose",
         "say": "Which source list line has everything a reader needs to find the source again?",
-        "options": [{"text": "Marcus. A library book about bees."}, {"text": "Marcus. Inside the Hive. Library book, page 8. Town library, May."}, {"text": "Inside the Hive."}],
+        "options": [
+          {"text": "Marcus. A library book about bees, page 8. Town library, May."},
+          {"text": "Marcus. Inside the Hive. Library book, page 8. Town library, May."},
+          {"text": "Inside the Hive. It's a library book, and it was very good."}
+        ],
         "answer": 1,
         "hints": [
           "A full line tells who made it, the title, the kind of source and where or when you found it. Which line has all four?",
-          "One line leaves out the title, and one gives nothing but the title. Which line is complete?"
+          "One line leaves out the title, and one leaves out who made it. Which line is complete?"
         ],
         "praise": "Right. Who, title, kind, and where or when: someone else could find that exact page."
       },

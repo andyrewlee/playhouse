@@ -137,24 +137,32 @@
       {
         "type": "choose",
         "say": "What does an although clause do in an opinion piece?",
-        "options": [{"text": "It gives an example."}, {"text": "It starts the conclusion."}, {"text": "It names a doubt the reader might have, then answers it."}],
+        "options": [
+          {"text": "It gives an example of the idea."},
+          {"text": "It starts the conclusion."},
+          {"text": "It names a doubt and answers it."}
+        ],
         "answer": 2,
         "hints": [
           "Ava wrote: Although some of us might miss our shows at first, one night a week is not very much. What is she answering?",
-          "Is she giving an example, or answering a worry?"
+          "Who might be thinking \"but I'd miss my shows\"? What does Ava do about it?"
         ],
         "praise": "Right. Although lets the writer admit a doubt and then answer it."
       },
       {
         "type": "choose",
         "say": "Which is the best concluding section for Ava's piece?",
-        "options": [{"text": "I think our family should have one screen-free night every week, specifically every Wednesday."}, {"text": "For all these reasons, our family should try screen-free Wednesdays. We would talk more, pick up our hobbies and sleep better. Let's try it for one month."}, {"text": "Also, screen-free nights would save electricity, which is another reason."}],
+        "options": [
+          {"text": "I think our family should have one screen-free night every week, and I mean every Wednesday."},
+          {"text": "Let's try screen-free Wednesdays, so we can talk more, enjoy our hobbies and sleep better."},
+          {"text": "Also, screen-free nights would save electricity, which is another good reason to try them."}
+        ],
         "answer": 1,
         "hints": [
-          "A conclusion goes back to the opinion. Which choice mentions screen-free Wednesdays?",
-          "Which one wraps up all the reasons without adding a new one?"
+          "A conclusion goes back to the opinion. Which choices do that?",
+          "Which one also wraps up the reasons, without adding a new one?"
         ],
-        "praise": "Yes. It goes back to the opinion, wraps up every reason and ends with a call to action."
+        "praise": "Yes. It goes back to the opinion and wraps up the reasons without adding a new one."
       },
       {
         "type": "done",

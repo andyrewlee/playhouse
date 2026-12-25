@@ -142,7 +142,11 @@
       {
         "type": "choose",
         "say": "Which is the best concluding section for Jonah's piece?",
-        "options": [{"text": "Bats are creepier than birds, if you ask me."}, {"text": "Birds and bats are both expert fliers, but a bird flies on feathered wings and finds food with its eyes, while a bat flies on wings of skin and often finds food with sound."}, {"text": "Also, some birds can swim under water."}],
+        "options": [
+          {"text": "Birds are nicer than bats, if you ask me, because bats come out in the dark."},
+          {"text": "Birds and bats both fly, but with different wings, bodies and ways to find food."},
+          {"text": "Some birds can also swim under water, and penguins are the best at it of all."}
+        ],
         "answer": 1,
         "hints": [
           "An informative conclusion has no opinion and no new facts. Which choice gives an opinion?",
@@ -153,7 +157,11 @@
       {
         "type": "choose",
         "say": "Jonah starts his Finding Food section with: Their bodies are not the only difference. Birds and bats also find food in different ways. What does that sentence do?",
-        "options": [{"text": "It links the last section to the new one."}, {"text": "It gives an opinion."}, {"text": "It ends the piece."}],
+        "options": [
+          {"text": "It links two sections together."},
+          {"text": "It gives Jonah's opinion of bats."},
+          {"text": "It ends the whole piece."}
+        ],
         "answer": 0,
         "hints": [
           "The sentence mentions bodies, from the section before, and food, from the new section. What is it joining?",

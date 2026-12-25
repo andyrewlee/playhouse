@@ -80,13 +80,17 @@
       {
         "type": "choose",
         "say": "Who came to the discussion most prepared?",
-        "options": [{"text": "Ben read the story twice, marked three parts and wrote a question and an idea with evidence."}, {"text": "Ana skimmed the title on the way to the table."}, {"text": "Cal remembers hearing about the story from a friend."}],
+        "options": [
+          {"text": "Ben read it twice and wrote a question and an idea."},
+          {"text": "Ana skimmed the title on her way to the table."},
+          {"text": "Cal heard about the story from a friend at lunch."}
+        ],
         "answer": 0,
         "hints": [
           "Preparing means doing something with the text before the talk. Who did the most?",
-          "Two people didn't really read it. Who read it, marked it and wrote things down?"
+          "Who could point to a part of the story and say what they think about it?"
         ],
-        "praise": "Yes! Reading, marking and writing ideas ahead is what coming prepared looks like."
+        "praise": "Yes! Reading closely and writing ideas ahead is what coming prepared looks like."
       },
       {
         "type": "sort",
@@ -108,18 +112,26 @@
       {
         "type": "choose",
         "say": "Which comment shows a student drawing on their preparation?",
-        "options": [{"text": "I don't know, I guess he should play soccer."}, {"text": "My friend read it and said the ending is confusing."}, {"text": "I marked the part where Nana says the bakery can manage. I think that shows she wants Jun to feel free to choose."}],
+        "options": [
+          {"text": "I don't know. I guess he should play soccer, because soccer is more fun than work."},
+          {"text": "My friend read it and said the ending is confusing, so I think it's confusing too."},
+          {"text": "I marked where Nana says the bakery can manage. I think she wants Jun to feel free."}
+        ],
         "answer": 2,
         "hints": [
-          "Which comment points back to something the student marked in the text?",
-          "One comment is a guess with no reason, and one borrows a friend's opinion. Which one uses the text?"
+          "Preparing means reading and marking before the talk. Which comment could only come from someone who did that?",
+          "One comment is a guess, and one borrows a friend's opinion. Which one uses the text?"
         ],
         "praise": "Right. Pointing to a marked part turns a guess into an idea with evidence."
       },
       {
         "type": "choose",
         "say": "In your discussion, your brother keeps talking over people. You are the leader. What do you do?",
-        "options": [{"text": "Talk louder than him."}, {"text": "Point to the rule about one speaker at a time, then invite the next person to finish their thought."}, {"text": "Say nothing and hope he notices."}],
+        "options": [
+          {"text": "Talk louder than him until he finally stops talking."},
+          {"text": "Kindly point to the rule about one speaker at a time."},
+          {"text": "Say nothing, and hope that he notices by himself."}
+        ],
         "answer": 1,
         "hints": [
           "The rules were agreed by everyone. How can the leader use them kindly?",
@@ -130,7 +142,11 @@
       {
         "type": "choose",
         "say": "Which comment uses outside information to explore the question: Should Jun keep his promise?",
-        "options": [{"text": "Last year I had to pick between art club and helping at my aunt's store, and talking honestly with my aunt helped me find a way to do both. Maybe Jun could talk to Nana that way."}, {"text": "Jun is in fifth grade."}, {"text": "In the story, Nana says the bakery can manage."}],
+        "options": [
+          {"text": "I once had to pick between art club and my aunt's store. We talked and found a way to do both."},
+          {"text": "Jun is in fifth grade, and he made the travel soccer team, and only two fifth graders did."},
+          {"text": "In the story, Nana says that the bakery can manage, because it managed before Jun came."}
+        ],
         "answer": 0,
         "hints": [
           "Outside information comes from beyond the story, such as your own life. Which comment brings that in?",

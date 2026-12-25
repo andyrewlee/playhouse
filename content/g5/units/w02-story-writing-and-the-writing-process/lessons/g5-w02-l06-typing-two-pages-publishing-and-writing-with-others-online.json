@@ -89,9 +89,9 @@
         "type": "choose",
         "say": "You're typing two pages in one sitting. Which plan works best?",
         "options": [
-          {"text": "Hunt for each key with one finger."},
-          {"text": "Keep fingers on the home row, type from your edited paper copy and take one short stretch break."},
-          {"text": "Type as fast as you can without looking at your copy."}
+          {"text": "Hunt for each key, using one finger the whole time."},
+          {"text": "Use the home row, and type from your edited copy."},
+          {"text": "Type as fast as you can, and don't look at your copy."}
         ],
         "answer": 1,
         "hints": [
@@ -120,9 +120,9 @@
         "type": "choose",
         "say": "Your cousin wrote the next part of your shared story. Which comment is kind and helpful?",
         "options": [
-          {"text": "This part is boring."},
-          {"text": "Fix it."},
-          {"text": "The talking parrot made me laugh! What if the parrot gives the kids a clue about the map?"}
+          {"text": "This part is boring, and I would have written it in a different way."},
+          {"text": "Fix it. I don't like where the story is going, and it needs more work."},
+          {"text": "The talking parrot made me laugh! What if it knows a clue about the map?"}
         ],
         "answer": 2,
         "hints": [
@@ -136,8 +136,8 @@
         "say": "A comment shows up in your story from a name you don't know. It says, 'Click here for free game coins!' What do you do?",
         "options": [
           {"text": "Don't click or reply, and tell a grown-up right away."},
-          {"text": "Click the link to see what it is."},
-          {"text": "Reply and ask who they are."}
+          {"text": "Click the link, just to see what kind of game it is."},
+          {"text": "Reply politely, and ask them who they are."}
         ],
         "answer": 0,
         "hints": [
@@ -165,9 +165,9 @@
         "type": "choose",
         "say": "What could you do in your weeks-long unit story that you couldn't do in a 10-minute quick write?",
         "options": [
-          {"text": "Write without stopping."},
-          {"text": "Plan, get feedback, think it over, rewrite a scene and revise."},
-          {"text": "Choose exact words and details."}
+          {"text": "Write without stopping to fix anything."},
+          {"text": "Get feedback, then rewrite a whole scene."},
+          {"text": "Choose exact words and small details."}
         ],
         "answer": 1,
         "hints": [

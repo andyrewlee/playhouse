@@ -80,11 +80,15 @@
       {
         "type": "choose",
         "say": "Which detail from the story best shows that Tess is careful?",
-        "options": [{"text": "Tess and her cousin Omar were a team."}, {"text": "They came in second."}, {"text": "She drew a bridge from the side, then from the top, then from the side again, erasing until the paper was thin."}],
+        "options": [
+          {"text": "She and her cousin Omar were a team in the library's bridge contest."},
+          {"text": "She frowned at the broken sticks after the flat bridge snapped."},
+          {"text": "She drew the bridge over and over, erasing until the paper was thin."}
+        ],
         "answer": 2,
         "hints": [
           "A careful person checks and rechecks. Which detail shows Tess doing something over and over to get it right?",
-          "One detail is about the team and one is about the result. Which one shows how Tess works?"
+          "One tells who she works with, and one tells how she felt. Which one shows how Tess works?"
         ],
         "praise": "Yes! Drawing and erasing until the paper is thin is a specific detail that proves she is careful."
       },
@@ -108,7 +112,11 @@
       {
         "type": "choose",
         "say": "Which sentence is the best claim for a paragraph comparing Tess and Omar?",
-        "options": [{"text": "Tess and Omar are cousins in a story."}, {"text": "Tess plans carefully and Omar learns by testing, but by the end each one has learned to work a little like the other."}, {"text": "The bridge held 312 pennies."}],
+        "options": [
+          {"text": "Tess and Omar are cousins who enter a bridge contest at the library."},
+          {"text": "Tess plans and Omar tests, but each learns a little from the other."},
+          {"text": "Their bridge held 312 pennies and came in second in the contest."}
+        ],
         "answer": 1,
         "hints": [
           "A claim makes a point that the paragraph will prove. Which sentence says how they are alike and different?",
@@ -129,8 +137,12 @@
       },
       {
         "type": "choose",
-        "say": "A writer quotes: Tess was already reaching for her graph paper. Which explanation shows what the detail means?",
-        "options": [{"text": "This shows Tess has graph paper."}, {"text": "This shows that Tess is a kind person."}, {"text": "This shows that Tess is still a planner, but now she plans to test and break bridges, which is what Omar taught her."}],
+        "say": "A writer quotes: Tess was already reaching for her graph paper. \"Next year,\" she said, \"I'm drawing a plan for how to break them.\" Which explanation shows what the detail means?",
+        "options": [
+          {"text": "She has some graph paper, and she is reaching out her hand to pick it up."},
+          {"text": "She is a kind person who likes to share her things with her cousin Omar."},
+          {"text": "She still loves to plan, but now she plans to test and break things too."}
+        ],
         "answer": 2,
         "hints": [
           "A good explanation says what the detail shows about the character, not just what it says.",
