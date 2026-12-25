@@ -136,7 +136,7 @@ ANNA: I think of my father's voice on the stairs. And then I sleep well.
 
 ## Day 2: Practice
 
-Reread the article together, then perform the radio script again, this time with your child reading Anna's lines. Then work through these, talking first if your child likes and then writing on the page.
+Reread the article together, then perform the radio script again, this time with your child reading Anna's lines. Then work through these, talking first if your child likes and then writing on the page. If time or patience is short, they write 4, 7 and 10 and say the rest.
 
 1. What job does the opening paragraph of the article do?
 2. Why does the article tell about the night of the flood before it describes the Delta Committee's plan?

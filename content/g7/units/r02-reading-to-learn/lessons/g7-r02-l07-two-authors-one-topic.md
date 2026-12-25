@@ -107,7 +107,7 @@ Apollo was a magnificent achievement. It was also a choice, and every choice has
 
 ## Day 2: Practice
 
-Reread both texts, with your child reading Text 2 aloud. Then your child answers on the page, quoting both texts where a question allows.
+Reread both texts, with your child reading Text 2 aloud. Then your child answers on the page, quoting both texts where a question allows. If time or patience is short, they write 3, 9 and 10 and say the rest.
 
 1. What is each author's conclusion about Apollo? Quote the last sentence of each.
 2. Name three facts that both authors use.

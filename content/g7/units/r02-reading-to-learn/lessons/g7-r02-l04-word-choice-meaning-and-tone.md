@@ -106,7 +106,7 @@ Since 1977, scientists have found hundreds of vent fields in oceans around the w
 
 ## Day 2: Practice
 
-Reread the article, with your child reading Food from chemicals and Rewriting the rules aloud on their own. Then your child writes answers on the page; talk through any left blank.
+Reread the article, with your child reading Food from chemicals and Rewriting the rules aloud on their own. Then your child writes answers on the page; talk through any left blank. If time or patience is short, they write 5, 7 and 10 and say the rest.
 
 1. What is a submarine like Alvin used for, according to the first paragraph? What does "sank through the dark waters" suggest about the trip?
 2. What does hydrothermal mean? Use the word parts and the text.

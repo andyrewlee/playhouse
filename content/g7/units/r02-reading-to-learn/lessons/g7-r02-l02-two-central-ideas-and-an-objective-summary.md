@@ -97,7 +97,7 @@ Bazalgette's tunnels still carry much of London's waste today. But the city has 
 
 ## Day 2: Practice
 
-Reread the article, with your child reading Parliament holds its nose and An unexpected cure aloud. Your child answers on the printed page, or out loud first if talking helps.
+Reread the article, with your child reading Parliament holds its nose and An unexpected cure aloud. Your child answers on the printed page, or out loud first if talking helps. If time or patience is short, they write 7, 9 and 10 and say the rest.
 
 1. What was the Great Stink, and what caused it?
 2. Why had the sewers been emptying into the Thames?

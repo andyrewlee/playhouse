@@ -75,7 +75,7 @@ Today, scientists watch large eruptions closely. When Mount Pinatubo in the Phil
 
 ### Step 3. Build: stand a point on cups (10 min)
 
-**Do:** Write the Tambora point on the paper plate. Your child finds a quote that proves part of it, writes it on a sticky note, sticks the note on a cup and sets the cup under the rim of the plate. Let go: on one cup at its edge, the plate tips. They add cups until it stands, each from a different section if they can.
+**Do:** Write the Tambora point on the paper plate. Your child finds a quote that proves part of it, writes it on a sticky note, sticks the note on a cup and sets the cup under the rim of the plate. Let go: on one cup at its edge, the plate tips. (If they put one cup in the exact middle and it stands, poke the rim: "One doubt, and down it goes.") They add cups until it stands, each from a different section if they can.
 
 **Say:** "Each cup is one piece of evidence. What happens when the point rests on just one? What does the next cup have to add that the first one doesn't?"
 
@@ -176,7 +176,7 @@ Your child writes the rule "IF a huge volcano erupts, THEN the whole world freez
 
 **You need:** 8 index cards, 15 dried beans for each player, a timer, the article
 
-Write these eight points on cards, some the article proves and some it doesn't: "Tambora's haze spread around the world," "People feared the world was ending," "Hunger followed the cold summer," "A great eruption can cool the whole planet," "The price of oats is what made Karl Drais build his running machine," "Most cold summers are caused by volcanoes," "Tambora was the only cause of hunger in Europe" and "Mary Shelley would never have written Frankenstein without the rain." Shuffle them face down. On your turn, flip a card and choose: bet 1 to 3 beans that you can find that many pieces of evidence, each from a different section, in two minutes, or call "no case" if you think the article doesn't support the point. The other player judges each quote: it must prove the point and come from a section you haven't used for this card. Meet your bet and the judge pays you that many beans; miss it and you pay the judge. On a "no case," the judge gets one minute to find a quote that proves the point; if they can't, you win 2 beans. After all eight cards, more beans wins.
+Write these eight points on cards, some the article proves and some it doesn't: "Tambora's haze spread around the world," "People feared the world was ending," "Hunger followed the cold summer," "A great eruption can cool the whole planet," "The price of oats is what made Karl Drais build his running machine," "Most cold summers are caused by volcanoes," "Tambora was the only cause of hunger in Europe" and "Mary Shelley would never have written Frankenstein without the rain." Shuffle them face down. On your turn, flip a card and choose: name a number from 1 to 3 and find that many pieces of evidence, each from a different section, in two minutes, or call "no case" if you think the article doesn't support the point. The other player judges each quote: it must prove the point and come from a section you haven't used for this card. Find them all and you take that many beans from the judge; fall short and you give the judge that many. On a "no case," the judge gets one minute to find a quote that proves the point; if they can't, you win 2 beans. After all eight cards, more beans wins.
 
 ### Hedge hunt (10 min)
 

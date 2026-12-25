@@ -67,11 +67,11 @@ Over the next 150 years, many countries made vaccination common or even required
 
 **Say:** "Every card on the table is in here. Find where each one shows up, and what it has to do with the others."
 
-**Your child:** Often surprised by Onesimus and the bomb. Let them react. A reader who says "Wait, someone bombed him?" is reading for how events connect.
+**Your child:** Often surprised by Onesimus and the bomb. Let them react. A reader who says "Wait, someone bombed him?" is reading for how events connect. If they ask what became of Onesimus, little is known. Mather chose that name for him, from the Bible; his own name isn't in the records.
 
 ### Step 3. Sort: person, event or idea? (6 min)
 
-**Do:** Your child writes people, events and ideas from the article on cards, one color for each, and folds each card in half so it stands like a tent. Aim for four of each.
+**Do:** Your child writes people, events and ideas from the article on cards, one color for each. They fold each card the long way and stand it on its short end, tall and half open, so that it can fall. These are the tents. Aim for four of each.
 
 **Say:** "A person acts. An event happens at a time and place. An idea is a belief, a saying, a theory or a method. Which color does each card get?"
 
@@ -99,11 +99,11 @@ Over the next 150 years, many countries made vaccination common or even required
 
 **Say:** "Here an idea changes over time. What do we believe now that people didn't in 1796? Why would the author put this paragraph in?"
 
-**Your child:** "Now we have safety rules, especially for kids. Jenner was brave but took a risk with James." The author wants readers to judge Jenner by the ideas of his time and of ours.
+**Your child:** "Now we have safety rules, especially for kids. Jenner was brave but took a risk with James." Some point to the 22 orphans as well: "Did anybody ask them?" That is a strong answer, and it belongs here. The author wants readers to judge Jenner by the ideas of his time and of ours.
 
 ## Day 2: Practice
 
-Reread the article, with your child reading From one arm to the world aloud on their own. Your child answers on the page, quoting the text wherever a question allows.
+Reread the article, with your child reading From one arm to the world aloud on their own. Your child answers on the page, quoting the text wherever a question allows. If time or patience is short, they write 5, 9 and 10 and say the rest.
 
 1. What one hopeful fact had people noticed about smallpox?
 2. How did that fact lead to variolation?

@@ -132,7 +132,7 @@ For a long time, Leavitt's name appeared mainly in the small print of other peop
 
 ## Day 2: Practice
 
-Your child rereads both texts on their own, with the help budget, then answers these on the page.
+Your child rereads both texts on their own, with the help budget, then answers these on the page. If time or patience is short, they write 2, 5 and 10 and say the rest.
 
 1. Fill in the table for each text: the coins you spent, what you bought, and what made it hard (background, language or structure).
 2. Who is the speaker of the poem, and who is "she"? Quote two lines that prove each answer.
@@ -162,6 +162,7 @@ Your child rereads both texts on their own, with the help budget, then answers t
 
 ## If your child needs more support
 
+- Stop after the biography, and do Steps 5 and 6 on another day.
 - Give eight coins the first week, and count any text that costs fewer than last time as progress.
 - Read the poem's first stanza aloud together, for free.
 - Let your child dictate the quick write's first sentence.

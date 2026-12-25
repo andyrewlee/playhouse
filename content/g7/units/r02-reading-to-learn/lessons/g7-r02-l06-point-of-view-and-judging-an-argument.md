@@ -87,7 +87,7 @@ Other places have shown the way. In 2001, Flagstaff, Arizona, became the world's
 
 **Say:** "A true fact can still be the wrong evidence. Read the bird number again. Is it about streetlights? Now the safety paragraph: how much evidence is there?"
 
-**Your child:** The energy report is R and fairly strong. The bird number is true but about "crashing into buildings," so it only partly fits. The 80 percent study is R and strong. The pyramids come out. The safety column is weakest: one person who "never once felt in danger" is not sufficient, and "Brighter lights do nothing to stop crime" gets a red circle. So does "Anyone who has seen the Milky Way with their own eyes will agree with me."
+**Your child:** The energy report is R and fairly strong. The bird number is true but about "crashing into buildings," so it only partly fits. The 80 percent study is R and strong. The pyramids come out. If your child defends them ("It shows that people have always cared about the stars"), that is good thinking about a different point: it doesn't show that Millbrook is losing its sky. The safety column is weakest: one person who "never once felt in danger" is not sufficient, and "Brighter lights do nothing to stop crime" gets a red circle. So does "Anyone who has seen the Milky Way with their own eyes will agree with me."
 
 ### Step 6. Advise: one card that would help (4 min)
 
@@ -99,7 +99,7 @@ Other places have shown the way. In 2001, Flagstaff, Arizona, became the world's
 
 ## Day 2: Practice
 
-Reread the piece, with your child reading it aloud. Then your child answers on the page, pointing to the piece for every judgment.
+Reread the piece, with your child reading it aloud. Then your child answers on the page, pointing to the piece for every judgment. If time or patience is short, they write 5, 6 and 10 and say the rest.
 
 1. Who is the author? Name two details that show her point of view.
 2. What is her purpose? Quote the sentence that states what she wants the council to do.
