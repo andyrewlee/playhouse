@@ -70,7 +70,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Read each story aloud. Your child draws the array, writes a sum of equal addends, and answers in a sentence.
+Read each story aloud. Your child draws the array, writes a sum of equal addends, and answers in a sentence. If writing is slow, do 1, 3, 4, 6 and 9, and let them tell you their story for 10.
 
 1. A window has 2 rows of 2 panes. How many panes?
 2. A tray has 2 rows of 4 cookies. How many cookies?

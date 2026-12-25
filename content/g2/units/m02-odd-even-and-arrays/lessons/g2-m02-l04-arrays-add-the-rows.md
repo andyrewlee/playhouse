@@ -90,7 +90,7 @@ The app game shows pictures in rows, like the muffin pan. Before your child taps
 ## If your child needs more support
 
 - Use the muffin pan or an ice cube tray for a few days. Cups keep the rows straight, and a button can only go in a cup.
-- Stay with 2 and 3 rows until writing the addends is easy.
+- Stay with 2 and 3 rows until writing the addends is easy. If your child gets lost adding, write the total so far at the end of each row: 4, 8, 12.
 - Count each row by touching and then saying the row's number out loud before writing it: "This row, 4. This row, 4."
 
 ## If your child is ready for more
@@ -118,7 +118,7 @@ Your child secretly colors a rectangle on a grid, such as 3 rows of 4 squares, a
 - **Adding the number of rows to the number in a row (3 rows of 4 as 3 + 4).** Put the array in the muffin pan or on the grid and count what's really there. Then write one 4 for each row while touching it.
 - **Writing too many or too few addends.** Circle each row as you write its addend, then count the circles and the addends: "3 circles, three 4s?"
 - **Building rows of different lengths.** Line up the columns too. Every button should have a neighbor straight above or below it, like cups in the pan.
-- **Mixing up rows and columns.** Use the same hand signal every time: a flat hand sweeping across is a row.
+- **Mixing up rows and columns.** Use the same hand signal every time: a flat hand sweeping across is a row. If they added down the columns, the total is still right, and that's the next lesson.
 
 ## Quick check
 

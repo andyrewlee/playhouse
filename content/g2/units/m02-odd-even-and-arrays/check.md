@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 15 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes 15 to 25 minutes, one-on-one, and can be split over two days.
 
 - Call it a game: "Let's see what you know about odd, even and arrays."
 - Have 25 counters, two plates, grid paper and a pencil on the table. Your child may use any of them.

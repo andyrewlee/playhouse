@@ -64,13 +64,13 @@ About 15 minutes, mostly for the game cards.
 
 **Do:** Point to the 5 rows of 3 array.
 
-**Say:** "Your cousin says adding columns has to give a different answer, because the numbers you add are different. What would you tell your cousin?"
+**Say:** "Teddy says adding columns has to give a different answer, because the numbers you add are different. What would you tell Teddy?"
 
 **Your child:** "It's the same buttons. I just grouped them a different way." If they only say "because it does", ask "Did any button disappear or appear when we counted the other way?"
 
 ## Day 2: Practice
 
-For each array, your child builds or draws it, then writes a sum for the rows and a sum for the columns, and the total.
+For each array, your child builds or draws it, then writes a sum for the rows and a sum for the columns, and the total. If writing is slow, they write one sum and say the other.
 
 1. 2 rows of 2
 2. 2 rows of 3
