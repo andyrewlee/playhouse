@@ -88,7 +88,7 @@ Your child works the printed page. Items 7 and 8 happen at the computer.
 3. Keep private.
 4. Don't click it or reply; tell a grown-up right away.
 5. Answers vary: "That DON'T gave me chills! Who wrote the note?"
-6. Type the story; fix typing mistakes on the screen; add a title page; save the file; a grown-up shares it.
+6. Type the story; fix typing mistakes on the screen; add a title page; save the file; a grown-up shares it. (Saving right after typing is a good habit too, if they save again at the end.)
 7. Look for two pages in one sitting with home row habits, paragraphs and saved work.
 8. Look for a clean story with a first-name-only title page and your child's own picture.
 9. Answers vary: "My room quick write: one sitting, for a reader who's never been here. The unit story: four weeks, for my cousin, to make him laugh."

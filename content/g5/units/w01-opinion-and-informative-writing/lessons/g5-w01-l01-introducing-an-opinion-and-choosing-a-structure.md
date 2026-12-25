@@ -111,7 +111,7 @@ Keep the structure cards on the table while your child works the page.
 **Answer key:**
 
 1. What the writer wants the reader to think or do at the end.
-2. Comparing two choices: Keiko is picking one of two times.
+2. Comparing two choices: Keiko is picking one of two times. (Problem and solution counts too, if your child says what goes wrong on Fridays.)
 3. Problem and solution: something is broken.
 4. Reasons: Amara is praising one thing.
 5. (b). It says exactly what should happen.

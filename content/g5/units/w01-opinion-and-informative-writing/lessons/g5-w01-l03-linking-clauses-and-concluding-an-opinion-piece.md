@@ -109,7 +109,7 @@ Keep the link cards out while your child works the page.
 2. A clause, because it has a subject (our dog) and a verb (needs).
 3. Specifically.
 4. Consequently.
-5. "Although homework can be boring, it helps you remember what you learned."
+5. "Although homework can be boring, it helps you remember what you learned." (The although part may come last.)
 6. "Ingrid's family should leave for the soccer game at 9:00, since the roads will be busy." (Or start with "Since the roads will be busy.")
 7. It adds a new reason in the conclusion. Take it out, or give it its own body paragraph, and wrap up the reasons already given.
 8. (b). It goes back to the opinion and wraps up every reason, joined with a since clause.

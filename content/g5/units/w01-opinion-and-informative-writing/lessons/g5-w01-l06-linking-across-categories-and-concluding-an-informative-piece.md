@@ -111,8 +111,8 @@ Keep the bridge cards out while your child works the page.
 1. In contrast.
 2. Especially.
 3. In contrast. (On the other hand also works.)
-4. Especially.
-5. Similarly.
+4. Especially. (For example also works.)
+5. Similarly. (Also works too.)
 6. "While owls hunt at night, hawks hunt during the day." (Or "Owls hunt at night, while hawks hunt during the day.")
 7. Answers vary, such as "A penguin's body helps it survive the cold, and it also helps it keep its chicks safe."
 8. "They are the most amazing thing on Earth" is an opinion, and "some glaciers are blue" is a new fact. Take both out and wrap up all the sections instead, such as "Glaciers form from packed snow, move slowly downhill and carve the land into valleys, lakes and ridges."
@@ -155,7 +155,7 @@ You are a robot that learns only from your child's examples. Write four training
 ## Quick check
 
 1. "What job does in contrast do? What job does similarly do?" **Answer:** In contrast shows a difference. Similarly shows a likeness.
-2. "Fill the blank: 'Many dogs love water. Labradors, ___, love to swim.'" **Answer:** Especially.
+2. "Fill the blank: 'Many dogs love water. Labradors, ___, love to swim.'" **Answer:** Especially. (For example also works.)
 3. "What makes an informative conclusion different from an opinion conclusion?" **Answer:** An informative conclusion wraps up the information from every section with no opinion; an opinion conclusion goes back to the writer's opinion and the reasons.
 4. "Write a conclusion for an informative piece with the sections What Bees Eat, Life in the Hive and How Bees Help Flowers." **Answer:** Answers vary. All three sections wrapped up, nothing new and no opinion, such as "Bees drink nectar and eat pollen, work together in the hive and carry pollen from flower to flower, which helps plants make seeds."
 

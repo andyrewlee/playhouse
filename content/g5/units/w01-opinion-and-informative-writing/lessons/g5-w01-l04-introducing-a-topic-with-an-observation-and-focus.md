@@ -13,7 +13,7 @@ Grade 5 asks for a sharper start than grade 4: a big true idea that gives the re
 About 10 minutes.
 
 - Print or copy The Octopus: Escape Artist of the Sea (below) in large type.
-- A kitchen funnel (or a cone of rolled paper), a bowl and a cup of rice or dried beans.
+- A kitchen funnel (or a cone of rolled paper), a bowl and a cup of dry rice, sugar or salt. Beans get stuck.
 - Draw a big funnel on paper with three slots, top to bottom: General observation, Moving in, Focus. Write the three camel sentences from Step 1 on three cards.
 - Three envelopes, and nine paper slips with the octopus facts from Step 3.
 - A nonfiction book or magazine with pictures.
@@ -57,7 +57,7 @@ Squeezing into small spaces, changing color and disappearing behind ink all help
 
 ### Step 1. Pour: rice through a funnel (4 min)
 
-**Do:** Pour the cup of rice through the funnel into the bowl. Then lay the three camel cards on the paper funnel's slots in the wrong order: "In this piece, you'll learn how a camel's body saves water." "Every living thing needs water." "Camels can go many days without drinking."
+**Do:** Pour the cup of rice slowly through the funnel into the bowl. Then lay the three camel cards on the paper funnel's slots in the wrong order: "In this piece, you'll learn how a camel's body saves water." "Every living thing needs water." "Camels can go many days without drinking."
 
 **Say:** "Lots goes in the top, and a thin stream comes out the bottom. An introduction works the same way. Which card belongs at the wide top?"
 
