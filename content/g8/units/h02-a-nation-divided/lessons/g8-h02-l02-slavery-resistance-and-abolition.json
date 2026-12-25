@@ -63,55 +63,118 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "Every record was made by someone who wanted something. Think like a historian.", "show": [{ "text": "Who wrote it?" }, { "text": "What is missing?" }] },
       {
         "type": "choose",
-        "say": "An enslaver's ad says a woman ran away for no known reason. Why might he say so?",
-        "options": [{ "text": "He had asked her, and she said so" }, { "text": "The law made him write it" }, { "text": "The real reason would make him look bad" }],
+        "say": "Norcom's advertisement said that Harriet had left \"without any known cause\". Who would read it, and why would he write that?",
+        "options": [
+          {"text": "Harriet, so that she would feel sorry and come back"},
+          {"text": "a judge, because the law made him give a reason"},
+          {"text": "his neighbors, because he wanted to look blameless"},
+          {"text": "the abolitionists, because he wanted a debate"}
+        ],
         "answer": 2,
-        "hints": ["Who reads a newspaper ad? His neighbors.", "He wants help finding her, not questions about himself."]
-      },
-      {
-        "type": "choose",
-        "say": "Why are there fewer writings by enslaved people than by enslavers?",
-        "options": [{ "text": "They were often kept from learning to write" }, { "text": "They had nothing to say" }, { "text": "Paper had not been invented" }],
-        "answer": 0,
-        "hints": ["Who controlled schools and books?", "In some states, teaching an enslaved person to read was a crime."]
+        "hints": [
+          "Where was the advertisement printed?",
+          "What would people think of him if he had given the real reason?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Which source is more likely to tell us this about slavery?",
-        "bins": [{ "text": "An enslaver's account book" }, { "text": "A narrative by someone who escaped" }],
+        "say": "What does each line of the advertisement do?",
+        "bins": [{"text": "It says so on purpose"}, {"text": "It admits something by accident"}],
         "items": [
-          { "text": "the price of cotton sold", "bin": 0 },
-          { "text": "how it felt to leave a child", "bin": 1 },
-          { "text": "how people planned escapes", "bin": 1 },
-          { "text": "how much was spent on shoes", "bin": 0 }
+          {"text": "She is about 5 feet 4 inches high.", "bin": 0},
+          {"text": "There is a $100 reward.", "bin": 0},
+          {"text": "She probably has a plan to reach the North.", "bin": 1},
+          {"text": "She speaks easily and well, though the law tried to keep her from learning.", "bin": 1}
         ],
-        "hints": ["Which facts would a business write down?", "Money goes in the account book. Feelings and secrets go in the narrative."]
+        "hints": [
+          "What did he need readers to know so that they could catch her?",
+          "Which lines show her skill or her courage? Did he mean to praise her?"
+        ]
       },
       {
         "type": "choose",
-        "say": "A writer wants readers to end slavery. What does that tell you about her book?",
-        "options": [{ "text": "It must be false" }, { "text": "She had a purpose, and it can still be true" }, { "text": "It must be perfect" }],
+        "say": "Jacobs wrote that she had \"concealed the names of places, and given persons fictitious names\". What is the best reason for it?",
+        "options": [
+          {"text": "The story was invented, so the names were, too."},
+          {"text": "People who had helped her could still be hurt."},
+          {"text": "She had forgotten the real names by then."},
+          {"text": "Her editor didn't like the real names."}
+        ],
         "answer": 1,
-        "hints": ["Can someone want something and also tell the truth?", "Purpose tells you what to check. It doesn't tell you the answer."]
+        "hints": [
+          "Was slavery over when the book came out in 1861?",
+          "Who had hidden her? What might happen to them?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Thousands of people sent Congress petitions against slavery. What is most like that today?",
-        "options": [{ "text": "Buying a flag" }, { "text": "Watching the news alone" }, { "text": "Signing a public letter to lawmakers" }],
-        "answer": 2,
-        "hints": ["What was a petition for?", "It showed people in power how many others agreed."]
-      },
-      {
-        "type": "choose",
-        "say": "Scholars once said Harriet Jacobs's book was fiction. What proved them wrong?",
-        "options": [{ "text": "Letters and records that matched it" }, { "text": "A film about her" }, { "text": "The book's cover" }],
+        "say": "Jacobs wanted her readers to help end slavery. How should that affect the way a historian uses her book?",
+        "options": [
+          {"text": "Use it, but check it."},
+          {"text": "Believe every word, because her cause was just."},
+          {"text": "Don't use it, because she wanted something."},
+          {"text": "Use only the parts that Norcom agreed with."}
+        ],
         "answer": 0,
-        "hints": ["What would you need in order to check a true story?", "A researcher matched the people in the book to real papers."]
+        "hints": [
+          "Can a person want something and also tell the truth?",
+          "What did Yellin do to find out?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Scholars called the book fiction for years. What settled the question?",
+        "options": [
+          {"text": "a second book by Jacobs that repeated the story"},
+          {"text": "a vote by a group of historians"},
+          {"text": "letters and court papers that matched its people"},
+          {"text": "a visit to the house where she had hidden"}
+        ],
+        "answer": 2,
+        "hints": [
+          "If you tell a story twice, does that prove it?",
+          "What kind of evidence would come from somebody else, and from that time?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "From 1836 to 1844, the House set aside petitions against slavery without discussing them. What does this suggest?",
+        "options": [
+          {"text": "Nobody was sending any petitions."},
+          {"text": "Petitions had no effect, so nobody cared about them."},
+          {"text": "Lawmakers were worried by them and wanted silence."},
+          {"text": "The House had already decided to end slavery."}
+        ],
+        "answer": 2,
+        "hints": [
+          "Do you need a rule against something that doesn't bother you?",
+          "What would have happened if each one had been read aloud?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Which way of working for change is most like each modern one?",
+        "bins": [
+          {"text": "Like Jacobs's narrative"},
+          {"text": "Like a petition to Congress"},
+          {"text": "Like going to court"}
+        ],
+        "items": [
+          {"text": "50,000 people sign an online letter to a governor", "bin": 1},
+          {"text": "a worker writes a book about a dangerous factory", "bin": 0},
+          {"text": "a family sues a company for poisoning a river", "bin": 2},
+          {"text": "neighbors collect names for a safer crossing", "bin": 1},
+          {"text": "a person posts a video about what happened to them", "bin": 0}
+        ],
+        "hints": [
+          "Is it one person's true story, or many names together?",
+          "Who is being asked to decide: readers, lawmakers or a judge?"
+        ]
       },
       { "type": "done", "say": "You read what's there, and you notice what isn't.", "offscreen": "Read one ad today. What does it admit by accident?" }
     ]

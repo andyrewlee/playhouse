@@ -60,54 +60,114 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "Every war has sparks and deeper causes. Can you tell them apart?", "show": [{ "text": "spark" }, { "text": "deeper cause" }] },
       {
         "type": "choose",
-        "say": "What did Mississippi's declaration say its position was identified with?",
-        "options": [{ "text": "high taxes" }, { "text": "slavery" }, { "text": "trade with France" }],
-        "answer": 1,
-        "hints": ["What produced the cotton that made planters rich?", "It said so in its second sentence: the institution of slavery."]
+        "say": "Mississippi's declaration calls slavery \"the greatest material interest of the world\". What does this tell you about why the state seceded?",
+        "options": [
+          {"text": "Its leaders said themselves that slavery was the reason."},
+          {"text": "It wanted to end slavery in its own way."},
+          {"text": "It had many reasons, and slavery was a small one."},
+          {"text": "It cared about cotton and not about slavery."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Who wrote these words, and when?",
+          "Who grew the cotton that made the planters rich?"
+        ]
       },
       {
         "type": "choose",
-        "say": "When Lincoln became president in 1861, what was his policy on slavery?",
-        "options": [{ "text": "Free everyone at once" }, { "text": "Let it spread anywhere" }, { "text": "Leave it where it was, but stop it from spreading" }],
-        "answer": 2,
-        "hints": ["He made a promise about the western territories.", "He said he had no purpose to interfere with slavery where it existed."]
+        "say": "South Carolina complained that northern states had passed laws against returning people who had escaped. Who was using states' rights here?",
+        "options": [
+          {"text": "the northern states, against a national law"},
+          {"text": "both sides, in the same way"},
+          {"text": "South Carolina, against the North"},
+          {"text": "nobody, because these were national laws"}
+        ],
+        "answer": 0,
+        "hints": [
+          "Whose laws got in the way of the national law?",
+          "What did South Carolina want the national government to do about it?"
+        ]
       },
       {
         "type": "sort",
-        "say": "Is this a deeper cause of the war, or a spark?",
-        "bins": [{ "text": "Deeper cause" }, { "text": "Spark" }],
+        "say": "Is this a deeper cause of the war or a spark?",
+        "bins": [{"text": "Deeper cause"}, {"text": "Spark"}],
         "items": [
-          { "text": "millions held in slavery", "bin": 0 },
-          { "text": "guns fired on Fort Sumter", "bin": 1 },
-          { "text": "decades of fights over new territories", "bin": 0 },
-          { "text": "the election of 1860", "bin": 1 }
+          {"text": "Lincoln won the election of 1860.", "bin": 1},
+          {"text": "For decades, each new territory started the same fight.", "bin": 0},
+          {"text": "Guns opened fire on Fort Sumter.", "bin": 1},
+          {"text": "Planters' wealth depended on slavery.", "bin": 0},
+          {"text": "Nearly four million people were held in slavery.", "bin": 0}
         ],
-        "hints": ["Did it build up for years, or happen at one moment?", "Take it away. Would the quarrel still be there?"]
+        "hints": [
+          "Did it build up over years, or happen on one day?",
+          "If you take it away, is the quarrel still there?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Someone says the war was only about states' rights. What is the best reply?",
-        "options": [{ "text": "A state's right to do what?" }, { "text": "States have no rights" }, { "text": "Nobody knows anything about it" }],
-        "answer": 0,
-        "hints": ["What were the seceding states trying to protect?", "Their own declarations answer the question."]
-      },
-      {
-        "type": "choose",
-        "say": "A historian writes that better leaders could have prevented the war. What is a strong objection?",
-        "options": [{ "text": "Historians shouldn't have opinions" }, { "text": "There were no leaders then" }, { "text": "The deal on offer would have kept people in slavery" }],
+        "say": "It is March 1861. Which statement matches what Lincoln had promised?",
+        "options": [
+          {"text": "He would free everyone at once."},
+          {"text": "He would let each new territory choose slavery."},
+          {"text": "He would keep slavery from spreading."},
+          {"text": "He would let the southern states go in peace."}
+        ],
         "answer": 2,
-        "hints": ["Who would have paid for the compromise?", "Crittenden's plan protected slavery for good in part of the country."]
+        "hints": [
+          "What did he say about \"the States where it exists\"?",
+          "Why did he refuse the Crittenden plan?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Randall said that better leaders could have made a deal and avoided the war. What would Schlesinger ask him?",
+        "options": [
+          {"text": "\"Weren't the leaders of the time quite old?\""},
+          {"text": "\"What about the enslaved people?\""},
+          {"text": "\"Didn't the North have more factories?\""},
+          {"text": "\"Why didn't they hold the talks in Kentucky?\""}
+        ],
+        "answer": 1,
+        "hints": [
+          "What did Crittenden's plan promise about slavery south of the line?",
+          "Did Schlesinger think that it was a quarrel about details or a moral question?"
+        ]
       },
       {
         "type": "order",
         "say": "Put these in order, first to last.",
-        "items": [{ "text": "Lincoln is elected" }, { "text": "South Carolina secedes" }, { "text": "Fort Sumter is attacked" }, { "text": "Emancipation Proclamation" }],
-        "hints": ["Which one frightened the slave states into leaving?", "The war had gone on for more than a year and a half before the Proclamation."]
+        "items": [
+          {"text": "Lincoln is elected."},
+          {"text": "South Carolina secedes."},
+          {"text": "Fort Sumter is attacked."},
+          {"text": "Enslaved people begin to reach Union camps."},
+          {"text": "The Emancipation Proclamation is issued."}
+        ],
+        "hints": [
+          "Which event made the first states leave?",
+          "Did people wait for the Proclamation before they walked to freedom?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What did the Emancipation Proclamation do on January 1, 1863?",
+        "options": [
+          {"text": "It declared people free in the areas in rebellion."},
+          {"text": "It freed only the people in the loyal states."},
+          {"text": "It ended slavery everywhere in the country."},
+          {"text": "It gave freed people the right to vote."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Which states were left out, and why might Lincoln have been careful with them?",
+          "Which amendment came later to finish the job?"
+        ]
       },
       { "type": "done", "say": "You weighed the causes instead of just listing them.", "offscreen": "Think of an argument you had. What was the spark, and what was it really about?" }
     ]

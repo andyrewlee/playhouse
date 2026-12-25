@@ -62,54 +62,115 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "The war was over. Now the country had to decide what freedom meant.", "show": [{ "text": "change" }, { "text": "continuity" }] },
       {
         "type": "sort",
-        "say": "After 1865, was this a change, or did it carry on from before?",
-        "bins": [{ "text": "Change" }, { "text": "Carried on" }],
+        "say": "After 1865, was this mainly a change, or did it carry on from before?",
+        "bins": [{"text": "Change"}, {"text": "Carried on"}],
         "items": [
-          { "text": "Black men serve in Congress", "bin": 0 },
-          { "text": "former enslavers own most of the land", "bin": 1 },
-          { "text": "freed people marry legally", "bin": 0 },
-          { "text": "violence is used to control Black people", "bin": 1 }
+          {"text": "Violence is used to control Black people.", "bin": 1},
+          {"text": "Freed people marry legally.", "bin": 0},
+          {"text": "Former enslavers own most of the land.", "bin": 1},
+          {"text": "Thousands of new schools open.", "bin": 0},
+          {"text": "Black men serve in Congress.", "bin": 0}
         ],
-        "hints": ["Did it happen before the war too?", "New rights are change. Old power in the same hands is continuity."]
+        "hints": [
+          "Did it happen before the war, too?",
+          "Who has the power in each one? Is that new?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each amendment to what it did.",
+        "items": [{"text": "Thirteenth"}, {"text": "Fourteenth"}, {"text": "Fifteenth"}],
+        "spots": [
+          {"text": "said the vote can't be denied because of race"},
+          {"text": "gave the vote to women"},
+          {"text": "made people born here citizens, with equal protection"},
+          {"text": "ended slavery, except as a punishment for crime"}
+        ],
+        "answer": [3, 2, 0],
+        "hints": [
+          "What had to come first, before anything else could?",
+          "A person has to be a citizen before what?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which amendment ended slavery?",
-        "options": [{ "text": "the First" }, { "text": "the Fifteenth" }, { "text": "the Thirteenth" }],
-        "answer": 2,
-        "hints": ["Three came after the war, in number order. Which had to come first?", "Freedom first, then citizenship, then the vote."]
-      },
-      {
-        "type": "choose",
-        "say": "Freed families asked the government for land. Why did land matter so much?",
-        "options": [{ "text": "Without it they had to work for the people who used to own it all" }, { "text": "They wanted to live far from towns" }, { "text": "Land was needed to get married" }],
-        "answer": 0,
-        "hints": ["In a farming country, how did most people earn a living?", "If you own no land, whom do you depend on?"]
-      },
-      {
-        "type": "choose",
-        "say": "A state makes voters pass a reading test, and white officials decide who passes. What happens?",
-        "options": [{ "text": "Everyone learns to read" }, { "text": "Black citizens are kept from voting" }, { "text": "The Fifteenth Amendment is removed" }],
+        "say": "\"Landless, Homeless. Voteless,\" wrote the men of Edisto Island. Why did they put land first?",
+        "options": [
+          {"text": "They wanted to be richer than their old owners."},
+          {"text": "Without it, they depended on former owners."},
+          {"text": "Only landowners could marry or go to church."},
+          {"text": "They planned to sell it and move north."}
+        ],
         "answer": 1,
-        "hints": ["Who gets to say whether you passed?", "In Louisiana, Black voters fell from about 130,000 to about 5,000 in four years."]
+        "hints": [
+          "How did nearly everybody there earn a living?",
+          "If you own no land, who decides your pay and whether you can stay?"
+        ]
       },
       {
         "type": "choose",
-        "say": "You claim that Reconstruction left something lasting. Which is the best evidence?",
-        "options": [{ "text": "It lasted twelve years" }, { "text": "Some people disliked it" }, { "text": "Its amendments were used by the civil rights movement" }],
-        "answer": 2,
-        "hints": ["Which one shows an effect long afterward?", "Good evidence fits the claim. The claim is about something that lasted."]
+        "say": "Louisiana had 130,344 Black voters on its lists in 1896 and 5,320 in 1900. The Fifteenth Amendment was still in force. What had happened?",
+        "options": [
+          {"text": "Most Black citizens had moved away."},
+          {"text": "People had lost interest in voting."},
+          {"text": "Congress had taken back the amendment."},
+          {"text": "New voting rules were used against them."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What did the state write in 1898?",
+          "Who decided whether a person had passed the reading test?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A family in 1880 farms a former enslaver's land for a share of the crop. They borrow for seed and end the year in debt. What is the best label?",
+        "options": [
+          {"text": "change, because it isn't slavery"},
+          {"text": "both: they are free, but he holds the power"},
+          {"text": "continuity, because nothing at all is different"},
+          {"text": "neither, because farming never changes"}
+        ],
+        "answer": 1,
+        "hints": [
+          "What can this family do that it couldn't do in 1860?",
+          "What does the landowner still control?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Your claim is \"Reconstruction was a promise that was broken.\" Which evidence supports the word \"broken\" best?",
+        "options": [
+          {"text": "It lasted about twelve years."},
+          {"text": "Robert Smalls was brave."},
+          {"text": "Some people were in favor of it, and others weren't."},
+          {"text": "Armed groups drove voters away."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What is the difference between a plan that fails and a plan that is broken?",
+          "Which fact shows someone attacking it?"
+        ]
       },
       {
         "type": "order",
-        "say": "Put the parts of a strong argument in order.",
-        "items": [{ "text": "Say your claim" }, { "text": "Give your evidence" }, { "text": "Explain what it shows" }, { "text": "Answer the other side" }],
-        "hints": ["What does your reader need to know first?", "Evidence needs an explanation right after it."]
+        "say": "Put the parts of a strong argument in the order that helps a reader.",
+        "items": [
+          {"text": "Say your claim."},
+          {"text": "Give your strongest evidence."},
+          {"text": "Explain what it shows."},
+          {"text": "Give the best point against you, and answer it."},
+          {"text": "Say why it matters."}
+        ],
+        "hints": [
+          "What does your reader need to know first?",
+          "Can you answer the other side before you have made your own case?"
+        ]
       },
       { "type": "done", "say": "You can tell a broken promise from a bad idea.", "offscreen": "Name one promise in your town that someone keeps every day. Who?" }
     ]

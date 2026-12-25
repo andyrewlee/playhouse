@@ -61,54 +61,114 @@
     ]
   },
   "interactive": {
-    "screenMin": 6,
+    "screenMin": 10,
     "screens": [
       { "type": "show", "say": "The map of the United States changed fast. So did the lives of the people on it.", "show": [{ "text": "1830" }, { "text": "1848" }] },
       {
         "type": "sort",
-        "say": "Mississippi, 1830 to 1840. Did this group choose to move, or was it forced?",
-        "bins": [{ "text": "Chose" }, { "text": "Forced" }],
+        "say": "Mississippi, 1830 to 1840. Did these people choose to move?",
+        "bins": [{"text": "Chose to"}, {"text": "Were forced to"}, {"text": "Refused to leave"}],
         "items": [
-          { "text": "cotton planters", "bin": 0 },
-          { "text": "the Choctaw nation", "bin": 1 },
-          { "text": "enslaved people from Virginia", "bin": 1 },
-          { "text": "shopkeepers", "bin": 0 }
+          {"text": "a man sold in Virginia and marched to a cotton field", "bin": 1},
+          {"text": "a planter who bought cheap land", "bin": 0},
+          {"text": "a shopkeeper looking for customers", "bin": 0},
+          {"text": "a Choctaw family sent west by the government", "bin": 1},
+          {"text": "the families whose descendants are the Mississippi Band of Choctaw today", "bin": 2}
         ],
-        "hints": ["Who could have said no?", "The Choctaw were removed by the government. Enslaved people were moved by the people who held them."]
+        "hints": [
+          "Who could have said no without being punished?",
+          "Did everyone in the Choctaw nation go west?"
+        ]
       },
       {
         "type": "choose",
-        "say": "What did much of Mississippi's land become after removal?",
-        "options": [{ "text": "a national park" }, { "text": "cotton fields" }, { "text": "gold mines" }],
-        "answer": 1,
-        "hints": ["What crop did planters grow to sell?", "Enslaved people were forced to clear forest for this crop."]
-      },
-      {
-        "type": "choose",
-        "say": "In 1848, many Mexican families found themselves in the United States. How?",
-        "options": [{ "text": "The border moved" }, { "text": "They crossed a river to look for gold" }, { "text": "They were removed from Georgia" }],
-        "answer": 0,
-        "hints": ["Did the people move, or did something else?", "Mexico lost over half its land after a war, and people were already living on it."]
-      },
-      {
-        "type": "choose",
-        "say": "A treaty says you can keep your land. A new law says you must prove it in court, in another language, with a lawyer. What is likely to happen?",
-        "options": [{ "text": "Nothing changes for anyone" }, { "text": "The land becomes free" }, { "text": "Many owners lose land even though they were promised it" }],
+        "say": "Mississippi's enslaved population went from 65,659 in 1830 to 195,211 in 1840. Which statement do the numbers support?",
+        "options": [
+          {"text": "It doubled, about as fast as the free population."},
+          {"text": "It grew by about 65,000 people."},
+          {"text": "It tripled, too fast for births alone."},
+          {"text": "It tripled because people chose to move there for work."}
+        ],
         "answer": 2,
-        "hints": ["What does a long court case cost?", "Even people who won often had to sell land to pay for the case."]
+        "hints": [
+          "About how many times does 65,659 fit into 195,211?",
+          "In only ten years, how else could so many people arrive? Did they choose it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 1830 Jackson told Congress that the land was \"occupied by a few savage hunters\". Which fact answers him best?",
+        "options": [
+          {"text": "The land was a long way from Washington."},
+          {"text": "Settlers wanted the land for cotton."},
+          {"text": "John Ross disagreed with him."},
+          {"text": "The nations there had farms, towns and schools."}
+        ],
+        "answer": 3,
+        "hints": [
+          "What did he want Congress to believe about the people there?",
+          "Which fact shows that it wasn't so?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "In 1848, tens of thousands of people who had lived in Mexico found themselves in the United States. Which sentence describes it best?",
+        "options": [
+          {"text": "They stayed where they were, and the border moved."},
+          {"text": "They were removed from their land and sent north."},
+          {"text": "They moved north to look for gold."},
+          {"text": "They voted to join the United States."}
+        ],
+        "answer": 0,
+        "hints": [
+          "Who crossed what?",
+          "What did Mexico lose after the war?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The treaty promised that Mexican landowners could keep their land. Then a law of 1851 made them prove it to a board. Why did many who won their cases still lose their land?",
+        "options": [
+          {"text": "The board changed its mind after a year."},
+          {"text": "Winning cost them the land."},
+          {"text": "The treaty was cancelled by Mexico."},
+          {"text": "They had never really owned it."}
+        ],
+        "answer": 1,
+        "hints": [
+          "How long did a case take, and in what language was it?",
+          "What does a lawyer cost? What did these families have to pay with?"
+        ]
       },
       {
         "type": "order",
         "say": "Put these in order, first to last.",
-        "items": [{ "text": "Indian Removal Act" }, { "text": "War with Mexico begins" }, { "text": "Treaty with Mexico" }, { "text": "San Francisco has about 25,000 people" }],
-        "hints": ["Which one belongs to 1830?", "The war ran from 1846 to 1848. The gold seekers came mostly in 1849."]
+        "items": [
+          {"text": "The Indian Removal Act becomes law."},
+          {"text": "Cotton planters rush into Mississippi."},
+          {"text": "War with Mexico begins."},
+          {"text": "The treaty moves the border."},
+          {"text": "Gold seekers crowd into San Francisco."}
+        ],
+        "hints": [
+          "What had to happen before planters could take over the land?",
+          "Did most of the gold seekers come before the treaty or after it?"
+        ]
       },
       {
         "type": "choose",
-        "say": "Which question best tests whether a person is historically significant?",
-        "options": [{ "text": "Was the person nice?" }, { "text": "What did they look like?" }, { "text": "What changed because of them, and for how many people?" }],
-        "answer": 2,
-        "hints": ["Does significant mean good, famous or important in its effects?", "Look for the question about change."]
+        "say": "You want to know whether John Ross is historically significant. Which question helps the most?",
+        "options": [
+          {"text": "Was he a kind man at home?"},
+          {"text": "Is there a statue of him?"},
+          {"text": "Did he ever meet the president?"},
+          {"text": "What changed because of him?"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Does \"significant\" mean good, or famous, or something else?",
+          "Which question asks about change, how many people and how deeply?"
+        ]
       },
       { "type": "done", "say": "You can see the people inside the numbers now.", "offscreen": "Pick a place near you. Find out who lived there 200 years ago." }
     ]
