@@ -74,7 +74,7 @@
       {
         "type": "choose",
         "say": "Scientists tested old horse bones. What did they find?",
-        "options": [{ "text": "Horses came by train" }, { "text": "Nobody on the plains ever had horses" }, { "text": "Native nations had horses earlier than the books said" }],
+        "options": [{ "text": "No horses came until after 1680" }, { "text": "Nobody on the plains ever had horses" }, { "text": "Native nations had horses earlier than the books said" }],
         "answer": 2,
         "hints": ["What had Lakota, Comanche and Pawnee people been saying?", "The bones agreed with the families."]
       },
@@ -96,7 +96,7 @@
         "options": [
           { "text": "It helped some people and harmed others" },
           { "text": "It was good for everyone" },
-          { "text": "It changed nothing" }
+          { "text": "It was bad for everyone" }
         ],
         "answer": 0,
         "hints": ["Think of someone in the city. Then think of someone in the valley.", "Ask: for whom?"]
@@ -104,14 +104,14 @@
       {
         "type": "choose",
         "say": "The rooster crows, and then the sun comes up. Did the rooster cause the sunrise?",
-        "options": [{ "text": "Yes, because it came first" }, { "text": "No, because coming first isn't enough to be a cause" }, { "text": "Yes, but only in summer" }],
+        "options": [{ "text": "Yes, because it came first" }, { "text": "No, because coming first isn't enough to be a cause" }, { "text": "Yes, because it happens every day" }],
         "answer": 1,
         "hints": ["What if the rooster slept late?", "A cause has to make the thing happen."]
       },
       {
         "type": "choose",
         "say": "Which sentence about the Mandan, Hidatsa and Arikara is true?",
-        "options": [{ "text": "They are a nation with its own government today" }, { "text": "They disappeared in 1837" }, { "text": "They moved to Spain" }],
+        "options": [{ "text": "They are a nation with its own government today" }, { "text": "They disappeared in 1837" }, { "text": "They live just as they did 300 years ago" }],
         "answer": 0,
         "hints": ["What do the letters MHA stand for?", "They joined together, and their story goes on."]
       },

@@ -73,7 +73,7 @@
           { "text": "a Lakota picture for that year", "bin": 0 },
           { "text": "a letter from someone who saw it", "bin": 0 },
           { "text": "a story told by a grandmother who was there", "bin": 0 },
-          { "text": "a cartoon about a star named Bob", "bin": 1 }
+          { "text": "a made-up story about a star that talks", "bin": 1 }
         ],
         "hints": ["Which ones came from people who saw it?", "A source can be a picture or a spoken story. It doesn't have to be writing."]
       },
@@ -87,7 +87,7 @@
       {
         "type": "choose",
         "say": "The Wampanoag had agreed to help the English if they were attacked. Then they heard guns. What might they have thought?",
-        "options": [{ "text": "It must be a birthday" }, { "text": "There is no one there" }, { "text": "There could be trouble, so we should go and see" }],
+        "options": [{ "text": "The guns have nothing to do with us" }, { "text": "The English don't need us now" }, { "text": "There could be trouble, so we should go and see" }],
         "answer": 2,
         "hints": ["What do guns often mean?", "What had they promised in the spring?"]
       },
@@ -102,14 +102,14 @@
       {
         "type": "choose",
         "say": "Winslow's letter doesn't say why the Wampanoag came. What should we do?",
-        "options": [{ "text": "Decide that they had no reason" }, { "text": "Look for other sources, and ask what Wampanoag people say" }, { "text": "Throw the letter away" }],
+        "options": [{ "text": "Decide that they had no reason" }, { "text": "Look for other sources, and ask what Wampanoag people say" }, { "text": "Decide that the letter is a lie" }],
         "answer": 1,
         "hints": ["If one page leaves something out, where else can you look?", "Whose view is missing from the letter?"]
       },
       {
         "type": "choose",
         "say": "A winter count has one picture for each year. Who decided what to draw for Battiste Good's band?",
-        "options": [{ "text": "The people talked and agreed together" }, { "text": "A king in England" }, { "text": "It was picked by chance" }],
+        "options": [{ "text": "The people talked and agreed together" }, { "text": "One man chose all by himself" }, { "text": "It was picked by chance" }],
         "answer": 0,
         "hints": ["Whose memories was it meant to keep?", "Your family tried this. Did one person choose?"]
       },

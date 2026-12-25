@@ -88,14 +88,14 @@
       {
         "type": "choose",
         "say": "Why do Karuk and Yurok families care so much about straight hazel shoots?",
-        "options": [{ "text": "They sell the shoots as pencils" }, { "text": "They keep the river warm" }, { "text": "They weave them into baskets for food, fish and babies" }],
+        "options": [{ "text": "They burn them to cook their food" }, { "text": "They build their houses from them" }, { "text": "They weave them into baskets for food, fish and babies" }],
         "answer": 2,
         "hints": ["What did you try to wrap around a cup?", "Think of what gets passed from grandparent to grandchild."]
       },
       {
         "type": "choose",
         "say": "People stopped the careful fires for about a hundred years. What happened in the forest?",
-        "options": [{ "text": "Brush piled up and wildfires grew worse" }, { "text": "The trees disappeared" }, { "text": "Nothing changed at all" }],
+        "options": [{ "text": "Brush piled up and wildfires grew worse" }, { "text": "It grew safer, because nothing burned" }, { "text": "Nothing changed at all" }],
         "answer": 0,
         "hints": ["What did the small fires use to clear away?", "If dead leaves and brush stay, what will a summer wildfire have to burn?"]
       },
@@ -113,7 +113,7 @@
       {
         "type": "choose",
         "say": "A village changes a stream by building stone fish traps. What does that tell you?",
-        "options": [{ "text": "Fish are an important food for them" }, { "text": "They are afraid of water" }, { "text": "They don't care about the stream" }],
+        "options": [{ "text": "Fish are an important food for them" }, { "text": "They want the stream left just as it was" }, { "text": "They don't care about the stream" }],
         "answer": 0,
         "hints": ["Why would people do all that work?", "What people change shows what they need."]
       },

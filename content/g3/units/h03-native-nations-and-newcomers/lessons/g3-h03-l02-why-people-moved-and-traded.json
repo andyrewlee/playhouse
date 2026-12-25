@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "Bison hunters had meat and hides. Mandan farmers had corn. Why did they trade?",
-        "options": [{ "text": "They both had too much corn" }, { "text": "A king told them to" }, { "text": "Each had something the other wanted" }],
+        "options": [{ "text": "They both had too much corn" }, { "text": "They had no food of their own" }, { "text": "Each had something the other wanted" }],
         "answer": 2,
         "hints": ["What was missing from each group's dinner?", "Would you swap for something you already have?"]
       },
