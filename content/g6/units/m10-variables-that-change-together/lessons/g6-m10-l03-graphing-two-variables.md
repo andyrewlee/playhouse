@@ -148,7 +148,7 @@ Your child does exactly what each line says, tracking w and s at the side of the
 4. "Is (8, 42) on the graph of y = 5x? How do you know?" **Answer:** No, because 5 × 8 is 40, not 42.
 5. Bonus: "Which is steeper, y = 8x or y = x + 8? How do you know?" **Answer:** y = 8x, because it goes up 8 for every 1 across, and y = x + 8 goes up only 1.
 
-**Mastery:** 3 of 4 correct, with the axes labeled.
+**Mastery:** 3 of 4 correct, with the axes labeled. If not yet, make the table first, starting at x = 0, and walk each point on the floor graph: across, then up. Play Target Lines this week and check again.
 
 ## Hands-on activities
 

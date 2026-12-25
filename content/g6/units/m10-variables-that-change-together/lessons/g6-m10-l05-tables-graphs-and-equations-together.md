@@ -141,7 +141,7 @@ Secretly pick y = x + 6. Give your child one data point on a card: (2, 8). Playi
 3. "For which x are y = 2x and y = x + 3 equal? What is y there?" **Answer:** x = 3, y = 6
 4. "Someone says the graph of y = x + 5 goes through (0, 0). What would you say?" **Answer:** That's wrong: when x is 0, y is 5, so the graph goes through (0, 5).
 
-**Mastery:** 3 of 4 correct, with evidence given for item 4.
+**Mastery:** 3 of 4 correct, with evidence given for item 4. If not yet, make the two tables side by side from x = 0 and circle the row where they match. For item 4, ask what y is at 0. Then play Race to the Crossing.
 
 ## Hands-on activities
 

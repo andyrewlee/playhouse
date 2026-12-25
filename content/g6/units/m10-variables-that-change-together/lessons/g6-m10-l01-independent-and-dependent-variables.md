@@ -153,7 +153,7 @@ Show the card as a tiny program. Your child works out c (14) and guesses what it
 4. "Jo is always 4 years younger than Kim. Let k be Kim's age and j be Jo's age. Write an equation for j." **Answer:** j = k − 4
 5. Bonus: "Make up a story where the number of people is the independent variable." **Answer:** Any story where something depends on the number of people, such as pizzas needed or chairs to set out.
 
-**Mastery:** 3 of 4 correct, with the variables named and the dependent one alone on one side.
+**Mastery:** 3 of 4 correct, with the variables named and the dependent one alone on one side. If not yet, ask, "Which one could you choose, and which one do you then work out?" The worked-out one stands alone on one side. Test it with Kim at 10. Then play Chain Reaction.
 
 ## Hands-on activities
 

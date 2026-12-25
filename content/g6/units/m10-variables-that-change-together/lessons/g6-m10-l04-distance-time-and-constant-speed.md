@@ -139,7 +139,7 @@ Write on a card: "procedure distance(speed, time): give back speed × time". Spe
 3. "A train goes 210 miles in 3 hours at a steady speed. What is its speed?" **Answer:** 70 miles per hour
 4. "At 70 miles per hour, how long does it take to go 490 miles?" **Answer:** 7 hours
 
-**Mastery:** 3 of 4 correct, with the units given.
+**Mastery:** 3 of 4 correct, with the units given. If not yet, ask, "Is the answer a time, a distance or a speed? About how big?" Then fill in a table from 1 hour up. Play Century Ride and try again in two days.
 
 ## Hands-on activities
 

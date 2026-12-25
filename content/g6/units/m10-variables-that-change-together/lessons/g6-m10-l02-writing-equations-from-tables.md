@@ -155,7 +155,7 @@ Tell your child the box should compute y = 3x but may have a bug. Secretly run i
 3. "For y = 9x, find y when x is 12." **Answer:** 108
 4. "For y = x + 14, find x when y is 30." **Answer:** 16
 
-**Mastery:** 3 of 4 correct, with every row of the tables tested.
+**Mastery:** 3 of 4 correct, with every row of the tables tested. If not yet, write what turns x into y beside every row, not just the first: "Times 7? Plus 6? Does it work here too?" Play Last Rule Standing this week and ask again.
 
 ## Hands-on activities
 
