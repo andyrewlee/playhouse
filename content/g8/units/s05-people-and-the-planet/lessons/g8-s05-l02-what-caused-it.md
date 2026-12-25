@@ -38,6 +38,8 @@ About 10 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** The bottle (Steps 2 and 3) is for everybody, at the sink. Steps 1, 4 and 5 are the quiet part, 29 minutes. On Day 2, keep the quiet for the report in Step 4.
+
 ### Step 1. Hook: the case (5 min)
 
 **Do:** Put the graph from last time on the table. On a sheet of paper, write four names: The Sun, Volcanoes, Natural Cycles, Burning Fuel.

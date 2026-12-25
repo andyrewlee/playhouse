@@ -40,6 +40,8 @@ About 15 minutes, plus cooling time.
 
 ## Day 1: Explore
 
+**Only half an hour?** The chocolate (Steps 1 to 4) is for everybody. Step 5, the map, is the quiet part, and Day 2's Step 3 can follow it right away. Another day, use the quiet for Day 2's Step 4.
+
 ### Step 1. Hook: a rock's secret (6 min)
 
 **Do:** Give your child the rocks and the magnifying glass. They sort them into two piles by any rule they like.

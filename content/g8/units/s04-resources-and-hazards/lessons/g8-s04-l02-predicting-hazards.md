@@ -41,13 +41,15 @@ About 15 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** The machine (Steps 1 to 3) is for everybody, all with glasses on. Leave it standing. Steps 4 and 5 are the quiet part, 17 minutes. On Day 2, keep the quiet for the advice in Step 4.
+
 ### Step 1. Hook: would you move out? (6 min)
 
 **Do:** Read this aloud. "A scientist tells you that there is a 95 percent chance of a strong earthquake in your town some time in the next eight years. She can't say when."
 
 **Say:** "What do you do tonight? This year? Do you move? What would you ask her?"
 
-**Your child:** May say "I'd leave right now." "For eight years? What about school, and Grandma?" There really was a forecast like that, and tomorrow they'll read what happened.
+**Your child:** May say "I'd leave right now." "For eight years? What about school, and work, and your friends?" There really was a forecast like that, and tomorrow they'll read what happened.
 
 ### Step 2. Build: an earthquake machine (7 min)
 

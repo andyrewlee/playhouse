@@ -52,7 +52,7 @@
     },
     {
       "id": "g8-s04-check-06",
-      "prompt": "Say: 'Your cousin tested two kite-string knots. She pulled the first with a 2 pound weight and the second with a 5 pound weight. The second one slipped, so she chose the first. What would you tell her?'",
+      "prompt": "Say: 'Nora tested two kite-string knots. She pulled the first with a 2 pound weight and the second with a 5 pound weight. The second one slipped, so she chose the first. What would you tell her?'",
       "lookFor": "The test wasn't fair, since both need the same pull. Test again in the same way, agree on what matters, then compare.",
       "ifNotYet": "Revisit g8-s04-l03. Before the next test of any kind, have your child list what must stay the same.",
       "standards": ["MS-ETS1-2"],

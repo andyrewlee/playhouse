@@ -39,6 +39,8 @@ About 5 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** Do Steps 1 to 3 one day and Steps 4 and 5 the next. On Day 2, read the passage aloud to everybody, and keep the quiet for the argument in Step 4.
+
 ### Step 1. Hook: which town runs dry? (5 min)
 
 **Do:** Write these on paper. Town A has 6,000 people who each use 50 gallons a day. Town B has 2,000 people who each use 200 gallons a day.

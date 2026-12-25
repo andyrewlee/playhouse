@@ -38,6 +38,8 @@ About 10 minutes. Freeze some ice cubes with a lot of blue food coloring the nig
 
 ## Day 1: Explore
 
+**Only half an hour?** The dish (Steps 1 to 3) is for everybody. Steps 4 and 5, the numbers, are the quiet part, 25 minutes. On Day 2, keep the quiet for the forecast in Step 4.
+
 ### Step 1. Hook: record hot, record cold (6 min)
 
 **Do:** Read this aloud. "On November 11, 1911, the afternoon in Oklahoma City was 83 degrees, the hottest November 11 ever measured there. By midnight it was 17, the coldest November 11 ever measured there. Both records still stand."

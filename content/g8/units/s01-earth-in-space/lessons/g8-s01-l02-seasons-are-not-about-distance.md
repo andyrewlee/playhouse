@@ -37,6 +37,8 @@ About 10 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** Do Steps 1 to 4. Steps 5 and 6 are 15 minutes for the next day. On Day 2, the passage can be a bedtime story for everybody. The writing in Step 4 needs the quiet.
+
 ### Step 1. Hook: numbers that don't fit (6 min)
 
 **Do:** Before you show anything, your child writes down why summer is warmer. Then put this table in front of them.

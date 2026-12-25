@@ -37,6 +37,8 @@ About 10 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** Do Steps 1 to 4. Steps 5 and 6 are 16 minutes for the next day. On Day 2, read the passage aloud to everybody, and keep the quiet for the writing in Step 4.
+
 ### Step 1. Hook: who is making that shadow? (5 min)
 
 **Do:** Each of you draws a crescent moon and shades in the dark part. Next to it, write one sentence that finishes "The dark part is dark because..."

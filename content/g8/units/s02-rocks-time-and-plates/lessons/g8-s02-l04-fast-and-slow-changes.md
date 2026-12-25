@@ -41,6 +41,8 @@ About 15 minutes. Do this outside, or in a bathtub or sink that you can rinse wi
 
 ## Day 1: Explore
 
+**Only half an hour?** The trays (Steps 2 to 4) are for everybody, outside. Steps 1, 5 and 6 are the quiet part, 22 minutes. On Day 2, keep the quiet for the writing in Step 4.
+
 ### Step 1. Hook: rank the changes (7 min)
 
 **Do:** Write these on slips. Your child puts them in order from slowest to fastest: Mount Everest rising, a fingernail growing, the Grand Canyon getting deeper, the Atlantic getting wider, the top coming off Mount St. Helens.

@@ -37,6 +37,8 @@ About 10 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** Do Steps 1 to 4. The walk in Step 5 is for everybody, any day, and then Step 6. On Day 2, Steps 3 and 4 need the quiet. The passage can be read aloud to all.
+
 ### Step 1. Hook: the coin and the moon (8 min)
 
 **Do:** Put the quarter on the floor. "This is Earth." Your child draws and cuts out a moon of the size they think is right, and puts it where they think it goes. Then give the numbers: Earth is 12,756 kilometers across, the moon is 3,475 across, and it is 384,400 kilometers away.

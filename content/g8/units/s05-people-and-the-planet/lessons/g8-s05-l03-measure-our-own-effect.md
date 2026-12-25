@@ -43,6 +43,8 @@ Start a day or two early.
 
 ## Day 1: Explore
 
+**Only half an hour?** The bag (Steps 1 to 3) is for everybody with gloves on. Steps 4 and 5 are the quiet part, 20 minutes. On Day 2, keep the quiet for Step 4, your child's own problem.
+
 ### Step 1. Hook: guess the bag (5 min)
 
 **Do:** Put the bag on newspaper. Everyone guesses its weight, and which kind of thing makes up the most of it: food, paper, plastic, metal, glass or other. Write the guesses down.

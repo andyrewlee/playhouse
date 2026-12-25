@@ -35,6 +35,8 @@ About 10 minutes, plus freezing time.
 
 ## Day 1: Explore
 
+**Only half an hour?** Set up the two glasses (Step 2) first, with everybody. Steps 1, 3 and 4 are the quiet part, 31 minutes. Look at the ice afterward. On Day 2, keep the quiet for Steps 3 and 4.
+
 ### Step 1. Hook: the world is cooling? (7 min)
 
 **Do:** Show only this table. It gives how much warmer each year was, worldwide, than the average for 1951 to 1980, in degrees Celsius.

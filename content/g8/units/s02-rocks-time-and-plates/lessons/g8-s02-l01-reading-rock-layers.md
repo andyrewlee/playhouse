@@ -35,6 +35,8 @@ About 10 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** Do the laundry and the dough (Steps 1 to 3) with everybody. Steps 4 and 5 are the quiet part, 21 minutes. On Day 2, keep the quiet for the writing in Step 4.
+
 ### Step 1. Hook: the laundry detective (6 min)
 
 **Do:** Tip out nothing. Look at the basket, or the pile of mail, just as it is.
@@ -157,7 +159,7 @@ Notes away, dough allowed. Ask your child to say "because" at least once in ever
 
 - Tell it as a story with "first, then, then". Number the events with sticky notes on the dough before saying anything about age.
 - Use only cliffs A and B in the matching puzzle. Add C another day.
-- For the ash layers, use birthdays: "Your cousin is older than you and younger than your brother. What do you know about their age?"
+- For the ash layers, use birthdays: "Suppose Ana is older than Ben, who is 9, and younger than Cam, who is 14. What do you know about Ana's age?"
 
 ## If your child is ready for more
 

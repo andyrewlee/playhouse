@@ -37,6 +37,8 @@ About 10 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** Marbles, plate and walking (Steps 1 to 4) are good with everybody. Steps 5 and 6 are the quiet part, 17 minutes. On Day 2, the quiet goes to Step 4, the writing.
+
 ### Step 1. Hook: three marbles off a cliff (7 min)
 
 **Do:** Put a towel on the floor. Lean a ruler on a book to make a ramp that ends a little way back from the edge of the table. Let the marble go from low on the ramp, then from the middle, then from the top. Mark where each one lands.

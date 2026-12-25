@@ -36,6 +36,8 @@ About 10 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** The map and the dish (Steps 1 to 3) are for everybody. Steps 4 and 5 are the quiet part, 24 minutes. On Day 2, read the passage aloud to all, and keep the quiet for Steps 3 and 4.
+
 ### Step 1. Hook: a bottle in the sea (6 min)
 
 **Do:** Open the world map. Put a finger on the middle of the North Pacific.

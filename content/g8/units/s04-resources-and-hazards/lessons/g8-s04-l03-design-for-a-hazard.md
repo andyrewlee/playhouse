@@ -38,6 +38,8 @@ About 15 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** Do Steps 1 to 3 one day. The towers get stiffer overnight. Do Steps 4 and 5 the next day. On Day 2, Steps 3 and 4 need the quiet. The passage can be read aloud to everybody.
+
 ### Step 1. Hook: the square that gives up (5 min)
 
 **Do:** Make a square from four pieces of spaghetti and four marshmallows. Stand it up and push the top corner sideways. It folds. Hand your child one more piece.

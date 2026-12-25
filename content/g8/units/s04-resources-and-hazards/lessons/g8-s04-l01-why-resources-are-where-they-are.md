@@ -38,6 +38,8 @@ About 15 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** Do Steps 1 to 4 with everybody, by the sink. Step 5, the recipes, is the quiet part, and Day 2's Step 3 can follow it right away. Another day, use the quiet for Day 2's Step 4.
+
 ### Step 1. Hook: a sea in the shaker (6 min)
 
 **Do:** Pour a little salt into your child's hand. Open the map at Detroit, Michigan, hundreds of miles from any ocean.

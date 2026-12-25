@@ -21,7 +21,7 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "I walked to Grandma's house, over a big hill, at a steady pace. Here's my graph of how far I was from home. Is my graph right?" (No: the distance from home kept growing the whole time.)
+- **Warm-up:** "Suppose I walked to a friend's house, over a big hill, at a steady pace. Here's my graph of how far I was from home. Is my graph right?" (No: the distance from home kept growing the whole time.)
 - **Ask, don't tell:** "Before we pour, what will the water height do in the narrow part of the bottle? Why?" "How many different parts does the slide story have? Where does each one start and end?" "What does speeding up look like on a graph? What if the car slowed down instead?" Then play the skeptic: "What would you say to someone who draws every story with straight lines?"
 - **If your child is stuck:** Before drawing, make a three-column list: "time piece", "up, down or flat?", "steep or gentle, straight or curved?" Fill in one row for each part of the story, then draw one piece at a time. For the bottle, point at the tape marks: "Are these gaps the same size? Then is the graph going up the same amount each cup?"
 - **When they get it right:** "Convince me your sketch is better than one that's all straight lines." "Change one sentence in the story. What changes in your graph?"

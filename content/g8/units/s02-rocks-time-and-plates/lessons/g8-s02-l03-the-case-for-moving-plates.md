@@ -37,6 +37,8 @@ About 15 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** Do Steps 1 to 3 one day and Steps 4 to 6 the next. Each is under 25 minutes. On Day 2, read the passage aloud to everybody, and keep the quiet for the letter in Step 4.
+
 ### Step 1. Hook: torn page (8 min)
 
 **Do:** Your child traces South America and Africa, cuts them out, and tries to fit them together.

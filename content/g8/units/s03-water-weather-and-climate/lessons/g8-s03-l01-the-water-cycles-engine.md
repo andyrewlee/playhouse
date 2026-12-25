@@ -39,6 +39,8 @@ About 10 minutes, and make some ice the night before.
 
 ## Day 1: Explore
 
+**Only half an hour?** The bowls (Steps 1 to 4) are for everybody, with a grown-up for the hot water. Step 5, the drawing, is the quiet part, and Day 2's Step 3 can follow it right away. Another day, use the quiet for Day 2's Step 4.
+
 ### Step 1. Hook: the glass that leaks (6 min)
 
 **Do:** Bring out the glass of colored ice water, wet on the outside. Your child wipes it with the white paper towel.

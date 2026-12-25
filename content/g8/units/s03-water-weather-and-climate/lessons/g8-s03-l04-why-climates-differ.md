@@ -39,6 +39,8 @@ About 10 minutes.
 
 ## Day 1: Explore
 
+**Only half an hour?** Do Step 1 at breakfast. Steps 2 to 4 take 26 minutes, since the puzzles fit between the readings. Step 5, the graph, can wait for the next day. On Day 2, keep the quiet for the writing in Step 4.
+
 ### Step 1. Hook: twins that aren't (6 min)
 
 **Do:** Find San Francisco and Wichita, Kansas, on the map. They are almost the same distance from the equator.
