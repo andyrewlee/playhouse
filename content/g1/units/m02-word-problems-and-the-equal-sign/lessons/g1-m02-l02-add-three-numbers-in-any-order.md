@@ -143,7 +143,7 @@ Deal 4 cards face up to each player. On your turn, pick 3 of your 4 cards to pla
 
 **You need:** a muffin tin, small paper slips numbered 1 to 9, 3 buttons or dried beans
 
-Put one numbered slip in each of 9 cups. Any empty cups count as 0. Set the tin on the floor. Each player stands a big step back and tosses all three buttons. Add the numbers your buttons land in, saying the friendly pair first. A button that misses counts as 0. The bigger total scores a point, and the first to 5 points wins. If two buttons land in the same cup, that's a double.
+Put one numbered slip in each of 9 cups. Any empty cups count as 0. (If your tin has only 6 cups, use the slips 1 to 6.) Set the tin on the floor. Each player stands a big step back and tosses all three buttons. Add the numbers your buttons land in, saying the friendly pair first. A button that misses counts as 0. The bigger total scores a point, and the first to 5 points wins. If two buttons land in the same cup, that's a double.
 
 ## Connect to life
 

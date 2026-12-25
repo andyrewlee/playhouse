@@ -13,7 +13,7 @@ Many children quietly decide that = means "now write the answer". That idea work
 About 10 minutes the first time.
 
 - A coat hanger, two paper cups and string or tape. Your child helps build the balance in Step 2.
-- 30 pennies, or other small things that all weigh the same, such as matching coins or LEGO bricks of one size.
+- 30 pennies, or other small things that all weigh the same, such as matching coins or LEGO bricks of one size. Leave out pennies from 1982 or earlier: most are heavier than newer ones and can tip a balance that should be level.
 - Index cards and a marker. Write one thing on each card: 3 + 4, 7, 7, 5 + 1, 3 + 2, 6, and a card with a big = sign.
 - On a sheet of paper, write three equations one under the other: 3 + 4 = 7, then 7 = 3 + 4, then 7 = 7. Stick it on the fridge or a wall.
 - Two dice for the game.
