@@ -63,7 +63,7 @@
         "say": "Your friend is telling you an idea. What do you do?",
         "options": [{ "text": "Talk louder" }, { "text": "Listen until the end" }, { "text": "Walk off" }],
         "answer": 1,
-        "hints": ["How will you find out what the idea is?", "One person talks. What does the other one do?"]
+        "hints": ["How will you find out what the idea is?", "When one person talks, what does the other one do?"]
       },
       {
         "type": "choose",
