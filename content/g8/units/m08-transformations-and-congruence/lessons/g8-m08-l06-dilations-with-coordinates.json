@@ -82,71 +82,77 @@
       {
         "type": "choose",
         "say": "Dilate the point (3, −2) by a scale factor of 4, centered at the origin. Where does it land?",
-        "options": [{"text": "(7, 2)"}, {"text": "(12, −8)"}, {"text": "(12, −2)"}],
-        "answer": 1,
+        "options": [{"text": "(7, 2)"}, {"text": "(12, −2)"}, {"text": "(12, −8)"}, {"text": "(−8, 12)"}],
+        "answer": 2,
         "hints": [
-          "Does a dilation add the scale factor or multiply by it?",
-          "Multiply both coordinates by the scale factor, not just one."
+          "How far from the origin should the image be, compared with the point?",
+          "What does the scale factor do to 3? Does it do the same to −2?"
         ]
       },
       {
-        "type": "equation",
-        "say": "A side of a triangle is 5 units long. The triangle is dilated by a scale factor of 3. How many units long is the image of that side?",
-        "a": 5,
-        "b": 3,
-        "op": "×",
-        "options": [8, 15, 53],
-        "answer": 15,
+        "type": "model",
+        "say": "A triangle has corners (4, 2), (8, 2) and (4, 6). Dilate it by a scale factor of 1/2, centered at the origin, and plot the image's corners.",
+        "model": {"kind": "coordinate-plane", "max": 10, "points": [{"x": 2, "y": 1}, {"x": 4, "y": 1}, {"x": 2, "y": 3}]},
         "hints": [
-          "Will a scale factor of 3 make the side longer or shorter?",
-          "Every length is multiplied by the scale factor."
+          "Will the image be closer to the origin or farther away?",
+          "Draw a line from the origin to each corner. Where is the halfway point?"
         ]
       },
       {
         "type": "sort",
-        "say": "A figure is dilated by a scale factor of 2. Which properties stay the same, and which change?",
-        "bins": [{"text": "Stays the same"}, {"text": "Changes"}],
+        "say": "A figure is dilated by a scale factor of 2. What happens to each of these?",
+        "bins": [{"text": "Stays the same"}, {"text": "Doubles"}, {"text": "Is 4 times as big"}],
         "items": [
-          {"text": "the angle measures", "bin": 0},
-          {"text": "which sides are parallel", "bin": 0},
-          {"text": "the shape", "bin": 0},
           {"text": "the side lengths", "bin": 1},
+          {"text": "the angle measures", "bin": 0},
+          {"text": "the distance from the center to each corner", "bin": 1},
           {"text": "the perimeter", "bin": 1},
-          {"text": "the area", "bin": 1}
+          {"text": "which sides are parallel", "bin": 0},
+          {"text": "the area", "bin": 2}
         ],
         "hints": [
-          "A dilation makes a scaled copy. What did a scaled copy keep last year, and what did it change?",
-          "The lengths double. Which properties depend on lengths?"
+          "Try it with a 1 by 3 rectangle. What are its new sides?",
+          "How many copies of the small rectangle cover the big one?"
         ]
       },
       {
         "type": "choose",
-        "say": "A triangle is dilated by a scale factor of 1/2. Is the image congruent to the original triangle?",
-        "options": [{"text": "Yes. Its angles are the same."}, {"text": "Yes. It is the same shape."}, {"text": "No. Its sides are half as long, so no rigid motion can move it onto the original."}],
-        "answer": 2,
+        "say": "A triangle with sides 6, 8 and 10 and a right angle is dilated by a scale factor of 1/2. Which are true? Tap every one.",
+        "options": [
+          {"text": "Its image has sides 3, 4 and 5."},
+          {"text": "Its image has a right angle."},
+          {"text": "Its image has a 45° angle where the right angle was."},
+          {"text": "Its image is congruent to the original."}
+        ],
+        "answer": [0, 1],
         "hints": [
-          "Congruent figures need every matching side to be equal. Are they?",
-          "Rigid motions keep lengths. Can any of them turn a short side into a long one?"
+          "What does the scale factor multiply: lengths, angles or both?",
+          "Could a slide, a flip or a turn move the image exactly onto the original?"
         ]
       },
       {
         "type": "choose",
         "say": "Which rule describes a dilation centered at the origin?",
-        "options": [{"text": "(x, y) → (3x, 3y)"}, {"text": "(x, y) → (x + 3, y + 3)"}, {"text": "(x, y) → (3x, y)"}],
-        "answer": 0,
+        "options": [
+          {"text": "(x, y) → (x + 3, y + 3)"},
+          {"text": "(x, y) → (3x, y)"},
+          {"text": "(x, y) → (0.4x, 0.4y)"},
+          {"text": "(x, y) → (−x, y)"}
+        ],
+        "answer": 2,
         "hints": [
-          "Does a dilation add a number or multiply by one?",
-          "A dilation must stretch the figure the same amount in every direction. What has to happen to both coordinates?"
+          "Try each rule on a 1 by 1 square. Which images are still squares, but a new size?",
+          "Can a dilation make a figure smaller?"
         ]
       },
       {
         "type": "choose",
-        "say": "The point (8, 6) is dilated, centered at the origin, and its image is (4, 3). What is the scale factor?",
-        "options": [{"text": "2"}, {"text": "1/2"}, {"text": "4"}],
+        "say": "The point (8, 6) is dilated, centered at the origin, and its image is (12, 9). What is the scale factor?",
+        "options": [{"text": "4"}, {"text": "1.5"}, {"text": "3"}, {"text": "2/3"}],
         "answer": 1,
         "hints": [
           "Did the point move closer to the origin or farther away? Is the scale factor more than 1 or less?",
-          "What do you multiply 8 by to get 4?"
+          "What do you multiply 8 by to get 12? Does it also take 6 to 9?"
         ]
       },
       {

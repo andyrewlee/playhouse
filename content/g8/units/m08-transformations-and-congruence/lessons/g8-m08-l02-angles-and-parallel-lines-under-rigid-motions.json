@@ -87,73 +87,91 @@
       {"type": "show", "say": "Translations, reflections and rotations keep every length and every angle measure the same, and they take parallel lines to parallel lines.", "show": [{"text": "lengths stay the same"}, {"text": "angle measures stay the same"}, {"text": "parallel lines stay parallel"}]},
       {
         "type": "choose",
-        "say": "An angle of 48° is rotated 90° counterclockwise around a point. What is the measure of its image?",
-        "options": [{"text": "138°"}, {"text": "42°"}, {"text": "48°"}],
+        "say": "An angle of 48° is rotated 90° counterclockwise, then reflected across a line. What does the final image measure?",
+        "options": [{"text": "138°"}, {"text": "42°"}, {"text": "48°"}, {"text": "132°"}],
         "answer": 2,
         "hints": [
           "Did the opening between the two rays change, or did the whole angle just turn?",
-          "Both rays turn by the same amount. What happens to the gap between them?"
+          "Fold the paper over. Do the rays move apart?"
         ]
       },
       {
         "type": "sort",
-        "say": "After a rigid motion, which properties always stay the same, and which can change?",
+        "say": "A figure is moved by a reflection. Which properties always stay the same, and which can change?",
         "bins": [{"text": "Always stays the same"}, {"text": "Can change"}],
         "items": [
-          {"text": "the length of a side", "bin": 0},
+          {"text": "which way it points", "bin": 1},
           {"text": "the measure of an angle", "bin": 0},
+          {"text": "the order of its corners, read clockwise", "bin": 1},
+          {"text": "the area", "bin": 0},
           {"text": "whether two sides are parallel", "bin": 0},
-          {"text": "the area of the figure", "bin": 0},
           {"text": "where the figure is", "bin": 1},
-          {"text": "which way the figure points", "bin": 1}
+          {"text": "the length of a side", "bin": 0}
         ],
         "hints": [
-          "Picture sliding and turning a paper triangle on a table. What about it changed?",
-          "Rigid motions don't stretch or bend. Which properties come from the figure's size and shape, and which from its position?"
+          "Picture flipping a paper triangle over on a table. What about it changed?",
+          "Read the corners clockwise before and after the flip. Are they in the same order?"
         ]
       },
       {
         "type": "choose",
-        "say": "Two lines are parallel. Both are reflected across the same line. What is true about the two images?",
-        "options": [{"text": "They are parallel to each other."}, {"text": "They cross each other at one point."}, {"text": "They meet on the line of reflection."}],
-        "answer": 0,
+        "say": "Lines a and b are parallel. Both are reflected across the same slanted line. What must be true? Tap every one.",
+        "options": [
+          {"text": "The images are parallel to each other."},
+          {"text": "The gap between the images equals the gap between a and b."},
+          {"text": "Each image is parallel to the line it came from."},
+          {"text": "The images meet on the line of reflection."}
+        ],
+        "answer": [0, 1],
         "hints": [
           "If the images met at a point, which point of the original lines would have to land there?",
-          "The original lines share no point. Can their images share one?"
+          "Fold a sheet of lined paper on a slant. Which way do the lines run on the folded part?"
         ]
       },
       {
         "type": "choose",
         "say": "Two parallel lines are rotated 90° around a point. How do the images compare with the original lines?",
-        "options": [{"text": "The images are parallel to the originals but not to each other."}, {"text": "The images are parallel to each other and cross the originals at right angles."}, {"text": "The images bend where they cross the originals."}],
+        "options": [
+          {"text": "The images are parallel to the originals but not to each other."},
+          {"text": "The images are parallel to each other and cross the originals at right angles."},
+          {"text": "The images are parallel to each other and to the originals."},
+          {"text": "The images cross each other at right angles, wherever the point is."}
+        ],
         "answer": 1,
         "hints": [
           "Turn a ruler a quarter turn. Are its two edges still parallel to each other?",
-          "Each line turns a quarter turn. What angle does a line make with where it started?"
+          "What angle does one edge make with where it started?"
         ]
       },
       {
         "type": "choose",
-        "say": "A triangle has angles of 30°, 60° and 90°. It is reflected across a line, then translated. What are the angles of the final image?",
-        "options": [{"text": "150°, 120° and 90°"}, {"text": "It depends on where the line of reflection is."}, {"text": "30°, 60° and 90°"}],
+        "say": "Parallelogram ABCD has angle A = 70° and angle B = 110°. It is reflected across a line, then turned 40°. What are angles A' and B'?",
+        "options": [
+          {"text": "110° and 150°"},
+          {"text": "110° and 70°"},
+          {"text": "70° and 110°"},
+          {"text": "30° and 70°"}
+        ],
         "answer": 2,
         "hints": [
-          "Does a reflection change any angle measure? Does a translation?",
-          "The image is flipped and moved, but is it a different shape?"
+          "Does either move open or close a corner?",
+          "A' is the image of which corner?"
         ]
       },
       {
-        "type": "order",
-        "say": "Put the steps of the parallel lines experiment in order.",
-        "items": [
-          {"text": "Draw two lines along both edges of a ruler."},
-          {"text": "Trace both lines on tracing paper."},
-          {"text": "Do the move and press both lines through."},
-          {"text": "Measure the gap between the images at two places far apart."}
+        "type": "debug",
+        "say": "Leo explains why a rotation can't make parallel lines cross. Tap the line with the first mistake.",
+        "steps": [
+          {"text": "Lines a and b are parallel, so they share no point."},
+          {"text": "Suppose their images crossed at a point X."},
+          {"text": "Then X is the image of a point on a, but of no point on b."},
+          {"text": "So the images can't cross."}
         ],
+        "wrong": 2,
+        "fix": {"text": "If the images crossed, X would be the image of a point on both a and b. But a and b share no point, so that can't happen."},
         "hints": [
-          "You can't move the lines until they are on the tracing paper. What comes before tracing?",
-          "Why measure the gap at two places? When can you do that?"
+          "What does it mean for two lines to cross at X? Which lines is X on?",
+          "If X is on the image of b, where did it come from?"
         ]
       },
       {

@@ -85,74 +85,95 @@
       {"type": "show", "say": "Two figures are congruent when a sequence of translations, reflections and rotations moves one exactly onto the other. Then every pair of matching sides and angles is equal.", "show": [{"text": "congruent: a sequence of rigid motions moves one onto the other"}, {"text": "matching sides are equal"}, {"text": "matching angles are equal"}]},
       {
         "type": "choose",
-        "say": "Two triangles both have sides of 5 cm, 7 cm and 9 cm, but one is flipped over compared with the other. Are they congruent?",
-        "options": [{"text": "Yes. A sequence that includes a reflection can move one onto the other."}, {"text": "No. A flipped triangle can never be congruent."}, {"text": "Only if they point the same way."}],
+        "say": "Two triangles both have sides of 5 cm, 7 cm and 9 cm. No slide or turn makes them fit. What does that tell you?",
+        "options": [
+          {"text": "They are congruent, and a reflection is needed."},
+          {"text": "They are not congruent, because slides and turns don't work."},
+          {"text": "Their angles must be different."},
+          {"text": "One of them must have a bigger area."}
+        ],
         "answer": 0,
         "hints": [
-          "Which rigid motion flips a figure over?",
-          "Congruent means some sequence of slides, flips and turns works. Is a flip allowed in the sequence?"
+          "How many different triangles can you build from the same three side lengths?",
+          "Which kind of move hasn't been tried yet?"
         ]
       },
       {
         "type": "sort",
-        "say": "Is each pair of figures congruent or not congruent?",
-        "bins": [{"text": "Congruent"}, {"text": "Not congruent"}],
+        "say": "Is each pair always congruent, or could they be different?",
+        "bins": [{"text": "Always congruent"}, {"text": "Could be different"}],
         "items": [
+          {"text": "two four-sided shapes with every side 5 cm", "bin": 1},
           {"text": "two squares with 5 cm sides", "bin": 0},
-          {"text": "a triangle and its mirror image", "bin": 0},
-          {"text": "a figure and its image after a rotation and then a translation", "bin": 0},
-          {"text": "a 2 by 6 rectangle and a 3 by 4 rectangle", "bin": 1},
-          {"text": "a triangle and its scaled copy with a scale factor of 2", "bin": 1},
-          {"text": "a circle with a 3 cm radius and a circle with a 4 cm radius", "bin": 1}
+          {"text": "two triangles with sides 3, 4 and 5 cm", "bin": 0},
+          {"text": "two triangles with angles 30°, 60° and 90°", "bin": 1},
+          {"text": "two rectangles with an area of 24", "bin": 1},
+          {"text": "two circles with the same radius", "bin": 0},
+          {"text": "a triangle and its mirror image", "bin": 0}
         ],
         "hints": [
-          "Could a slide, a flip or a turn change any length?",
-          "If two figures have any matching lengths that differ, no rigid motion can make them fit. Check the lengths in each pair."
+          "Can you draw two that fit the words but don't fit on top of each other?",
+          "Can a triangle keep its angles and grow? Can a square lean over and keep its sides?"
         ]
       },
       {
         "type": "choose",
-        "say": "Triangle ABC is congruent to triangle XYZ, with A matching X, B matching Y and C matching Z. Side AB is 6 cm and angle C is 40°. Which must be true?",
-        "options": [{"text": "XZ is 6 cm and angle Y is 40°."}, {"text": "XY is 6 cm and angle Z is 40°."}, {"text": "YZ is 6 cm and angle X is 40°."}],
-        "answer": 1,
-        "hints": [
-          "Which corner of XYZ matches A? Which matches B?",
-          "Side AB joins A and B, so its match joins their partners. Which corner of XYZ matches C?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Rotating triangle D(1, 1), E(4, 1), F(1, 3) 90° counterclockwise around the origin gives (−1, 1), (−1, 4) and (−3, 1). Which translation then moves it onto G(−3, 4), H(−3, 7), K(−5, 4)?",
-        "options": [{"text": "3 units left and 2 units up"}, {"text": "2 units right and 3 units down"}, {"text": "2 units left and 3 units up"}],
+        "say": "Triangle ABC is congruent to triangle XYZ, with A matching X, B matching Y and C matching Z. AB is 6 cm and angle C is 40°. What must be true?",
+        "options": [
+          {"text": "XZ is 6 cm and angle Y is 40°."},
+          {"text": "YZ is 6 cm and angle X is 40°."},
+          {"text": "XY is 6 cm and angle Z is 40°."},
+          {"text": "XY is 6 cm and angle X is 40°."}
+        ],
         "answer": 2,
         "hints": [
-          "The image of D is (−1, 1), and it has to land on G(−3, 4). How far left or right is that?",
-          "Compare the x-coordinates first, then the y-coordinates."
+          "Side AB joins A and B. Which two corners do they match?",
+          "Which corner of XYZ matches C?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Triangle D(1, 1), E(4, 1), F(1, 3) is rotated 90° counterclockwise around the origin. Which translation then moves it onto G(−3, 4), H(−3, 7), K(−5, 4)?",
+        "options": [
+          {"text": "4 units left and 3 units up"},
+          {"text": "3 units left and 2 units up"},
+          {"text": "2 units right and 3 units down"},
+          {"text": "2 units left and 3 units up"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Where is D after the rotation? Is that where it was at the start?",
+          "How do you get from there to G? Does the same slide take the image of E to H?"
         ]
       },
       {
         "type": "order",
         "say": "Put the steps for finding a sequence of moves in order.",
         "items": [
-          {"text": "Match each corner to its corresponding corner."},
-          {"text": "Check whether one figure is flipped. If it is, plan a reflection."},
+          {"text": "Match each corner to its partner."},
+          {"text": "Check whether one figure is flipped, and reflect it if it is."},
           {"text": "Translate one corner onto its partner."},
           {"text": "Rotate around that corner until a side lines up."},
           {"text": "Check that every corner lands on its partner."}
         ],
         "hints": [
-          "You can't move a corner onto its partner until you know which corner is its partner. What comes first?",
-          "The last step makes sure the whole sequence worked. What do you check?"
+          "Can you move a corner onto its partner before you know which corner that is?",
+          "Which step only makes sense when one corner is already in place?"
         ]
       },
       {
         "type": "choose",
-        "say": "A 3 by 8 rectangle and a 4 by 6 rectangle both have an area of 24. Are they congruent?",
-        "options": [{"text": "Yes. They have the same area."}, {"text": "Yes. Both have four right angles."}, {"text": "No. Rigid motions keep side lengths, and the sides don't match."}],
+        "say": "Triangle P(1, 0), Q(4, 0), R(1, 2) has an image with corners P'(−1, 0), Q'(−4, 0), R'(−1, 2). Which single move did it?",
+        "options": [
+          {"text": "A rotation of 180° around the origin"},
+          {"text": "A translation 2 units left"},
+          {"text": "A reflection across the y-axis"},
+          {"text": "A reflection across the x-axis"}
+        ],
         "answer": 2,
         "hints": [
-          "Could any slide, flip or turn change the 8 side into a 6 side?",
-          "Congruent figures need every matching side to be equal. Do these sides match?"
+          "Which numbers changed sign: the first ones, the second ones or both?",
+          "Where would a half turn send R? Is that where R' is?"
         ]
       },
       {

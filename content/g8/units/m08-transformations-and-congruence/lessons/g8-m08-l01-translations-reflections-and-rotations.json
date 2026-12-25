@@ -82,17 +82,22 @@
     ]
   },
   "interactive": {
-    "screenMin": 8,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A translation slides a figure, a reflection flips it across a line, and a rotation turns it around a point. None of them stretches the figure.", "show": [{"text": "translation: slide a distance in a direction"}, {"text": "reflection: flip across a line"}, {"text": "rotation: turn an angle around a point"}]},
       {
         "type": "choose",
-        "say": "Every point of a triangle moves 5 units right and 2 units up. Which kind of move is this?",
-        "options": [{"text": "a translation"}, {"text": "a reflection"}, {"text": "a rotation"}],
-        "answer": 0,
+        "say": "Triangle PQR read clockwise is P, Q, R. Its image read clockwise is P', R', Q'. Which single move could have made it?",
+        "options": [
+          {"text": "a translation"},
+          {"text": "a rotation of 90°"},
+          {"text": "a rotation of 180°"},
+          {"text": "a reflection"}
+        ],
+        "answer": 3,
         "hints": [
-          "Did the triangle flip over or turn, or did every point move the same way?",
-          "Which move sends every point the same distance in the same direction?"
+          "Slide and turn a paper triangle on the table. Does the order of its corners ever change?",
+          "What would you have to do to the paper to make the order run backward?"
         ]
       },
       {
@@ -100,49 +105,57 @@
         "say": "Is each description complete enough to do the move exactly, or is something missing?",
         "bins": [{"text": "Complete"}, {"text": "Something missing"}],
         "items": [
-          {"text": "Translate 4 units left.", "bin": 0},
           {"text": "Reflect across line m.", "bin": 0},
           {"text": "Rotate 90° clockwise around point P.", "bin": 0},
           {"text": "Rotate 90° around point P.", "bin": 1},
-          {"text": "Slide it a bit to the right.", "bin": 1},
-          {"text": "Reflect it over a line.", "bin": 1}
+          {"text": "Rotate 45° clockwise.", "bin": 1},
+          {"text": "Slide it to the right.", "bin": 1},
+          {"text": "Translate 4 units left.", "bin": 0},
+          {"text": "Rotate 180° around point Q.", "bin": 0}
         ],
         "hints": [
-          "A translation needs a distance and a direction. A reflection needs its line. What does a rotation need?",
-          "A rotation needs a center, an angle and a direction. Check each card for every piece."
+          "Could two people follow this card and end up in different places?",
+          "For a turn, do you know around what, how far and which way? When does \"which way\" not matter?"
         ]
       },
       {
         "type": "choose",
-        "say": "A segment 7 cm long is rotated 60° counterclockwise around one of its endpoints. How long is the image?",
-        "options": [{"text": "13 cm"}, {"text": "7 cm"}, {"text": "longer than 7 cm, because the far end moves"}],
+        "say": "Segment AB is 7 cm long. It is rotated 60° counterclockwise around A. How far is B' from A?",
+        "options": [
+          {"text": "13 cm"},
+          {"text": "7 cm"},
+          {"text": "14 cm"},
+          {"text": "It can't be known without measuring"}
+        ],
         "answer": 1,
         "hints": [
           "If you turn a pencil around one end, does the pencil get longer?",
-          "The far end moves along a circle around the fixed end. Does its distance from the fixed end change?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "Point A is 3 units to the right of a line. A translation moves it 5 more units to the right. How many units to the right of the line is its image?",
-        "a": 3,
-        "b": 5,
-        "op": "+",
-        "options": [2, 8, 15],
-        "answer": 8,
-        "hints": [
-          "Does moving farther right make the point closer to the line or farther from it?",
-          "Start where the point was and add how far it moved."
+          "What shape does the far end draw as it turns?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which single move takes the letter b to the letter d, without changing its size?",
-        "options": [{"text": "a translation to the right"}, {"text": "a rotation of 180°"}, {"text": "a reflection across a vertical line"}],
+        "say": "Point A is 3 cm to the left of line m. It is reflected across m, and the image is then translated 5 cm right. How far is the final point from where A started?",
+        "options": [{"text": "5 cm"}, {"text": "8 cm"}, {"text": "11 cm"}, {"text": "2 cm"}],
         "answer": 2,
         "hints": [
-          "Can a slide ever turn a letter around to face the other way?",
-          "Write b on tracing paper. Turn it upside down, then flip it over sideways instead. Which one shows d?"
+          "Draw line m and point A. Where does the reflection put A?",
+          "How far did the point travel in the flip? And in the slide after it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which moves can take the letter b to the letter d or the letter q, without changing its size? Tap every true sentence.",
+        "options": [
+          {"text": "A reflection across a vertical line takes b to d."},
+          {"text": "A rotation of 180° takes b to q."},
+          {"text": "A translation to the right takes b to d."},
+          {"text": "A rotation of 180° takes b to d."}
+        ],
+        "answer": [0, 1],
+        "hints": [
+          "Write b on tracing paper. What do you see when you turn the paper upside down?",
+          "What do you see when you flip the paper over sideways?"
         ]
       },
       {
@@ -157,6 +170,21 @@
         "hints": [
           "What has to be on the tracing paper before you can move anything?",
           "The pin keeps the center still while you turn. Does it go in before or after the turn?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shape is translated 6 cm right and 2 cm down. Which move takes it back exactly where it started?",
+        "options": [
+          {"text": "The same translation again"},
+          {"text": "A translation 2 cm left and 6 cm up"},
+          {"text": "A translation 6 cm left and 2 cm up"},
+          {"text": "A reflection across a vertical line"}
+        ],
+        "answer": 2,
+        "hints": [
+          "If you walk 6 steps right, how do you get back?",
+          "Now do the same for the other direction. Which number goes with which direction?"
         ]
       },
       {
