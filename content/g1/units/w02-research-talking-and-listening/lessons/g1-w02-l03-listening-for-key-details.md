@@ -126,9 +126,9 @@ Read each item aloud. Your child answers out loud. Read Busy Honeybees again fir
 
 ### The bee fact file (7 min)
 
-**You need:** 6 index cards, a pencil, crayons
+**You need:** 7 index cards, a pencil, crayons
 
-Your child tells you one key detail for each card, and you write a few words with a small drawing: "live in a hive", "queen lays eggs", "drink nectar", "pollen helps make seeds", "honey for winter", "dance shows the way". Lay the cards face down. Ask "What do bees eat in winter?" and your child finds the card. Then sneak in a change: write "bees live in a pond" on the hive card, and add a card that says "I like pizza".
+Your child tells you one key detail for each of 6 cards, and you write a few words with a small drawing: "live in a hive", "queen lays eggs", "drink nectar", "pollen helps make seeds", "honey for winter", "dance shows the way". Lay the cards face down. Ask "What do bees eat in winter?" and your child finds the card. Then sneak in a change: write "bees live in a pond" on the hive card, and add the 7th card, which says "I like pizza".
 
 > **Say:** "This is our bee data. Uh oh, one card changed. Is it still true? What should we do with the pizza card?"
 
@@ -155,7 +155,7 @@ Your child tells you one key detail for each card, and you write a few words wit
 
 ### Phone message game (8 min)
 
-**You need:** a phone or toy phone, paper, a pencil, a few dry beans
+**You need:** a phone or toy phone, paper, a pencil, about 20 dry beans
 
 Take turns being the caller and the listener. The caller makes up a message with a who, a when and a what, such as "It's Grandpa. I'll come Friday at 5 with a kite." The listener scores a bean for each detail they tell back. They may ask "Play it again?" once, but then the round is worth one bean less. After the details, the listener can earn a bonus bean by asking a question that finds out more ("Where will we fly it?"). First to 10 beans wins. Make messages longer, up to five details, as your child gets good.
 

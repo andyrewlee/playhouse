@@ -13,7 +13,7 @@ A listener can only picture what the speaker puts into words. Children this age 
 About 6 minutes.
 
 - Four things for the odd-one-out hook: an orange, a ball about the same size, a lemon and a yellow sock.
-- A pillowcase or bag with 5 or 6 small household things your child hasn't seen you pack, such as a mitten, a whisk, a toothbrush, a clothespin and a toy car.
+- A pillowcase or bag with 6 small household things your child hasn't seen you pack, such as a mitten, a whisk, a toothbrush, a clothespin, a sponge and a toy car.
 - Four index cards for detail cards: "Looks like" with an eye, "Sounds like" with an ear, "Feels like" with a hand, and "I feel..." with a heart.
 - Paper, crayons and a pencil.
 

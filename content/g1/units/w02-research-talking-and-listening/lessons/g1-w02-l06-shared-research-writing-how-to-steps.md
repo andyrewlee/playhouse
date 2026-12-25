@@ -86,7 +86,7 @@ In a few days, the bean will split open. A tiny root will grow down. Later, a gr
 
 ### Step 5. Test: plant it exactly as written (3 min)
 
-**Do:** Read each step and do exactly what it says, no more. If your steps say to soak the bean, use one you soaked last night. Then send a photo of the steps to your reader.
+**Do:** Read each step and do exactly what it says, no more. If your steps say to soak the bean, use one you soaked last night. Wash your hands after touching the soil. Then send a photo of the steps to your reader.
 
 **Say:** "If a step is missing, we have to stop. Is any step missing or confusing for Grandma?"
 
@@ -169,9 +169,9 @@ Each player writes or draws the steps of a job they know, such as making toast, 
 
 ### Bean diary (3 min a day)
 
-**You need:** a few sheets of paper stapled together, crayons, a pencil
+**You need:** a few sheets of paper stapled together, crayons, a pencil, the clear jar, a paper towel, the second soaked bean
 
-Each day, your child draws the bean and you write the date. When the sprout appears, call your reader: did Grandma's bean come up too?
+Set up the second soaked bean the way A Bean in a Jar says, so your child can see the root that the pot hides. Each day, your child draws both beans and you write the date. When the sprout appears, call your reader: did Grandma's bean come up too?
 
 ### Family how-to book (15 min)
 
