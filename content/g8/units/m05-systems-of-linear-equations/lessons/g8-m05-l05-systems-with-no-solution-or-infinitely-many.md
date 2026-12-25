@@ -138,7 +138,7 @@ Together, draw: Start, then a box "Write both equations as y = mx + b", then a d
 3. "How many solutions: y = −x + 3 and y = 2x − 3? If one, find it." **Answer:** One: (2, 1)
 4. "Solving a system, you reach 0 = 7. What does that mean?" **Answer:** No solution: the statement is false for every x, so the lines are parallel
 
-**Mastery:** 3 of 4 correct, each answer explained with the equations or the graph.
+**Mastery:** 3 of 4 correct, each answer explained with the equations or the graph. If not yet, solve both equations for y, write them one above the other and ask, "Same slope? Same crossing on the y-axis?" Play Roll for None this week and ask item 2 again.
 
 ## Hands-on activities
 

@@ -139,7 +139,7 @@ Number the letters A = 1, B = 2, up to Z = 26. To send two letters, send their s
 4. "Solve 5x + 2y = 9 and −5x + 4y = 3." **Answer:** (1, 2): adding gives 6y = 12
 5. Bonus: "Solve 2x + 3y = 8 and 3x + 2y = 7." **Answer:** (1, 2): multiply the first by 3 and the second by 2, then subtract to get 5y = 10
 
-**Mastery:** 3 of 4 correct, each checked in both equations.
+**Mastery:** 3 of 4 correct, each checked in both equations. If not yet, circle the matching terms and ask, "Same sign or opposite?" Opposites cancel when you add, and matching ones when you subtract. Play Bet on the Cancel and ask item 2 again.
 
 ## Hands-on activities
 

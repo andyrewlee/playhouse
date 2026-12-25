@@ -139,7 +139,7 @@ Together, write the pseudocode: "Read x and y. IF y = 2x + 8 AND y = 4x + 2 THEN
 3. "Use tables to find the solution of y = 3x and y = x + 8." **Answer:** (4, 12): 3 × 4 = 12 and 4 + 8 = 12
 4. "Two lines cross at (−3, 2). What is the solution of their system, and why?" **Answer:** (−3, 2), because the crossing point is on both lines, so it makes both equations true
 
-**Mastery:** 3 of 4 correct, with every point tested in both equations.
+**Mastery:** 3 of 4 correct, with every point tested in both equations. If not yet, write the two equations on two cards and test the point on one card at a time, with a check mark or an X. Only two check marks count. Play Rig the Tie and ask item 2 again.
 
 ## Hands-on activities
 

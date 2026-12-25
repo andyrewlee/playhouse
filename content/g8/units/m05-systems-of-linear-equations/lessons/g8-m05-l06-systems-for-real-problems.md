@@ -143,7 +143,7 @@ Tell your child: "Option A: buy a laptop for $300 and pay $5 a month for softwar
 3. "Taxi A charges $4 plus $2 a mile. Taxi B charges $1 plus $2.50 a mile. For what distance do they cost the same?" **Answer:** 6 miles, when both cost $16
 4. "Does the line through (0, 0) and (1, 2) cross the line through (0, 6) and (6, 0)? Where?" **Answer:** Yes: y = 2x and y = −x + 6 cross at (2, 4)
 
-**Mastery:** 3 of 4 correct, each answer checked in the story.
+**Mastery:** 3 of 4 correct, each answer checked in the story. If not yet, write "Let ___ be the number of ___" for each letter, then label one equation "how many" and the other "how much". Play Crack the Prices and ask item 2 with new prices.
 
 ## Hands-on activities
 

@@ -138,7 +138,7 @@ Write the program: "Set x to 0. Repeat: find y for both lines. If the two y valu
 3. "Graph y = 2x + 2 and y = −2x − 6. What is the solution?" **Answer:** (−2, −2): 2 × (−2) + 2 = −2 and −2 × (−2) − 6 = −2
 4. "Graph y = x and y = −x + 3. Estimate the crossing." **Answer:** About (1.5, 1.5), which checks exactly: 1.5 = 1.5 and −1.5 + 3 = 1.5
 
-**Mastery:** 3 of 4 correct, each crossing checked in both equations.
+**Mastery:** 3 of 4 correct, each crossing checked in both equations. If not yet, graph one line at a time from a small table for x = 0, 1 and 2, and test the crossing in both equations. Play Exact or Estimate and ask item 1 again.
 
 ## Hands-on activities
 

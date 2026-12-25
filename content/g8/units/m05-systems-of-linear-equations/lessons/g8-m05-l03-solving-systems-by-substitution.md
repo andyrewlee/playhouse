@@ -141,7 +141,7 @@ Work out the general steps together: setting m1x + b1 = m2x + b2 gives (m1 − m
 3. "Solve y = −3x + 2 and 2x + y = −1." **Answer:** (3, −7): 2x − 3x + 2 = −1 gives x = 3, and −9 + 2 = −7
 4. "Solve x = 2y and 3x − y = 15." **Answer:** (6, 3): 6y − y = 15 gives y = 3, and x = 6
 
-**Mastery:** 3 of 4 correct, each answer an ordered pair checked in both equations.
+**Mastery:** 3 of 4 correct, each answer an ordered pair checked in both equations. If not yet, cover y with a sticky note that says what y equals, in parentheses, and read the equation again. Finish by writing the pair ( , ). Play Hidden Pair Race and ask item 2 again.
 
 ## Hands-on activities
 
