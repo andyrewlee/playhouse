@@ -113,6 +113,7 @@ The row of cards is the keyboard. Your child presses a key, and you are the spea
 
 - **Your child calls P "B" or "D."** All three have a tall line and a bump. Run their finger along P and say "one bump, at the top. That's P." Don't bring out B to compare; it adds a new letter.
 - **Your child calls I "a line" or "one."** A single stick looks like a number or a mark to them. Stand up tall together: "When it has a hat and shoes, it's the letter I."
+- **Your other language calls I something else.** In Spanish its name sounds like "ee", which is what English calls the letter E. Say, "In Spanish it's *i*. In English its name is I." Learning both is fine, and it sorts itself out.
 - **Your child says the sound instead of the name.** Say: "Yes, P says /p/. Its name is P." Both are good; only the name is checked.
 - **Parent mistake: correcting the sound.** At Pre-K 3 the sound is play. A "puh" from your child is fine.
 

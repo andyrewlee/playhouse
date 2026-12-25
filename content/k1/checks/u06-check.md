@@ -101,7 +101,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 2. If your child stops: **"What happens next?"** or **"What did the troll say?"** *Trip trap! Who's that on my bridge?*
 3. **Say: "You made the goats cross the bridge, and the troll said 'Who's that?' That's the story!"**
 
-- **On their own:** acts out 1 or 2 parts of the story and says some story words (their own words are fine), with only "what happens next?" prompts.
+- **On their own:** acts out 1 or 2 parts of the story, in their own words or with no words at all, with only "what happens next?" prompts. Note any story words you hear.
 - **A little help:** 1 part after you tell one part and hand your child the right puppet.
 - **Not yet:** plays a brand new story, names the characters only, or wants you to do it. Their own story is great pretend play: note it.
 - **Formats:** App: tap who crossed the bridge, then tell it. Hands-on: Puppet show. Everyday: acts out a story with your child's toys in free play.

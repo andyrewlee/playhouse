@@ -57,7 +57,7 @@ Hand your child Big Goat. **Say: Here comes Big Goat. You tell this part!** *The
 *Session B.* **Troll Swap.** Two players: one is the goats, one is the troll.
 
 1. The goat player picks a goat and trip-traps it onto the bridge. The troll asks, **Who's that trip-trapping over my bridge?**
-2. The goat must answer with a goat line, in their own words, to get across: *"It's me, Little Goat! Wait for my brother!"* If they just say "goat," the troll asks, **Which goat? What do you want?**
+2. The goat must answer with a goat line, in their own words, to get across: *"It's me, Little Goat! Wait for my brother!"* If they just say "goat," the troll asks, **Which goat? What do you want?** A child who hardly talks can answer with a stomp, a "baa" or a pointing hoof: the troll understands, and says the words for them.
 3. A goat that answers trip-traps to the hill. Big Goat's answer sends the troll splash into the towel river.
 4. When all three goats are on the hill, the goat player wins the round. Everyone munches grass. Swap roles: now your child is the troll, in their grumpiest voice.
 
