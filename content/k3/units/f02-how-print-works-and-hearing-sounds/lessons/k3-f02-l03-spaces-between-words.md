@@ -73,7 +73,7 @@ Five minutes. On a scrap of paper write "Iseeacat." with no spaces and fold it l
 
 ### Step 6. Quick check: your name and a finger space (2 min)
 
-**Do:** Your child writes their first name, lays their finger down, and you write "can jump." after it. Read it together while they tap.
+**Do:** Your child writes their first name (or traces it, if you write it lightly first), lays their finger down, and you write "can jump." after it. Read it together while they tap.
 
 > **Say:** "Name, finger space, and I'll write the rest. Read it with me!"
 

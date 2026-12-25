@@ -111,8 +111,8 @@
         "answer": 0,
         "phoneme": "o",
         "hints": [
-          "What sound does each picture name start with?",
-          "Say the sound again, then say each picture name."
+          "What motion goes with that sound?",
+          "Stretch each name slowly: which one starts with your mouth open wide?"
         ]
       },
       {
@@ -122,8 +122,8 @@
         "answer": 2,
         "phoneme": "u",
         "hints": [
-          "What sound does each picture name start with?",
-          "Say the sound again, then say each picture name."
+          "What motion goes with that sound?",
+          "Stretch each name slowly: which one starts with a push up to the sky?"
         ]
       },
       {
@@ -132,8 +132,8 @@
         "options": [{"text": "→"}, {"text": "←"}, {"text": "↑"}],
         "answer": 0,
         "hints": [
-          "Where do we start reading?",
-          "Move your finger the way we read."
+          "Which side is the green dot on?",
+          "Drive your finger from the green dot to the red dot."
         ]
       },
       {
@@ -142,8 +142,8 @@
         "options": [{"text": "↑"}, {"text": "↙"}, {"text": "→"}],
         "answer": 1,
         "hints": [
-          "Which side does the next line start on?",
-          "Which arrow goes down and back to the left?"
+          "Where did your car go at the end of a road?",
+          "Which arrow swooshes down to the start of the next road?"
         ]
       },
       {

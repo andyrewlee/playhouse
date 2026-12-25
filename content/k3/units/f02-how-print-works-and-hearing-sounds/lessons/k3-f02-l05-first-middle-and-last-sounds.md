@@ -31,13 +31,13 @@ Five minutes. Line up three cups, blocks or toy train cars and name them: engine
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Review sounds: which one doesn't belong? (2 min)
+### Step 1. Review sounds: where is the snake? (2 min)
 
-**Do:** Lay out sun, sock, bus and fan. Ask which one doesn't belong. Take any reason, then ask where your child hears /s/ in each.
+**Do:** Lay out sun, sock, bus and fan. A pretend snake that says /sss/ is hiding in three of the words. Say each word slowly. Your child points to the left edge of the card if the snake is at the start, or the right edge if it's at the end.
 
-> **Say:** "Which one doesn't belong? Why? ... Where's the /s/ in sun? In bus? In fan?"
+> **Say:** "A snake is hiding in some of these words. Sssun. Is it at the start or at the end? ... Bussss? ... Fan?"
 
-**Your child says or does:** Often "sun, it's up in the sky" or "bus, it's big". Agree that works, then: "Listen for /s/. Sun, sock... bussss." They may notice bus has /s/ at the end, the idea of today.
+**Your child says or does:** "Start! Start!" Then for bus, "There's no snake, it starts with /b/." Say it again and hold the end: "Bussss." A sound can sit at the end of a word: that's the idea of today.
 
 ### Step 2. New today: load the sound train (3 min)
 

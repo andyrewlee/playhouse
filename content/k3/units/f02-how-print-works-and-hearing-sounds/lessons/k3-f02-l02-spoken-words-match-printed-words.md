@@ -159,7 +159,7 @@ One player is the reader and one is the tapper. The reader says a strip's senten
 
 **You need:** sticky notes, a marker
 
-Each morning put a 3 or 4 word note on the fridge ("We go to the park."). Your child taps each word as you read it together. On the last day of the week, they choose what the note says and you write it.
+Each morning put a 3 or 4 word note on the fridge ("We like the park."). Your child taps each word as you read it together. On the last day of the week, they choose what the note says and you write it.
 
 ## Connect to life
 
