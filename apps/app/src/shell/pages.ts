@@ -46,6 +46,7 @@ import {
 	OneMinuteReadPage,
 	oneMinuteReadPage as oneMinuteReadWith,
 } from "../islands/one-minute-read/OneMinuteReadPage"
+import { placeFor } from "../islands/player/place"
 import type { PlayerSettings } from "../islands/player/rules"
 import { withDone } from "../islands/player/rules"
 import {
@@ -299,6 +300,7 @@ export function playerProps(p: PlayerOptions): ScreenPlayerProps {
 	const lesson = personalize(raw, settings.name, "child")
 	const cues =
 		settings.letterCues === false ? new Map<string, number>() : (p.cues ?? childCues(raw.id))
+	const kept = p.record?._tag === "Lesson" || p.record?._tag === "Warmup"
 	return {
 		lessonId: lesson.id,
 		skill: lesson.id,
@@ -323,6 +325,7 @@ export function playerProps(p: PlayerOptions): ScreenPlayerProps {
 		usedAtStart: usedToday(),
 		selfCheck: p.selfCheck ? { lesson: raw.id, day: dayOf(new Date().toISOString()) } : null,
 		record: p.record ?? { _tag: "Nothing" },
+		...(kept ? { place: placeFor(raw.id, raw.interactive?.screens ?? []) } : {}),
 		back: p.back ?? "",
 		...(p.finished === undefined ? {} : { finished: p.finished }),
 	}

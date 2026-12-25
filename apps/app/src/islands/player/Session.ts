@@ -64,6 +64,15 @@ export const RowInput = Schema.Struct({
 })
 export type RowInput = typeof RowInput.Type
 
+/** A screen, the page of its story, and what went wrong on it before, which a reload doesn't undo. */
+export const PlaceAt = Schema.Struct({
+	index: Schema.Finite,
+	page: Schema.Finite,
+	maxHint: Schema.Literals([0, 1, 2, 3]),
+	chose: Schema.Array(Schema.String),
+})
+export type PlaceAt = typeof PlaceAt.Type
+
 export interface SessionShape {
 	/** Adds a scored row. */
 	readonly log: (row: RowInput) => Effect.Effect<void>
@@ -73,6 +82,10 @@ export interface SessionShape {
 	readonly elapsed: Effect.Effect<number>
 	/** A number in [0, 1) for the "How do you know?" cards. */
 	readonly roll: Effect.Effect<number>
+	/** Where the child is now: kept with the rows whenever they are saved. */
+	readonly reach: (at: PlaceAt) => Effect.Effect<void>
+	/** Back to the first screen: the place is dropped, and a warm-up's answers with it. */
+	readonly startOver: Effect.Effect<void>
 	/** Ends the play once: adds its screen time and saves its rows. Later calls do nothing. */
 	readonly finish: (how: FinishHow) => Effect.Effect<void>
 }
@@ -85,6 +98,18 @@ export interface SessionPlace {
 	readonly standard: string | null
 	readonly level: LevelId
 	readonly record: RecordTo
+}
+
+/** Keeps where the child is in a lesson (place.ts). */
+export interface PlaceKeeper {
+	/** The place this play opened at. */
+	readonly start: PlaceAt | null
+	/** The session it was played in: both halves are one sitting, and count once. */
+	readonly session: string | null
+	/** A warm-up's answers before it. */
+	readonly rows: ReadonlyArray<RowInput>
+	readonly keep: (at: PlaceAt, session: string, rows: ReadonlyArray<RowInput>) => void
+	readonly clear: () => void
 }
 
 /** Ways to watch or steer a Session from outside, for tests. */
@@ -165,15 +190,24 @@ const practiceRow = (place: SessionPlace, session: string, ms: number, note: str
 	})
 
 /** A Session for one play, closed (as "left", unless it ended before) when the player unmounts. */
-export const sessionLayer = (place: SessionPlace, options: SessionOptions = {}) =>
+export const sessionLayer = (
+	place: SessionPlace,
+	options: SessionOptions = {},
+	keeper: PlaceKeeper | null = null,
+) =>
 	Layer.effect(
 		Session,
 		Effect.gen(function* () {
 			const registry = yield* AtomRegistry.AtomRegistry
 			const clock = options.clock ?? Date.now
-			const id = newId()
+			let id = keeper?.session ?? newId()
 			const start = clock()
-			const rows: Attempt[] = []
+			const warmup = place.record._tag === "Warmup"
+			/** A warm-up's answers as the player gave them, to go on from after a reload. */
+			const answers: RowInput[] = warmup ? [...(keeper?.rows ?? [])] : []
+			const rows: Attempt[] = answers.map((r) => scoredRow(place, id, start, r))
+			let at = keeper?.start ?? null
+			let keptAt = at
 			const roll = options.random ?? makeRng(seedFrom(id))
 			let ended = false
 			/** How many rows, and how much of the time, are saved already. */
@@ -184,8 +218,13 @@ export const sessionLayer = (place: SessionPlace, options: SessionOptions = {}) 
 				addUsed(now - counted)
 				counted = now
 				// a warm-up is marked from all its rows at once, at its end
-				save(registry, place, place.record._tag === "Warmup" ? rows : rows.slice(kept), how)
+				save(registry, place, warmup ? rows : rows.slice(kept), how)
 				kept = rows.length
+				// in another tab another kid may be in use by now: the places are theirs
+				if (keeper === null || elsewhere()) return
+				if (how === "done") keeper.clear()
+				else if (at !== null && at !== keptAt) keeper.keep(at, id, answers)
+				keptAt = at
 			}
 			const finish = (how: FinishHow) =>
 				Effect.sync(() => {
@@ -214,11 +253,22 @@ export const sessionLayer = (place: SessionPlace, options: SessionOptions = {}) 
 						}),
 				)
 			return {
-				log: (r) => Effect.sync(() => void rows.push(scoredRow(place, id, clock(), r))),
+				log: (r) =>
+					Effect.sync(() => {
+						rows.push(scoredRow(place, id, clock(), r))
+						if (warmup) answers.push(r)
+					}),
 				logPractice: (note) =>
 					Effect.sync(() => void rows.push(practiceRow(place, id, clock(), note))),
 				elapsed: Effect.sync(() => clock() - start),
 				roll: Effect.sync(() => roll()),
+				reach: (next) => Effect.sync(() => void (at = next)),
+				startOver: Effect.sync(() => {
+					at = keptAt = null
+					id = newId()
+					if (warmup) rows.length = answers.length = 0
+					if (!elsewhere()) keeper?.clear()
+				}),
 				finish,
 			}
 		}),
@@ -244,6 +294,28 @@ export class LogPractice extends Command.Service<LogPractice>()("player/LogPract
 		Effect.gen(function* () {
 			const session = yield* Session
 			return ({ note }) => session.logPractice(note)
+		}),
+	)
+}
+
+/** Notes the screen the child has reached. */
+export class ReachPlace extends Command.Service<ReachPlace>()("player/ReachPlace", {
+	args: PlaceAt,
+}) {
+	static readonly layer = this.toLayer(
+		Effect.gen(function* () {
+			const session = yield* Session
+			return (at) => session.reach(at)
+		}),
+	)
+}
+
+/** Drops the place: the child starts the lesson over. */
+export class DropPlace extends Command.Service<DropPlace>()("player/DropPlace") {
+	static readonly layer = this.toLayer(
+		Effect.gen(function* () {
+			const session = yield* Session
+			return () => session.startOver
 		}),
 	)
 }
@@ -295,6 +367,8 @@ export class RollDice extends Command.Service<RollDice>()("player/RollDice", {
 export const SessionCommands = Layer.mergeAll(
 	LogRow.layer,
 	LogPractice.layer,
+	ReachPlace.layer,
+	DropPlace.layer,
 	FinishPlay.layer,
 	CheckTime.layer,
 	RollDice.layer,

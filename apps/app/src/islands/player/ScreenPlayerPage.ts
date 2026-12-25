@@ -45,6 +45,7 @@ import { KeepFocus } from "./Mounts"
 import { ModelTask } from "./ModelTask"
 import { NumberLineTask } from "./NumberLineTask"
 import { QuestionSchema, QuestionsPanel, ReadingPanel, SelfCheckCard } from "./Panels"
+import { placeKeeper, PlaceProps } from "./place"
 import { PlaceTask, SortTask } from "./PlaceTask"
 import {
 	equationWords,
@@ -68,9 +69,11 @@ import {
 import { BuildWordTask, OrderTask, orderOf } from "./SequenceTask"
 import {
 	CheckTime,
+	DropPlace,
 	FinishPlay,
 	LogPractice,
 	LogRow,
+	ReachPlace,
 	RecordTo,
 	RollDice,
 	SessionCommands,
@@ -145,6 +148,8 @@ export const ScreenPlayerProps = Schema.Struct({
 	selfCheck: Schema.NullOr(Schema.Struct({ lesson: Schema.String, day: Schema.String })),
 	/** Where the play's rows are saved. */
 	record: RecordTo,
+	/** Where the child is in it is kept, to open there again; unset for a review or practice. */
+	place: Schema.optional(PlaceProps),
 	/** The page to go back to. */
 	back: Schema.String,
 	/** Where "All done" goes, when it isn't `back`: Today, for a lesson on today's list. */
@@ -168,6 +173,8 @@ const ScreenPlayerModel = Schema.Struct({
 	/** Moving on: the screen time is being read. */
 	waiting: Schema.Boolean,
 	stopped: Schema.NullOr(Schema.Literals(["lesson", "day"])),
+	/** On the screen the lesson was opened at again partway: "Start over" is offered. */
+	reopened: Schema.Boolean,
 	/** A "How do you know?" card for the grown-up (engine/askwhy.ts). */
 	why: Schema.NullOr(Schema.String),
 	askedLast: Schema.Boolean,
@@ -185,6 +192,7 @@ export const ScreenPlayerMessage = UiSchema.TaggedEnum({
 	ClickedMark: { mark: Schema.Literals(["got-it", "not-yet"]) },
 	ClickedWhyDone: {},
 	ClickedReplay: {},
+	ClickedStartOver: {},
 	ClickedSound: { id: Schema.String },
 	Rolled: { index: Schema.Finite, roll: Schema.Finite, used: HintSchema },
 	HeldBack: {},
@@ -398,10 +406,23 @@ function markOutcome(props: P, model: M, mark: SpokenMark): Outcome | null {
 	}
 }
 
+/** Notes where the child is: the next screen once this one is answered, so no answer is given twice. */
+const reach = (props: P, { index, page, maxHint, chose, solved }: M) =>
+	props.place === undefined
+		? []
+		: [
+				ReachPlace.make(
+					solved
+						? { index: index + 1, page: 0, maxHint: 0, chose: [] }
+						: { index, page, maxHint, chose },
+				),
+			]
+
 /** The Commands an answer runs: say it, log its row, maybe roll for a card. */
 const settle = (props: P, o: Outcome) => [
 	say(props, o.next, o.text),
 	...(o.row ? [LogRow.make(o.row)] : []),
+	...reach(props, o.next),
 	...(o.roll !== null
 		? [
 				RollDice.make().pipe(
@@ -708,16 +729,18 @@ export const ScreenPlayerNoDeps = Html.component({
 }).make({
 	init: ($) => {
 		const props = $.props
+		const start = props.place?.start
 		const model: M = {
-			index: 0,
-			page: 0,
+			index: start?.index ?? 0,
+			page: start?.page ?? 0,
 			hint: 0,
-			maxHint: 0,
-			chose: [],
+			maxHint: start?.maxHint ?? 0,
+			chose: start?.chose ?? [],
 			solved: false,
-			completed: 0,
+			completed: start?.index ?? 0,
 			waiting: false,
 			stopped: null,
+			reopened: start ? start.index + start.page > 0 : false,
 			why: null,
 			askedLast: false,
 			caption: "",
@@ -808,7 +831,12 @@ export const ScreenPlayerNoDeps = Html.component({
 			const screen = screenOf(props, model.index)
 			if (screen.type === "story" && model.page + 1 < screen.pages.length) {
 				const next = { ...model, page: model.page + 1, caption: "" }
-				return $.set(next).run(UnlockAudio.make(), ...arrive(props, next), focusSay)
+				return $.set(next).run(
+					UnlockAudio.make(),
+					...reach(props, next),
+					...arrive(props, next),
+					focusSay,
+				)
 			}
 			if (model.waiting) return $.run(UnlockAudio.make())
 			// Tracing on screen is practice only: logged as exposure, never scored (see engine/mastery).
@@ -822,6 +850,7 @@ export const ScreenPlayerNoDeps = Html.component({
 			}).run(
 				UnlockAudio.make(),
 				...practice,
+				...reach(props, { ...model, solved: true }),
 				CheckTime.make({ level: props.level, usedAtStart: props.usedAtStart }).pipe(
 					Command.map((limit) => Msg.CheckedTime({ index: model.index, limit })),
 				),
@@ -847,11 +876,30 @@ export const ScreenPlayerNoDeps = Html.component({
 				chose: [],
 				solved: false,
 				waiting: false,
+				reopened: false,
 				why: null,
 				caption: "",
 			}
 			const done = screenOf(props, next.index)?.type === "done"
 			return $.set(next).run(...arrive(props, next), done ? focusHead : focusSay)
+		},
+		ClickedStartOver: ($) => {
+			const { props, model } = $
+			const next: M = {
+				...model,
+				index: 0,
+				page: 0,
+				hint: 0,
+				maxHint: 0,
+				chose: [],
+				solved: false,
+				completed: 0,
+				waiting: false,
+				reopened: false,
+				why: null,
+				caption: "",
+			}
+			return $.set(next).run(UnlockAudio.make(), DropPlace.make(), ...arrive(props, next), focusSay)
 		},
 		HeldBack: ($) =>
 			$.run(FinishPlay.make({ how: "left" }), StopSpeaking.make()).emit(
@@ -1090,6 +1138,18 @@ export const ScreenPlayerNoDeps = Html.component({
 								.on("click", Msg.ClickedWhyDone())
 								.children("Done"),
 						),
+				model.reopened &&
+					h.div
+						.key("reopened")
+						.class("sp-reopened")
+						.children(
+							h.span.children("You're back where you stopped."),
+							h.button
+								.class("btn btn-soft")
+								.attr("type", "button")
+								.on("click", Msg.ClickedStartOver())
+								.children("Start over"),
+						),
 				h.div
 					.key("actions")
 					.class("sp-actions")
@@ -1150,6 +1210,7 @@ export const screenPlayerPage = (options: ScreenPlayerOptions = {}) => {
 							record: props.record,
 						},
 						options,
+						props.place === undefined ? null : placeKeeper(props.place),
 					),
 				),
 			),

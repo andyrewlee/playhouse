@@ -458,6 +458,20 @@
 		gap: var(--child-gap);
 		flex-wrap: wrap;
 	}
+	/* Opened again partway: small and quiet, but still a full tap. */
+	.sp-reopened {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: center;
+		gap: 4px 12px;
+		font-size: 1rem;
+		color: var(--muted-foreground);
+	}
+	.sp-reopened .btn {
+		min-height: 48px;
+		font-size: 1rem;
+	}
 	/* Next stays in sight however long the screen is, so a child who has answered can always go on. */
 	.sp-actions:has(.sp-next) {
 		position: sticky;

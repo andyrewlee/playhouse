@@ -35,8 +35,13 @@ export const STORED: Readonly<Record<StateKey, string>> = {
  * loads: nothing the account needs may load that before the version has been fetched (main.ts).
  */
 export const FAMILY_STORE_KEY = "playhouse-family-v1"
-/** Kept on the device only, but still one kid's: today's screen time, and what was cleared here. */
-const LOCAL_ONLY = ["playhouse-screen-time-v1", CLEARED_KEY]
+/** Where a child is in today's lessons (islands/player/place.ts). */
+export const PLACES_KEY = "playhouse-places-v1"
+/**
+ * Kept on the device only, but still one kid's: today's screen time, the places in lessons, and what
+ * was cleared here.
+ */
+const LOCAL_ONLY = ["playhouse-screen-time-v1", PLACES_KEY, CLEARED_KEY]
 
 export const Device = Schema.Struct({
 	person: Schema.String,
