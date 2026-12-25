@@ -14,6 +14,7 @@ About 10 minutes.
 
 - Pull four packages from the kitchen with c on the front: cereal, crackers, rice and juice work well. If you don't have them, write the words on cards.
 - Write word cards: cat, cup, cake, cot, cent, city, rice, face, pencil, go, gum, gate, gem, giant, page, cage, girl, gift, get, seat, team, eat, head, bread, ready, my, fly, sky, happy, baby, funny, yes.
+- A highlighter or a light crayon, for marking letters on the cards.
 - Label six sheets of paper: cat, city, go, gem, seat and bread. Set two bowls on the cat and city sheets.
 - Know the clues:
   - **c:** before e, i or y, c usually says /s/ (cent, city, fancy). Before a, o, u or a consonant, it says /k/ (cat, cot, cup, clap).

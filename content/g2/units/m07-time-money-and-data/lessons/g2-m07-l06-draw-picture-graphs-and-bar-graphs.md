@@ -131,7 +131,7 @@ Your child keeps a bar graph of car colors at the window (white, black, gray, ot
 3. "Draw a bar graph for this data: cats 2, dogs 5, fish 3, birds 1." **Answer:** A title, a scale from 0 counting by ones, four labeled bars stopping at 2, 5, 3 and 1
 4. "How many pets is that in all?" **Answer:** 11
 
-**Mastery:** 3 of 4 correct, with item 3 drawn with a scale that counts by ones from 0.
+**Mastery:** 3 of 4 correct, with item 3 drawn with a scale that counts by ones from 0. If not yet, play Suit Graph Race for a few days, then ask again.
 
 ## Hands-on activities
 

@@ -43,6 +43,7 @@ Some items are mixed (32 to 36, 65 to 69, 99 to 105, 115, 116, 125 and 126). The
 - Praise what your child did ("You made a new ten!"), not "smart".
 - Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 2 prints a record sheet with every item.
 - Item 80 (following the rules for talking together) is something you watch for during the whole check. Mark it at the end.
+- **Forty minutes is long for a seven-year-old.** Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one.
 - **Stop rule:** stop the moment your child is tired, silly or upset, even in the middle. A tired child shows you less than they know.
 
 ## What the results mean

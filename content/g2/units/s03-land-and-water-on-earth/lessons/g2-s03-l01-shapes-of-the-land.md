@@ -28,6 +28,7 @@ About 5 minutes.
 - A small toy person, and a marble or small ball. Keep marbles away from little ones.
 - Five slips of paper that say *mountain, hill, valley, plain, canyon*.
 - Paper and a pencil.
+- For Day 2, print the "picture to label" page from this lesson's printables. No printer? Use your child's own skyline drawing from Day 1.
 - If you can, find a few photos of land near you, or look out of a high window.
 
 ## Questions to ask
@@ -104,7 +105,7 @@ Land is like that. A place that looks flat and plain may have a giant just over 
 
 ### Step 1. Remember: make it with your hands (7 min)
 
-**Do:** Call out the five landforms in any order. Your child makes each with their hands and arms. Afterward, they name the six shapes on the picture to label.
+**Do:** Call out the five landforms in any order. Your child makes each with their hands and arms. Afterward, they name the six shapes on the printed picture to label (island is the sixth).
 
 **Say:** "Show me a valley. Now make it a canyon. What did you change?"
 

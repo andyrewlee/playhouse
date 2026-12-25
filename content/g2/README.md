@@ -4,6 +4,18 @@
 
 Grade 2 is for ages 7 to 8. It covers all 90 Common Core Grade 2 standards (27 math and 63 English language arts), in 17 units. There are 4 science units and 4 history units as well. Each math and English lesson runs over two days: day 1 teaches with a script for you, day 2 practices with a short practice set, a hands-on activity and a game in the lessons app. Science and history lessons run over three days.
 
+**Common Core** is the list most US states use for what children learn in math and English by the end of each grade. Each line in it is a **standard**. You need no training to teach it: every lesson tells you what to fetch, what to say and what a good answer sounds like.
+
+## The evening before week 1
+
+1. Read Day 1 of the first math lesson and the first reading lesson. It takes about 10 minutes. After that, the evening before each new lesson is enough: read "Prep" and Day 1, and put the things on the table.
+2. Fill a box. Most lessons draw on the same things: index cards, sticky notes, paper, pencils, crayons, tape, scissors, about 40 dried beans or buttons, a die and a deck of cards.
+3. For the first week, add 20 pennies, 21 sticky notes to number 0 to 20, a cap or hat and a towel, two paper plates, and, for science, spoons made of metal, wood and plastic, foil, baking paper, a paper towel, a piece of cloth, a clear plastic bag, cardboard, a rubber band, a wooden stick and a flashlight.
+4. Each lesson lists its printed pages near the end. **No printer?** Write the problems and the reading passage out in big letters, or read them from the screen.
+5. In each lesson, you can leave out "Computer science twist" and "If your child is ready for more". Go to "If your child needs more support" only when you need it.
+
+In week 1, do one math lesson, one reading lesson and a story. Add the other parts of the day one at a time.
+
 ## A typical day
 
 Today, in the app, makes this list for you:
@@ -20,15 +32,29 @@ Today, in the app, makes this list for you:
 
 On most days that is about three hours, with the hour of moving counted in. It doesn't have to be in one go. If there's only time for a little, do math, reading and the read-aloud.
 
-Run the math units in order, and the reading and writing units in order beside them. The two strands don't depend on each other, so a week can lean more one way when your child needs it.
+Run the math units in order. In English, follow the order in Today: it takes turns between the reading, writing and grammar units, so several are open at once and one unit can last for months. The weeks named in a unit's own guide are for doing that unit by itself. Math and English don't depend on each other, so a week can lean more one way when your child needs it.
 
 ## When a day goes wrong
 
+- **They want to, but they can't.** Give one hint from "If your child is stuck". If that isn't enough, show them, do one together, and finish on one they can do. Tomorrow, start with "If your child needs more support". The quick check at the end tells you whether to repeat the lesson or go on.
+- **When to stop.** Stop when your child is upset, silly or worn out, even in the middle of a step, and pick it up there tomorrow. If a 20-minute lesson has reached 30 minutes, it's done for today.
 - **A bad week.** Do one math lesson a day, or only the reading for fun, and let the rest wait. Nothing here is late: the plan starts again from the last thing you marked done.
 - **A sick week.** Stop. Read aloud to them if they want it. On the first day back, ask the quick check from the last lesson they finished. If it's shaky, repeat that Day 2 before you go on.
 - **"I'm not doing it."** Don't argue at the table. Offer two choices you can live with: which lesson comes first, or half the problems now and half after lunch. If they refuse more than two or three days running, look at what they refuse. It is often one skill that has quietly become too hard, and the guide's "Where this fits" for that unit says what to go back to.
 - **The writing is the trouble, not the thinking.** On a math, reading, science or history page, your child can say the answer while you write it down. Keep the pencil for the writing units, and even there let them say a paragraph aloud first.
 - **A unit check that goes badly.** Don't repeat the whole unit. Go back only to the lessons the check names, then ask just those items again.
+
+## Food and small things
+
+Lessons often count snacks, beans or coins. Your child sits down to eat. Cut grapes the long way, into quarters for a child under five. Keep beans, coins, marbles and balloons away from babies and children under four, and put them back in a jar with a lid after each lesson. You do the cutting with a knife, the oven, the stove and hot water. Nobody looks at the sun, in any lesson. When friends join in, ask about allergies first.
+
+## Words and codes in this guide
+
+- **Units** have a letter and a number. M is math, F is learning to read words, R is reading stories and facts, W is writing and talking, L is grammar and words, S is science and H is history. So M01 is the first math unit.
+- **Codes** are line numbers in the lists that states use. You can skip every one of them. Codes such as 2.OA.B.2 and RF.2.3.a are Common Core math and English. MP1 to MP8 are its habits of good math thinking, such as explaining your answer. Codes such as 2-PS1-1 are science, from the Next Generation Science Standards. Those that start with D2 are history and social studies, from the C3 Framework.
+- **CSTA** and **AI4K12** are lists of what children learn about computers. You'll meet them only in the "Computer science twist", which is optional.
+- **A letter between slashes**, such as /m/, means the sound and not the letter's name. Say it short and clean: "mmm", not "muh".
+- **Mastery**, at the end of each quick check, says how many right answers are enough to go on. **Secure** means your child can do it without help, on more than one day.
 
 ## Ahead in one subject, or behind in one
 

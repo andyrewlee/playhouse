@@ -127,7 +127,7 @@ Your child secretly picks a clue card and writes numbered steps for drawing that
 4. "A clue says 5 angles. Will a quadrilateral fit? Why?" **Answer:** No, a quadrilateral has 4 angles
 5. Bonus: "Draw two different pentagons." **Answer:** Any two different closed 5-sided shapes
 
-**Mastery:** 3 of 4 correct, checking each drawing against its clue without a reminder.
+**Mastery:** 3 of 4 correct, checking each drawing against its clue without a reminder. If not yet, play Clue Swap for a few days with one clue at a time, then ask again.
 
 ## Hands-on activities
 

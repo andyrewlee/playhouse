@@ -132,7 +132,7 @@ Write the loop on paper: "Start at 2:00. Repeat: move the long hand to the next 
 3. "The short hand is between 10 and 11. The long hand points to 9. What time is it?" **Answer:** 10:45
 4. "The short hand is almost on 12. The long hand points to 11. What time is it?" **Answer:** 11:55
 
-**Mastery:** 3 of 4 correct, with item 4 right or fixed once you ask "Has the short hand reached 12?"
+**Mastery:** 3 of 4 correct, with item 4 right or fixed once you ask "Has the short hand reached 12?" If not yet, play Count Around the Clock for a few days, then ask again. You can go on to the next lessons while clocks sink in.
 
 ## Hands-on activities
 

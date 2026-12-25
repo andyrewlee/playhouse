@@ -9,7 +9,7 @@ Do this a few days after lesson 4. It takes about 30 minutes. Two sittings work 
 - After each answer, ask one thing: "How do you know?" It's the heart of this unit. A test, a stone, a book or a passage all count.
 - Mark each item: **Got it** (right, with a reason, and no help), **Almost** (right after a hint, or no reason given) or **Not yet**.
 - For items that ask for a drawing, look at the labels and listen to what your child says about them.
-- **Ready to move on:** 7 or more of 9 marked Got it, and no code with two items marked Not yet. Where you see a gap, use that item's "if not yet" idea three or four times in the next week, and then ask the item again.
+- **Ready to move on:** 7 or more of 9 marked Got it, and no code with two items marked Not yet. Where you see a gap, use that item's "If not yet" idea (it is with the unit check in the app) three or four times in the next week, and then ask the item again.
 
 ## The check
 

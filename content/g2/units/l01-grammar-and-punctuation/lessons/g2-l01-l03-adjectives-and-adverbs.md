@@ -128,7 +128,7 @@ Write the machine's rule together: "Step 1: Find the word being described. Step 
 3. "Which word is the adverb? The boy climbed carefully up the tree." **Answer:** carefully
 4. "Tell me an adjective that describes a lemon." **Answer:** any fitting adjective, such as sour, yellow or juicy
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, play Adverb charades for a few days, then ask again.
 
 ## Hands-on activities
 

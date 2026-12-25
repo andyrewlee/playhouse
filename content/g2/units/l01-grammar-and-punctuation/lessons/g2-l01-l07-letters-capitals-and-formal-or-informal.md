@@ -132,7 +132,7 @@ Your child writes two pretend messages on paper: an informal one to a cousin ("H
 4. "Is 'Yeah, gimme five!' formal or informal?" **Answer:** informal
 5. "Say how you'd ask a doctor a question politely." **Answer:** a polite, complete request, such as Excuse me, may I ask a question?
 
-**Mastery:** 4 of 5 correct.
+**Mastery:** 4 of 5 correct. If not yet, play Capital detective for capitals or Who's listening? for polite words for a few days, then ask again.
 
 ## Hands-on activities
 

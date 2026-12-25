@@ -129,7 +129,7 @@ Your child writes ten pattern words (badge, cage, catch, coach, boil, boy, rain,
 3. "Put in ABC order: tree, top, tag." **Answer:** tag, top, tree
 4. "The guide words are cat and cup. Is cow on this page?" **Answer:** yes
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, play Pattern sort for spelling or Guide Word Dash for ABC order for a few days, then ask again.
 
 ## Hands-on activities
 

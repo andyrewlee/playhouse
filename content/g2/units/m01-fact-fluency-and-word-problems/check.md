@@ -11,7 +11,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 - Don't say "wrong". Say "Thanks, next one!" and keep going. Write down what your child says about how they solved it; that tells you more than the score.
 - Play the items in the order below. It mixes the skills on purpose.
 - Knowing every sum from memory is a goal for the end of Grade 2, so item 5 may still have a slow fact or two this early in the year. Mark it Almost if one fact needed a strategy, and keep up the Learning box.
-- **Ready to move on:** 10 or more of 12 marked Got it, and no more than one Not yet for either standard. For a standard that isn't there yet, use the "if not yet" game in its items for about a week, then check just that standard again on a new day. Keep the daily fact practice going either way.
+- **Ready to move on:** 10 or more of 12 marked Got it, and no more than one Not yet for either standard. For a standard that isn't there yet, use its items' "If not yet" games (they are with the unit check in the app) for about a week, then check just that standard again on a new day. Keep the daily fact practice going either way.
 
 ## The check
 

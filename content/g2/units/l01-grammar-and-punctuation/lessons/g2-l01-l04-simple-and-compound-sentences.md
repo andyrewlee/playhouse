@@ -132,7 +132,7 @@ Write three compound sentences on strips: "The bell rang, so we lined up." "I li
 3. "Join with a joining word: It was late. We went to bed." **Answer:** It was late, so we went to bed.
 4. "Move the where part to the front: We ate lunch at the park." **Answer:** At the park, we ate lunch.
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, play Sentence glue for a few days, out loud first, then ask again.
 
 ## Hands-on activities
 

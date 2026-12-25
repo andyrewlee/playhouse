@@ -9,7 +9,7 @@ This check works best a few days after lesson 4. It takes about 25 minutes. If y
 - Items 2 and 4 ask your child to show you. Give them the things and wait. Let them move the pieces before they talk.
 - Mark each item: **Got it** (right, with a reason, and no help), **Almost** (needed a hint, or gave no reason) or **Not yet**.
 - Write down your child's own words when they surprise you. They show you what to do next.
-- **Ready to move on:** 7 or more of 9 marked Got it, and no code with two items marked Not yet. Where it isn't there yet, use that item's "if not yet" idea for a week, and then ask it again.
+- **Ready to move on:** 7 or more of 9 marked Got it, and no code with two items marked Not yet. Where it isn't there yet, use that item's "If not yet" idea (it is with the unit check in the app) for a week, and then ask it again.
 
 ## The check
 

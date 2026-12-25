@@ -125,7 +125,7 @@ Write this sentence: "I see a dog tale by the parck." Your child is the spell ch
 3. Write "I have a nue bike." Say, "Check it and fix it." **Answer:** new
 4. "Write one sentence about your day. Circle one word you're not sure of and check it." **Answer:** A word circled and checked, spelled to match the dictionary.
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, play Circle and Check race with one word a day for a week, then ask again.
 
 ## Hands-on activities
 

@@ -125,7 +125,7 @@ Make a bar graph of your family's favorite snack from four choices, such as appl
 3. "18 children chose milk or juice. The milk bar stops at 10. How tall is the juice bar?" **Answer:** 8
 4. "A graph shows tag 11 and cards 4. How many fewer chose cards than tag?" **Answer:** 7
 
-**Mastery:** 3 of 4 correct, with an equation written for at least two of them.
+**Mastery:** 3 of 4 correct, with an equation written for at least two of them. If not yet, play Line Up the Tops for a few days, then ask again.
 
 ## Hands-on activities
 

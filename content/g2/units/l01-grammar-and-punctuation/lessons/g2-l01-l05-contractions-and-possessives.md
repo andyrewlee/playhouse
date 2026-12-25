@@ -129,7 +129,7 @@ Write a message with as many contractions as you can: "I'm hungry, but we can't 
 3. "Write two words to show the ball belongs to Kim." **Answer:** Kim's ball
 4. "Look at didn't and Jo's hat. Which apostrophe stands for missing letters?" **Answer:** didn't
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, play Squeeze and snip for missing letters or Whose is it? labels for owners for a few days, then ask again.
 
 ## Hands-on activities
 

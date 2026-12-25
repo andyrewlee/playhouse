@@ -127,7 +127,7 @@ Draw a "screen" with a shopping cart: "Ball 40¢, Ball 40¢, Sticker 15¢. Total
 3. "A game costs $15. You have a $10 bill. How much more do you need?" **Answer:** $5
 4. "Write ninety cents and nine dollars with the right signs." **Answer:** 90¢ and $9
 
-**Mastery:** 3 of 4 correct, with the $ or ¢ sign right on every answer given.
+**Mastery:** 3 of 4 correct, with the $ or ¢ sign right on every answer given. If not yet, play Shopkeeper Change with real coins and small prices for a few days, then ask again.
 
 ## Hands-on activities
 

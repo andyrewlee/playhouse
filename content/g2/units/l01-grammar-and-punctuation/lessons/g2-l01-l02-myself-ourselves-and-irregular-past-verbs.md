@@ -131,7 +131,7 @@ Write this diary for a robot whose only rule is "add -ed to make the past": "Yes
 3. "What's the past of tell? Use it in a sentence." **Answer:** told, such as Mom told me a joke.
 4. "Yesterday the cat ___ under the bed. Use the past of hide." **Answer:** hid
 
-**Mastery:** 3 of 4 correct.
+**Mastery:** 3 of 4 correct. If not yet, play the game for the part they missed (Yesterday cards for past verbs, By myself, by ourselves for the -self words) for a few days, then ask again.
 
 ## Hands-on activities
 

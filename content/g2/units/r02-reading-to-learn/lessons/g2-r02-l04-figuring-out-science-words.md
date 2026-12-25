@@ -154,7 +154,7 @@ You play a robot reader that knows only the most common meaning of each word. In
 4. "What does make it through the winter mean?" **Answer:** Get through the winter safely, or survive until spring.
 5. Bonus: "Read the paragraph about the snowshoe hare to me." **Answer:** Reads it with help on no more than a few words.
 
-**Mastery:** 3 of 4 correct, with your child naming a clue from the text for at least two of them.
+**Mastery:** 3 of 4 correct, with your child naming a clue from the text for at least two of them. If not yet, play Clue sandwich for a few days, then ask again.
 
 ## Hands-on activities
 

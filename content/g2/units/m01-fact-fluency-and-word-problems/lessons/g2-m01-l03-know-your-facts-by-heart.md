@@ -135,7 +135,7 @@ Your child is the computer and the box is its memory. Take the real 7 + 6 card o
 4. "You know 7 + 5 = 12. What is 12 - 5?" **Answer:** 7
 5. "A pack has 6 juice boxes and you buy 9 loose ones. How many juice boxes?" **Answer:** 15
 
-**Mastery:** 4 of 5 correct, each within about 3 seconds. Any slow fact goes in Learning.
+**Mastery:** 4 of 5 correct, each within about 3 seconds. Any slow fact goes in Learning. If not yet, take only five facts from Learning, practice them for two minutes a day for a week, and ask again. This one takes most children months, so go on to the next lesson and keep the two minutes going.
 
 ## Hands-on activities
 

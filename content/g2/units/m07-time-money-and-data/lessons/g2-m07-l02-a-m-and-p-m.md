@@ -134,7 +134,7 @@ Write four alarm cards: "Wake up for school: 6:45 p.m.", "Leave for the bus: 7:5
 3. "Write 'twenty to nine at night' with numbers." **Answer:** 8:40 p.m.
 4. "Name one thing you might do at 3:00 a.m. and one at 3:00 p.m." **Answer:** Sleeping; something in the afternoon, such as playing outside
 
-**Mastery:** 3 of 4 correct, with noon given as a reason at least once.
+**Mastery:** 3 of 4 correct, with noon given as a reason at least once. If not yet, play Day Line for a few days, then ask again.
 
 ## Hands-on activities
 

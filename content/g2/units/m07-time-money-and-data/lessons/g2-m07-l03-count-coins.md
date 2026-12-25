@@ -128,7 +128,7 @@ Your child writes (or tells you while you write) short steps for counting any pi
 3. "Show 52¢ with coins." **Answer:** Any correct set, such as 2 quarters and 2 pennies
 4. "Aiyana has 6 dimes. Tariq has 2 quarters. Who has more money?" **Answer:** Aiyana (60¢ to 50¢)
 
-**Mastery:** 3 of 4 correct, with every amount written with ¢ after the number.
+**Mastery:** 3 of 4 correct, with every amount written with ¢ after the number. If not yet, play Coin Cups with only dimes and pennies for a few days, add nickels and then quarters, and ask again.
 
 ## Hands-on activities
 

@@ -183,7 +183,7 @@ The Sorter thinks of a secret property and puts one thing that fits inside the l
 
 **You need:** six flat things such as a towel, a cookie sheet, cardboard, a doormat, a pillow and a plastic bag taped to the floor
 
-Lay out the path. One player closes their eyes and walks it barefoot, holding a grown-up's hand, and names two properties of each stepping place before they guess the material. Then swap.
+Lay out the path on a rug, and tape down anything that slides, such as the cookie sheet. One player closes their eyes and walks it barefoot, holding a grown-up's hand, and names two properties of each stepping place before they guess the material. Then swap.
 
 ## Connect to life
 

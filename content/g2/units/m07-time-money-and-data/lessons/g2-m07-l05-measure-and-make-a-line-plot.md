@@ -128,7 +128,7 @@ Your child makes a tally table from the same list: one row for each length, a ta
 3. "A line plot has 2 X's above 7, 3 above 8 and 1 above 10. How many things were measured?" **Answer:** 6
 4. "On that same line plot, how much longer is the longest than the shortest?" **Answer:** 3 (10 - 7), in the line plot's unit
 
-**Mastery:** 3 of 4 correct, plus a line plot your child made from their own measurements with evenly spaced whole numbers and a unit.
+**Mastery:** 3 of 4 correct, plus a line plot your child made from their own measurements with evenly spaced whole numbers and a unit. If not yet, measure five things together and play Line Plot Builder this week, then ask again.
 
 ## Hands-on activities
 
