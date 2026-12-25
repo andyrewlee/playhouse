@@ -100,6 +100,7 @@ On day 2, warm up with one row each of a, c, t and m on the handwriting page. Th
 
 - Your child builds the word with tiles first, then copies the tiles in writing.
 - Draw three boxes on your child's paper for every word, so they know they need three letters.
+- If they hold the pencil in a fist, hand them a short piece of crayon. It's too small for a fist, so the fingertips take over.
 - If their hand tires, two words on paper are enough today. They spell the rest with tiles, or with a finger in the salt tray. Hearing every sound is the job; the pencil can catch up.
 
 ## If your child is ready for more

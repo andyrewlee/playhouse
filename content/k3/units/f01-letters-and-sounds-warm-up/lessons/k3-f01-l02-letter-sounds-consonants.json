@@ -209,7 +209,7 @@
         "answer": 0,
         "phoneme": "v",
         "hints": [
-          "Does your throat buzz when you say /v/?",
+          "Does your throat buzz for that sound?",
           "Hold your throat and say van, then fan."
         ]
       },
@@ -315,7 +315,7 @@
         "options": [{"letter": "p"}, {"letter": "b"}, {"letter": "d"}],
         "answer": 0,
         "hints": [
-          "Does your throat buzz when you say /p/?",
+          "Does your throat buzz for that sound?",
           "Which letter does pig start with?"
         ]
       },
@@ -325,7 +325,7 @@
         "options": [{"letter": "y"}, {"letter": "m"}, {"letter": "w"}],
         "answer": 2,
         "hints": [
-          "What do you do with your lips to say /w/?",
+          "What do your lips do for that sound?",
           "Which letter does web start with?"
         ]
       },
@@ -345,7 +345,7 @@
         "options": [{"letter": "s"}, {"letter": "x"}, {"letter": "z"}],
         "answer": 2,
         "hints": [
-          "Does /z/ buzz like a bee?",
+          "Does that sound buzz like a bee?",
           "Which letter does zebra start with?"
         ]
       },
