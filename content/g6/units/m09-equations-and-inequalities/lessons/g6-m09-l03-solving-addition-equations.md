@@ -157,7 +157,7 @@ Shuffle the index cards into the playing cards. Each round, both players draw 3 
 
 **You need:** a bathroom scale, paper, a pencil
 
-Find the weight of things that won't sit on a scale alone: the cat, a full backpack, a gallon of milk, a full laundry basket. Your child weighs themself (call it m), then weighs themself holding the thing (q), writes x + m = q and solves it. Before each weigh-in, everyone guesses; the closest guess scores a point.
+Find the weight of things that won't sit on a scale alone: the cat, a full backpack, a gallon of milk, a full laundry basket. You stand on the scale (call it m), then again holding the thing (q). If you'd rather not, stand a kitchen stool on the scale and put the thing on that. Your child reads the scale, writes x + m = q and solves it. Before each weigh-in, everyone guesses; the closest guess scores a point.
 
 ## Connect to life
 

@@ -157,7 +157,7 @@ Shuffle the cards face down. On your turn, flip a card, say what your letter sta
 
 **You need:** index cards, a pencil, a family member or two to puzzle
 
-Your child writes three puzzle cards about your real family, each with a hidden number: "Grandpa is 3.5 times my age, and he's 42. How old am I?" or "The dog weighs 2/3 as much as I do, and she weighs 24 kilograms." At dinner, others solve them. Your child checks each answer with the four parts and says which part the solver skipped, if any.
+Your child writes three puzzle cards about your real family, each with a hidden number: "Grandpa is 3.5 times my age, and he's 42. How old am I?" or "The cat weighs 1/4 as much as the dog, and she weighs 5 kilograms. What does the dog weigh?" At dinner, others solve them. Your child checks each answer with the four parts and says which part the solver skipped, if any.
 
 ## Connect to life
 

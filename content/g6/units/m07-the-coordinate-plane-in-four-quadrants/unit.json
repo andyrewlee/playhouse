@@ -74,7 +74,7 @@
       "id": "g6-m07-check-09",
       "prompt": "Say: 'A diver is at (2, −14) and a gull is at (2, 3), where the y-coordinate is meters above sea level. How far below the gull is the diver?'",
       "lookFor": "17 meters. The points share an x-coordinate and are on opposite sides of the x-axis, so |3| + |−14| = 3 + 14 = 17.",
-      "ifNotYet": "Revisit g6-m07-l04. Draw a vertical number line with sea level at 0 and mark the boat and the diver. Ask 'How far is each from sea level? Does the line pass through 0?' Do one a day for a week.",
+      "ifNotYet": "Revisit g6-m07-l04. Draw a vertical number line with sea level at 0 and mark the gull and the diver. Ask 'How far is each from sea level? Does the line pass through 0?' Do one a day for a week.",
       "standards": ["6.NS.C.8", "MP7"],
       "lessons": ["g6-m07-l04"]
     },
