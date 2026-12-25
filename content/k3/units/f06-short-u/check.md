@@ -158,19 +158,19 @@ Tick the score as you go.
 **11.** 'Let's write bug. Say it slowly and tap a sound on each box. Now write a letter for each sound.' Show the picture if you have it.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells bug by sounds.
-- *Answer:* bug. A sensible sound spelling (such as k for c) earns 1.
+- *Answer:* bug.
 - *Score (tick one):*
   - ☐ **2**: Writes bug correctly.
-  - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
+  - ☐ **1**: Writes 2 of the 3 sounds.
   - ☐ **0**: Writes 1 or no matching sounds.
 
 **12.** 'Let's write run. Say it slowly and tap a sound on each box. Now write a letter for each sound.' Show the picture if you have it.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells run by sounds.
-- *Answer:* run. A sensible sound spelling (such as k for c) earns 1.
+- *Answer:* run.
 - *Score (tick one):*
   - ☐ **2**: Writes run correctly.
-  - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
+  - ☐ **1**: Writes 2 of the 3 sounds.
   - ☐ **0**: Writes 1 or no matching sounds.
 
 ### Part 7: L.K.1a

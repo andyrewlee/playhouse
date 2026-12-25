@@ -136,7 +136,7 @@ Lay the first and last tiles of a word with a gap, such as h _ t. Make a vowel m
 
 ## Check for understanding
 
-- **How:** On day 2, show 6 cards in mixed order: lag, lid, log, Dan, din, Don. Your child reads each card and says its middle sound.
+- **How:** On day 2, write lag, lid, log, Dan, din and Don on 6 cards and show them in mixed order. Your child reads each card and says its middle sound.
 - **Look for:** Your child reads each word by blending and identifies the vowel correctly.
 - **Mastery:** 5 of 6 words read correctly with the vowel named.
 - **If not yet:** Play body vowels and the three-bowl sort for another day with pictures, then words.

@@ -134,7 +134,7 @@ Draw your child's reading rule as three pictures: a finger (say each sound), the
 
 ## Check for understanding
 
-- **How:** At the end of day 2, show 5 short u word cards your child hasn't seen in this order (tub, gum, hut, pup, jug). They read each.
+- **How:** At the end of day 2, write 5 short u words on cards (tub, gum, hut, pup, jug) and show them one at a time. They read each.
 - **Look for:** Your child blends each sound left to right and reads u as /u/.
 - **Mastery:** 4 of 5 read correctly by blending.
 - **If not yet:** One more day of driving the car over stretchy-start short u words and o-or-u swaps, then recheck.

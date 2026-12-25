@@ -131,7 +131,7 @@ Write a sentence your child can read: The bug is on the rug. Say you are a fixin
 
 ## Check for understanding
 
-- **How:** On day 2, show 8 word cards in mixed order (hot, hut, bin, bun, cap, cup, rag, rug). Your child reads each and names its vowel.
+- **How:** On day 2, write hot, hut, bin, bun, cap, cup, rag and rug on 8 cards and show them in mixed order. Your child reads each and names its vowel.
 - **Look for:** Each word blended correctly and the vowel named, especially telling o from u.
 - **Mastery:** 7 of 8 words read correctly with the vowel named.
 - **If not yet:** Spend another day on o versus u only (hot/hut, cot/cut, cop/cup, dog/dug), then retry the mixed set.

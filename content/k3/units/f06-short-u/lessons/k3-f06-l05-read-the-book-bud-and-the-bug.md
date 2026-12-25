@@ -135,7 +135,7 @@ In the three boxes your child draws a quick plan: first, where the bug goes now 
 
 - **How:** On day 2, listen to your child reread the book. Note words they misread and don't fix. Then they retell the story with first, next, then, last.
 - **Look for:** Few uncorrected errors, Bud and bug read correctly, expression on the talking parts, and a retell with the bug on the mug, hiding in the rug, and landing on Pat.
-- **Mastery:** About 9 of 10 words read correctly (no more than 5 uncorrected errors in the book) and a retell with at least three events in order.
+- **Mastery:** About 9 of 10 words read correctly (no more than 8 uncorrected errors in the book's 78 words) and a retell with at least three events in order.
 - **If not yet:** Echo read for two more days and practice missed words on cards, then recheck.
 
 ## Quick check

@@ -159,19 +159,19 @@ Tick the score as you go.
 **11.** 'Let's write hot. Say it slowly and tap a sound on each box. Now write a letter for each sound.' Show the picture if you have it.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells hot by sounds.
-- *Answer:* hot. A sensible sound spelling (such as k for c) earns 1.
+- *Answer:* hot.
 - *Score (tick one):*
   - ☐ **2**: Writes hot correctly.
-  - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
+  - ☐ **1**: Writes 2 of the 3 sounds.
   - ☐ **0**: Writes 1 or no matching sounds.
 
 **12.** 'Let's write fox. Say it slowly and tap a sound on each box. Now write a letter for each sound.' Show the picture if you have it.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells fox by sounds.
-- *Answer:* fox. A sensible sound spelling (such as k for c) earns 1.
+- *Answer:* fox. A spelling that sounds right (such as foks) earns 1.
 - *Score (tick one):*
   - ☐ **2**: Writes fox correctly.
-  - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
+  - ☐ **1**: Writes 2 of the 3 sounds, or a spelling that sounds right (foks).
   - ☐ **0**: Writes 1 or no matching sounds.
 
 ### Part 7: RF.K.4

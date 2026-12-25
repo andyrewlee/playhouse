@@ -178,19 +178,19 @@ Tick the score as you go.
 **13.** 'Let's write pig. Say it slowly and tap a sound on each box. Now write a letter for each sound.' Show the picture if you have it.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells pig by sounds.
-- *Answer:* pig. A sensible sound spelling (such as k for c) earns 1.
+- *Answer:* pig.
 - *Score (tick one):*
   - ☐ **2**: Writes pig correctly.
-  - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
+  - ☐ **1**: Writes 2 of the 3 sounds.
   - ☐ **0**: Writes 1 or no matching sounds.
 
 **14.** 'Let's write sit. Say it slowly and tap a sound on each box. Now write a letter for each sound.' Show the picture if you have it.
 - *You need:* sound boxes, paper and pencil
 - *Your child:* Spells sit by sounds.
-- *Answer:* sit. A sensible sound spelling (such as k for c) earns 1.
+- *Answer:* sit. A spelling that sounds right (such as cit) earns 1.
 - *Score (tick one):*
   - ☐ **2**: Writes sit correctly.
-  - ☐ **1**: Writes 2 of the 3 sounds, or a sensible sound spelling (k for c).
+  - ☐ **1**: Writes 2 of the 3 sounds, or a spelling that sounds right (cit).
   - ☐ **0**: Writes 1 or no matching sounds.
 
 ### Part 8: RF.K.4

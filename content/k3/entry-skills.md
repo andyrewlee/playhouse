@@ -23,7 +23,7 @@ Not on either list, so Kindergarten teaches them as written from the start: clap
 - Gives the sounds of 10 to 15 letters, mostly from Pre-K 4's first letter groups (m s a t, p i n c, o d g h).
 - Produces rhymes (cat, hat, bat).
 - Isolates the first sound of a spoken word (sun starts with /s/).
-- Blends onset and rime (/c/ + /at/ is cat).
+- Blends onset and rime (/k/ + /at/ is cat).
 - Blends 2 or 3 spoken sounds into a word (/u/ /p/ is up; /s/ /a/ /t/ is sat), out loud only; your child does not read print yet.
 - Writes their first name.
 - Writes the letter for a word's first sound when your child knows that sound (s for sun).

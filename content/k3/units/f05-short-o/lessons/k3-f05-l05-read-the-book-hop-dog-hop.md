@@ -133,7 +133,7 @@ Help your child break the story into four steps, one per card, copying from the 
 
 - **How:** On day 2, listen to your child reread the book. Note words they misread and don't fix. Then they retell the story with first, next, last.
 - **Look for:** Few uncorrected errors, blending (not guessing) on hard words, a voice change at the exclamation point, and a retell that includes hopping, getting hot, and the drink or nap.
-- **Mastery:** About 9 of 10 words read correctly (no more than 5 uncorrected errors in the book) and a retell with at least two events in order.
+- **Mastery:** About 9 of 10 words read correctly (no more than 7 uncorrected errors in the book's 69 words) and a retell with at least two events in order.
 - **If not yet:** Echo read for two more days and practice missed words on cards. Rereading is the best practice.
 
 ## Quick check

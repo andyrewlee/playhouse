@@ -33,7 +33,7 @@ Child's name: ____________________   Date: __________
 | l5 | Hears the short vowel in the middle of a spoken word (the /a/ in cat). | 'What sound do you hear in the middle of cat? pig? hot? bug? red?' | /a/, /i/, /o/, /u/, /e/. *Top: 4 or 5.* | ☐2 ☐1 ☐0 | k3-f01-l03, k3-f02-l05 |
 | l6 | Produces rhymes (cat, hat, bat). | 'Tell me a word that rhymes with cat. With bed. With pig.' Made-up words count. | Any rhyme: hat, red, wig. *Top: All 3.* | ☐2 ☐1 ☐0 | k3-f01-l04 |
 | l7 | Isolates the first sound of a spoken word (sun starts with /s/). | 'What's the first sound in sun? map? fish? top?' | /s/, /m/, /f/, /t/. *Top: All 4.* | ☐2 ☐1 ☐0 | k3-f02-l05 |
-| l8 | Blends onset and rime (/c/ + /at/ is cat). | 'What word is /m/...op? /s/...un? /c/...at?' | mop, sun, cat. *Top: All 3.* | ☐2 ☐1 ☐0 | k3-f02-l04 |
+| l8 | Blends onset and rime (/k/ + /at/ is cat). | 'What word is /m/...op? /s/...un? /k/...at?' | mop, sun, cat. *Top: All 3.* | ☐2 ☐1 ☐0 | k3-f02-l04 |
 | l9 | Blends 2 or 3 spoken sounds into a word (/u/ /p/ is up; /s/ /a/ /t/ is sat), out loud only; they do not read print yet. | Robot talk, no pictures or letters: '/u/ /p/. What word?' Then /a/ /t/, /s/ /a/ /t/, /m/ /o/ /p/, /f/ /i/ /n/. | up, at, sat, mop, fin. *Top: 4 or 5, with at least 2 of the 3-sound words.* | ☐2 ☐1 ☐0 | k3-f02-l06 |
 | l10 | Segments a 3-sound spoken word into its sounds (sat is /s/ /a/ /t/). | 'Now you be the robot. Say sat in robot talk.' Then mop, then pig. | /s/ /a/ /t/; /m/ /o/ /p/; /p/ /i/ /g/. *Top: All 3.* | ☐2 ☐1 ☐0 | k3-f02-l06 |
 | l11 | Builds a CVC word they hear with letter tiles (sat, map). | Put out letter tiles m, s, a, t, p. 'Make sat.' Mix them up. 'Make map.' Skip this one (score 0) if l3 was 0. | s-a-t; m-a-p. *Top: Both.* | ☐2 ☐1 ☐0 | k3-f03-l02 |
