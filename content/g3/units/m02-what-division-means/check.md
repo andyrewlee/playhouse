@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 20 minutes, one-on-one, and can be split over two days.
+Do the check after lesson 6, on a day when your child is rested. It takes about 20 minutes, one-on-one, and splits well over two days (items 1 to 4, then 5 to 8).
 
 - Call it a game: "Let's see what you know about division."
 - Have 40 counters, 6 bowls, a triangle cut from an index card, paper and a pencil on the table. Your child may use any of them.
