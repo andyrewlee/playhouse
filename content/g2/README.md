@@ -46,12 +46,12 @@ Run the math units in order. In English, follow the order in Today: it takes tur
 
 ## Food and small things
 
-Lessons often count snacks, beans or coins. Your child sits down to eat. Cut grapes the long way, into quarters for a child under five. Keep beans, coins, marbles and balloons away from babies and children under four, and put them back in a jar with a lid after each lesson. You do the cutting with a knife, the oven, the stove and hot water. Nobody looks at the sun, in any lesson. When friends join in, ask about allergies first.
+Lessons often count snacks, beans or coins. Your child sits down to eat. Cut grapes the long way, into quarters for a child under five. Keep beans, coins and marbles away from babies and children under four, and put them back in a jar with a lid after each lesson. A balloon can choke a child of up to about eight, so you blow it up, stay beside them, and throw it away at once if it pops. You do the cutting with a knife, the oven, the stove and hot water. Nobody looks at the sun, in any lesson. When friends join in, ask about allergies first.
 
 ## Words and codes in this guide
 
 - **Units** have a letter and a number. M is math, F is learning to read words, R is reading stories and facts, W is writing and talking, L is grammar and words, S is science and H is history. So M01 is the first math unit.
-- **Codes** are line numbers in the lists that states use. You can skip every one of them. Codes such as 2.OA.B.2 and RF.2.3.a are Common Core math and English. MP1 to MP8 are its habits of good math thinking, such as explaining your answer. Codes such as 2-PS1-1 are science, from the Next Generation Science Standards. Those that start with D2 are history and social studies, from the C3 Framework.
+- **Codes** are line numbers in the lists that states use. You can skip every one of them. Codes such as 2.OA.B.2 and RF.2.3.a are Common Core math and English. MP1 to MP8 are Common Core's habits of good math thinking, such as explaining your answer. Codes such as 2-PS1-1 are science, from the Next Generation Science Standards. Those that start with D2 are history and social studies, from the C3 Framework.
 - **CSTA** and **AI4K12** are lists of what children learn about computers. You'll meet them only in the "Computer science twist", which is optional.
 - **A letter between slashes**, such as /m/, means the sound and not the letter's name. Say it short and clean: "mmm", not "muh".
 - **Mastery**, at the end of each quick check, says how many right answers are enough to go on. **Secure** means your child can do it without help, on more than one day.
