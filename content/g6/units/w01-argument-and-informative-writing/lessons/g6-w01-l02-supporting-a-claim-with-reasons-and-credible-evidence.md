@@ -166,7 +166,7 @@ In a flat robot voice, give three answers. One: "Children ages 6 to 12 need 9 to
 3. "Which is more credible on a question about earthquakes: the United States Geological Survey, a government science agency, or a post on a social media site? Why?" **Answer:** The Geological Survey: it is a government science agency whose scientists study and measure earthquakes, and its purpose is to inform. The post has no known author or evidence.
 4. "Read me your body paragraph. Point to the reason, the evidence, the source and the explanation." **Answer:** Answers vary. All four parts are there, and the evidence proves that reason.
 
-**Mastery:** 3 of 4 correct, including item 4 with a named credible source and an explaining sentence.
+**Mastery:** 3 of 4 correct, including item 4 with a named credible source and an explaining sentence. If not yet, plan the paragraph in three rows first: reason, evidence with its source, and "This shows that ____." The third row is the one children skip. Play Evidence match and try item 4 again.
 
 ## Hands-on activities
 

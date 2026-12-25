@@ -154,7 +154,7 @@ Your child lays out ARGUMENT on top and a row under it: INTRODUCTION, REASON 1, 
 4. "Why might a writer put the strongest reason last?" **Answer:** The last reason stays freshest in the reader's mind.
 5. "Read me your introduction. Point to your claim and your preview." **Answer:** Answers vary. The claim is arguable, specific and supportable, and the preview names the reasons in the order of the body paragraphs.
 
-**Mastery:** 4 of 5 correct, including item 5 with a clear claim and a preview that matches the planned order.
+**Mastery:** 4 of 5 correct, including item 5 with a clear claim and a preview that matches the planned order. If not yet, write Background, Claim and Preview down the side of a page and have your child say each part aloud before writing. Play Outline puzzle this week and try item 5 again.
 
 ## Hands-on activities
 

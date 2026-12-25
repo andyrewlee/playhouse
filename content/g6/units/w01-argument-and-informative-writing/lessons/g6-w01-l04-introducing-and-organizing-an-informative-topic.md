@@ -178,7 +178,7 @@ Your child draws a flowchart of question diamonds and answer boxes. Start: "Is i
 4. "When should a writer add a graphic or multimedia?" **Answer:** When it helps the reader understand something, such as comparing at a glance or seeing how parts fit, not as decoration.
 5. "Read me your introduction and headings. Point to the preview and tell me each section's structure." **Answer:** Answers vary. The preview matches the headings in order, and each section has a structure that fits it.
 
-**Mastery:** 4 of 5 correct, including item 5 with a preview that matches the headings.
+**Mastery:** 4 of 5 correct, including item 5 with a preview that matches the headings. If not yet, lay the headings under the preview and draw a line from each promise to its heading. No match? Change one of them. Play Structure scavenger hunt and try item 5 again.
 
 ## Hands-on activities
 

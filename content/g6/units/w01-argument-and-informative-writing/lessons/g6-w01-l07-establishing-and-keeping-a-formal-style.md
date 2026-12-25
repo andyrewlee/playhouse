@@ -163,7 +163,7 @@ Write the rule: "Flag every word with an apostrophe as a contraction." Write tes
 3. "How is a formal style in an informative report different from a formal style in an argument letter?" **Answer:** Both avoid slang and exaggeration. The report is objective, with no opinions and usually no "I"; the argument can use "I" and make a respectful request, but backs it with evidence.
 4. "Read me the first and last sentences of your revised argument. Are both formal?" **Answer:** Answers vary. Both sentences are formal, with no slang, contractions or exaggeration.
 
-**Mastery:** 3 of 4 correct, including item 4 with both sentences formal.
+**Mastery:** 3 of 4 correct, including item 4 with both sentences formal. If not yet, read only the last paragraph aloud, where slips hide, and ask at each one, "What would you say to the mayor?" Play Style switch for a few days and try item 4 again.
 
 ## Hands-on activities
 

@@ -170,7 +170,7 @@ Your child writes the five water steps as program lines: add_coagulant(), mix_ge
 4. "Link these with a transition: 'Owls hunt at night. Hawks hunt during the day.'" **Answer:** Answers vary, such as "Owls hunt at night. In contrast, hawks hunt during the day," or "While owls hunt at night, hawks hunt during the day."
 5. "Read me your conclusion. Show me where it touches each section." **Answer:** Answers vary. Every section is touched, and there are no new facts and no opinions.
 
-**Mastery:** 4 of 5 correct, including item 5 with every section touched and nothing new.
+**Mastery:** 4 of 5 correct, including item 5 with every section touched and nothing new. If not yet, touch each heading and say one sentence about it from memory: those sentences are the ending. Anything else is new and moves or goes. Play Wrap it up and try item 5 again.
 
 ## Hands-on activities
 

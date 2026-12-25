@@ -171,7 +171,7 @@ Write each letter's place in the alphabet as 5 binary digits worth 16, 8, 4, 2 a
 4. "Use the word erosion in a sentence and explain it for the reader." **Answer:** Answers vary, such as "Over thousands of years, erosion, the wearing away of rock and soil by water, wind or ice, carved the canyon."
 5. "Read me your developed section. Point to three kinds of information and two expert words." **Answer:** Answers vary. All information fits the heading, and both expert words are explained where they first appear.
 
-**Mastery:** 4 of 5 correct, including item 5 with three kinds of information and two explained expert words.
+**Mastery:** 4 of 5 correct, including item 5 with three kinds of information and two explained expert words. If not yet, choose one heading and fill five cards for it: fact, definition, detail, example, quotation. Then write only from the cards. Play Precise word swap this week and try item 5 again.
 
 ## Hands-on activities
 

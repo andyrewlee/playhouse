@@ -165,7 +165,7 @@ Your child writes Theo's argument as a rule: "IF garden helps pollinators AND ga
 3. "What three things does a concluding section of an argument do, and what should it never do?" **Answer:** It restates the claim in new words, wraps up the reasons and leaves a final thought or call to action. It never adds a new reason or promises more than the argument proved.
 4. "Write a two-sentence conclusion for an argument that claims our family should eat dinner together four nights a week, because it gives time to talk, saves money and means healthier meals." **Answer:** Answers vary, such as "Eating together four nights a week would give us time to talk, save money and help us eat better. Let's start this Monday."
 
-**Mastery:** 3 of 4 correct, including item 4 with every reason wrapped up and nothing new.
+**Mastery:** 3 of 4 correct, including item 4 with every reason wrapped up and nothing new. If not yet, count the reasons on your fingers, then have your child say the ending without looking at the introduction. Each finger gets a mention. Play Conclusion swap and try item 4 with a new claim.
 
 ## Hands-on activities
 
