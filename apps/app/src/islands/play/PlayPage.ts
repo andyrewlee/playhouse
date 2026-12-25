@@ -394,6 +394,7 @@ const wordsFor = (event: PlayEvent): string => {
 		case "nudge":
 			return event.say
 		case "round":
+		case "passed":
 		case "done":
 			return ""
 	}
@@ -444,6 +445,7 @@ export const PlayPageNoDeps = Html.component({
 						}).run(say(all))
 						return props.done === null ? over : over.run(MarkDone.set(props.done))
 					}
+					if (event.t === "passed") return $.evolve({ caption: "" })
 					if (event.t === "round") {
 						const { missed } = event
 						const { partner } = model
@@ -545,7 +547,9 @@ const Nothing = (h: H) =>
 			h.p
 				.class("muted")
 				.children("This lesson has no questions a moving game can ask. Try another lesson."),
-			h.div.class("celebrate-actions").children(big(h, "Go back", PlayMessage.ClickedLeave())),
+			sx(h.div, "celebrate-actions", s.actions).children(
+				big(h, "Go back", PlayMessage.ClickedLeave()),
+			),
 		)
 
 /** The family's kids who aren't the one in use. */
@@ -574,9 +578,8 @@ function Players(h: H, model: PlayModel, kids: readonly Kid[]) {
 						? `Take turns, and fill the stars together. ${partner.name}'s own lesson can't be reached now, so you share this lesson's questions.`
 						: `Take turns, and fill the stars together. ${partner.name}'s questions come from their own lesson.`
 	return [
-		h.div
+		sx(h.div, "celebrate-actions", s.actions)
 			.key("players")
-			.class("celebrate-actions")
 			.attrs({ role: "group", "aria-label": "Who is playing?" })
 			.children(
 				choices.map(({ who, words }) =>
@@ -609,20 +612,18 @@ function Ready(
 		sx(h.p, undefined, s.how).children(how.touch),
 		model.trouble !== "" && h.p.class("parent-note").attr("role", "alert").children(model.trouble),
 		...Players(h, model, kids),
-		h.div
-			.class("celebrate-actions")
-			.children(
-				big(h, "Play", PlayMessage.ClickedPlay({ camera: false })).disabled(model.finding !== null),
-				big(h, "Play with the camera", PlayMessage.ClickedPlay({ camera: true }), true).disabled(
-					model.finding !== null,
-				),
+		sx(h.div, "celebrate-actions", s.actions).children(
+			big(h, "Play", PlayMessage.ClickedPlay({ camera: false })).disabled(model.finding !== null),
+			big(h, "Play with the camera", PlayMessage.ClickedPlay({ camera: true }), true).disabled(
+				model.finding !== null,
 			),
+		),
 		h.p
 			.class("parent-note")
 			.children(
 				`With the camera: ${how.camera} The game helps you find a good spot first. Clear some space, and stay close by. The picture is never recorded or sent anywhere.`,
 			),
-		h.div.class("celebrate-actions").children(
+		sx(h.div, "celebrate-actions", s.actions).children(
 			h.button
 				.class("btn btn-soft")
 				.attr("type", "button")
@@ -655,12 +656,10 @@ const Over = (h: H, props: PlayProps, model: PlayModel) =>
 			h.p
 				.class("parent-note")
 				.children(`For grown-ups: ${model.firsts} of ${model.total} right with no misses.`),
-			h.div
-				.class("celebrate-actions")
-				.children(
-					big(h, "Play again", PlayMessage.ClickedPlayAgain()),
-					big(h, "All done", PlayMessage.ClickedLeave(), true),
-				),
+			sx(h.div, "celebrate-actions", s.actions).children(
+				big(h, "Play again", PlayMessage.ClickedPlayAgain()),
+				big(h, "All done", PlayMessage.ClickedLeave(), true),
+			),
 		)
 
 /** The words of a thing that is only words, or null when it has a picture. */
@@ -755,9 +754,9 @@ function Game(
 			sx(h.div, "play-show", s.show)
 				.key(`show-${snap.index}-${snap.again}-${snap.got}`)
 				.children(Face(h, snap.show, "4.6rem")),
-		sx(h.div, "play-stage", s.stage, places[place])
+		sx(h.div, "play-stage", s.stage, places[place], kidFocus.ring)
 			.key(`stage-${model.seed}-${model.camera}`)
-			.attrs({ role: "group", "aria-label": spec.title })
+			.attrs({ role: "group", "aria-label": spec.title, tabindex: "-1" })
 			.onMount(
 				Stage({
 					spec,
@@ -1217,6 +1216,7 @@ const s = stylex.create({
 	under: { margin: 0, textAlign: "center", color: "var(--muted-foreground)" },
 	readyHero: { width: 140, height: 140, "--tap": "140px" },
 	how: { fontSize: "1.3rem", maxWidth: "30ch" },
+	actions: { justifyContent: "center", marginBlock: 10 },
 })
 
 /** What a thing rides in: a look, and nothing else. */

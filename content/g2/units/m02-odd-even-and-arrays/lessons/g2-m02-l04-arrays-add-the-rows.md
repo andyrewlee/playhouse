@@ -14,7 +14,7 @@ About 5 minutes.
 
 - Find a 12-cup muffin pan (3 rows of 4). No pan? Draw one on paper: 3 rows of 4 circles.
 - Put 25 buttons or dried beans in a bowl.
-- Draw two 5 by 5 grids on paper, one for each player, with squares about the size of a thumbnail. Grid paper works too.
+- Draw three 5 by 5 grids on paper, with squares about the size of a thumbnail: one for Step 4, and one for each player in the game. Grid paper works too.
 - Find two dice. A 6 gets rolled again.
 - Crayons, paper and a pencil.
 
@@ -105,7 +105,7 @@ The app game shows pictures in rows, like the muffin pan. Before your child taps
 
 ### Pixel Code (6 min)
 
-**You need:** the two 5 by 5 grids, crayons, a pencil
+**You need:** two new 5 by 5 grids, crayons, a pencil
 
 Your child secretly colors a rectangle on a grid, such as 3 rows of 4 squares, and writes a code for it: "rows 3, in each row 4", with the sum 4 + 4 + 4 = 12. You follow the code exactly on your own grid, then you compare pictures and totals. Swap: you write a code with a mistake, "rows 4, in each row 5" with the sum 5 + 5 + 5 = 15, and your child spots that the sum has one 5 too few.
 

@@ -141,9 +141,9 @@ Each player has a bus that starts with 20 riders. On your turn, draw two cards a
 
 ### Two-Step Treasure Trail (10 min)
 
-**You need:** 4 index cards, a pencil, a small treat or toy to hide
+**You need:** 4 index cards, a pencil, a book with more than 30 pages, a sticker or a short note to hide in it
 
-Write one step on each card, such as "Start with 25. Take away 5." "Add 12." "Take away 2." The trail's last answer is the treasure's spot: write that number on a scrap of paper and tape it to the treasure, or use a book page number. Hide the cards around the house in order, each saying where to find the next. Your child keeps the running total on paper as they go. Then your child writes a trail for you.
+Write one step on each of the first three cards: "Start with 25. Take away 5." "Add 12." "Take away 2." On the fourth write "Look in" and the name of the book, "on the page with your last number." Slip the sticker or note in at page 30, the trail's last answer. Hide the cards around the house, each saying where to find the next. Your child keeps the running total on paper as they go, so only the right total finds the treasure. Then your child writes a trail for you.
 
 ## Connect to life
 

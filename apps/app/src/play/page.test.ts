@@ -399,6 +399,49 @@ describe("the moving games", () => {
 		expect(moves.join()).not.toMatch(/Step|Jump/)
 	}, 20_000)
 
+	test("marching on clears what was said about the last one, and the keyboard is never left on nothing", async () => {
+		await open(`game/march/${lesson}`)
+		const real = { frame: window.requestAnimationFrame, now: performance.now }
+		frames = []
+		clock = performance.now()
+		const hold = (frame: FrameRequestCallback) => frames.push(frame)
+		window.requestAnimationFrame = globalThis.requestAnimationFrame = hold
+		performance.now = () => clock
+		const caption = () => host().querySelector(".play-caption")?.textContent
+		const key = (name: string) =>
+			T.act(async () => window.dispatchEvent(new KeyboardEvent("keydown", { key: name })))
+		named("Play")!.focus()
+		await T.act(async () => named("Play")!.click())
+		await turn(2)
+		expect(document.activeElement).toBe(host().querySelector(".play-stage"))
+		let seen = 0
+		for (let i = 0; i < 40 && seen < 2; i++) {
+			await key("ArrowDown")
+			await turn(0.2)
+			if (/^That's/.test(caption() ?? "")) {
+				seen++
+				// so soon after an answer, another move doesn't count
+				await turn(0.5)
+				await key("ArrowUp")
+				await turn(0.2)
+				expect(caption()).toBe("")
+			} else await turn(3)
+		}
+		expect(seen).toBe(2)
+		// a pressed answer that is gone gives the keyboard back; a button outside the game keeps it
+		const freeze = host().querySelector<HTMLElement>("[data-move]")!
+		freeze.focus()
+		freeze.remove()
+		await turn(0.2)
+		expect(document.activeElement).toBe(host().querySelector(".play-stage"))
+		const again = host().querySelector<HTMLElement>("[aria-label='Say it again']")!
+		again.focus()
+		await turn(0.2)
+		expect(document.activeElement).toBe(again)
+		window.requestAnimationFrame = globalThis.requestAnimationFrame = real.frame
+		performance.now = real.now
+	}, 30_000)
+
 	test("the Games page offers every style for the lesson, and so does the child's", async () => {
 		await open(`games/${lesson}`)
 		const links = all(".games-list a").map((a) => a.getAttribute("href"))

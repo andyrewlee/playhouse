@@ -80,66 +80,100 @@
     "screens": [
       {"type": "show", "say": "A unit rate tells how much of one amount goes with 1 of the other. $75 for 15 hamburgers is $5 per hamburger, because 75 ÷ 15 = 5.", "show": [{"text": "$75 for 15 hamburgers"}, {"text": "75 ÷ 15 = 5"}, {"text": "$5 per hamburger"}]},
       {
-        "type": "equation",
-        "say": "A car goes 180 miles on 6 gallons of gas. How many miles does it go per gallon?",
-        "a": 180,
-        "b": 6,
-        "op": "÷",
-        "options": [30, 36, 174],
-        "answer": 30,
-        "hints": [
-          "Per gallon means for 1 gallon. Do you multiply or divide to share 180 miles across 6 gallons?",
-          "What number times 6 makes 180?"
-        ]
-      },
-      {
         "type": "choose",
-        "say": "A recipe uses 3 cups of flour for every 4 cups of sugar. How much flour is there for each cup of sugar?",
-        "options": [{"text": "3/4 cup"}, {"text": "4/3 cups"}, {"text": "1 cup"}],
-        "answer": 0,
+        "say": "A recipe uses 3 cups of flour for every 4 cups of sugar. How much flour goes with 1 cup of sugar?",
+        "options": [{"text": "4/3 cups"}, {"text": "1 cup"}, {"text": "1/4 cup"}, {"text": "3/4 cup"}],
+        "answer": 3,
         "hints": [
-          "The flour for 1 cup of sugar is flour ÷ sugar. Which number goes on top?",
+          "You want 1 cup of sugar. Which amount do you divide by?",
           "Share 3 cups of flour equally across 4 cups of sugar. Is each share more or less than 1 cup?"
         ]
       },
       {
         "type": "choose",
-        "say": "Same recipe: 3 cups of flour for every 4 cups of sugar. How much sugar is there for each cup of flour?",
-        "options": [{"text": "3/4 cup"}, {"text": "4/3 cups"}, {"text": "7 cups"}],
-        "answer": 1,
-        "hints": [
-          "Now flour is the 1. Which amount do you divide by?",
-          "Share 4 cups of sugar equally across 3 cups of flour. Is each share more or less than 1 cup?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which of these is a unit rate?",
-        "options": [{"text": "36 pages in 3 hours"}, {"text": "3 hours for 36 pages"}, {"text": "12 pages per hour"}],
+        "say": "Same recipe: 3 cups of flour for every 4 cups of sugar. How much sugar goes with 1 cup of flour?",
+        "options": [{"text": "3/4 cup"}, {"text": "1 1/4 cups"}, {"text": "1 1/3 cups"}, {"text": "2 cups"}],
         "answer": 2,
         "hints": [
-          "A unit rate tells how much goes with exactly 1 of something. Which choice is about just 1 hour or just 1 page?",
-          "Per hour means in 1 hour. Which choice uses the word per?"
+          "Now flour is the 1. Which amount do you divide by?",
+          "Share 4 cups of sugar across 3 cups of flour. Each cup of flour gets 1 whole cup. What happens to the cup left over?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A printer prints 60 pages in 4 minutes. Sort these into true and false.",
+        "bins": [{"text": "True"}, {"text": "False"}],
+        "items": [
+          {"text": "15 pages per minute", "bin": 0},
+          {"text": "1/15 minute per page", "bin": 0},
+          {"text": "4 pages per minute", "bin": 1},
+          {"text": "30 pages in 2 minutes", "bin": 0},
+          {"text": "15 minutes per page", "bin": 1},
+          {"text": "90 pages in 5 minutes", "bin": 1}
+        ],
+        "hints": [
+          "What is the 1 in each one: 1 minute, or 1 page?",
+          "How many pages come out in 1 minute? Use that number to test each line."
         ]
       },
       {
         "type": "choose",
-        "say": "Ana types 210 words in 5 minutes. Which sentence uses rate language correctly?",
-        "options": [{"text": "Ana types 42 minutes per word."}, {"text": "Ana types 42 words per minute."}, {"text": "Ana types 205 words per minute."}],
+        "say": "Dev says 12 apples for $3 means $4 per apple. What did Dev find?",
+        "options": [
+          {"text": "The price of one apple"},
+          {"text": "How many apples you get for 1 dollar"},
+          {"text": "The price of 4 apples"},
+          {"text": "How many dollars 12 apples cost"}
+        ],
         "answer": 1,
         "hints": [
-          "Per minute means in 1 minute. How do you get from 5 minutes to 1 minute?",
-          "What is 210 ÷ 5? Then check which unit comes before per."
+          "Dev worked out 12 ÷ 3. Say that with its units: apples divided by what?",
+          "If 1 apple cost $4, what would 12 apples cost? Does that fit?"
         ]
       },
       {
         "type": "choose",
-        "say": "Dev says 12 apples for $3 means $4 per apple. What is the right price per apple?",
-        "options": [{"text": "$0.25 per apple"}, {"text": "$4 per apple"}, {"text": "$36 per apple"}],
+        "say": "Ana types 210 words in 5 minutes. Ben types 160 words in 4 minutes. Who types faster, and by how much?",
+        "options": [
+          {"text": "Ana, by 2 words per minute"},
+          {"text": "Ana, by 50 words per minute"},
+          {"text": "Ben, by 2 words per minute"},
+          {"text": "Ana, by 10 words per minute"},
+          {"text": "They type at the same rate"}
+        ],
         "answer": 0,
         "hints": [
-          "12 ÷ 3 tells how many apples for each dollar. Is that apples per dollar, or dollars per apple?",
-          "For dollars per apple, divide the dollars by the apples. What is 3 ÷ 12?"
+          "Is it fair to compare 210 with 160 when the times are different?",
+          "Find the words per minute for each one. How far apart are the two rates?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "8 friends share 6 sandwiches equally. Which question does 6 ÷ 8 answer?",
+        "options": [
+          {"text": "How many friends share each sandwich?"},
+          {"text": "How many sandwiches are left over?"},
+          {"text": "How many sandwiches in all?"},
+          {"text": "How much sandwich does each friend get?"}
+        ],
+        "answer": 3,
+        "hints": [
+          "In 6 ÷ 8, which amount is being shared out, and into how many shares?",
+          "The amount you divide by becomes the 1. Is that 1 friend or 1 sandwich?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these from the lowest price per ounce to the highest.",
+        "items": [
+          {"text": "$2 for 10 ounces"},
+          {"text": "$3 for 12 ounces"},
+          {"text": "$4 for 10 ounces"},
+          {"text": "$3 for 6 ounces"}
+        ],
+        "hints": [
+          "What do you divide to get dollars per ounce?",
+          "Two of these cost $3, and two of them weigh 10 ounces. Which of each pair costs less per ounce?"
         ]
       },
       {

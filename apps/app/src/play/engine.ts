@@ -149,6 +149,8 @@ export type PlayEvent =
 			readonly player: number
 	  }
 	| { readonly t: "nudge"; readonly say: string }
+	/** Marched on to the next one: what was said about the last is over. */
+	| { readonly t: "passed" }
 	| { readonly t: "done"; readonly firsts: number; readonly total: number }
 
 /** A question that was got wrong before it was got right. */
@@ -703,6 +705,7 @@ export class Play {
 		if (next === undefined) return
 		this.quiet = 0
 		this.arrive(next.key, this.here?.key ?? null)
+		this.events.push({ t: "passed" })
 		this.march(offers)
 		this.version++
 	}

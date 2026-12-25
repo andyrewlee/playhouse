@@ -86,43 +86,58 @@
         "type": "number-line",
         "say": "On a double number line for this lemonade, the water line counts up by 3 cups for each batch. Which numbers are missing on the water line?",
         "from": 0,
-        "to": 15,
+        "to": 18,
         "step": 3,
-        "missing": [9, 12],
-        "options": [8, 9, 12, 13],
+        "missing": [6, 12, 15],
+        "options": [5, 6, 8, 12, 14, 15],
         "hints": [
-          "Each mark on the water line is one more batch. How many cups of water does one batch add?",
-          "Start at 0 and keep adding 3. Which numbers do you land on before 15?"
+          "Each mark is one more batch. How many cups of water does one batch add?",
+          "Start at 0 and keep adding a batch of water. Which numbers do you land on?"
         ]
       },
       {
         "type": "choose",
         "say": "The lemonade is 2 cups of lemon juice for every 3 cups of water. How much water goes with 8 cups of lemon juice?",
-        "options": [{"text": "11 cups"}, {"text": "9 cups"}, {"text": "12 cups"}],
-        "answer": 2,
+        "options": [{"text": "9 cups"}, {"text": "5 1/3 cups"}, {"text": "11 cups"}, {"text": "12 cups"}, {"text": "24 cups"}],
+        "answer": 3,
         "hints": [
           "How many batches of 2 cups of lemon juice make 8 cups?",
-          "Each batch has 3 cups of water. How much water do all those batches need?"
+          "Each batch has its own 3 cups of water. How much water do all those batches need?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which ratio is NOT equivalent to 4:10?",
-        "options": [{"text": "2:5"}, {"text": "6:12"}, {"text": "8:20"}, {"text": "12:30"}],
+        "say": "Same lemonade. How much water goes with 5 cups of lemon juice?",
+        "options": [{"text": "6 cups"}, {"text": "7 1/2 cups"}, {"text": "8 cups"}, {"text": "3 1/3 cups"}],
         "answer": 1,
         "hints": [
-          "Divide both numbers of 4:10 by 2. What simpler ratio do you get?",
-          "For each choice, is the second number exactly 2 1/2 times the first?"
+          "5 isn't a whole number of batches. How much water goes with just 1 cup of lemon juice?",
+          "How many batches are in 5 cups: 2, 3, or something between?"
         ]
       },
       {
         "type": "choose",
-        "say": "Recipe A is 2 cups of lemon juice to 3 cups of water. Recipe B is 3 cups of lemon juice to 5 cups of water. Which tastes more lemony?",
-        "options": [{"text": "Recipe A"}, {"text": "Recipe B"}, {"text": "They taste the same"}],
-        "answer": 0,
+        "say": "Choose every ratio that is equivalent to 4:10.",
+        "options": [{"text": "2:5"}, {"text": "6:12"}, {"text": "10:25"}, {"text": "5:11"}, {"text": "14:35"}],
+        "answer": [0, 2, 4],
         "hints": [
-          "Make a table for each recipe until both use the same amount of water. What amount of water can both tables reach?",
-          "With 15 cups of water, how much lemon juice does each recipe use?"
+          "Divide both numbers of 4:10 by 2. What simpler ratio do you get?",
+          "For each choice, ask: what did they do to both numbers? Did they multiply, or add the same amount to each?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Recipe A is 2 cups of lemon juice to 3 cups of water. Recipe B is 3 cups of lemon juice to 5 cups of water. Which tastes more lemony, and why?",
+        "options": [
+          {"text": "B, because it has more lemon juice."},
+          {"text": "B, because it has 2 more cups of water than juice."},
+          {"text": "They taste the same, because 1 was added to the juice."},
+          {"text": "A, because with 15 cups of water it has more juice."}
+        ],
+        "answer": 3,
+        "hints": [
+          "Is it fair to compare the juice when the water is different?",
+          "Make a table for each recipe until the water matches. Which has more juice in that row?"
         ]
       },
       {
@@ -135,18 +150,23 @@
           {"text": "1 cup lemon juice to 2 cups water"}
         ],
         "hints": [
-          "Picture each drink made with the same amount of water, such as 60 cups. How much lemon juice would each one use?",
-          "Or find the lemon juice for 1 cup of water in each drink. Which unit rate is the smallest?"
+          "Picture each drink made with the same amount of lemon juice, such as 2 cups. How much water would each one use?",
+          "For the same juice, does more water make a drink more lemony or less?"
         ]
       },
       {
         "type": "choose",
-        "say": "A swimmer swims 12 laps in 8 minutes at a steady pace. How many laps in 2 minutes?",
-        "options": [{"text": "6 laps"}, {"text": "4 laps"}, {"text": "3 laps"}],
+        "say": "A table has the rows 6 eggs : 4 cups, 9 eggs : 6 cups, 12 eggs : 7 cups and 15 eggs : 10 cups. Which row breaks the ratio?",
+        "options": [
+          {"text": "6 eggs : 4 cups"},
+          {"text": "9 eggs : 6 cups"},
+          {"text": "12 eggs : 7 cups"},
+          {"text": "15 eggs : 10 cups"}
+        ],
         "answer": 2,
         "hints": [
-          "How many times smaller is 2 minutes than 8 minutes?",
-          "Divide both numbers in 12 laps : 8 minutes by that same number."
+          "What is the simplest ratio of eggs to cups in the first row?",
+          "How many eggs and cups does one batch add? Check each step from row to row."
         ]
       },
       {

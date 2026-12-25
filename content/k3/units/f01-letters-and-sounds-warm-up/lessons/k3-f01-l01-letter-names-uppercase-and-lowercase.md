@@ -97,7 +97,7 @@ Start with Partner Memory (below), with 2 or 3 of your child's "not yet" letters
 ## If your child needs more support
 
 - Play with only 3 to 5 unknown letters at a time, so most flips are wins.
-- Give a confusing letter a story your child can say out loud: "b: bat first, then ball" (line, then circle). "d: doughnut first, then dish" (circle, then line).
+- Give a confusing letter a story your child can say out loud: "b: bat first, then ball" (line, then circle). "d: drum first, then drumstick" (circle, then line).
 - Your child traces the card with a finger while saying the name, to feel the shape.
 
 ## If your child is ready for more
@@ -129,7 +129,7 @@ You are the machine. "Learn" a from three big A's: the card, one you write, one 
 
 ## Check for understanding
 
-- **How:** On day 2, shuffle the lowercase cards and have your child's name them again. Then lay out 8 lowercase cards and hand them the 8 uppercase partners to match.
+- **How:** On day 2, shuffle the lowercase cards and have your child name them again. Then lay out 8 lowercase cards and hand them the 8 uppercase partners to match.
 - **Look for:** Your child names letters within about 3 seconds each, without singing the song to find them, and matches partners without help.
 - **Mastery:** Already has it (move faster): your child named 50 or more of the 52 letters quickly on day 1. Skip day 2 of this lesson and start lesson 2, and fold their few missed letters into later games. On track: they name at least 40 of 52 and match 7 of 8 partners on day 2.
 - **If not yet:** Needs more time: if your child named fewer than 40 letters, or many lowercase letters were missed, stay in F01 an extra week. Each day, play 5 minutes of Memory or a letter hunt with 3 to 5 unknown letters at a time, and keep going with the other F01 lessons in between. Recheck the whole set in two weeks. Their letter-sound results from the check also tell you whether to spend longer on lessons 2 and 3.

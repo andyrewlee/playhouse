@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. On a paper strip, write "I like my dog." in big letters with wide spaces, and make a second copy to cut up. Write "Jack and Jill went up the hill." in big print on paper. Write your child's name on a card. Pull the letter cards for the first letters of three family names (for example M for Mom, D for Dad and their own first letter). Have scissors ready.
+Five minutes. On a paper strip, write "I like my dog." in big letters with wide spaces, and make a second copy to cut up. Write "Jack and Jill went up the hill." in big print on paper. Write your child's name on a card. Pull the letter cards for the first letters of three family names (for example M for Mom, D for Dad and their own first letter). Pick names that start with their letter's usual sound: Charlotte and George don't, so save those. Have scissors ready.
 
 ## Questions to ask
 

@@ -94,7 +94,7 @@
     },
     {
       "id": "k3-f02-check-10",
-      "prompt": "Sound boxes: 'Say sun slowly and push a counter for each sound.' Then: 'I'll say sounds, you say the word: /c/ /a/ /t/.'",
+      "prompt": "Sound boxes: 'Say sun slowly and push a counter for each sound.' Then: 'I'll say sounds, you say the word: /k/ /a/ /t/.'",
       "lookFor": "/s/ /u/ /n/ (3 counters); cat.",
       "ifNotYet": "Revisit k3-f02-l05, k3-f02-l06. Play: Sound boxes (k3-pr-sound-boxes): push a counter into a box for each sound in cat, sun, pig. I-spy by sound: 'I spy something that ends with /p/.' Play these for about a week (5 to 10 minutes on most days), then redo just this standard's items on a new day.",
       "standards": ["RF.K.2.d"],

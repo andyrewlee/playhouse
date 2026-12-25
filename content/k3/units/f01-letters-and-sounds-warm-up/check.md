@@ -66,9 +66,9 @@ Tick the score as you go.
 - *You need:* 8 consonant cards
 - *Your child:* Says the main sound for each consonant.
 - *Answer:* /m/ /s/ /t/ /b/ /f/ /p/ /n/ /d/.
-- *Watch for:* Note any sound your child adds 'uh' to; that's fine for now, but clip it when you model.
+- *Watch for:* Note any sound your child adds 'uh' to. It still counts today; keep your own sound short when you say it.
 - *Score (tick one):*
-  - ☐ **2**: 7 or 8 correct, short and clean (/m/ not 'muh').
+  - ☐ **2**: 7 or 8 correct.
   - ☐ **1**: 5 or 6 correct.
   - ☐ **0**: 4 or fewer.
 

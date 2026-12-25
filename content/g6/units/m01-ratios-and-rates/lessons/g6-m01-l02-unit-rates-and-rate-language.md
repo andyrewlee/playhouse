@@ -30,11 +30,11 @@ About 10 minutes, at the kitchen counter with a towel down.
 
 ### Step 1. Guess: count your own heartbeat (5 min)
 
-**Do:** Your child writes a guess for heartbeats in one minute. Help them find their pulse on the side of the neck, just under the jaw. Run the stopwatch for 30 seconds while they count silently.
+**Do:** Your child writes a guess for heartbeats in one minute. Help them find their pulse on one side of the neck, just under the jaw, with two fingers pressed lightly (or on the thumb side of the wrist). Run the stopwatch for 30 seconds while they count silently.
 
 **Say:** "That's how many in 30 seconds. How many in a whole minute? Was your guess close?"
 
-**Your child:** Guesses run from 10 to 1,000; any guess is fine. A typical count is around 40 in 30 seconds, so about 80 a minute. If they lose the beat, have them press two fingers flat and count out loud.
+**Your child:** Guesses run from 10 to 1,000; any guess is fine. A typical count is around 40 in 30 seconds, so about 80 a minute. If they lose the beat, have them lay the two fingers flat and count out loud.
 
 **Say:** "Doctors call that '80 beats per minute'. 'Per' means 'for each one'. Today is all about the amount for one."
 

@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Put a cracker, a grape cut in quarters lengthwise and a banana slice on a plate. Take out the 21 consonant cards and set aside 4 or 5 your child missed in lesson 1. Pull the sun, moon, ball and dog picture cards and one tissue. Practice in a mirror: hold /mmm/ and /sss/; keep /b/, /k/, /p/, /t/ tiny, like a hiccup. For Day 2, bag 8 small things that start with b, c, m or s (ball, cup, spoon, sock, mitten, book, comb, marble).
+Five minutes. Put a cracker, a grape cut in quarters lengthwise and a banana slice on a plate. Take out the 21 consonant cards and set aside 4 or 5 your child missed in lesson 1. Pull the sun, moon, ball and dog picture cards and one tissue. Practice in a mirror: hold /mmm/ and /sss/; keep /b/, /k/, /p/, /t/ tiny, like a hiccup. For Day 2, bag 8 small things that start with b, c, m or s (ball, cup, spoon, sock, mitten, book, comb, marker).
 
 ## Questions to ask
 

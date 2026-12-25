@@ -128,7 +128,7 @@ Tick the score as you go.
   - ☐ **1**: 2 of 3 (the middle sound is the hardest).
   - ☐ **0**: 1 or none.
 
-**10.** Sound boxes: 'Say sun slowly and push a counter for each sound.' Then: 'I'll say sounds, you say the word: /c/ /a/ /t/.'
+**10.** Sound boxes: 'Say sun slowly and push a counter for each sound.' Then: 'I'll say sounds, you say the word: /k/ /a/ /t/.'
 - *You need:* sound boxes, counters
 - *Your child:* Segments and blends three sounds.
 - *Answer:* /s/ /u/ /n/ (3 counters); cat.

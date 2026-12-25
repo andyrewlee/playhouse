@@ -81,66 +81,89 @@
       {
         "type": "choose",
         "say": "A class has 12 girls and 15 boys. What is the ratio of boys to girls?",
-        "options": [{"text": "12:15"}, {"text": "15:12"}, {"text": "15:27"}],
-        "answer": 1,
+        "options": [{"text": "12:15"}, {"text": "15:27"}, {"text": "15:12"}, {"text": "12:27"}],
+        "answer": 2,
         "hints": [
           "Which group is named first in the question, boys or girls?",
-          "The first number in a ratio goes with the first thing named. How many boys are there?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "In a bird house, the ratio of wings to beaks is 2:1. Which sentence means the same thing?",
-        "options": [{"text": "For every 2 wings there is 1 beak."}, {"text": "For every 2 beaks there is 1 wing."}, {"text": "There are exactly 2 wings and 1 beak in the whole bird house."}],
-        "answer": 0,
-        "hints": [
-          "Which comes first in the ratio, wings or beaks?",
-          "A ratio tells how the amounts go together, not how many there are in all. How many wings go with each beak?"
+          "Is the question about one group and the other group, or about one group and the whole class?"
         ]
       },
       {
         "type": "sort",
-        "say": "A bag has 5 red marbles and 3 blue marbles. Is each ratio part to part, or part to whole?",
-        "bins": [{"text": "Part to part"}, {"text": "Part to whole"}],
+        "say": "A bag has 5 red marbles and 3 blue marbles, and nothing else. What does each ratio compare?",
+        "bins": [{"text": "Part to part"}, {"text": "Part to whole"}, {"text": "Not a ratio of this bag"}],
         "items": [
-          {"text": "red to blue, 5:3", "bin": 0},
-          {"text": "red to all marbles, 5:8", "bin": 1},
-          {"text": "blue to red, 3:5", "bin": 0},
-          {"text": "blue to all marbles, 3:8", "bin": 1}
+          {"text": "5:3", "bin": 0},
+          {"text": "3:8", "bin": 1},
+          {"text": "3:5", "bin": 0},
+          {"text": "5:8", "bin": 1},
+          {"text": "8:2", "bin": 2},
+          {"text": "5:5", "bin": 2}
         ],
         "hints": [
-          "Does the ratio compare one color to the other color, or one color to the whole bag?",
-          "How many marbles are in the whole bag? A ratio that uses that number compares a part to the whole."
+          "What are the only amounts in this bag: how many red, how many blue, and how many in all?",
+          "For each ratio, name what each number counts. Is one of the numbers the whole bag?"
         ]
       },
       {
         "type": "choose",
-        "say": "A team won 8 games and lost 5. There were no ties. What is the ratio of wins to games played?",
-        "options": [{"text": "8:5"}, {"text": "5:13"}, {"text": "8:13"}],
-        "answer": 2,
+        "say": "A team won 8 games, lost 5 and tied 2. What is the ratio of wins to games played?",
+        "options": [{"text": "8:5"}, {"text": "8:13"}, {"text": "8:7"}, {"text": "8:15"}, {"text": "15:8"}],
+        "answer": 3,
         "hints": [
-          "How many games did the team play in all?",
-          "Wins go first. Then which number stands for all the games?"
+          "Which games count as games played?",
+          "Did you count the ties? They were played too."
         ]
       },
       {
         "type": "choose",
-        "say": "A juice is 1 cup of orange juice to 4 cups of water. Tom says the ratio of water to juice is 1:4. Is Tom right?",
-        "options": [{"text": "Yes. The numbers are the same, so the order doesn't matter."}, {"text": "No. Water to juice is 4:1, because water is named first."}, {"text": "No. Water to juice is 4:5."}],
+        "say": "In a bird house, the ratio of wings to beaks is 2:1. Choose every sentence that must be true.",
+        "options": [
+          {"text": "For every 2 wings there is 1 beak."},
+          {"text": "For every 2 beaks there is 1 wing."},
+          {"text": "The bird house has exactly 2 wings."},
+          {"text": "If there are 6 beaks, there are 12 wings."},
+          {"text": "There are 2 more wings than beaks."}
+        ],
+        "answer": [0, 3],
+        "hints": [
+          "A ratio tells how two amounts go together. Does it tell how many there are in all?",
+          "Try it with 3 birds. How many wings and beaks are there, and which sentences still fit?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A box has 10 blue pens and 15 black pens. Finish the sentence: for every 2 blue pens there are how many black pens?",
+        "options": [{"text": "7"}, {"text": "3"}, {"text": "5"}, {"text": "1"}, {"text": "12"}],
         "answer": 1,
         "hints": [
-          "Which is named first in 'water to juice'? How many cups of water are there?",
-          "Does 1:4 say 1 cup of water for every 4 cups of juice, or the other way round?"
+          "If you make packs with 2 blue pens in each, how many packs can you make?",
+          "Share the 15 black pens equally among those packs. How many go in each?"
         ]
       },
       {
         "type": "choose",
-        "say": "A box has 10 blue pens and 15 black pens. Which sentence gives the same ratio of blue pens to black pens with smaller numbers?",
-        "options": [{"text": "For every 2 blue pens there are 3 black pens."}, {"text": "For every 3 blue pens there are 2 black pens."}, {"text": "For every 5 blue pens there are 10 black pens."}],
-        "answer": 0,
+        "say": "A drink is 1 cup of orange juice to 4 cups of water. Tom says, \"The ratio of juice to the whole drink is 1:4.\" What did Tom do?",
+        "options": [
+          {"text": "Nothing wrong. That is the ratio."},
+          {"text": "He put the numbers in the wrong order. It is 4:1."},
+          {"text": "He compared juice to water. It should be 1:5."},
+          {"text": "He added wrong. It should be 1:3."}
+        ],
+        "answer": 2,
         "hints": [
-          "Can you split all the pens into equal groups, each with the same mix of blue and black?",
-          "10 and 15 both split into 5 equal groups. How many of each color is in one group?"
+          "What does the 4 count in this drink?",
+          "How many cups are in the whole drink, once the juice is poured in?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The ratio of cats to dogs at a shelter is 3:4. Which of these could be the number of cats and dogs in all?",
+        "options": [{"text": "12"}, {"text": "20"}, {"text": "21"}, {"text": "25"}],
+        "answer": 2,
+        "hints": [
+          "What is the smallest number of animals that fits the ratio?",
+          "The animals come in groups of 3 cats and 4 dogs. Which total can be made only of full groups?"
         ]
       },
       {

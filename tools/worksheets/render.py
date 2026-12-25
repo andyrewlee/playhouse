@@ -71,6 +71,7 @@ MARGIN_X = 0.6 * INCH
 TOP = PAGE_H - 0.5 * INCH
 FOOT_Y = 0.45 * INCH          # baseline of the lowest footer line
 FOOT_TOP = FOOT_Y + 26        # items stay above this
+POEM_SHORT = 20               # a poem of up to this many lines has every line numbered
 GUTTER = 30                   # room for the item number
 GAP = 14                      # space between items
 NOTE_PT = 9
@@ -1576,6 +1577,25 @@ def passage_paragraphs(md, it):
     return True, paras
 
 
+# a line that is all bold or all italic (a part title, a byline) is not a numbered paragraph
+UNCOUNTED = re.compile(r"\*\*[^*]+\*\*|\*[^*]+\*|_[^_]+_")
+
+
+def poem_lines(paras):
+    """How many lines the poem starting here has, up to the next `###` text; 0 when this text is not a poem.
+    A letter's two-line closing among its paragraphs doesn't make it one: every stanza keeps its line breaks."""
+    n = 0
+    for kind, text in paras:
+        if kind == "part":
+            break
+        if kind != "para" or UNCOUNTED.fullmatch(text.strip()):
+            continue
+        if "\n" not in text or re.match(r"(\u2022|\d+[.)])\s", text):
+            return 0
+        n += text.count("\n") + 1
+    return n
+
+
 def passage_blocks(it, md, w, g, code):
     ok, paras = passage_paragraphs(md, it)
     if not ok:
@@ -1586,10 +1606,12 @@ def passage_blocks(it, md, w, g, code):
     gut = size * 2.0 if numbered else 0     # room at the left for paragraph numbers
     pno = 0
     out = []
-    first = True
-    for kind, text in paras:
-        if kind == "part":                  # a new text starts its paragraph count again
+    # a poem numbers its lines, not its stanzas: every line when it is short, every fifth when it is long
+    poem = poem_lines(paras)
+    for k, (kind, text) in enumerate(paras):
+        if kind == "part":                  # a new text starts its count again
             pno = 0
+            poem = poem_lines(paras[k + 1:])
             kind = "head"
         if kind == "head":
             hs = size + 2
@@ -1612,28 +1634,37 @@ def passage_blocks(it, md, w, g, code):
             vh = vis_size(v, w, g)[1]
             out.append(Block(vh + size * 0.6, (lambda v: lambda c, x, top, w_: draw_vis(c, v, x, top, w_, g, COLOR[code]))(v), sep=False))
             continue
-        lines = wrap(text, size, w - gut, "Serif")
-        # a line that is all bold or all italic (a part title, a byline) is not a numbered paragraph
-        counts = not re.fullmatch(r"\*\*[^*]+\*\*|\*[^*]+\*|_[^_]+_", text.strip())
-        pno += 1 if counts else 0
+        counts = not UNCOUNTED.fullmatch(text.strip())
+        lines, labels = [], {}              # labels: {line on the page: its number in the margin}
+        if poem and counts:
+            every = 1 if poem <= POEM_SHORT else 5
+            for ln in text.split("\n"):
+                pno += 1
+                if pno % every == 0:
+                    labels[len(lines)] = str(pno)
+                lines += wrap(ln, size, w - gut, "Serif")
+        else:
+            lines = wrap(text, size, w - gut, "Serif")
+            if counts:
+                pno += 1
+                labels[0] = str(pno)
         # split a long paragraph into chunks of a few lines so it can break across pages
         for i in range(0, len(lines), 4):
             chunk = lines[i:i + 4]
             last = i + 4 >= len(lines)
             h = len(chunk) * size * 1.42 + (size * 0.5 if last else 0)
-            label = str(pno) if numbered and counts and i == 0 else None
+            marks = [labels.get(i + j) if numbered else None for j in range(len(chunk))]
 
-            def d(c, x, top, w_, chunk=chunk, label=label):
+            def d(c, x, top, w_, chunk=chunk, marks=marks):
                 y = top
-                for ln in chunk:
+                for ln, mark in zip(chunk, marks):
                     y -= size * 1.42
                     draw_line(c, ln, x + gut, y + size * 0.42, size, INK, "Serif")
-                if label:
-                    c.setFont("Sans-Bold", size - 2)
-                    c.setFillColor(SOFT)
-                    c.drawRightString(x + gut - size * 0.6, top - size * 1.42 + size * 0.42, label)
+                    if mark:
+                        c.setFont("Sans-Bold", size - 2)
+                        c.setFillColor(SOFT)
+                        c.drawRightString(x + gut - size * 0.6, y + size * 0.42, mark)
             out.append(Block(h, d, sep=False))
-        first = False
     if out:
         out[-1].sep = True
     return out

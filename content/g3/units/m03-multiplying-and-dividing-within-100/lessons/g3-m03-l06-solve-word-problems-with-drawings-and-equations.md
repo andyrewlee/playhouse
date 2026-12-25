@@ -51,7 +51,7 @@ About 10 minutes, once.
 
 **Do:** Your child draws one long bar, labels it 36 inches, splits it into parts and writes 4 in each part. Then they write an equation with a ?.
 
-**Say:** "Which number did we already know: the whole strip, the size of each piece or the number of pieces? Which one was the ??"
+**Say:** "Which number did we already know: the whole strip, the size of each piece or the number of pieces? What does the ? stand for?"
 
 **Your child:** "We knew the whole and the size. The ? is how many pieces. 36 ÷ 4 = ?, or 4 × ? = 36. It's 9." Ask for the answer sentence: "There are 9 pieces." Then "What equation would tell us how much ribbon 10 balloons need?" (10 × 4 = 40 inches.)
 

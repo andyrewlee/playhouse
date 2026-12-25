@@ -406,10 +406,19 @@ export const Stage = Mount.makeStream(
 						else el.style.visibility = "hidden"
 					})
 				}
+				// The button that was pressed may be gone: the one that started the game, or an answer.
+				// The game itself has the keyboard then, one Tab from the first thing to press.
+				let inGame = true
+				const keepFocus = () => {
+					const active = document.activeElement
+					if (active !== null && active !== document.body) inGame = node.contains(active)
+					else if (inGame) node.focus({ preventScroll: true })
+				}
 				let before = performance.now()
 				let frame = 0
 				const tick = (now: number) => {
 					frame = requestAnimationFrame(tick)
+					keepFocus()
 					const dt = Math.max(0, (now - before) / 1000)
 					before = now
 					const time = now / 1000
