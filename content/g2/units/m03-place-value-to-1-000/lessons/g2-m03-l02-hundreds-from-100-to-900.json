@@ -64,7 +64,7 @@
           {"type": "choice", "text": "Which is 2 hundreds? Circle it.", "choices": ["2", "20", "200"]},
           {"type": "problem", "text": "Missing hundreds: 100, 200, ___, 400, ___, 600", "answer": "none"},
           {"type": "problem", "text": "How many tens are in 100?", "answer": "box"},
-          {"type": "problem", "text": "Four dollars is 400 cents. How many dimes is that?", "answer": "box"},
+          {"type": "problem", "text": "Four dollars is 400 cents. A dime is 10 cents. How many dimes is that?", "answer": "box"},
           {"type": "problem", "text": "Ellie has 7 boxes of 100 stickers. How many stickers?", "answer": "box"},
           {"type": "problem", "text": "Kai wrote three hundred as 3100. What would you tell Kai?", "answer": "lines", "lines": 2}
         ]
