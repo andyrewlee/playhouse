@@ -776,7 +776,7 @@
 	}
 	/* A graph to read above answers has the room there is on a tablet. */
 	@media (min-width: 700px) {
-		.sp:has(.sp-n4, .sp-n5, .sp-n6):not(:has(.sp-model, .sp-bins)) .sp-look .pic > .pic-model {
+		.sp:has(.sp-n4, .sp-n5, .sp-n6):not(:has(.sp-model, .sp-bins, .sp-slots)) .sp-look .pic > .pic-model {
 			max-height: 32vh;
 		}
 	}
