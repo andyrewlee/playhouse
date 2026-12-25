@@ -83,16 +83,19 @@ export function sayableSound(sound: string): string | undefined {
  * Unknown sounds and plain text are left alone.
  */
 export function speakableSounds(text: string): string {
-	return text
-		.replace(
-			/\/([a-zāēīōū_]{1,3})\//gi,
-			(whole, sound: string) => sayableSound(sound) ?? whole.replace(/\//g, "").replace(/_/g, " "),
-		)
-		.replace(/ ?_+ ?/g, " blank ")
-		.replace(/blank (?=[.,?!;:])/g, "blank")
-		// The small figures in H₂O are read as the plain ones, which every voice knows.
-		.replace(/[₀-₉]/g, (d) => String(d.charCodeAt(0) - 0x2080))
-		.trim()
+	return (
+		text
+			.replace(
+				/\/([a-zāēīōū_]{1,3})\//gi,
+				(whole, sound: string) =>
+					sayableSound(sound) ?? whole.replace(/\//g, "").replace(/_/g, " "),
+			)
+			.replace(/ ?_+ ?/g, " blank ")
+			.replace(/blank (?=[.,?!;:])/g, "blank")
+			// The small figures in H₂O are read as the plain ones, which every voice knows.
+			.replace(/[₀-₉]/g, (d) => String(d.charCodeAt(0) - 0x2080))
+			.trim()
+	)
 }
 
 /** The /x/ sound tokens in a line, in order ("Blend /p/ /a/ /t/" gives ["p", "a", "t"]). */

@@ -42,12 +42,10 @@ export const KnownUnit = Html.component({
 		ClickedKnown: ($, { unit }) => {
 			const { today } = $.props
 			const checks = toTry($.reads, today).find((u) => u.unit === unit)?.checks ?? []
-			return checks
-				.filter((s) => !$.reads.log.some((e) => e.key === s.key && !e.off))
-				.reduce(
-					(next, s) => next.run(ToggleLog.set({ day: today, key: s.key, minutes: s.minutes })),
-					$.set(null),
-				)
+			const open = checks.filter((s) => !$.reads.log.some((e) => e.key === s.key && !e.off))
+			return $.run(
+				...open.map((s) => ToggleLog.set({ day: today, key: s.key, minutes: s.minutes })),
+			)
 		},
 	},
 	view: (h) =>
