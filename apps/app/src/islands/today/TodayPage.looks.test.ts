@@ -17,7 +17,7 @@ const NOW = new Date().toISOString()
 
 const role = (kind: "button" | "link" | "group" | "region", name: string) =>
 	HtmlLocator.role(kind, { name })
-const TEN = Locator.text("When you have ten minutes")
+const TEN = Locator.text("When you have ten minutes: ")
 const card = role("region", "For you: is your child keeping up?")
 const first = levelTracks("g1").find((t) => t.id === "math")!.steps[0]!
 
@@ -59,6 +59,30 @@ describe("the quick looks on Today", () => {
 				yield* play.click(role("button", "That line has moved up"))
 				expect(saved()).toBe("emerging")
 				yield* play.expect(guide).toBeAbsent()
+			}).pipe(Effect.provide(open(registry)), Effect.scoped),
+		)
+	})
+
+	test("a look that is up shows above the list, one subject at a time, until both are marked", async () => {
+		const registry = family()
+		await Effect.runPromise(
+			Effect.gen(function* () {
+				const play = yield* HtmlPlay.make(TodayPage, { now: NOW, screenMs: 0 })
+				const reading = role("link", "the fall reading look")
+				const math = role("link", "the fall number look")
+				yield* play.expect(reading).toHaveAttribute("href", "#/level/g1?at=quick-looks")
+				yield* play.expect(math).toBeAbsent()
+				yield* play.click(TEN)
+				const mark = (what: string) =>
+					Locator.inside(
+						role("group", `Fall look: ${what}, the lowest line`),
+						role("button", "On the way"),
+					)
+				yield* play.click(mark("reading"))
+				yield* play.expect(reading).toBeAbsent()
+				yield* play.expect(math).toExist()
+				yield* play.click(mark("numbers"))
+				yield* play.expect(math).toBeAbsent()
 			}).pipe(Effect.provide(open(registry)), Effect.scoped),
 		)
 	})

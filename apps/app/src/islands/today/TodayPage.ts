@@ -4,8 +4,8 @@
  * open, with its buttons and what it needs; the rest are one line each. Then what to read tonight for
  * tomorrow. Everything that can wait is behind two closed lines, each saying what is in it: what is worth
  * ten minutes (a look, a step back, reviews, questions to ask again), and the week. At most one note stands
- * above the list. A new thing for the grown-up goes behind one of the two lines, unless it is about safety
- * or has to be known before school starts today.
+ * above the list: how to start, a low look, then a quick look that is up. A new thing for the grown-up goes
+ * behind one of the two lines, unless it is about safety or has to be known before school starts today.
  * On a first visit it opens with a welcome that picks a level by the child's age. The list comes from
  * the school-year planner (parent/year.ts), and ticking it keeps the school record (engine/log.ts).
  *
@@ -68,7 +68,14 @@ import {
 	type SchoolDay,
 } from "../../parent/year"
 import { levelForAge, setupAges } from "../../parent/placement"
-import { lookCheck, lookOf, looksUp, skipLooks } from "../../parent/quickLooks"
+import {
+	lookCheck,
+	lookOf,
+	looksUp,
+	lookStatus,
+	skipLooks,
+	type Look,
+} from "../../parent/quickLooks"
 import { askAgainToday, type AskAgain } from "../../parent/questions"
 import { reviewGame, reviewedOn } from "../../parent/review"
 import { stepBacks } from "../../parent/stepback"
@@ -358,23 +365,6 @@ export const TodayPageNoDeps = Html.component({
 			{ reading: setup.subjects?.english ?? level, math: setup.subjects?.math ?? level },
 			(look) => TodayPageMessage.MarkedLook({ look: look.id, status: "emerging" }),
 		).filter((n) => n !== null)
-		// One note above the list, the most important first.
-		const note =
-			setup.age && log.length + attempts.length + Object.keys(played).length === 0
-				? JustStarted(h, level, setup.age, setup.placedOn !== undefined)
-				: slow.length > 0
-					? slow
-					: // Halfway through Grade 8 there is still time to choose what comes next.
-						level === "g8" && g.total > 0 && g.done * 5 >= g.total * 2
-						? sx(h.div, undefined, ps.header).children(
-								Callout(h, { tone: "info", title: "What comes after Grade 8?" }, [
-									"High school choices are made this winter and spring. ",
-									h.a
-										.attr("href", "#/level/g8?at=after-grade-8")
-										.children("Your choices, and what to do now"),
-								]).attr("role", "note"),
-							)
-						: null
 		const looks =
 			off === undefined
 				? looksUp(
@@ -383,6 +373,26 @@ export const TodayPageNoDeps = Html.component({
 						today,
 					)
 				: []
+		const look = looks.find((l) => lookStatus(h.reads.progress, l) === undefined)
+		// One note above the list, the most important first.
+		const note =
+			setup.age && log.length + attempts.length + Object.keys(played).length === 0
+				? JustStarted(h, level, setup.age, setup.placedOn !== undefined)
+				: slow.length > 0
+					? slow
+					: look
+						? LookUp(h, look)
+						: // Halfway through Grade 8 there is still time to choose what comes next.
+							level === "g8" && g.total > 0 && g.done * 5 >= g.total * 2
+							? sx(h.div, undefined, ps.header).children(
+									Callout(h, { tone: "info", title: "What comes after Grade 8?" }, [
+										"High school choices are made this winter and spring. ",
+										h.a
+											.attr("href", "#/level/g8?at=after-grade-8")
+											.children("Your choices, and what to do now"),
+									]).attr("role", "note"),
+								)
+							: null
 		const back = stepBacks(plan, attempts, today)
 		const again = askAgainToday(played, attempts, today, { name })
 		// Lessons practised inside a harder lesson can wait (hidden review, engine/review.ts).
@@ -549,6 +559,18 @@ export const TodayPageNoDeps = Html.component({
 		)
 	},
 })
+
+/** A quick look is up: it finds a child who is falling behind, so it isn't left behind a closed line. */
+const LookUp = (h: H, look: Look) =>
+	sx(h.div, undefined, ps.header).children(
+		Callout(h, { tone: "info" }, [
+			"Is your child keeping up? Take a few minutes for ",
+			h.a
+				.attr("href", `#/level/${look.level}?at=quick-looks`)
+				.children(`the ${look.season} ${look.part === "math" ? "number" : "reading"} look`),
+			', then mark it below, under "When you have ten minutes".',
+		]).attr("role", "note"),
+	)
 
 /** "1 review", "3 reviews" */
 const count = (n: number, what: string): string => `${n} ${what}${n === 1 ? "" : "s"}`
