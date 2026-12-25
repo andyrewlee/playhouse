@@ -141,7 +141,7 @@ Tell your child that a pretend computer read 50 sentences that start "peanut but
 4. "A spinner with four colors was spun 400 times: 98, 105, 101 and 96 times. Do the colors seem equally likely?" **Answer:** Yes. Each count is close to 100, a quarter of 400.
 5. Bonus: "Why might two families tossing the same kind of cup get different models?" **Answer:** Chance variability, different tossing styles or surfaces, and different numbers of trials.
 
-**Mastery:** 3 of 4 correct, with each answer backed by the data.
+**Mastery:** 3 of 4 correct, with each answer backed by the data. If not yet, write "out of how many trials?" over the column, fill it in, and add the chances: they must make 1. Play Landing Draft and make one new model from it.
 
 ## Hands-on activities
 

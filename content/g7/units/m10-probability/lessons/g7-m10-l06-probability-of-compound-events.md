@@ -137,7 +137,7 @@ Your child turns the tree for three flips into codes: HHH is 111, HHT is 110, an
 4. "You flip a coin three times. What is the probability of no heads at all?" **Answer:** 1/8
 5. Bonus: "You roll two number cubes. Is a sum of 6 or a sum of 8 more likely?" **Answer:** Neither: each has 5 of the 36 outcomes.
 
-**Mastery:** 3 of 4 correct, with the outcomes shown.
+**Mastery:** 3 of 4 correct, with the outcomes shown. If not yet, write the number of all the outcomes first: 4, 36, 12, 8. Then color or circle the ones that fit. Use cubes of two colors, play Bank or Bust and try again.
 
 ## Hands-on activities
 

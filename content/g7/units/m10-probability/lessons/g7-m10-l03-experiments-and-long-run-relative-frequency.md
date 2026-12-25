@@ -136,7 +136,7 @@ Write this log of 20 bottle flips, as if a phone app had recorded them: stand, f
 4. "Which gives a better estimate of a probability, 20 trials or 500 trials? Why?" **Answer:** 500 trials, because relative frequency settles down near the probability as the number of trials grows.
 5. Bonus: "You roll a number cube 600 times and get 290 sixes. What do you think about the cube?" **Answer:** It is probably not fair (weighted), since about 100 sixes are expected and 290 is far too many to be chance.
 
-**Mastery:** 3 of 4 correct, with predictions given as "about".
+**Mastery:** 3 of 4 correct, with predictions given as "about". If not yet, ask, "Out of how many in all?" and write that number first. Then roll a cube 30 times, guess the 6s, and compare. Play Call the Range and check again.
 
 ## Hands-on activities
 

@@ -138,7 +138,7 @@ Your child runs it by hand, writing each line it prints, in order, and counts th
 4. "You have 3 shirts and 4 hats. How many outfits of one shirt and one hat can you make?" **Answer:** 12
 5. Bonus: "You flip a coin three times. Which outcomes fit 'heads first and tails last'?" **Answer:** HHT and HTT
 
-**Mastery:** 3 of 4 correct, with no outcome missed or repeated.
+**Mastery:** 3 of 4 correct, with no outcome missed or repeated. If not yet, hold the first choice still and go through every second one, then change the first. Draw it as a tree and count the ends. Play Event Grab and ask again.
 
 ## Hands-on activities
 

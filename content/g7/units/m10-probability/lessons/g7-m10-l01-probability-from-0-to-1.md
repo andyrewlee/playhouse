@@ -134,7 +134,7 @@ Your child draws a flowchart that starts with "Read the probability p". Each dia
 4. "The chance that a game piece lands on a star is 0.35. What is the chance that it doesn't?" **Answer:** 0.65
 5. Bonus: "Name something at home whose probability is close to 1/2." **Answer:** Answers vary, such as a coin landing heads up or the next card from a shuffled stack of red and black cards being red.
 
-**Mastery:** 3 of 4 correct, with each answer explained in words.
+**Mastery:** 3 of 4 correct, with each answer explained in words. If not yet, write each chance as a decimal on a sticky note and stand on its place between 0 and 1. For item 4 ask, "What's left up to 1?" Play Chance Showdown this week.
 
 ## Hands-on activities
 

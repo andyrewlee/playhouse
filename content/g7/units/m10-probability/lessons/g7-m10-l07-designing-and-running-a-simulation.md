@@ -150,7 +150,7 @@ Then your child "calls" it by hand. TRIAL(2, 5) is Bao's 20% sword with 5 chests
 4. "In the sword simulation (digits 0 and 1 mean a sword), a trial of 5 chests reads 7, 4, 9, 1, 6. Is it a success?" **Answer:** Yes: the 1 is a sword.
 5. Bonus: "Why does a simulation need a slip put back after every draw?" **Answer:** So every draw has the same chance, just like every real chest or shot.
 
-**Mastery:** 3 of 4 correct, with the trial and the success named clearly.
+**Mastery:** 3 of 4 correct, with the trial and the success named clearly. If not yet, have your child write three lines before any draw: my tool, one trial, a success. Check that the tool's chance equals the real one. Play Tool Match and ask again.
 
 ## Hands-on activities
 

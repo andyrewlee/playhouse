@@ -139,7 +139,7 @@ Start small: a lock with a 1-digit code (0 to 9). Your child writes the sample s
 4. "The letter tiles B, O, O and K are in a bag. What is the probability of pulling an O?" **Answer:** 2/4 = 1/2
 5. Bonus: "Why isn't the chance of pulling a K equal to 1/3, since there are 3 different letters?" **Answer:** The 4 tiles are equally likely, not the 3 letters. K is 1 tile of 4, so 1/4.
 
-**Mastery:** 3 of 4 correct, with the outcomes listed or counted first.
+**Mastery:** 3 of 4 correct, with the outcomes listed or counted first. If not yet, make a slip or tile for every outcome, touch each one and count: all of them go on the bottom, the ones that fit on top. Play Word Bag Duel and ask again.
 
 ## Hands-on activities
 
