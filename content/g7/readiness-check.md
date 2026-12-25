@@ -189,29 +189,29 @@ These are written for this check, so you don't need any other books. Cutter's Wa
 
 ### The Last Mochila
 
-*Your child reads this story (items 60 to 63, 66 and 67, and it comes up again in items 103, 113, 114, 116, 117, 119, 120, 122 and 126). Part 1 is 533 words long and part 2 is 548. It is historical fiction, set in the fall of 1861 at a made-up Pony Express station in Nevada Territory.*
+*Your child reads this story (items 60 to 63, 66 and 67, and it comes up again in items 103, 113, 114, 116, 117, 119, 120, 122 and 126). Part 1 is about 620 words long and part 2 about 640. It is historical fiction, set in the fall of 1861 at a made-up Pony Express station in Nevada Territory.*
 
 #### Part 1: Nell
 
-The telegraph poles came across the flats in the first week of October, one every few hundred feet, marching toward our station like a line of thin gray soldiers. Every morning I climbed the corral fence to count the new ones. By Friday I could count thirty-one without turning my head.
+The telegraph poles came across the flats in the first week of October, one every few hundred feet, marching toward our station like a line of thin gray soldiers. Every morning I climbed the corral fence to count the new ones, and by Friday I could count thirty-one without turning my head.
 
 "Every pole they plant is a nail in our coffin," Pa said, and spat into the dust.
 
-Pa keeps Cutter's Wash Station for the Pony Express: one stone hut, one corral, six horses, and more alkali dust than a person could sweep out in a lifetime. When the wire reaches California, Pa says, news will cross the country in minutes, and nobody will pay good money to send a letter on a horse. Then the company won't need the station, or the horses, or us.
+Pa keeps Cutter's Wash Station for the Pony Express, which amounts to one stone hut, one corral, six horses, and more alkali dust than a person could sweep out in a lifetime. When the wire from the East meets the wire from California, Pa says, news will cross the country in minutes, and nobody will pay good money to send a letter on a horse. Then the company won't need the station, or the horses, or us.
 
-I didn't feel like a nail in a coffin. I felt like something enormous was coming toward us, and I wanted to see it. The line men let me hold a glass insulator, cool and green as creek water. One of them, a tall man named Mr. Abernathy, tapped out my name on a little brass key so I could hear it, a rattle of clicks as quick as rain on a tin roof. Lightning that could talk.
+I knew I ought to be as worried as he was, but I didn't feel like a nail in a coffin. I felt like something enormous was coming toward us, and I wanted to see it. The line men, who were glad of anybody to talk to after a month in the desert, let me hold a glass insulator, cool and green as creek water. One of them, a tall man named Mr. Abernathy, tapped out my name on a little brass key so that I could hear what I would sound like in New York: a rattle of clicks as quick as rain on a tin roof. Lightning that could talk.
 
 Wes Haddon didn't care about any of it. Wes is our rider from the east, seventeen years old and thin as a fence rail. Twice a week he gallops in, swings the mochila off his tired horse and onto a fresh one, and is gone again in two minutes, while I am still saying hello. Last week, when Mr. Abernathy waved to him from the top of a pole, Wes didn't even turn his head. He kicked his horse and rode straight past the poles as if they were gravestones. Proud, I thought. Too proud to look at the thing that's beating him.
 
-On Thursday afternoon the sky in the west turned the color of a bruise. By four o'clock the wind was screaming across the flats, and the dust came with it, so thick I could not see the corral from the door of the hut. Wes was due at half past four.
+On Thursday afternoon the sky in the west turned the color of a bruise. By four o'clock the wind was screaming across the flats, and it brought half the desert with it, so thick that from the door of the hut I could not see the corral, which is eleven steps away. Wes was due at half past four.
 
-Smoke was the fresh horse that day. She is a gray mare, the fastest we have and the most nervous, and when the storm hit she reared and kicked at the rails until I thought she would splinter them. Pa couldn't get near her. I could. I pulled an empty feed sack over her eyes, leaned my whole weight against her neck and hummed the song Ma used to sing, low and steady, until her trembling slowed.
+Smoke was the fresh horse that day. She is a gray mare, the fastest we have and the most nervous, and when the storm hit she reared and kicked at the rails until I thought she would splinter them. Pa couldn't get near her. I could. I pulled an empty feed sack over her eyes, leaned my whole weight against her neck and hummed the song Ma used to sing when the wind frightened me, low and steady, until her trembling slowed.
 
-That is how I was standing when Wes came out of the brown air like a ghost. His face was caked with dust, and his horse was blowing hard. He didn't say a word. He threw the mochila over Smoke's saddle, swung up and took the reins out of my hands.
+That is how I was standing when Wes came out of the brown air like a ghost. His face was caked with dust, and his horse was blowing so hard that I could hear it over the wind. He didn't say a word. He threw the mochila over Smoke's saddle, swung up and took the reins out of my hands.
 
 "You can't go out in this!" I shouted. "You'll lose the trail!"
 
-He looked down at me for one second. Then he pulled the sack off Smoke's eyes, turned her west, and the storm swallowed them both.
+He looked down at me for one second, and there was something in his face that I couldn't read, though I have thought about it a good deal since. Then he pulled the sack off Smoke's eyes, turned her west, and the storm swallowed them both.
 
 #### Part 2: Wes
 
@@ -219,23 +219,23 @@ Nell Tolliver thinks I hate the wire. I could see it in her face every time I ro
 
 The truth is, I couldn't stand to look at them. Every new pole was one less day I'd be a rider.
 
-I answered the advertisement in a Missouri newspaper the spring I turned sixteen. Wanted: young, skinny, wiry fellows, not over eighteen. Must be expert riders. Orphans preferred. I was every one of those things. Riding was the first work anybody ever paid me for, and the only thing I have ever been good at. So what does a rider do when the mail goes by lightning?
+I answered the advertisement in a Missouri newspaper the spring I turned sixteen. Wanted: young, skinny, wiry fellows, not over eighteen. Must be expert riders. Orphans preferred. I was every one of those things. Riding was the first work anybody ever paid me for, and the only thing I have ever been good at, and it had never entered my head that a whole kind of work could be finished before I was. So what does a rider do when the mail goes by lightning?
 
-Ten minutes west of Cutter's Wash, I found out what it means to be lost. The dust took the whole world: the sky, the ground, the ears of my own horse. Smoke stopped dead and shook under me. My heart was pounding so hard I could feel it in my teeth. I have ridden through snow up to a horse's chest and through nights so black I steered by the sound of a creek, but I had never been blind before.
+Ten minutes west of Cutter's Wash, I found out what it means to be lost. The dust took the whole world: the sky, the ground, the ears of my own horse. Smoke, who is afraid of nearly everything, finally had a good reason: she stopped dead and shook under me, and my heart was pounding so hard that I could feel it in my teeth. I have ridden through snow up to a horse's chest and through nights so black that I steered by the sound of a creek, but I had never been blind before.
 
-Then the wind dropped for half a breath, and I saw it. A pole. Gray and straight, ten feet off to my right. And past it, faint as a pencil line, another. The line men had set their poles beside the trail, because the trail was the easiest way to haul them.
+Then the wind dropped for half a breath, the way it will sometimes in the middle of the worst of a storm, and I saw it. A pole. Gray and straight, ten feet off to my right. And past it, faint as a pencil line, another. The line men had set their poles beside the trail, because the trail was the easiest way to haul them, and so the thing I had been refusing to look at for a month was the only thing in that whole desert that knew where I was going.
 
-So I rode from pole to pole, twelve miles to Willow Bend Station, counting them out loud the way Nell counts them from her fence. Two hundred and one. Two hundred and two. My voice was hoarse by the end. The thing that was taking my work away was the thing that brought me in alive.
+So I rode from pole to pole, twelve miles to Willow Bend Station, counting them out loud the way Nell counts them from her fence, because as long as I was counting I wasn't lost. Two hundred and one. Two hundred and two. My voice was hoarse by the end. The thing that was taking my work away was the thing that brought me in alive.
 
 I didn't tell anybody that. Not then.
 
-Two weeks later the news came the way all news would come from now on: down the wire. Mr. Abernathy read it off the clicks at the line camp and walked over to the station with his hat in his hand. The two ends of the line had met in Salt Lake City. The Pony Express was finished.
+Two weeks later the news came the way all news would come from now on: down the wire. Mr. Abernathy read it off the clicks at the line camp and walked over to the station with his hat in his hand, like a man coming to a funeral. The two ends of the line had met in Salt Lake City. The Pony Express was finished.
 
-Pa Tolliver shook my hand without a word. Nell stood by the corral gate, and for once she didn't say anything either. So I told her the truth. I told her I'd been scared of those poles for a month. I told her about the storm, and the counting, and how I'd said "two hundred and two" to a pole like it was an old friend. She laughed so hard she had to sit down in the dust, and then I was laughing too.
+Pa Tolliver shook my hand without a word. Nell stood by the corral gate, and for once she didn't say anything either. So I told her the truth, which was that I'd been scared of those poles for a month. I told her about the storm, and the counting, and how I'd said "two hundred and two" to a pole as if it were an old friend I had treated badly. She laughed so hard that she had to sit down in the dust, and then I was laughing too.
 
-Mr. Abernathy says the company needs men who know this country to ride the line and mend the wire when storms knock it down. I start on Monday. I'll still be riding. I'll just be riding beside the poles instead of past them.
+Mr. Abernathy says the company needs men who know this country to ride the line and mend the wire when storms knock it down. I start on Monday. I'll still be riding, only now I'll be riding beside the poles instead of past them.
 
-Pa let Nell keep the last mochila. She hung it on a nail by the door, all four pockets empty. I used to think that wire meant the end of everything I knew. Maybe it did. But a thing can be an ending and a road at the same time.
+Pa Tolliver let Nell keep the last mochila, and she hung it on a nail by the door, all four pockets empty. I used to think that wire meant the end of everything I knew. Maybe it did. But a thing can be an ending and a road at the same time.
 
 ### The Singing Wire
 

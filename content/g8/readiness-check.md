@@ -185,45 +185,45 @@ These are written for this check, so you don't need any other books. Mara, her g
 
 ### The Ceiling
 
-*Your child reads this story (items 56 to 61, and it comes up again in items 90, 99, 108 to 111, 115, 118, 120 and 122). Part 1 is 263 words long, part 2 is 304 and part 3 is 308.*
+*Your child reads this story (items 56 to 61, and it comes up again in items 90, 99, 108 to 111, 115, 118, 120 and 122). Part 1 is about 320 words long, part 2 about 390 and part 3 about 470.*
 
 #### Part 1: The Wings
 
-All winter, the kitchen table belonged to the glider. Grandpa Amos cut the ribs from balsa wood with a blade so sharp it whispered, and Mara pinned them along the plans, one every two inches, like the bones of a very light bird. When the frame was done, they covered the wings in thin orange film and shrank it tight with a heat gun until it drummed under a fingertip.
+All winter, the kitchen table belonged to the glider. Grandpa Amos cut the ribs from balsa wood with a blade so sharp it whispered, and Mara pinned them along the plans, one every two inches, like the bones of a very light bird. When the frame was finished, they stretched thin orange film over the wings and shrank it tight with a heat gun, until the whole glider drummed under a fingertip.
 
-"Your great-great-grandmother would have called this foolishness," Grandpa said. "In 1935 the wind took half her farm to Missouri. Nobody in this family has trusted the sky since."
+"Your great-great-grandmother would have called this foolishness," Grandpa said, holding a wing up to the lamp to look for wrinkles. "In 1935 the wind took half her farm to Missouri. Nobody in this family has trusted the sky since."
 
 "Until now," said Mara.
 
-"Until now," he agreed, but he said it the way he said "We'll see."
+"Until now," he agreed, but he said it the way other people's grandfathers said "We'll see."
 
-The Callis Soaring Day was the first Saturday in May. Pilots launched their gliders from the top of Pike Hill, the only hill for thirty miles, and the glider that stayed up longest won. The judges never bent one rule: the ceiling. A glider that rose above 400 feet was disqualified, because above that height it might drift into the path of the small planes from the county airport.
+The Callis Soaring Day was held on the first Saturday in May, when pilots carried their gliders to the top of Pike Hill, the only hill for thirty miles, and the one that stayed aloft longest won. The judges were generous about almost everything: late arrivals, patched wings, pilots so young that they had to stand on a crate to be seen. The one rule they never bent was the ceiling. A glider that rose above 400 feet was disqualified, however beautifully it was flying, because above that height it might drift into the path of the small planes from the county airport.
 
 "Here's my rule, and it's stricter than theirs," Grandpa said the night before the contest. He held up two fingers. "Don't fly too low over the shelterbelt, or the cottonwoods will grab it. And don't fly too high. Up there the sun gets in your eyes, and the moment you can't see it, it isn't yours anymore."
 
-Mara rolled her eyes. "I know, Grandpa."
+Mara, who had heard some version of this speech every evening since February, rolled her eyes. "I know, Grandpa."
 
 He went on as if she hadn't spoken. "Fly where I can see it."
 
 #### Part 2: The Thermal
 
-Saturday came up hot and still. By noon, the air above the plowed fields shimmered like water in a pan.
+Saturday came up hot and still, and by noon the air above the plowed fields shimmered like water in a pan.
 
-Mara launched on her third turn. The glider left her hand with a small hiss, dipped, caught itself and slid out over the hillside. She worked the sticks on the radio the way they had practiced, gently, as if she were stirring soup. Below her, the shelterbelt cast a long blue shadow. Above her, a hawk circled without moving its wings.
+Mara launched on her third turn. The glider left her hand with a small hiss, dipped, caught itself and slid out over the hillside, while she worked the sticks on the radio the way they had practiced, gently, as if she were stirring soup. Below her, the shelterbelt cast a long blue shadow across the wheat. Above her, a hawk circled without once moving its wings, as though it had been hung there on a thread.
 
-Then the glider found the hawk's secret. It shuddered, tipped one wing and began to climb in slow circles, up and up on a column of warm air rising off the fields. A thermal. Mara's heart climbed with it. The crowd on the hilltop murmured, then cheered.
+Then the glider found the hawk's secret. It shuddered, tipped one wing and began to climb in slow circles, up and up on a column of warm air rising off the fields. A thermal. Mara's heart climbed with it. The crowd on the hilltop, which had been politely murmuring over its sandwiches, fell silent, and then it began to cheer.
 
 "Grandpa, look!" she shouted. "It's going up by itself!"
 
-"I see it," Grandpa said quietly behind her. He was sitting in his folding chair with his hat pulled low.
+"I see it," Grandpa said quietly behind her. He was sitting in his folding chair with his hat pulled low, and his hands were clamped around its arms, although nobody noticed that until later.
 
-The timekeeper called out the minutes. Four. Five. Six. The glider shrank to a fingernail, then to a fleck of orange against the hot white sky. The altimeter on her screen read 340 feet. Then 360. Then 385.
+The timekeeper called out the minutes in a voice that grew less and less like a timekeeper's. Four. Five. Six. The glider shrank to a fingernail, then to a fleck of orange against the hot white sky. The altimeter on her screen read 340 feet, then 360, then 385.
 
-Turn out of it, said a voice in her head that sounded like Grandpa's. But the thermal felt like a hand under the wings, lifting, and nobody had ever stayed up seven minutes at Callis. Just a little more, she thought. Just to seven.
+Turn out of it, said a voice in her head that sounded remarkably like Grandpa's. She knew exactly how: ease the stick over, slip out through the side of the rising air and let the glider sink to where it belonged. But the thermal felt like a hand under the wings, lifting, and nobody had ever stayed up seven minutes at Callis. Just a little more, she thought. Just to seven.
 
 The screen read 410 when the sun swallowed the glider whole.
 
-She squinted. She shaded her eyes. She pushed the stick and pulled it, and nothing she could see happened, because she could not see anything at all. Somewhere up there, the bird she had built was flying without her.
+She squinted. She shaded her eyes. She pushed the stick and pulled it, and nothing she could see happened, because she could not see anything at all. Somewhere in all that brightness, the bird she had spent a winter building was flying without her.
 
 "Grandpa," she said, and her voice came out small. "Where is it?"
 
@@ -231,21 +231,23 @@ He didn't answer.
 
 #### Part 3: The Reservoir
 
-They found it at sunset, floating upside down in the shallow end of the Callis reservoir, a mile east of the hill. One wing had snapped where it met the body. The orange film had peeled back from the ribs like the skin of a sunburn.
+They found it at sunset, floating upside down in the shallow end of the Callis reservoir, a mile east of the hill. One wing had snapped where it met the body, and the orange film had peeled back from the ribs like the skin of a sunburn.
 
-Mara waded out and carried it to shore in both arms. She thought of the boy in the Greek myth whose wax wings melted when he flew too close to the sun. Nobody ever talked about what his father did next.
+Mara waded out and carried it to shore in both arms, and as the water ran out of the wings she thought of the boy in the Greek myth whose wax wings melted when he flew too close to the sun. It was always told as a story about the boy, and about what became of boys who didn't listen. Nobody ever talked about what his father did next.
 
-Grandpa Amos waited on the bank. He did not say I told you so. He did not say anything for a long time.
+Grandpa Amos was waiting on the bank. He did not say I told you so. For so long that the frogs forgot about them and started up again, he did not say anything.
 
 "I flew too high," Mara said finally. "You told me not to, and I did it anyway. I'm sorry."
 
-"I know about too high," he said. Then he took off his hat and turned it around and around in his hands. "I should have told you something before today. My eyes aren't what they were. The doctor says they'll get worse. I couldn't see your glider after the first minute, Mara. I haven't been able to see the hawks for a year."
+"I know about too high," he said. Then he took off his hat and turned it around and around in his hands, studying the brim as if the words he needed might be printed there. "I should have told you something before today. My eyes aren't what they were, and the doctor says they'll get worse. I couldn't see your glider after the first minute, Mara. I haven't been able to see the hawks for a year."
 
-She stared at him. "But you said you saw it."
+She stared at him. All spring he had tilted his head back beside her and nodded at the sky, and it had never occurred to her to wonder what he was nodding at. "But you said you saw it."
 
 "I wanted to," he said. "That's not the same thing."
 
-They sat on the bank while the sky went orange, then purple, then gray. Out on the water, a pair of ducks landed, skidded and folded their wings.
+Mara turned this over. All spring she had believed that his rule was about her, about how little he trusted her with something that mattered. It had not crossed her mind that a rule might be about the person who made it, or that the part of the sky where Grandpa Amos could see anything had been shrinking, a little every month, without his telling a soul.
+
+They sat on the bank, with the broken glider across both their laps, while the sky went orange, then purple, then gray. Out on the water, a pair of ducks landed, skidded and folded their wings, making it look like the easiest thing in the world.
 
 "We can fix the wing," Mara said at last. "And next time, I'll tell you where it is. Every turn. Like you're flying it too."
 

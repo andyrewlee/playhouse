@@ -183,7 +183,7 @@ These are written for this check, so you don't need any other books. The town of
 
 ### The Hum
 
-*Your child reads this story (items 61 to 66, and it comes up again in items 103 and 113). Chapter 1 is 327 words long and chapter 2 is 400.*
+*Your child reads this story (items 61 to 66, and it comes up again in items 103 and 113). Chapter 1 is about 410 words long and chapter 2 about 560.*
 
 #### Chapter 1: The Fortresses
 
@@ -193,49 +193,49 @@ The plan lasted four days.
 
 "Mrs. Whitcomb needs a helper at the Millrace Garden," Mom said on Friday, sliding a plate of toast across the table as if it were a contract. "Two mornings a week. You'll get some sun. You'll meet people."
 
-"I'll meet bees," I said. Everyone in Cedar Bend knew about the Bee Lady and her hives. I had seen them from the car: six white boxes lined up behind the garden fence, silent and square, like a row of fortresses.
+"I'll meet bees," I said. Everyone in Cedar Bend knew about the Bee Lady and her hives, and even I, who had lived there for less than a week and spoken to nobody outside my own family but the mail carrier, had seen them from the car: six white boxes lined up behind the garden fence, silent and square, like a row of fortresses.
 
-Mrs. Whitcomb turned out to be small and sunburned, with white hair stuffed under a straw hat and a voice like gravel. She handed me a pair of gloves and a bucket. "Weeds," she said, pointing at the bean rows. "The bees won't bother you if you don't bother them."
+Mrs. Whitcomb turned out to be small and sunburned, with white hair stuffed under a straw hat and a voice like gravel. Without asking how old I was or whether I liked my new town, she handed me a pair of gloves and a bucket. "Weeds," she said, pointing at the bean rows. "The bees won't bother you if you don't bother them."
 
-I picked the row farthest from the hives. All morning I yanked weeds and listened. The bees came and went from the boxes in a steady stream, and every time one zipped past my ear, my whole body went stiff. To me they were a cloud of tiny buzzing knives.
+I picked the row farthest from the hives, although it was also the row with the most weeds. All morning I yanked and listened. The bees came and went from the boxes in a steady stream, and every time one zipped past my ear, my whole body went stiff. Other people looked at them, I supposed, and thought of flowers and honey. To me they were a cloud of tiny buzzing knives.
 
-Mrs. Whitcomb, meanwhile, walked right up to the hives in a short-sleeved shirt. She lifted a lid, peered inside and hummed to herself, as calm as someone checking a pot of soup. Stubborn old woman, I thought. One day they're going to get her.
+Mrs. Whitcomb, meanwhile, walked right up to the hives in a short-sleeved shirt, as if nobody had ever told her what a bee was. She lifted a lid, peered inside and hummed to herself, as calm as someone checking a pot of soup. Stubborn old woman, I thought. One day they're going to get her.
 
-At noon she came over and looked at my pile of weeds. "Not bad," she said. "You missed a few by the clover."
+At noon she came over and studied my pile of weeds for what seemed like a very long time. "Not bad," she said. "You missed a few by the clover."
 
 "There are bees in the clover," I said.
 
-"There are bees everywhere," she said. "That's sort of the point." Then she walked off, and I was sure she thought I was a baby. Back at the house, I told Mom I wasn't going back.
+"There are bees everywhere," she said. "That's sort of the point." Then she walked off, and I was sure she thought I was a baby. Back at the house, I told Mom that I had tried it, that it hadn't worked, and that I wasn't going back.
 
 Mom only said, "Tuesday, nine o'clock."
 
 #### Chapter 2: The Swarm
 
-On Tuesday the garden was louder than I had ever heard it. The sound came from the big maple by the gate, a deep, rising roar, like a motor that wouldn't shut off.
+On Tuesday the garden was louder than I had ever heard it, and the sound, a deep, rising roar like a motor that wouldn't shut off, was coming from the big maple by the gate.
 
-Then I saw it. Hanging from a low branch was a dark lump the size of a football, and it was moving. Bees. Thousands of them, crawling over one another in a heap.
+Then I saw it. Hanging from a low branch was a dark lump the size of a football, and it was moving. Bees. Thousands of them, crawling over one another in a heap, so many that the branch had begun to sag under the weight.
 
 I backed up so fast I tripped over the bucket. "Mrs. Whitcomb!"
 
-She was already walking toward the tree, carrying an empty white box and a bedsheet. "A swarm," she said, and she sounded pleased. "More than half of hive three packed up with their old queen and left home this morning. They're resting here while their scouts look for a new place to live."
+She was already walking toward the tree, carrying an empty white box and a bedsheet. "A swarm," she said, and she sounded as pleased as if somebody had sent her a present. "More than half of hive three packed up with their old queen and left home this morning. They're resting here while their scouts look for a new place to live."
 
 "Aren't they angry?"
 
-"They're the gentlest bees you'll ever meet. They have no home to defend, and they filled their stomachs with honey before they left." She spread the sheet under the branch. "Hold the box for me, Wren. Right under the cluster."
+"They're the gentlest bees you'll ever meet. They have no home to defend, and they filled their stomachs with honey before they left." She spread the sheet under the branch, smoothing the corners as carefully as if she were making a bed for a guest. "Hold the box for me, Wren. Right under the cluster."
 
-I don't know why I did it. Maybe it was because she said my name as if she was sure I would. My hands shook so hard the box rattled. Mrs. Whitcomb grabbed the branch with both hands and gave it one sharp shake.
+I don't know why I did it. Maybe it was because she said my name as if she was sure I would, and in all the time we had been in Cedar Bend nobody had sounded sure of me, including me. My hands shook so hard the box rattled. Mrs. Whitcomb took hold of the branch, looked at me once to be certain I was ready, and gave it one sharp shake.
 
-The whole cluster dropped into the box with a soft thump, like a sack of wet sand. Bees boiled up over the edges. A few landed on my arms. I held my breath and waited for the knives.
+The whole cluster dropped into the box with a soft thump, like a sack of wet sand. I stood there holding it, because there was nothing else I could do, while bees boiled up over the edges and a few of them landed on my arms. I held my breath and waited for the knives.
 
-Nothing. They walked across my skin, light as eyelashes, and then flew off to join the others.
+Nothing. They walked across my skin, light as eyelashes, stopping here and there as though they were reading something written on it, and then flew off to join the others.
 
 "Look," Mrs. Whitcomb said, pointing at the opening of the box. Bees stood in a row there with their tails raised, fanning their wings. "They're calling the rest. They're telling them, Here. This is home now."
 
-By the end of the morning the swarm had moved in, and the air by the maple was quiet. I sat on the bench beside the new hive and listened to it hum. Up close, it didn't sound like a motor at all. It sounded like a kitchen full of people cooking dinner together.
+It took a long time for the last of them to believe it, but by the end of the morning the swarm had moved in, and the air by the maple was quiet. I sat on the bench beside the new hive and listened to it hum. From across the garden, on Friday, every hive had sounded to me like a warning that somebody ought to be taking seriously. Up close, it didn't sound like a motor at all. It sounded like a kitchen full of people cooking dinner together, with the door left open in case anyone was hungry.
 
 "Hive seven," said Mrs. Whitcomb, writing the number on the lid. "Want to help me check on them Friday?"
 
-I thought about my plan. Stay inside. Keep the door shut.
+I thought about my plan. Stay inside. Keep the door shut. It had been a good plan, and it would have worked perfectly, and I would never have met a soul.
 
 "Can I have a veil?" I asked.
 

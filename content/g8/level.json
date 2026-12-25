@@ -283,7 +283,7 @@
     {
       "id": "g8-ready-56",
       "prompt": "Give your child The Ceiling (in the readiness check guide). 'Read the whole story to yourself, then tell me in a minute or two what happens and what changes for Mara.' Then: 'Read me Part 2, from Then the glider found the hawk's secret to the end of the part.'",
-      "lookFor": "Reads the story alone in one go and retells it in order: Mara and Grandpa Amos build a glider, it climbs in a thermal past the 400 foot ceiling and is lost in the sun, they find it broken in the reservoir, and Grandpa Amos admits to failing eyesight. Reads Part 2 aloud with help on no more than three words, speeding up and slowing down with the action and letting the short sentences (Four. Five. Six.) land.",
+      "lookFor": "Reads the story alone in one go and retells it in order: Mara and Grandpa Amos build a glider, it climbs in a thermal past the 400 foot ceiling and is lost in the sun, they find it broken in the reservoir, and Grandpa Amos admits to failing eyesight. Reads Part 2 aloud with help on no more than four words, speeding up and slowing down with the action and letting the short sentences (Four. Five. Six.) land.",
       "ifNotYet": "Go back to Grade 8 unit R01, lesson 1 (Citing the strongest evidence for an analysis). Keep 30 minutes of reading for fun every day, and once a week read a short story together, taking turns aloud, and retell it to each other at the end.",
       "standards": [
         "RL.8.10"
@@ -301,7 +301,7 @@
     {
       "id": "g8-ready-58",
       "prompt": "'What is a theme of The Ceiling? Show how it grows through the beginning, middle and end, and how the setting and the characters help build it.' Then: 'Summarize the story in four or five sentences, with no opinions.'",
-      "lookFor": "A theme such as 'The limits people who love us set often come from their own losses' or 'Freedom is better shared than taken alone.' Beginning: Grandpa Amos's strict rule, 'Fly where I can see it.' Middle: the thermal and the record pull Mara past the ceiling, and the glider is lost. End: Grandpa Amos admits to failing eyesight, and they agree to fly 'Somewhere in the middle,' together. The flat Kansas setting, where the sky is huge and the one hill matters, and the family memory of the Dust Bowl help build it. A summary with the main events in order and no opinion words.",
+      "lookFor": "A theme such as 'The limits people who love us set often come from their own losses' or 'Freedom is better shared than taken alone.' Beginning: Grandpa Amos's strict rule, 'Fly where I can see it.' Middle: the thermal and the record pull Mara past the ceiling, and the glider is lost. End: Grandpa Amos admits to failing eyesight, Mara sees that the rule was never about a lack of trust, and they agree to fly 'Somewhere in the middle,' together. The flat Kansas setting, where the sky is huge and the one hill matters, and the family memory of the Dust Bowl help build it. A summary with the main events in order and no opinion words.",
       "ifNotYet": "Go back to unit R01, lesson 2 (How a theme grows through characters, setting and plot). Draw a three-part strip (beginning, middle, end) and write what the main character wants and learns in each part, then turn the last box into a sentence about life.",
       "standards": [
         "RL.8.2"
@@ -309,8 +309,8 @@
     },
     {
       "id": "g8-ready-59",
-      "prompt": "'What does Grandpa Amos's line I see it in Part 2 do for the story? Later, how does that same line lead to the conversation at the reservoir? What does Mara's Just to seven reveal about Mara?'",
-      "lookFor": "In Part 2 the line lets Mara believe Grandpa Amos is watching and keeps the action going; at the reservoir Mara says 'But you said you saw it,' which leads Grandpa Amos to admit to failing eyesight. That moment leads to the decision to fly together, with Mara calling out every turn. 'Just to seven' reveals that Mara is ambitious and is bargaining, knowing the risk.",
+      "prompt": "'What does Grandpa Amos's line I see it in Part 2 do for the story? Later, how does that same line lead to the conversation at the reservoir? What does Mara's Just to seven reveal about Mara? By the end, how has Mara's understanding of the rule changed?'",
+      "lookFor": "In Part 2 the line lets Mara believe Grandpa Amos is watching and keeps the action going; at the reservoir, when Grandpa Amos admits to failing eyesight, Mara throws the line back ('But you said you saw it'), and the answer, 'I wanted to,' shows how hard it was to tell the truth. That moment leads to the decision to fly together, with Mara calling out every turn. 'Just to seven' reveals that Mara is ambitious and is bargaining, knowing the risk. At first Mara takes the rule for a lack of trust; by the end Mara sees that it was about what Grandpa Amos could no longer see. Three of the four parts, with words from the story, is Got it.",
       "ifNotYet": "Go back to unit R01, lesson 3 (Lines and moments that move a story forward). Pick one line of dialogue in a story you are reading and ask three questions: What happens because of it? What does it show about the speaker? What does someone decide because of it?",
       "standards": [
         "RL.8.3"
