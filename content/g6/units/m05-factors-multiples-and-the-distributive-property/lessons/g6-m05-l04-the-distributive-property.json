@@ -168,18 +168,18 @@
       },
       {
         "type": "choose",
-        "say": "Run it backward. Which is the same as 36 + 8?",
+        "say": "Run it backward. Which is the same as 45 + 10?",
         "options": [
-          {"text": "4 × (9 + 8)"},
-          {"text": "4 × (9 + 2)"},
-          {"text": "4 + (9 + 2)"},
-          {"text": "4 × (32 + 4)"},
-          {"text": "9 × (4 + 8)"}
+          {"text": "5 × (9 + 10)"},
+          {"text": "5 × (9 + 2)"},
+          {"text": "5 + (9 + 2)"},
+          {"text": "5 × (40 + 5)"},
+          {"text": "9 × (5 + 10)"}
         ],
         "answer": 1,
         "hints": [
-          "4 times what is 36? 4 times what is 8?",
-          "Work out your choice. Is it equal to 36 + 8?"
+          "5 times what is 45? 5 times what is 10?",
+          "Work out your choice. Is it equal to 45 + 10?"
         ]
       },
       {

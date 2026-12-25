@@ -83,36 +83,48 @@
       {"type": "show", "say": "3/4 cup of rice fills 2/3 of a jar. Cut the jar into 3 equal parts. 2 parts hold 3/4 cup, so 1 part holds 3/8 cup and the whole jar holds 9/8 cups.", "show": [{"text": "(3/4) ÷ (2/3)"}, {"text": "= 9/8 = 1 1/8"}]},
       {
         "type": "choose",
-        "say": "3/4 cup of rice fills 2/3 of a jar. Which picture fits the story?",
+        "say": "3/5 cup of oats fills 3/4 of a jar. Which picture fits the story?",
         "options": [
-          {"text": "A bar in 3 equal parts, with 2 parts together marked 3/4 cup"},
-          {"text": "A bar in 4 equal parts, with 3 parts together marked 2/3 cup"},
-          {"text": "A bar in 3 equal parts, with each part marked 3/4 cup"},
-          {"text": "A bar in 2 equal parts, with the whole bar marked 3/4 cup"}
+          {"text": "A bar in 4 equal parts, with 3 parts together marked 3/5 cup"},
+          {"text": "A bar in 5 equal parts, with 3 parts together marked 3/4 cup"},
+          {"text": "A bar in 4 equal parts, with each part marked 3/5 cup"},
+          {"text": "A bar in 3 equal parts, with the whole bar marked 3/5 cup"}
         ],
         "answer": 0,
         "hints": [
-          "The jar is the whole. How many equal parts does 2/3 of a jar cut it into?",
-          "Is 3/4 cup in the whole jar, in one part or in two parts?"
+          "The jar is the whole. How many equal parts does 3/4 of a jar cut it into?",
+          "Is 3/5 cup in the whole jar, in one part or in three parts?"
         ]
       },
       {
         "type": "choose",
-        "say": "2 of the jar's 3 equal parts hold 3/4 cup together. How much does 1 part hold?",
-        "options": [{"text": "1/4 cup"}, {"text": "3/8 cup"}, {"text": "1/2 cup"}, {"text": "3/4 cup"}, {"text": "1 1/2 cups"}],
+        "say": "3 of the jar's 4 equal parts hold 3/5 cup together. How much does 1 part hold?",
+        "options": [
+          {"text": "3/20 cup"},
+          {"text": "1/5 cup"},
+          {"text": "1/4 cup"},
+          {"text": "3/5 cup"},
+          {"text": "1 4/5 cups"}
+        ],
         "answer": 1,
         "hints": [
-          "Is 1 part half of what 2 parts hold, or a third of it?",
-          "3/4 is the same as how many eighths? Share those between 2 parts."
+          "Is 1 part a third of what 3 parts hold, or a fourth of it?",
+          "3/5 is 3 fifths. Share those among 3 parts."
         ]
       },
       {
         "type": "choose",
-        "say": "So how much does the whole jar hold?",
-        "options": [{"text": "1/2 cup"}, {"text": "3/4 cup"}, {"text": "1 cup"}, {"text": "1 1/8 cups"}, {"text": "2 1/4 cups"}],
-        "answer": 3,
+        "say": "3/5 cup of oats fills 3/4 of a jar. How much does the whole jar hold?",
+        "options": [
+          {"text": "9/20 cup"},
+          {"text": "3/5 cup"},
+          {"text": "4/5 cup"},
+          {"text": "1 cup"},
+          {"text": "2 2/5 cups"}
+        ],
+        "answer": 2,
         "hints": [
-          "Must the whole jar hold more than 3/4 cup, or less?",
+          "Must the whole jar hold more than 3/5 cup, or less?",
           "You know what 1 part holds. How many parts make the whole jar?"
         ]
       },

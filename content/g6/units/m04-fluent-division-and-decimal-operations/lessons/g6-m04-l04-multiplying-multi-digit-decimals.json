@@ -81,23 +81,23 @@
       {
         "type": "equation",
         "say": "First multiply as if the decimals were whole numbers.",
-        "a": 36,
-        "b": 24,
+        "a": 27,
+        "b": 34,
         "op": "×",
-        "options": [216, 744, 854, 864, 884],
-        "answer": 864,
+        "options": [189, 818, 908, 918, 938],
+        "answer": 918,
         "hints": [
-          "Break it up: what is 36 × 20? What is 36 × 4?",
-          "Did you count the 2 as 2 tens? Put the two parts together."
+          "Break it up: what is 27 × 30? What is 27 × 4?",
+          "Did you count the 3 as 3 tens? Put the two parts together."
         ]
       },
       {
         "type": "choose",
-        "say": "So what is 3.6 × 2.4?",
-        "options": [{"text": "0.864"}, {"text": "8.64"}, {"text": "86.4"}, {"text": "864"}],
+        "say": "27 × 34 = 918. So what is 2.7 × 3.4?",
+        "options": [{"text": "0.918"}, {"text": "9.18"}, {"text": "91.8"}, {"text": "918"}],
         "answer": 1,
         "hints": [
-          "3.6 is about 4 and 2.4 is about 2. About how big is the product?",
+          "2.7 is about 3 and 3.4 is about 3. About how big is the product?",
           "Tenths times tenths make which place? How many decimal places is that?"
         ]
       },

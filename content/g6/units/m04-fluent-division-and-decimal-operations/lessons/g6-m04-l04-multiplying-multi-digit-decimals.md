@@ -92,7 +92,7 @@ Copy these onto grid paper. Your child estimates first, multiplies, places the d
 
 **Answer key:** 1. 0.56. 2. 21.2 kg. 3. 3.9 square meters (26 × 15 = 390, 2 places: 3.90). 4. 0.027. 5. $53.25 (142 × 375 = 53,250, 3 places: 53.250). 6. 15.2 (608 × 25 = 15,200, 3 places: 15.200). 7. 1.884. 8. 30.12 (1,255 × 24 = 30,120, 3 places: 30.120). 9. $30.43 (895 × 34 = 30,430, 3 places: 30.430; estimate 9 × 3 = 27). 10. No. 0.5 × 0.5 = 0.25, half of a half. Bao counted only 1 decimal place instead of 2, and 2.5 is more than either factor, which can't happen when both are less than 1.
 
-The app game (about 8 minutes) goes in the same order as today: first 36 × 24, then where the point goes in 3.6 × 2.4. Before each choice, have your child say an estimate out loud.
+The app game (about 8 minutes) goes in the same order as today: first a whole-number product, then where the point goes in the decimal one. Before each choice, have your child say an estimate out loud.
 
 ## If your child needs more support
 

@@ -92,7 +92,7 @@
       },
       {
         "type": "choose",
-        "say": "A straw frame is 7 inches by 5 inches. You push the top over until the frame is only 3 inches tall. What happens?",
+        "say": "A straw frame is 7 inches long and 5 inches tall. You push the top over until the frame is only 3 inches tall. What happens?",
         "options": [
           {"text": "The area stays 35, because no straw got shorter."},
           {"text": "The area drops to 21, because the height is now 3."},
@@ -123,13 +123,16 @@
         ]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "A parallelogram has an area of 84 square feet and a base of 14 feet. What is its height in feet?",
-        "a": 84,
-        "b": 14,
-        "op": "÷",
-        "options": [5, 6, 7, 70, 98],
-        "answer": 6,
+        "options": [
+          {"text": "5 feet"},
+          {"text": "6 feet"},
+          {"text": "7 feet"},
+          {"text": "70 feet"},
+          {"text": "98 feet"}
+        ],
+        "answer": 1,
         "hints": [
           "You know the area and the base. What times 14 makes the area?",
           "Five 14s make 70. How much is left to reach 84?"

@@ -117,12 +117,12 @@
       },
       {
         "type": "choose",
-        "say": "A ribbon is 3 yards long. You cut it into pieces that are 3/4 yard long. How many pieces, and which equation shows it?",
+        "say": "A ribbon is 3 yards long. You cut it into pieces that are 3/8 yard long. How many pieces, and which equation shows it?",
         "options": [
-          {"text": "(3/4) ÷ 3 = 1/4"},
-          {"text": "3 × (3/4) = 2 1/4"},
-          {"text": "3 - (3/4) = 2 1/4"},
-          {"text": "3 ÷ (3/4) = 4"}
+          {"text": "(3/8) ÷ 3 = 1/8"},
+          {"text": "3 × (3/8) = 1 1/8"},
+          {"text": "3 - (3/8) = 2 5/8"},
+          {"text": "3 ÷ (3/8) = 8"}
         ],
         "answer": 3,
         "hints": [

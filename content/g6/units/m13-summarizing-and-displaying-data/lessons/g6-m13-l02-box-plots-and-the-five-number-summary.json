@@ -79,7 +79,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "The five-number summary is the least value, the first quartile, the median, the third quartile and the greatest value. A box plot draws all five on a number line.", "show": [{"text": "Least 4"}, {"text": "Q1 8"}, {"text": "Median 11"}, {"text": "Q3 16"}, {"text": "Greatest 22"}]},
+      {"type": "show", "say": "The five-number summary is the least value, the first quartile, the median, the third quartile and the greatest value. A box plot draws all five on a number line.", "show": [{"text": "Least 2"}, {"text": "Q1 5"}, {"text": "Median 10"}, {"text": "Q3 14"}, {"text": "Greatest 20"}]},
       {
         "type": "choose",
         "say": "Each X is one of 12 students, above the minutes it takes to walk to school. What is the median?",

@@ -80,26 +80,26 @@
       {"type": "show", "say": "12 is 30% of a number. 30% is 3 tenths, so each 10% is 12 ÷ 3 = 4. The whole is 10 tenths, so it is 40. Check: 30% of 40 is 12.", "show": [{"text": "30% is 12"}, {"text": "10% is 4"}, {"text": "100% is 40"}]},
       {
         "type": "choose",
-        "say": "12 is 30% of a number. Before you work it out, what must be true about the number?",
+        "say": "21 is 30% of a number. Before you work it out, what must be true about the number?",
         "options": [
-          {"text": "It is less than 12, because 30% is less than 100%."},
-          {"text": "It is about 36% of 12."},
-          {"text": "It is more than 12, because 12 is only part of it."},
-          {"text": "It is exactly 3 times 12, because 30% has a 3 in it."}
+          {"text": "It is less than 21, because 30% is less than 100%."},
+          {"text": "It is 30% of 21."},
+          {"text": "It is more than 21, because 21 is only part of it."},
+          {"text": "It is exactly 3 times 21, because 30% has a 3 in it."}
         ],
         "answer": 2,
         "hints": [
           "Is 30% the whole amount, or a piece of it?",
-          "If 12 is a piece, where is the rest?"
+          "If 21 is a piece, where is the rest?"
         ]
       },
       {
         "type": "choose",
-        "say": "12 is 30% of a number. What is the number?",
-        "options": [{"text": "3.6"}, {"text": "4"}, {"text": "36"}, {"text": "40"}, {"text": "42"}],
-        "answer": 3,
+        "say": "21 is 30% of a number. What is the number?",
+        "options": [{"text": "6.3"}, {"text": "7"}, {"text": "51"}, {"text": "63"}, {"text": "70"}],
+        "answer": 4,
         "hints": [
-          "30% is 3 tenths. If 3 tenths is 12, what is 1 tenth?",
+          "30% is 3 tenths. If 3 tenths is 21, what is 1 tenth?",
           "How many tenths make the whole?"
         ]
       },

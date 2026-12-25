@@ -97,13 +97,16 @@
         ]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "The car goes 65 miles each hour. How many hours does it take to go 455 miles?",
-        "a": 455,
-        "b": 65,
-        "op": "÷",
-        "options": [6, 7, 8, 390, 520],
-        "answer": 7,
+        "options": [
+          {"text": "6 hours"},
+          {"text": "7 hours"},
+          {"text": "8 hours"},
+          {"text": "390 hours"},
+          {"text": "520 hours"}
+        ],
+        "answer": 1,
         "hints": [
           "Is the answer a time or a distance? About how big should it be?",
           "Two hours is 130 miles. How far is 4 hours? Keep going until you reach 455."

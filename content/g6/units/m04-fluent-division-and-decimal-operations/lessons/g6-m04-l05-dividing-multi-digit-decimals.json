@@ -78,7 +78,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "To divide by a decimal, multiply both numbers by the same power of 10 so the divisor is a whole number. The quotient stays the same.", "show": [{"text": "16.38 ÷ 0.42"}, {"text": "= 1,638 ÷ 42"}]},
+      {"type": "show", "say": "To divide by a decimal, multiply both numbers by the same power of 10 so the divisor is a whole number. The quotient stays the same.", "show": [{"text": "7.2 ÷ 0.16"}, {"text": "= 720 ÷ 16"}]},
       {
         "type": "choose",
         "say": "Which division has the same quotient as 16.38 ÷ 0.42?",

@@ -119,13 +119,10 @@
         ]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "A data set has a Q1 of 35 and an IQR of 18. What is Q3?",
-        "a": 35,
-        "b": 18,
-        "op": "+",
-        "options": [17, 43, 53, 26, 63],
-        "answer": 53,
+        "options": [{"text": "17"}, {"text": "26"}, {"text": "43"}, {"text": "53"}, {"text": "63"}],
+        "answer": 3,
         "hints": [
           "The IQR is the width of the box. Which edge do you know, and which do you want?",
           "Start at the left edge and move right by the width. Where do you land?"

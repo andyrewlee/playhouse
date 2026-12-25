@@ -138,7 +138,7 @@
         "type": "choose",
         "say": "Dana finds a triangular prism's surface area. Its ends are right triangles with sides 3, 4 and 5, and it is 10 long. Dana writes 6 + 30 + 40 + 50 = 126. What went wrong?",
         "options": [
-          {"text": "Dana should have used 12 for the triangle."},
+          {"text": "Each triangle's area should be 12, not 6."},
           {"text": "Dana counted only one of the two triangle ends."},
           {"text": "Dana should not count the rectangles."},
           {"text": "Dana should have multiplied 3 × 4 × 5."},

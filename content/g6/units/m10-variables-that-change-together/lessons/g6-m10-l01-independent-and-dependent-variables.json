@@ -76,15 +76,15 @@
       {"type": "show", "say": "Sam earns 8 dollars for each dog walk. The money depends on the number of walks, so walks is the independent variable and money is the dependent variable.", "show": [{"text": "walks w: 0, 1, 2, 3"}, {"text": "money m: $0, $8, $16, $24"}, {"text": "m = 8w"}]},
       {
         "type": "sort",
-        "say": "Each pair of quantities changes together. Put each quantity in its place: independent or dependent.",
+        "say": "A drive, an oven and some tickets each have two quantities that change together. Put each quantity in its place: independent or dependent.",
         "bins": [{"text": "Independent"}, {"text": "Dependent"}],
         "items": [
-          {"text": "number of tickets bought", "bin": 0},
-          {"text": "total cost of the tickets", "bin": 1},
-          {"text": "miles left on a trip", "bin": 1},
-          {"text": "hours driven so far", "bin": 0},
-          {"text": "minutes the oven has been on", "bin": 0},
-          {"text": "temperature inside the oven", "bin": 1}
+          {"text": "tickets: number bought", "bin": 0},
+          {"text": "tickets: total cost", "bin": 1},
+          {"text": "drive: miles left", "bin": 1},
+          {"text": "drive: hours so far", "bin": 0},
+          {"text": "oven: minutes it has been on", "bin": 0},
+          {"text": "oven: temperature inside", "bin": 1}
         ],
         "hints": [
           "In each pair, which one could you choose, or which one moves along by itself?",
@@ -136,13 +136,16 @@
         ]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "Sam gets 8 dollars a walk and wants 96 dollars for a skateboard. How many walks is that?",
-        "a": 96,
-        "b": 8,
-        "op": "÷",
-        "options": [11, 12, 14, 88, 104],
-        "answer": 12,
+        "options": [
+          {"text": "11 walks"},
+          {"text": "12 walks"},
+          {"text": "14 walks"},
+          {"text": "88 walks"},
+          {"text": "104 walks"}
+        ],
+        "answer": 1,
         "hints": [
           "In m = 8w, which letter do you know this time?",
           "How much is 10 walks worth? How many more walks reach 96?"

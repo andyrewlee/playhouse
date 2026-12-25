@@ -80,13 +80,10 @@
     "screens": [
       {"type": "show", "say": "An equation is like a balanced scale. To solve x + 3 = 10, take 3 off both sides. Then x = 7, and 7 + 3 = 10 checks.", "show": [{"text": "x + 3 = 10"}, {"text": "x + 3 - 3 = 10 - 3"}, {"text": "x = 7"}]},
       {
-        "type": "equation",
+        "type": "choose",
         "say": "Solve x + 27 = 63. What number is x?",
-        "a": 63,
-        "b": 27,
-        "op": "-",
-        "options": [34, 36, 44, 46, 90],
-        "answer": 36,
+        "options": [{"text": "34"}, {"text": "36"}, {"text": "44"}, {"text": "46"}, {"text": "90"}],
+        "answer": 1,
         "hints": [
           "What was added to x? What undoes adding?",
           "Take the same amount off both sides. Then check: does your answer plus 27 make 63?"

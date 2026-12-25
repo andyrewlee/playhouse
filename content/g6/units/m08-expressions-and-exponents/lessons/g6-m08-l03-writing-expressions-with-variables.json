@@ -76,11 +76,17 @@
       {"type": "show", "say": "A letter can stand for a number. 5 more than n is written n + 5, and 4 times m is written 4m.", "show": [{"text": "n + 5"}, {"text": "4m"}, {"text": "5 − y"}]},
       {
         "type": "choose",
-        "say": "Which expression means subtract y from 5?",
-        "options": [{"text": "y − 5"}, {"text": "5 − y"}, {"text": "5y"}, {"text": "5 ÷ y"}, {"text": "y + 5"}],
+        "say": "Which expression means subtract y from 8?",
+        "options": [
+          {"text": "y − 8"},
+          {"text": "8 − y"},
+          {"text": "8y"},
+          {"text": "8 ÷ y"},
+          {"text": "y + 8"}
+        ],
         "answer": 1,
         "hints": [
-          "Try it with a number: subtract 2 from 5. What do you write?",
+          "Try it with a number: subtract 2 from 8. What do you write?",
           "Which number do you start with, before anything is taken away?"
         ]
       },

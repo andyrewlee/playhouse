@@ -125,7 +125,7 @@
         "bins": [{"text": "What was measured and how"}, {"text": "Center and variation"}, {"text": "Pattern and departures"}],
         "items": [
           {"text": "Each airplane's flight was timed with a stopwatch, in seconds.", "bin": 0},
-          {"text": "The median is 51 cm and the IQR is 7 cm.", "bin": 1},
+          {"text": "The median is 34 minutes and the IQR is 6 minutes.", "bin": 1},
           {"text": "Most plants are 42 to 58 cm, but one is only 18 cm.", "bin": 2},
           {"text": "The raisins in each box were counted by hand.", "bin": 0},
           {"text": "The mean is 9 hours, and the range is 4 hours.", "bin": 1},

@@ -81,12 +81,12 @@
       {"type": "show", "say": "3⁴ means 3 × 3 × 3 × 3. The base, 3, is the number being multiplied. The exponent, 4, counts how many 3s there are.", "show": [{"text": "3⁴"}, {"text": "3 × 3 × 3 × 3"}, {"text": "81"}]},
       {
         "type": "choose",
-        "say": "What is 3⁴?",
-        "options": [{"text": "7"}, {"text": "12"}, {"text": "64"}, {"text": "81"}, {"text": "34"}],
+        "say": "What is 4³?",
+        "options": [{"text": "7"}, {"text": "12"}, {"text": "43"}, {"text": "64"}, {"text": "81"}],
         "answer": 3,
         "hints": [
-          "What does the little 4 count? Write out the whole multiplication.",
-          "Multiply two at a time. What is 3 × 3? Now how many of those do you have?"
+          "What does the little 3 count? Write out the whole multiplication.",
+          "Multiply two at a time. What is 4 × 4? Is there another 4 to multiply by?"
         ]
       },
       {

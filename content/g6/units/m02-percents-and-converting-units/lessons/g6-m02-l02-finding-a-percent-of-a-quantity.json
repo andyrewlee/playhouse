@@ -78,15 +78,12 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "30% of 80 means 30/100 × 80. Split 80 into 10 equal parts of 8. Each part is 10%, so 30% is 3 parts, which is 24.", "show": [{"text": "30% of 80"}, {"text": "10% of 80 = 8"}, {"text": "30% of 80 = 24"}]},
+      {"type": "show", "say": "30% of 60 means 30/100 × 60. Split 60 into 10 equal parts of 6. Each part is 10%, so 30% is 3 parts, which is 18.", "show": [{"text": "30% of 60"}, {"text": "10% of 60 = 6"}, {"text": "30% of 60 = 18"}]},
       {
-        "type": "equation",
-        "say": "What is 10% of 80? Divide 80 by 10.",
-        "a": 80,
-        "b": 10,
-        "op": "÷",
-        "options": [8, 10, 70, 72, 800],
-        "answer": 8,
+        "type": "choose",
+        "say": "What is 10% of 80?",
+        "options": [{"text": "8"}, {"text": "10"}, {"text": "70"}, {"text": "72"}, {"text": "800"}],
+        "answer": 0,
         "hints": [
           "10% means 10 out of 100, which is one tenth. What is one tenth of 80?",
           "Split 80 into 10 equal parts. How big is each part?"

@@ -104,7 +104,7 @@ Your child writes the repeated multiplication for every power on the page before
 
 **Answer key:** 1. 7³ (343 stickers). 2. 4 × 4 × 4 × 4 × 4. 3. 2⁶ = 64 layers. 4. 125. 5. 10,000. 6. 1 (1 times itself is always 1). 7. 81; he multiplied 3 × 4, but the exponent counts four factors of 3: 3 × 3 × 3 × 3. 8. (1/3)² = 1/9 square yard. 9. 0.008 (0.2 × 0.2 = 0.04, and 0.04 × 0.2 = 0.008). 10. 2⁵ = 32 is greater than 5² = 25, by 7.
 
-The app game for this lesson (about 8 minutes) asks for the same kinds of powers, including 3⁴ and (1/2)³. Keep the folding table from Day 1 beside the screen to check against.
+The app game for this lesson (about 8 minutes) asks for the same kinds of powers, including 4³ and (1/2)³. Keep the folding table from Day 1 beside the screen to check against.
 
 ## If your child needs more support
 

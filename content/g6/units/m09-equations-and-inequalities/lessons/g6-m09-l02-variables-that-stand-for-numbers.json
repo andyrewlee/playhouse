@@ -87,17 +87,17 @@
       },
       {
         "type": "choose",
-        "say": "Which is the best way to say what t stands for in 9t, the cost of some movie tickets?",
+        "say": "Sam is paid $12 for each hour of work, so a week of work pays 12h dollars. What does h stand for?",
         "options": [
-          {"text": "t = tickets"},
-          {"text": "Let t be the movie."},
-          {"text": "Let t be the number of tickets."},
-          {"text": "Let t be the cost of one ticket."}
+          {"text": "Sam's job"},
+          {"text": "the pay for one hour"},
+          {"text": "the number of hours Sam works"},
+          {"text": "the pay for the week"}
         ],
         "answer": 2,
         "hints": [
           "A letter stands for a number. Which choices name a number?",
-          "In 9t, what is the 9? So what number is it multiplied by?"
+          "In 12h, what is the 12? So what number is it multiplied by?"
         ]
       },
       {

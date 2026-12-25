@@ -147,13 +147,10 @@
         ]
       },
       {
-        "type": "equation",
+        "type": "choose",
         "say": "The rule is y = 6x. The box gives out 84. What number went in?",
-        "a": 84,
-        "b": 6,
-        "op": "÷",
-        "options": [12, 14, 16, 78, 90],
-        "answer": 14,
+        "options": [{"text": "12"}, {"text": "14"}, {"text": "16"}, {"text": "78"}, {"text": "90"}],
+        "answer": 1,
         "hints": [
           "You know y this time. What did the box do to x, and what undoes it?",
           "How many sixes are in 60? How many more sixes make up the other 24?"

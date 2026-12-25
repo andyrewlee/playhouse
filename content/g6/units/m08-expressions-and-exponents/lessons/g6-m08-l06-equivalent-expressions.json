@@ -135,7 +135,7 @@
         "type": "choose",
         "say": "Kim writes 5a + 2 + 3a = 10a. What went wrong?",
         "options": [
-          {"text": "Kim added a 2 that has no a to the a's."},
+          {"text": "Kim added the 2 to the a's, but the 2 has no a."},
           {"text": "Kim should have multiplied 5 by 3."},
           {"text": "The answer should be 8a²."},
           {"text": "Nothing went wrong."}
