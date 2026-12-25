@@ -150,136 +150,100 @@
       },
       {
         "type": "choose",
-        "say": "You mix equal amounts of water at 50 and 10 degrees. What do you get?",
+        "say": "You mix 1 cup of water at 60 °C with 3 cups at 20 °C. About what temperature do you get?",
+        "options": [{"text": "20 °C"}, {"text": "30 °C"}, {"text": "40 °C"}, {"text": "50 °C"}, {"text": "80 °C"}],
+        "answer": 1,
+        "hints": [
+          "Would equal cups meet halfway? Are these equal?",
+          "Which side has more water, so which end will it be nearer to?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The same burner heats two pots for 3 minutes. Pot A has 1 liter of water and warms by 30 °C. Pot B has 3 liters. How much does pot B warm?",
+        "options": [{"text": "3 °C"}, {"text": "10 °C"}, {"text": "30 °C"}, {"text": "60 °C"}, {"text": "90 °C"}],
+        "answer": 1,
+        "hints": [
+          "Did the two pots get the same energy?",
+          "How many times as much water has to share it in pot B?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A metal spoon and a wooden spoon have been in the same drawer all day. The metal one feels colder. What is true?",
         "options": [
-          {
-            "text": "About 30 degrees"
-          },
-          {
-            "text": "About 60 degrees"
-          },
-          {
-            "text": "About 10 degrees"
-          }
+          {"text": "The metal one is colder."},
+          {"text": "The wooden one makes a little heat of its own, as a blanket does."},
+          {"text": "They are the same temperature, but metal takes heat from your hand faster."},
+          {"text": "The metal one has cold stored in it."},
+          {"text": "The wooden one is colder inside."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What did the thermometer say about the two spoons?",
+          "What does your skin feel: the temperature of a thing, or heat leaving your hand?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Equal masses get the same energy. It takes 4.2 joules to warm 1 gram of water by 1 °C, 0.8 for sand, 0.45 for iron and 0.39 for copper. Order them from the one that warms least to the one that warms most.",
+        "items": [
+          {"text": "water"},
+          {"text": "sand"},
+          {"text": "iron"},
+          {"text": "copper"}
+        ],
+        "hints": [
+          "If something needs a lot of energy for each degree, does the same energy take it far or not far?",
+          "Which is the most stubborn?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Kofi tests whether salt water heats faster. He uses 200 grams of salt water in a black pot and 300 grams of plain water in a silver one. What must he fix? Choose every one.",
+        "options": [
+          {"text": "The masses are different."},
+          {"text": "One has salt and the other doesn't."},
+          {"text": "The pots are different."},
+          {"text": "He is using water."},
+          {"text": "He is measuring temperature."}
+        ],
+        "answer": [0, 2],
+        "hints": [
+          "What is his question about? That one thing should be different.",
+          "What else is different that could change the answer?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You put 200 grams of steel at 45 °C into one cup of cool water, and 200 grams of water at 45 °C into another. The warm water heats its cup much more. Why?",
+        "options": [
+          {"text": "Water has more energy to give for each degree it cools."},
+          {"text": "The steel was colder."},
+          {"text": "The steel was heavier."},
+          {"text": "Steel doesn't conduct heat, so none could get out."},
+          {"text": "Metal keeps its heat forever."}
         ],
         "answer": 0,
         "hints": [
-          "Could mixing make it hotter than the hot one?",
-          "Equal amounts meet halfway."
+          "What was the same about the steel and the warm water?",
+          "Which one was harder to warm up in the first place? So which gives back more?"
         ]
       },
       {
         "type": "choose",
-        "say": "The same heat goes into a cup and a bucket of water. Which gets warmer?",
+        "say": "Why does a town by the sea have milder winters than a town far inland?",
         "options": [
-          {
-            "text": "The bucket"
-          },
-          {
-            "text": "They are the same"
-          },
-          {
-            "text": "The cup"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "Which has fewer particles to share the energy?",
-          "Less matter means a bigger change."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A metal spoon and a wooden spoon have been in the drawer all day. Which one is colder?",
-        "options": [
-          {
-            "text": "The metal one"
-          },
-          {
-            "text": "They are the same temperature"
-          },
-          {
-            "text": "The wooden one"
-          }
+          {"text": "The sea makes its own heat."},
+          {"text": "The sea stored energy all summer and gives it back slowly."},
+          {"text": "Salt keeps the air warm."},
+          {"text": "The sea is closer to the sun."},
+          {"text": "Waves rub against the air all winter and warm it."}
         ],
         "answer": 1,
         "hints": [
-          "What did the thermometer say?",
-          "Metal feels colder because it takes heat from your hand faster."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Water and iron, the same mass, get the same energy. Which warms up more?",
-        "options": [
-          {
-            "text": "Water"
-          },
-          {
-            "text": "Iron"
-          },
-          {
-            "text": "Neither"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "Which one is stubborn?",
-          "Water needs about 9 times as much energy for each degree."
-        ]
-      },
-      {
-        "type": "sort",
-        "say": "You're testing if the amount of water changes how fast it warms. Change it or keep it the same?",
-        "bins": [
-          {
-            "text": "Change"
-          },
-          {
-            "text": "Keep the same"
-          }
-        ],
-        "items": [
-          {
-            "text": "the amount of water",
-            "bin": 0
-          },
-          {
-            "text": "the pot",
-            "bin": 1
-          },
-          {
-            "text": "the burner",
-            "bin": 1
-          },
-          {
-            "text": "the starting temperature",
-            "bin": 1
-          }
-        ],
-        "hints": [
-          "What is the question about?",
-          "Everything else has to stay the same."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Why does a town by the sea have a milder winter?",
-        "options": [
-          {
-            "text": "The sea makes its own heat"
-          },
-          {
-            "text": "Salt is warm"
-          },
-          {
-            "text": "The sea stored energy all summer and gives it back slowly"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "Which cools more slowly, the sea or the land?",
-          "Water takes in a lot of energy and is slow to give it up."
+          "Which cools more slowly after dark at the beach, the sand or the water?",
+          "In your steel and water test, which one had more to give back?"
         ]
       },
       {

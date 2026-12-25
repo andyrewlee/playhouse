@@ -167,124 +167,113 @@
       },
       {
         "type": "choose",
-        "say": "A scooter goes twice as fast as before. How much kinetic energy does it have now?",
+        "say": "A skateboarder goes three times as fast as before. How many times as much kinetic energy do they have?",
         "options": [
-          {
-            "text": "2 times as much"
-          },
-          {
-            "text": "4 times as much"
-          },
-          {
-            "text": "8 times as much"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "Speed counts twice.",
-          "Work out 2 × 2."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A wagon at the same speed now has 3 times the mass. How much kinetic energy does it have?",
-        "options": [
-          {
-            "text": "3 times as much"
-          },
-          {
-            "text": "6 times as much"
-          },
-          {
-            "text": "9 times as much"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "Does mass count once or twice?",
-          "Mass gives a straight line: 3 times the mass, 3 times the energy."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A ball at speed 1 pushes a cup 5 centimeters. How far does it push it at speed 3?",
-        "options": [
-          {
-            "text": "15 centimeters"
-          },
-          {
-            "text": "30 centimeters"
-          },
-          {
-            "text": "45 centimeters"
-          }
+          {"text": "1 and a half times"},
+          {"text": "3 times"},
+          {"text": "9 times"},
+          {"text": "6 times"},
+          {"text": "27 times"}
         ],
         "answer": 2,
         "hints": [
-          "What is 3 × 3?",
-          "It has 9 times the energy, so 9 times 5."
+          "What did the cup do when the ball went twice as fast? Was it twice as far?",
+          "Speed counts twice. What do you multiply by what?"
         ]
       },
       {
         "type": "choose",
-        "say": "What does a graph of energy against speed look like?",
+        "say": "A ball at speed 1 pushes a cup 6 centimeters. About how far will it push the cup at speed 2?",
         "options": [
-          {
-            "text": "A straight line"
-          },
-          {
-            "text": "A curve that gets steeper"
-          },
-          {
-            "text": "A flat line"
-          }
+          {"text": "8 centimeters"},
+          {"text": "12 centimeters"},
+          {"text": "18 centimeters"},
+          {"text": "24 centimeters"},
+          {"text": "36 centimeters"}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "Speeds 1, 2 and 3 give 1, 4 and 9. How big are the jumps?",
-          "The jumps get bigger, so the line bends up."
+          "How many times as much energy does it have at twice the speed?",
+          "Now use that number on the 6 centimeters."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mass 1 pushes the cup 8 centimeters, mass 2 pushes it 16 and mass 3 pushes it 24, all at the same speed. What would the graph look like, and what would mass 5 do?",
+        "options": [
+          {"text": "straight, 32 centimeters"},
+          {"text": "curved, 40 centimeters"},
+          {"text": "curved, 200 centimeters"},
+          {"text": "flat, 24 centimeters"},
+          {"text": "straight, 40 centimeters"}
+        ],
+        "answer": 4,
+        "hints": [
+          "How big is each jump? Are the jumps the same size?",
+          "What about mass 4? Then what about one more?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "What happens to the kinetic energy?",
+        "bins": [{"text": "2 times"}, {"text": "4 times"}, {"text": "9 times"}],
+        "items": [
+          {"text": "The mass doubles.", "bin": 0},
+          {"text": "The speed doubles.", "bin": 1},
+          {"text": "The speed is three times as great.", "bin": 2},
+          {"text": "A bike carries twice the mass at the same speed.", "bin": 0},
+          {"text": "A car goes from 20 to 40 miles an hour.", "bin": 1},
+          {"text": "A runner goes from 2 to 6 meters a second.", "bin": 2}
+        ],
+        "hints": [
+          "Is it the mass that changes, or the speed?",
+          "If it's the speed, how many times as fast? What do you do with that number?"
         ]
       },
       {
         "type": "order",
-        "say": "Work out mass × speed × speed. Put them in order from least to most.",
+        "say": "Work out mass × speed × speed. Order them from the least to the most.",
         "items": [
-          {
-            "text": "mass 4, speed 1"
-          },
-          {
-            "text": "mass 3, speed 2"
-          },
-          {
-            "text": "mass 1, speed 4"
-          },
-          {
-            "text": "mass 2, speed 3"
-          }
+          {"text": "mass 4, speed 1"},
+          {"text": "mass 3, speed 2"},
+          {"text": "mass 1, speed 4"},
+          {"text": "mass 2, speed 3"}
         ],
         "hints": [
-          "Multiply by the speed twice.",
-          "The answers are 4, 12, 16 and 18."
+          "Did you multiply by the speed twice?",
+          "Write down each total before you compare. Which has the biggest mass, and does that make it first?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which would cut a truck's kinetic energy the most?",
+        "say": "Mia says, \"A car at 40 needs twice as far to stop as a car at 20.\" What is the best correction?",
         "options": [
-          {
-            "text": "Half the speed"
-          },
-          {
-            "text": "Half the load"
-          },
-          {
-            "text": "Half the fuel"
-          }
+          {"text": "She's right. 40 is twice 20."},
+          {"text": "It needs about 3 times as far."},
+          {"text": "It needs about 4 times as far, because it has 4 times the energy."},
+          {"text": "It needs the same distance if the brakes are good."},
+          {"text": "It needs 20 feet more."}
+        ],
+        "answer": 2,
+        "hints": [
+          "What did you mark for 20 and for 40 on your paper road?",
+          "What do the brakes have to take away? How much more of it is there?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A drone has mass 2 and speed 10. A dog has mass 10 and speed 5. Which has more kinetic energy?",
+        "options": [
+          {"text": "The dog: 250 against 200"},
+          {"text": "The drone, because it is faster"},
+          {"text": "The dog, because heavier always wins"},
+          {"text": "The drone: 200 against 50"},
+          {"text": "They have the same."}
         ],
         "answer": 0,
         "hints": [
-          "Which one counts twice?",
-          "Half the speed leaves only a quarter of the energy."
+          "What is 2 × 10 × 10?",
+          "What is 10 × 5 × 5? Did you use the speed twice both times?"
         ]
       },
       {

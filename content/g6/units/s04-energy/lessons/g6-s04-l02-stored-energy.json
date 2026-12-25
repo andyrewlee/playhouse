@@ -149,141 +149,113 @@
         ]
       },
       {
-        "type": "choose",
-        "say": "Which book has the most stored energy?",
-        "options": [
-          {
-            "text": "On the floor"
-          },
-          {
-            "text": "On the middle shelf"
-          },
-          {
-            "text": "On the top shelf"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "Which one took the most lifting?",
-          "Farther from the Earth means more is stored."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Two magnets push apart. When is the most energy stored?",
-        "options": [
-          {
-            "text": "When they are squeezed close together"
-          },
-          {
-            "text": "When they are far apart"
-          },
-          {
-            "text": "It is always the same"
-          }
-        ],
-        "answer": 0,
-        "hints": [
-          "Which way do you have to push hard?",
-          "Your push stores the energy, and it's hardest close up."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A swing is at its lowest point. What is true?",
-        "options": [
-          {
-            "text": "It has the most stored energy"
-          },
-          {
-            "text": "It has the most moving energy"
-          },
-          {
-            "text": "It has no energy"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "Where does it go fastest?",
-          "At the bottom, the stored energy has turned into motion."
-        ]
-      },
-      {
         "type": "sort",
-        "say": "Mostly stored or mostly moving?",
-        "bins": [
-          {
-            "text": "Stored"
-          },
-          {
-            "text": "Moving"
-          }
-        ],
+        "say": "When is more energy stored in the pair?",
+        "bins": [{"text": "Close together"}, {"text": "Far apart"}],
         "items": [
-          {
-            "text": "a stretched slingshot",
-            "bin": 0
-          },
-          {
-            "text": "a rolling marble",
-            "bin": 1
-          },
-          {
-            "text": "water behind a dam",
-            "bin": 0
-          },
-          {
-            "text": "a flying arrow",
-            "bin": 1
-          },
-          {
-            "text": "a wound-up toy",
-            "bin": 0
-          }
+          {"text": "two magnets that push apart", "bin": 0},
+          {"text": "a ball and the Earth", "bin": 1},
+          {"text": "two magnets that pull together", "bin": 1},
+          {"text": "two balloons with the same charge", "bin": 0}
         ],
         "hints": [
-          "Is it moving right now?",
-          "Something held, wound or lifted is storing energy."
+          "Which way would you have to push or pull hard?",
+          "Do the two things want to come together, or get away from each other?"
         ]
       },
       {
         "type": "choose",
-        "say": "A ball bounces lower each time. Where does the energy go?",
+        "say": "A ball is dropped from 100 centimeters and bounces to 55. Where is the rest of its energy?",
         "options": [
-          {
-            "text": "It is destroyed"
-          },
-          {
-            "text": "Into the floor, the ball and the air, as warmth and sound"
-          },
-          {
-            "text": "Back into your hand"
-          }
+          {"text": "It was used up."},
+          {"text": "Still in the ball, waiting for the next bounce"},
+          {"text": "It went back into the hand that dropped it."},
+          {"text": "In the floor, the ball and the air, as warmth and sound"},
+          {"text": "Gravity took it away."}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "What do you hear when it hits?",
-          "Energy is passed on, never destroyed."
+          "What did you hear and feel when it hit?",
+          "Can energy vanish? So who got it?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Who gave the energy?",
+        "items": [
+          {"text": "An arrow leaves the bow."},
+          {"text": "A swing speeds up on its way down."},
+          {"text": "A foil ball flies off your finger."}
+        ],
+        "spots": [{"text": "the stretched rubber band"}, {"text": "the lifted swing and the Earth"}, {"text": "the bent bow"}],
+        "answer": [2, 1, 0],
+        "layout": "column",
+        "hints": [
+          "What was bent, stretched or lifted just before?",
+          "Go back one moment in each story. Where was the energy waiting?"
         ]
       },
       {
         "type": "choose",
-        "say": "A skateboard speeds up as it rolls down a ramp. Who gave the energy?",
+        "say": "A skater rolls uphill and slows down. Where is most of the energy going?",
         "options": [
-          {
-            "text": "It came from nowhere"
-          },
-          {
-            "text": "The wheels made it"
-          },
-          {
-            "text": "It was stored when the skateboard was lifted up there"
-          }
+          {"text": "Into making the wheels heavier"},
+          {"text": "Nowhere. It is running out."},
+          {"text": "Into the skater's legs"},
+          {"text": "Into the air as light"},
+          {"text": "Into energy stored by getting higher"}
+        ],
+        "answer": 4,
+        "hints": [
+          "What will happen if the skater turns around at the top?",
+          "If you could get it back on the way down, was it lost?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "For every 100 units of energy that pump water up to the lake, 79 come back as electricity. What about the other 21?",
+        "options": [
+          {"text": "They were destroyed inside the mountain."},
+          {"text": "They are still in the upper lake."},
+          {"text": "They warmed the water, pipes and machines, and made noise."},
+          {"text": "They came back as extra water."},
+          {"text": "Someone measured it wrong."}
         ],
         "answer": 2,
         "hints": [
-          "How did the skateboard get to the top?",
-          "The lifting stored energy, and now it's turning into motion."
+          "Energy can't vanish. What did the big machines do besides make electricity?",
+          "Rub your hands together. What do moving parts do to each other?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Follow the energy of a foil ball launched by a rubber band.",
+        "items": [
+          {"text": "in your breakfast"},
+          {"text": "in your moving arm"},
+          {"text": "stored in the stretched band"},
+          {"text": "in the flying ball"},
+          {"text": "in the floor and air, as warmth and sound"}
+        ],
+        "hints": [
+          "Where did you get the energy to stretch the band?",
+          "What has it last, after everything is still?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "An inventor says her wheel runs a pump, the pump lifts water, and the falling water turns the wheel forever, with power left over. Why can't it work?",
+        "options": [
+          {"text": "Water is too heavy to lift."},
+          {"text": "Some energy becomes warmth and sound on every trip, so less comes back."},
+          {"text": "Wheels can't run pumps."},
+          {"text": "The water would run out of gravity."},
+          {"text": "It could work if the wheel were bigger and the water fell farther."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Did your ball ever bounce back to where it started?",
+          "How much would come back each time: more, the same or less?"
         ]
       },
       {

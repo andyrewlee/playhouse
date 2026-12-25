@@ -175,144 +175,116 @@
         ]
       },
       {
-        "type": "choose",
-        "say": "You wrap an ice cube in a wool mitten. What happens?",
-        "options": [
-          {
-            "text": "It melts faster"
-          },
-          {
-            "text": "It melts more slowly"
-          },
-          {
-            "text": "The wool freezes"
-          }
-        ],
-        "answer": 1,
-        "hints": [
-          "Does wool make heat, or slow it down?",
-          "It slows the heat that is getting in."
-        ]
-      },
-      {
         "type": "sort",
         "say": "Which way is the heat traveling?",
-        "bins": [
-          {
-            "text": "By touch"
-          },
-          {
-            "text": "Moving air or water"
-          },
-          {
-            "text": "As light"
-          }
-        ],
+        "bins": [{"text": "Conduction"}, {"text": "Convection"}, {"text": "Radiation"}],
         "items": [
-          {
-            "text": "a spoon getting hot in soup",
-            "bin": 0
-          },
-          {
-            "text": "warm air rising from a heater",
-            "bin": 1
-          },
-          {
-            "text": "the sun warming your face",
-            "bin": 2
-          },
-          {
-            "text": "a hot pan warming your hand from the side",
-            "bin": 2
-          },
-          {
-            "text": "bare feet on cold tile",
-            "bin": 0
-          }
+          {"text": "a spoon getting hot in soup", "bin": 0},
+          {"text": "warm air rising from a cup", "bin": 1},
+          {"text": "the sun warming your face", "bin": 2},
+          {"text": "bare feet losing heat to cold tile", "bin": 0},
+          {"text": "hot water rising in a pot", "bin": 1},
+          {"text": "a campfire warming your hands from the side", "bin": 2}
         ],
         "hints": [
           "Are the two things touching?",
-          "If it can cross empty space, it is radiation."
+          "Is something moving and carrying the heat, or could it cross empty space?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why are feathers, foam and wool good insulators?",
+        "say": "Three mugs start at 48 °C. After 15 minutes, the bare one is at 37, the one with a sleeve is at 41, and the one with a sleeve and a lid is at 44. How much heat loss did the LID save?",
         "options": [
-          {
-            "text": "They trap still air"
-          },
-          {
-            "text": "They are warm"
-          },
-          {
-            "text": "They are soft"
-          }
+          {"text": "3 degrees"},
+          {"text": "4 degrees"},
+          {"text": "7 degrees"},
+          {"text": "11 degrees"},
+          {"text": "44 degrees"}
         ],
         "answer": 0,
         "hints": [
-          "What is in all those tiny gaps?",
-          "Still air passes heat along slowly."
+          "Which two mugs are the same except for the lid?",
+          "How far did each of those two fall?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which one is a goal you can test?",
+        "say": "Bea wraps a cold can of juice in a wool sock. What will happen?",
         "options": [
-          {
-            "text": "Keeps soup nice and hot"
-          },
-          {
-            "text": "Is the best lunch box"
-          },
-          {
-            "text": "Keeps soup above 50 °C for 2 hours"
-          }
-        ],
-        "answer": 2,
-        "hints": [
-          "Which one has numbers?",
-          "Two people could check it and agree."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A vacuum flask has almost nothing between its two walls. Which ways does that stop?",
-        "options": [
-          {
-            "text": "Conduction and convection"
-          },
-          {
-            "text": "Only radiation"
-          },
-          {
-            "text": "None of them"
-          }
+          {"text": "It stays cold longer, because wool slows the heat getting in."},
+          {"text": "It warms up faster, because wool is warm."},
+          {"text": "It stays cold forever."},
+          {"text": "Nothing. Wool only works on hot things."},
+          {"text": "The wool gives its cold to the can."}
         ],
         "answer": 0,
         "hints": [
-          "Which ways need particles?",
-          "Touch and moving air both need stuff. The shiny coat deals with radiation."
+          "What did the coat do to the ice cube?",
+          "Which way is heat trying to move: into the can or out of it?"
         ]
       },
       {
         "type": "choose",
-        "say": "A sleeve works well but costs twice the limit. What's the best next step?",
+        "say": "The brief says: lose no more than 5 °C in 15 minutes, and cost less than $1. A sleeve loses 4 °C and costs $1.40. What now?",
         "options": [
-          {
-            "text": "Pretend that it met the brief"
-          },
-          {
-            "text": "Look for a cheaper material and test again"
-          },
-          {
-            "text": "Give up"
-          }
+          {"text": "It meets the brief, because heat matters most."},
+          {"text": "It fails completely, so throw it away and start with a new idea."},
+          {"text": "Say it costs 90 cents."},
+          {"text": "It meets one line and misses one, so find a cheaper material and test again."},
+          {"text": "Make it lose 3 °C instead."}
         ],
-        "answer": 1,
+        "answer": 3,
         "hints": [
-          "Did it meet every line of the brief?",
-          "Change one thing and test it again."
+          "Check each line of the brief on its own. Which ones pass?",
+          "What would you change so that the failing line passes? What must you check afterward?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Which way does each part of a vacuum flask block?",
+        "items": [
+          {"text": "almost no air between the walls"},
+          {"text": "a shiny silver coat"},
+          {"text": "a stopper in the neck"}
+        ],
+        "spots": [{"text": "heat that travels as light"}, {"text": "warm air and steam floating out of the top"}, {"text": "touching and moving air in the gap"}],
+        "answer": [2, 0, 1],
+        "layout": "column",
+        "hints": [
+          "What do conduction and convection both need, that a vacuum doesn't have?",
+          "What does a mirror do to light?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "You stuff twice as much cotton into the same sleeve and squash it flat. It keeps heat in worse than before. Why?",
+        "options": [
+          {"text": "Cotton makes less heat when it's squashed."},
+          {"text": "The cotton got colder."},
+          {"text": "The mug can't breathe."},
+          {"text": "More layers always work worse."},
+          {"text": "The still air pockets were squeezed out."}
+        ],
+        "answer": 4,
+        "hints": [
+          "What is really doing the insulating: the cotton, or what's caught between the fibers?",
+          "What happens to a puffy jacket when you sit on it?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which goals could you test? Choose every one.",
+        "options": [
+          {"text": "Keeps soup nice and hot"},
+          {"text": "Keeps soup above 50 °C for 2 hours"},
+          {"text": "Is the best lunch box in town"},
+          {"text": "Weighs less than half a kilogram"},
+          {"text": "Everyone will love it"}
+        ],
+        "answer": [1, 3],
+        "hints": [
+          "What tool would you use to check each one?",
+          "Could two people disagree about it even after testing?"
         ]
       },
       {
