@@ -67,7 +67,7 @@ About 5 minutes.
 
 **Say:** "Which one is bigger? But the sock is *warm*! What's going on?"
 
-**Your child:** Is often stumped, and that's the good part. Ask, "Is the sock warm by itself? Touch it. Where is the warm air, inside the sock or outside?" You're after "the sock keeps the warm out." Leave it there for today.
+**Your child:** Is often stumped, and that's the good part. Ask, "Is the sock warm by itself? Touch it. Where is the warm air, inside the sock or outside?" You're after "the sock keeps the warm out." If a wrong guess stings, tell them that plenty of grown-ups guess the same.
 
 ## Reading passage
 

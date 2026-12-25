@@ -43,7 +43,7 @@ About 6 minutes.
 
 **Say:** "Will you read me this number? ... No, no. It's a nine. I'm looking right at it."
 
-**Your child:** "It's a six!" Hold out a little: "I can see it with my own eyes." Many children turn the paper or get up and come around. If they don't, ask, "Is there any way that we could both be right?"
+**Your child:** "It's a six!" Hold out a little: "I can see it with my own eyes." Many children turn the paper or get up and come around. If they don't, ask, "Is there any way that we could both be right?" If 6 and 9 still get mixed up, draw one curved line: their smile is your frown.
 
 ### Step 2. Predict and draw: my side, your side (7 min)
 
@@ -175,11 +175,11 @@ Each player starts with 5 beans, and the rest are the bank. On your turn, ask th
 
 **You need:** your own home
 
-Lie on the floor and look at the kitchen as a cat would. Then stand on a chair, with your child holding your hand, and tell them what a giant sees. Take turns saying one thing that would be good, and one that would be scary, from there.
+Lie on the floor and look at the kitchen as a cat would. Then stand on a chair, with your child holding your hand, and tell them what a giant sees. Take turns naming one good thing and one scary thing.
 
 ## Connect to life
 
-You can show this best when you're the one who's cross. "From where I sat, it looked as though you ignored me. What did it look like from your side?" When children hear a grown-up really ask, they learn that it's not a trick to make them say sorry.
+You can show this best when you're the one who's cross. "From where I sat, it looked as though you ignored me. What did it look like from your side?" Then they know it's not a trick to make them say sorry.
 
 ## Sources
 

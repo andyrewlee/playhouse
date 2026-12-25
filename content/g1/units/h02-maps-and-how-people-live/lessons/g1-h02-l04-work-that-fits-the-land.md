@@ -141,7 +141,7 @@ Put the land and the map away. Read the questions aloud. The word to listen for 
 6. A town lives by catching fish. One year there are very few fish. What could people there do?
 7. You see a photo of a place with thick woods, a wide river and a sawmill. What work do people do there? How do you know?
 
-**Answer key:** 1. Such as open land, good soil, sun, rain. 2. Freezing nights and warmer days. 3. There's no snow and maybe no mountain, and skiing needs both. 4. Two that fit the sea, such as fishing, driving a boat, running a beach shop. 5. Collect it and boil it. 6. Such as find other work, take visitors out in the boats, or fish somewhere else. 7. They cut trees and saw them into boards; there are trees, and a mill for sawing.
+**Answer key:** 1. Such as open land, good soil, sun, rain. 2. Freezing nights and warmer days. 3. There's no snow and maybe no mountain, and skiing needs both. "You could build a giant cold room" is right too: there's one in Dubai. 4. Two that fit the sea, such as fishing, driving a boat, running a beach shop. 5. Collect it and boil it. 6. Such as find other work, take visitors out in the boats, or fish somewhere else. 7. They cut trees and saw them into boards; there are trees, and a mill for sawing.
 
 ## If your child needs more support
 
