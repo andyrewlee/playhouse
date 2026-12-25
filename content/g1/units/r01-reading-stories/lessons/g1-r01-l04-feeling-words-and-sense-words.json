@@ -98,6 +98,7 @@
       {
         "type": "choose",
         "say": "'The pan begins to sizzle.' The word sizzle helps you do what?",
+        "aloud": true,
         "options": [
           {"picture": "ear", "text": "hear"},
           {"picture": "eye", "text": "see"},
@@ -113,6 +114,7 @@
       {
         "type": "choose",
         "say": "'A buttery smell fills my nose.' What sense is that?",
+        "aloud": true,
         "options": [
           {"picture": "eye", "text": "see"},
           {"picture": "nose", "text": "smell"},
@@ -125,6 +127,7 @@
       {
         "type": "choose",
         "say": "'Crunch, crunch, a salty, crispy bite.' Salty helps you do what?",
+        "aloud": true,
         "options": [
           {"picture": "ear", "text": "hear"},
           {"picture": "eye", "text": "see"},
@@ -140,6 +143,7 @@
       {
         "type": "choose",
         "say": "'His legs felt wobbly, and his tummy felt fluttery.' How did Kai feel?",
+        "aloud": true,
         "options": [{"text": "scared"}, {"text": "sleepy"}, {"text": "silly"}],
         "answer": 0,
         "hints": [
@@ -151,6 +155,7 @@
       {
         "type": "choose",
         "say": "'My eyes get heavy, heavy, heavy.' How does the child in the poem feel?",
+        "aloud": true,
         "options": [{"text": "angry"}, {"text": "sleepy"}, {"text": "scared"}],
         "answer": 1,
         "hints": ["When do your eyes feel heavy?", "The last line says popcorn dreams and what?"],

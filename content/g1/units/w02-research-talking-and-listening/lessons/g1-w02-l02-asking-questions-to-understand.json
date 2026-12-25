@@ -100,6 +100,7 @@
       {
         "type": "choose",
         "say": "Dad reads, 'The owl is nocturnal.' You don't know that word. What do you ask?",
+        "aloud": true,
         "options": [{"text": "Is the owl brown?"}, {"text": "What does nocturnal mean?"}, {"text": "Can we read another book?"}],
         "answer": 1,
         "hints": [
@@ -137,6 +138,7 @@
       {
         "type": "choose",
         "say": "Your friend says, 'The game starts soon.' Which question word asks about the time?",
+        "aloud": true,
         "options": [{"text": "Who"}, {"text": "When"}, {"text": "Where"}],
         "answer": 1,
         "hints": [

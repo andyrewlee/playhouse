@@ -86,6 +86,7 @@
       {
         "type": "choose",
         "say": "Which sentence tells an opinion?",
+        "aloud": true,
         "options": [{"text": "Pizza has cheese on it."}, {"text": "Pizza comes in a box."}, {"text": "Pizza is the best lunch."}],
         "answer": 2,
         "hints": [
@@ -123,6 +124,7 @@
       {
         "type": "choose",
         "say": "I think the park is the best place to play. The slide is so fast! Which sentence makes a good closing?",
+        "aloud": true,
         "options": [{"text": "That is why the park is my favorite place!"}, {"text": "The slide is fast."}, {"text": "I ate eggs."}],
         "answer": 0,
         "hints": [
@@ -147,6 +149,7 @@
       {
         "type": "choose",
         "say": "Which sentence names a book and tells an opinion about it?",
+        "aloud": true,
         "options": [{"text": "I think the bear book is so funny."}, {"text": "The book has 20 pages."}, {"text": "The book is on the shelf."}],
         "answer": 0,
         "hints": [

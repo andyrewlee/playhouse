@@ -90,6 +90,7 @@
       {
         "type": "choose",
         "say": "What is the main topic of the text?",
+        "aloud": true,
         "options": [{"text": "Ponds"}, {"text": "Ducks"}, {"text": "Eggs"}],
         "answer": 1,
         "hints": [
@@ -127,6 +128,7 @@
       {
         "type": "choose",
         "say": "What keeps water off a duck's feathers?",
+        "aloud": true,
         "options": [{"text": "Mud"}, {"text": "Oil"}, {"text": "Sand"}],
         "answer": 1,
         "hints": [

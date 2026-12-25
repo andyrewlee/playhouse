@@ -79,6 +79,7 @@
       {
         "type": "choose",
         "say": "Which word fits: The dogs ___ fast.",
+        "aloud": true,
         "options": [{"text": "run"}, {"text": "runs"}],
         "answer": 0,
         "hints": ["Is it one dog or more than one dog?", "When there is more than one, does the action word have an s at the end?"]
@@ -86,6 +87,7 @@
       {
         "type": "choose",
         "say": "Which word fits: The cat ___ on the bed.",
+        "aloud": true,
         "options": [{"text": "sleep"}, {"text": "sleeps"}],
         "answer": 1,
         "hints": ["Is it one cat or more than one cat?", "For just one, like one frog hops, does the action word get an s?"]
@@ -93,6 +95,7 @@
       {
         "type": "choose",
         "say": "Which word fits: We ___ in the pool.",
+        "aloud": true,
         "options": [{"text": "swim"}, {"text": "swims"}],
         "answer": 0,
         "hints": ["Is we one person or more than one?", "Say both out loud: we swim, we swims. Which one sounds right?"]
@@ -107,6 +110,7 @@
       {
         "type": "choose",
         "say": "Lily and Jack have a kite. Which word fits: ___ kite is red.",
+        "aloud": true,
         "options": [{"text": "They"}, {"text": "Them"}, {"text": "Their"}],
         "answer": 2,
         "hints": ["The kite belongs to Lily and Jack. Which word shows something belongs to them?", "Which word sounds like there but means it is theirs?"]
@@ -114,6 +118,7 @@
       {
         "type": "choose",
         "say": "Which word fits: Can you help ___?",
+        "aloud": true,
         "options": [{"text": "I"}, {"text": "me"}, {"text": "my"}],
         "answer": 1,
         "hints": ["Say each one: help I, help me, help my. Which sounds right?", "Which word do we use after help, when someone does something for us?"]
@@ -121,6 +126,7 @@
       {
         "type": "choose",
         "say": "Someone knocked, but we can't see who. Which word fits: Is ___ at the door?",
+        "aloud": true,
         "options": [{"text": "anyone"}, {"text": "everything"}, {"text": "them"}],
         "answer": 0,
         "hints": ["Do we know who is at the door?", "Which word means some person, but we don't know who?"]

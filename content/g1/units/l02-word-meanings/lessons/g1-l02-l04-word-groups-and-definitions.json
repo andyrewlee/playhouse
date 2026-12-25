@@ -102,6 +102,7 @@
       {
         "type": "choose",
         "say": "Which group do these go in: hammer, saw, shovel?",
+        "aloud": true,
         "options": [{"text": "tools"}, {"text": "fruits"}, {"text": "colors"}],
         "answer": 0,
         "hints": ["What do you do with a hammer?", "Are these things you eat, things you see, or things you use to do a job?"]

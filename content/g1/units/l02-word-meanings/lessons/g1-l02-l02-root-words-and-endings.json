@@ -96,6 +96,7 @@
       {
         "type": "choose",
         "say": "Yesterday we ___ in the park.",
+        "aloud": true,
         "options": [{"text": "play"}, {"text": "played"}, {"text": "playing"}],
         "answer": 1,
         "hints": ["Is this happening now, or did it already happen?", "Which ending tells us something already happened?"]
@@ -103,6 +104,7 @@
       {
         "type": "choose",
         "say": "I am ___ for my shoe.",
+        "aloud": true,
         "options": [{"text": "looked"}, {"text": "looks"}, {"text": "looking"}],
         "answer": 2,
         "hints": ["Which ending goes with I am, for something going on right now?", "Read the sentence with each word. Which one sounds right?"]
@@ -110,6 +112,7 @@
       {
         "type": "choose",
         "say": "My dog ___ the ball every day.",
+        "aloud": true,
         "options": [{"text": "kick"}, {"text": "kicks"}, {"text": "kicking"}],
         "answer": 1,
         "hints": ["Is it one dog, doing it again and again?", "Think of the dog runs. Which ending goes on the action for one dog?"]

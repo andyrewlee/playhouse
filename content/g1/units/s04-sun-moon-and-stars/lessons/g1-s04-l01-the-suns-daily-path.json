@@ -75,6 +75,7 @@
       {
         "type": "choose",
         "say": "The sun is low in the sky. What is your shadow like?",
+        "aloud": true,
         "options": [{ "text": "long" }, { "text": "short" }, { "text": "gone" }],
         "answer": 0,
         "hints": ["Think of a flashlight held low by a cup.", "Early and late in the day, do you look like a giant?"]

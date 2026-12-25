@@ -92,6 +92,7 @@
       {
         "type": "choose",
         "say": "How should your reading sound?",
+        "aloud": true,
         "options": [{"text": "like talking"}, {"text": "one... word... at... a... time"}, {"text": "as fast as a race car"}],
         "answer": 0,
         "hints": ["Would a story be fun to hear if it went one word at a time, with stops?", "Would it be easy to understand if you raced? Which one sounds like you talk?"]

@@ -91,6 +91,7 @@
       {
         "type": "choose",
         "say": "Which one is a time word?",
+        "aloud": true,
         "options": [{"text": "then"}, {"text": "tooth"}, {"text": "happy"}],
         "answer": 0,
         "hints": [
@@ -102,6 +103,7 @@
       {
         "type": "choose",
         "say": "This happened last. We walked home. Which time word fits best?",
+        "aloud": true,
         "options": [{"text": "First"}, {"text": "Next"}, {"text": "Finally"}],
         "answer": 2,
         "hints": [
@@ -127,6 +129,7 @@
       {
         "type": "choose",
         "say": "Which sentence is a good ending for the picnic story?",
+        "aloud": true,
         "options": [{"text": "Next, we walked."}, {"text": "It was the best picnic ever!"}, {"text": "The park has trees."}],
         "answer": 1,
         "hints": [

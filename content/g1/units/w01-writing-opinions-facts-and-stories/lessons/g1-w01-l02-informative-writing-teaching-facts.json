@@ -78,6 +78,7 @@
       {
         "type": "choose",
         "say": "Which sentence is a fact?",
+        "aloud": true,
         "options": [{"text": "Apples grow on trees."}, {"text": "Apples are the yummiest fruit."}, {"text": "I think apples are pretty."}],
         "answer": 0,
         "hints": [
@@ -104,6 +105,7 @@
       {
         "type": "choose",
         "say": "Which sentence tells the reader what the whole piece is about?",
+        "aloud": true,
         "options": [{"text": "Ducks can swim."}, {"text": "This is all about ducks."}, {"text": "I saw a duck."}],
         "answer": 1,
         "hints": [
@@ -126,6 +128,7 @@
       {
         "type": "choose",
         "say": "Which sentence is a good closing for All About Fish?",
+        "aloud": true,
         "options": [{"text": "Fish have fins."}, {"text": "Now you know a lot about fish!"}, {"text": "I like pizza."}],
         "answer": 1,
         "hints": [

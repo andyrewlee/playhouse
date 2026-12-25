@@ -73,6 +73,7 @@
       {
         "type": "choose",
         "say": "Which word means to look at something for a long time without looking away?",
+        "aloud": true,
         "options": [{"text": "glance"}, {"text": "stare"}, {"text": "peek"}],
         "answer": 1,
         "hints": ["Which way of looking is long, not quick?", "When you can't take your eyes off a magic trick, which word is that?"]
@@ -80,6 +81,7 @@
       {
         "type": "choose",
         "say": "You hide behind the door and look out for just a second, so no one sees you. Which word fits?",
+        "aloud": true,
         "options": [{"text": "peek"}, {"text": "stare"}, {"text": "march"}],
         "answer": 0,
         "hints": ["Is it a long look or a quick look?", "Which looking word goes with hiding?"]
@@ -87,6 +89,7 @@
       {
         "type": "choose",
         "say": "Which word means to walk very quietly on your toes?",
+        "aloud": true,
         "options": [{"text": "stomp"}, {"text": "march"}, {"text": "tiptoe"}],
         "answer": 2,
         "hints": ["Which way of walking makes almost no sound?", "Which word has a part of your foot in it?"]
@@ -94,6 +97,7 @@
       {
         "type": "choose",
         "say": "The giant ___ across the bridge. Boom! Boom! Boom!",
+        "aloud": true,
         "options": [{"text": "tiptoed"}, {"text": "stomped"}, {"text": "peeked"}],
         "answer": 1,
         "hints": ["Was the giant quiet or loud?", "Which way of walking makes a boom?"]
@@ -101,18 +105,21 @@
       {
         "type": "order",
         "say": "Put the words in order, from a little bit big to the very biggest.",
+        "aloud": true,
         "items": [{"text": "big"}, {"text": "huge"}, {"text": "gigantic"}],
         "hints": ["Which word is the plain one, not very strong?", "Which word means bigger than huge?"]
       },
       {
         "type": "order",
         "say": "Put the words in order, from a little bit warm to the very hottest.",
+        "aloud": true,
         "items": [{"text": "warm"}, {"text": "hot"}, {"text": "boiling"}],
         "hints": ["Which one is nice for a bath, and not too hot?", "Which one is so hot that water bubbles?"]
       },
       {
         "type": "choose",
         "say": "Which word is stronger than cold?",
+        "aloud": true,
         "options": [{"text": "cool"}, {"text": "warm"}, {"text": "freezing"}],
         "answer": 2,
         "hints": ["Is cool more cold than cold, or less?", "Which word is so cold that water turns to ice?"]

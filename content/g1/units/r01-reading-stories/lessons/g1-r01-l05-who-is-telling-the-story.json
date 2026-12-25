@@ -79,6 +79,7 @@
       {
         "type": "choose",
         "say": "'My name is Tess, and this morning something strange happened.' Who is telling this part?",
+        "aloud": true,
         "options": [{"text": "Dad"}, {"text": "Pepper"}, {"text": "Tess"}],
         "answer": 2,
         "hints": [
@@ -90,6 +91,7 @@
       {
         "type": "choose",
         "say": "'Not since laundry day,' said Dad. Who is talking?",
+        "aloud": true,
         "options": [{"text": "Pepper"}, {"text": "Dad"}, {"text": "Tess"}],
         "answer": 1,
         "hints": [
@@ -101,6 +103,7 @@
       {
         "type": "choose",
         "say": "'I am Pepper, and I am a very good dog.' Who is telling now?",
+        "aloud": true,
         "options": [
           {"picture": "dog", "text": "Pepper"},
           {"picture": "girl", "text": "Tess"},
@@ -131,6 +134,7 @@
       {
         "type": "choose",
         "say": "'Pepper!' she said. 'Is that my sock?' Who is talking?",
+        "aloud": true,
         "options": [{"text": "Tess"}, {"text": "Dad"}, {"text": "Pepper"}],
         "answer": 0,
         "hints": [

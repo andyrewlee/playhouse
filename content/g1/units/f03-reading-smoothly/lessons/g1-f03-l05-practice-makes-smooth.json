@@ -73,6 +73,7 @@
       {
         "type": "choose",
         "say": "Why do good readers read a story more than once?",
+        "aloud": true,
         "options": [{"text": "to make it smoother and know it better"}, {"text": "because they read it wrong"}, {"text": "to go as fast as they can"}],
         "answer": 0,
         "hints": ["Think about your reading chart. What happened the second time you read?", "Is the point to race, or to sound good and understand?"]
@@ -80,6 +81,7 @@
       {
         "type": "choose",
         "say": "Kim read a story three times. First read: 6 stumbles. Second read: 3 stumbles. Third read: 1 stumble. Which read was the smoothest?",
+        "aloud": true,
         "options": [{"text": "the first read"}, {"text": "the second read"}, {"text": "the third read"}],
         "answer": 2,
         "hints": ["A stumble is a bump. Is a smooth read one with lots of bumps or few?", "Find the read with the fewest stumbles."]
@@ -87,6 +89,7 @@
       {
         "type": "choose",
         "say": "The bee said: Zip, zip! I am quick! How should you read that?",
+        "aloud": true,
         "options": [{"text": "in a sad, slow voice"}, {"text": "in a fast, proud voice"}, {"text": "in a sleepy voice"}],
         "answer": 1,
         "hints": ["Look at the exclamation marks. Are they calm or strong?", "The bee is bragging that it is quick. How does a bragging bee sound?"]

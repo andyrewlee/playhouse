@@ -94,6 +94,7 @@
       {
         "type": "choose",
         "say": "The code is: 1 tap means stop, 3 taps means go. You hear tap, tap, tap. What do you do?",
+        "aloud": true,
         "options": [{ "text": "go" }, { "text": "stop" }, { "text": "sit" }],
         "answer": 0,
         "hints": ["How many taps did you hear?", "Look for 3 taps in the code."]

@@ -96,6 +96,7 @@
       {
         "type": "choose",
         "say": "Which key do you hold to make a capital letter?",
+        "aloud": true,
         "options": [{"text": "period"}, {"text": "shift"}, {"text": "space bar"}],
         "answer": 1,
         "hints": [

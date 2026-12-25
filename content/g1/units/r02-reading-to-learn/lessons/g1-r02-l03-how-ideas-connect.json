@@ -139,6 +139,7 @@
       {
         "type": "choose",
         "say": "Pick the word that connects the ideas. The pumpkin turned orange, ___ it was ready to pick.",
+        "aloud": true,
         "options": [{"text": "but"}, {"text": "or"}, {"text": "so"}],
         "answer": 2,
         "hints": [

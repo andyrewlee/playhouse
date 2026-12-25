@@ -78,6 +78,7 @@
       {
         "type": "choose",
         "say": "Which sentence does not belong in a piece about Pip and the Big Leaf?",
+        "aloud": true,
         "options": [{"text": "Pip is kind."}, {"text": "I have a red bike."}, {"text": "Pip shares the leaf."}],
         "answer": 1,
         "hints": [
@@ -100,6 +101,7 @@
       {
         "type": "choose",
         "say": "A reader asks: Why do you like Pip? Which sentence answers the question?",
+        "aloud": true,
         "options": [{"text": "Pip helps the little ant stay dry."}, {"text": "The book is on my shelf."}, {"text": "It rained today."}],
         "answer": 0,
         "hints": [
@@ -126,6 +128,7 @@
       {
         "type": "choose",
         "say": "Which closing tells the reader who should read the book?",
+        "aloud": true,
         "options": [{"text": "The end."}, {"text": "Pip is small."}, {"text": "You should read it if you like kind friends!"}],
         "answer": 2,
         "hints": [

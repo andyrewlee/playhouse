@@ -98,6 +98,7 @@
       {
         "type": "choose",
         "say": "You are holding a cookie in your hand. Which word fits: I want ___ cookie.",
+        "aloud": true,
         "options": [{"text": "that"}, {"text": "this"}],
         "answer": 1,
         "hints": ["Is the cookie near you or far away?", "Which word do we use for something close to us?"]
@@ -105,6 +106,7 @@
       {
         "type": "choose",
         "say": "A bird sits far away, up in a tall tree. Which word fits: Look at ___ bird.",
+        "aloud": true,
         "options": [{"text": "this"}, {"text": "that"}],
         "answer": 1,
         "hints": ["Is the bird near you or far away?", "Which word do we use for something we point to across the room or yard?"]
@@ -112,6 +114,7 @@
       {
         "type": "choose",
         "say": "There is only one sun in our sky. Which word fits: ___ sun is hot.",
+        "aloud": true,
         "options": [{"text": "The"}, {"text": "A"}],
         "answer": 0,
         "hints": ["Is there only one sun, or are there lots to pick from?", "Which word do we use for one certain thing we all know about?"]

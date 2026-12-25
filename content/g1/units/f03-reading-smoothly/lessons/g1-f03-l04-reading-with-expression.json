@@ -103,6 +103,7 @@
       {
         "type": "choose",
         "say": "Thump, thump! The tent rocked. How does Meg feel?",
+        "aloud": true,
         "options": [{"text": "sleepy"}, {"text": "bored"}, {"text": "scared"}],
         "answer": 2,
         "hints": ["Something is thumping outside in the dark. How would you feel?", "Meg yelled for help. Do you yell for help when you feel sleepy?"]

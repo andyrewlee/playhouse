@@ -101,6 +101,7 @@
       {
         "type": "choose",
         "say": "Look at 119. Which words say it?",
+        "aloud": false,
         "options": [{"text": "one hundred ninety"}, {"text": "one hundred nineteen"}, {"text": "eleven nine"}],
         "answer": 1,
         "hints": [

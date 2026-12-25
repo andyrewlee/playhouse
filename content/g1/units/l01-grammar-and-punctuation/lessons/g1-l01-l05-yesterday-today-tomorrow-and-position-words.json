@@ -105,6 +105,7 @@
       {
         "type": "choose",
         "say": "The car drives closer and closer to the house. Which word fits: The car drives ___ the house.",
+        "aloud": true,
         "options": [{"text": "toward"}, {"text": "during"}],
         "answer": 0,
         "hints": ["Is the car getting closer, or is something happening at the same time?", "Which word means in the direction of something?"]
@@ -112,6 +113,7 @@
       {
         "type": "choose",
         "say": "Which word fits: We ate popcorn ___ the movie.",
+        "aloud": true,
         "options": [{"text": "during"}, {"text": "beyond"}, {"text": "under"}],
         "answer": 0,
         "hints": ["Did we eat popcorn at the same time the movie was on?", "Which word means while something is happening?"]
@@ -119,6 +121,7 @@
       {
         "type": "choose",
         "say": "The ball flew past the fence and landed far away on the other side. Which word fits: The ball flew ___ the fence.",
+        "aloud": true,
         "options": [{"text": "during"}, {"text": "beyond"}],
         "answer": 1,
         "hints": ["Did the ball stop at the fence, or go past it?", "Which word means past something and farther away?"]
@@ -126,6 +129,7 @@
       {
         "type": "choose",
         "say": "Which word fits: The cat hid ___ the bed, down low where it was dark.",
+        "aloud": true,
         "options": [{"text": "over"}, {"text": "during"}, {"text": "under"}],
         "answer": 2,
         "hints": ["Was the cat up high or down low?", "Which word means below something?"]

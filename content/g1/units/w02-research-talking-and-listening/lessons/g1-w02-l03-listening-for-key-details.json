@@ -118,6 +118,7 @@
       {
         "type": "choose",
         "say": "Pollen rubs off a bee onto the next flower. What does that help the flower make?",
+        "aloud": true,
         "options": [{"text": "rain"}, {"text": "rocks"}, {"text": "seeds"}],
         "answer": 2,
         "hints": [

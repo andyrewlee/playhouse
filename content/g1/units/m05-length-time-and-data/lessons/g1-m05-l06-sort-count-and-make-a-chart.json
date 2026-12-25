@@ -104,6 +104,7 @@
       {
         "type": "choose",
         "say": "Look at the chart. Which fruit is there the most of?",
+        "aloud": true,
         "look": {"model": {"kind": "graph", "as": "picture", "title": "Our fruit", "bars": [{"label": "apples", "value": 3}, {"label": "bananas", "value": 2}, {"label": "pears", "value": 4}]}},
         "options": [{"text": "Pears"}, {"text": "Apples"}, {"text": "Bananas"}],
         "answer": 0,

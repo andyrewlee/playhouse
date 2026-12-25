@@ -109,6 +109,7 @@
       {
         "type": "choose",
         "say": "Jen read a word wrong, then stopped. What should Jen do next?",
+        "aloud": true,
         "options": [{"text": "Skip it and keep going."}, {"text": "Go back and read the sentence again."}, {"text": "Shut the book."}],
         "answer": 1,
         "hints": ["If you skip the mistake, will the story make sense?", "Good readers go back. Which one says that?"]

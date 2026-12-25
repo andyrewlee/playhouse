@@ -82,6 +82,7 @@
       {
         "type": "choose",
         "say": "Which code is the easiest to read?",
+        "aloud": true,
         "options": [{ "text": "8 flashes and 9 flashes" }, { "text": "1 short flash and 1 long flash" }, { "text": "6 fast flashes and 7 fast flashes" }],
         "answer": 1,
         "hints": ["Which two look the most different?", "Big numbers are hard to count in the dark."]
@@ -108,6 +109,7 @@
       {
         "type": "choose",
         "say": "Your friend can't read your flashes. What should you try first?",
+        "aloud": true,
         "options": [{ "text": "flash faster" }, { "text": "make a longer code" }, { "text": "flash slowly, with gaps" }],
         "answer": 2,
         "hints": ["What makes flashes easy to count?", "Give your friend time to see each one."]

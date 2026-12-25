@@ -100,6 +100,7 @@
       {
         "type": "choose",
         "say": "Which group of words is a complete sentence?",
+        "aloud": true,
         "options": [{"text": "The big dog."}, {"text": "The big dog barks."}, {"text": "Barks at the cat."}],
         "answer": 1,
         "hints": ["A sentence says who and what they do. Which choice tells both?", "The big dog... does what? Which choice finishes the idea?"]
@@ -113,6 +114,7 @@
       {
         "type": "choose",
         "say": "Here is a short sentence: Ben ran. Which sentence adds where Ben ran and when?",
+        "aloud": true,
         "options": [{"text": "Ben ran."}, {"text": "Ben ran fast."}, {"text": "Ben ran to the park after lunch."}],
         "answer": 2,
         "hints": ["Which choice tells a place?", "Which choice tells a place and a time, like after lunch?"]
@@ -120,6 +122,7 @@
       {
         "type": "choose",
         "say": "Which sentence shows a strong feeling?",
+        "aloud": true,
         "options": [{"text": "I see a bug."}, {"text": "Eek, a giant bug!"}, {"text": "Is that a bug?"}],
         "answer": 1,
         "hints": ["Which sentence would you say in a big, surprised voice?", "Which sentence has the exclamation mark at the end?"]

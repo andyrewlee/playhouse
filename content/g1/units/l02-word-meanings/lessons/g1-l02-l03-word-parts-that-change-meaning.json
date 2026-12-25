@@ -87,6 +87,7 @@
       {
         "type": "choose",
         "say": "The box was tied with string. I had to ___ it to get it open.",
+        "aloud": true,
         "options": [{"text": "retie"}, {"text": "untie"}, {"text": "tied"}],
         "answer": 1,
         "hints": ["Do you want the string on the box or off it?", "Which word part means undo, the opposite?"]
@@ -94,6 +95,7 @@
       {
         "type": "choose",
         "say": "Which word means full of help?",
+        "aloud": true,
         "options": [{"text": "helper"}, {"text": "unhelpful"}, {"text": "helpful"}],
         "answer": 2,
         "hints": ["Which word part means full of?", "Two words end with ful. Does one of them also have un, meaning not?"]
@@ -101,6 +103,7 @@
       {
         "type": "choose",
         "say": "Sam is tall. Ben is taller. Mia is the most tall of all. Mia is the ___.",
+        "aloud": true,
         "options": [{"text": "tall"}, {"text": "taller"}, {"text": "tallest"}],
         "answer": 2,
         "hints": ["Which ending is for the most of all?", "Taller compares two. Which word is for the top of the whole group?"]

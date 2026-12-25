@@ -123,6 +123,7 @@
       {
         "type": "choose",
         "say": "Leo pressed his nose to the window and sighed. How did Leo feel at the start?",
+        "aloud": true,
         "options": [
           {"picture": "happy", "text": "happy"},
           {"picture": "angry", "text": "angry"},

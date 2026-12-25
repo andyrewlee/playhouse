@@ -78,6 +78,7 @@
       {
         "type": "choose",
         "say": "Which sentence has more details?",
+        "aloud": true,
         "options": [{"text": "We ate cake."}, {"text": "We ate a big chocolate cake with candles."}],
         "answer": 1,
         "hints": [
@@ -100,6 +101,7 @@
       {
         "type": "choose",
         "say": "A reader asks: Who went with you? Which sentence answers the question?",
+        "aloud": true,
         "options": [{"text": "My grandma came with me."}, {"text": "It was sunny."}, {"text": "We had fun."}],
         "answer": 0,
         "hints": [

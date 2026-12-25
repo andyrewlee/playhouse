@@ -70,6 +70,7 @@
       {
         "type": "choose",
         "say": "A guitar string is making a sound. What is the string doing?",
+        "aloud": true,
         "options": [{ "text": "resting" }, { "text": "shaking" }, { "text": "melting" }],
         "answer": 1,
         "hints": ["What does a string look like just after you pluck it?", "It looks fuzzy because it goes back and forth very fast."]

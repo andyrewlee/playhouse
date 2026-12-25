@@ -70,6 +70,7 @@
       {
         "type": "choose",
         "say": "You want to learn how to make a boat. Which one should you read?",
+        "aloud": true,
         "options": [{"text": "How to Make a Box Boat"}, {"text": "Frogs in the Pond"}, {"text": "Max and the Lost Sock"}],
         "answer": 0,
         "hints": ["What do you want to learn about? Say it out loud.", "Read each title. Which title has the word boat in it?"]

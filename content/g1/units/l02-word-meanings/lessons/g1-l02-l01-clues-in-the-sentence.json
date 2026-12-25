@@ -82,6 +82,7 @@
       {
         "type": "choose",
         "say": "The puppy was drowsy, so it curled up and fell asleep. What does drowsy mean?",
+        "aloud": true,
         "options": [{"text": "sleepy"}, {"text": "hungry"}, {"text": "noisy"}],
         "answer": 0,
         "hints": ["What did the puppy do next?", "How do you feel just before you fall asleep?"]
@@ -96,6 +97,7 @@
       {
         "type": "choose",
         "say": "It was chilly outside, so I put on my hat and gloves. What does chilly mean?",
+        "aloud": true,
         "options": [{"text": "sunny"}, {"text": "loud"}, {"text": "cold"}],
         "answer": 2,
         "hints": ["Why would you put on a hat and gloves?", "On what kind of day do your hands need gloves?"]

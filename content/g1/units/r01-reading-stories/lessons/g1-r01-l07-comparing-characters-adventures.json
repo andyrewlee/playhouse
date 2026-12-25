@@ -138,6 +138,7 @@
       {
         "type": "choose",
         "say": "Lily cried. Jack stomped. How did both of them feel when the thing they built was gone?",
+        "aloud": true,
         "options": [{"text": "sleepy"}, {"text": "silly"}, {"text": "upset"}],
         "answer": 2,
         "hints": [

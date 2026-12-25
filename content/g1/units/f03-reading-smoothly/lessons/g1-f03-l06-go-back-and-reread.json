@@ -78,6 +78,7 @@
       {
         "type": "choose",
         "say": "Read: Jade spotted a red drip of jam. What does spotted mean here?",
+        "aloud": true,
         "options": [{"text": "saw"}, {"text": "painted dots on"}, {"text": "lost"}],
         "answer": 0,
         "hints": ["Jade looked on the steps. What happened when she looked?", "Try each one in the sentence: Jade blank a red drip of jam. Which one makes sense?"]
@@ -85,6 +86,7 @@
       {
         "type": "choose",
         "say": "Read: The drips will lead us to the cake. What does lead mean here?",
+        "aloud": true,
         "options": [{"text": "go to sleep"}, {"text": "show the way"}, {"text": "bake a cake"}],
         "answer": 1,
         "hints": ["Jade wants to find the cake. What can the drips do for her?", "The drips go up the path to the cake. Do they help Jade know where to go?"]

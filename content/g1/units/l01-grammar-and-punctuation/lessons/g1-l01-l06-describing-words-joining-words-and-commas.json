@@ -88,6 +88,7 @@
       {
         "type": "choose",
         "say": "Which describing word fits: The soup is too ___ to eat yet.",
+        "aloud": true,
         "options": [{"text": "spoon"}, {"text": "hot"}, {"text": "run"}],
         "answer": 1,
         "hints": ["Why might soup be too something to eat?", "Which choice tells what the soup is like?"]
@@ -102,6 +103,7 @@
       {
         "type": "choose",
         "say": "Which joining word fits: I wanted to play outside, ___ it was raining.",
+        "aloud": true,
         "options": [{"text": "but"}, {"text": "so"}, {"text": "or"}],
         "answer": 0,
         "hints": ["Does the rain help the plan or spoil it?", "Which joining word do we use when something different or surprising happens?"]
@@ -109,6 +111,7 @@
       {
         "type": "choose",
         "say": "Which joining word fits: I was hungry, ___ I ate a snack.",
+        "aloud": true,
         "options": [{"text": "or"}, {"text": "but"}, {"text": "so"}],
         "answer": 2,
         "hints": ["Did being hungry make me eat a snack?", "Which joining word tells what happened next because of the first part?"]
@@ -116,6 +119,7 @@
       {
         "type": "choose",
         "say": "Which joining word fits: Do you want milk ___ juice?",
+        "aloud": true,
         "options": [{"text": "or"}, {"text": "because"}, {"text": "so"}],
         "answer": 0,
         "hints": ["Are you being asked to pick one of two drinks?", "Which joining word do we use for a choice?"]
@@ -123,6 +127,7 @@
       {
         "type": "choose",
         "say": "Which joining word fits: I wore my coat ___ it was cold.",
+        "aloud": true,
         "options": [{"text": "or"}, {"text": "because"}, {"text": "but"}],
         "answer": 1,
         "hints": ["The second part tells why I wore my coat. Which word tells why?", "Which joining word answers the question why?"]

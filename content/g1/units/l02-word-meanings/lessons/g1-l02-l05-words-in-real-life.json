@@ -114,6 +114,7 @@
       {
         "type": "choose",
         "say": "Which sentence uses the word cozy the right way?",
+        "aloud": true,
         "options": [{"text": "The ice cube was cozy."}, {"text": "The loud truck was cozy."}, {"text": "I feel cozy under my warm blanket."}],
         "answer": 2,
         "hints": ["Does cozy go with warm and comfy, or with cold and loud?", "Which sentence tells about something warm and soft?"]

@@ -95,6 +95,7 @@
       {
         "type": "choose",
         "say": "No one could read Egyptian writing. How did a stone with Greek on it help?",
+        "aloud": true,
         "options": [{ "text": "It had better pictures." }, { "text": "It was very heavy." }, { "text": "It said the same thing in writing people could read." }],
         "answer": 2,
         "hints": ["Which part of the stone could people read?", "If you know what a message says, you can work out the signs."]
