@@ -107,7 +107,7 @@ The hills haven't moved. The rivers still meet where they always met. Almost eve
 
 **Do:** If you like, close the curtains and read the first paragraph by flashlight. Take turns from there. Stop after "busy mills meant pay."
 
-**Say:** "If your mom worked in the mill, would you want the smoke to stop?"
+**Say:** "If I worked in the mill, would you want the smoke to stop?"
 
 **Your child:** May say "Yes, it's bad for you!" Ask, "And if the mill closed because of it?" Let that be hard.
 
