@@ -22,7 +22,7 @@ And that leads to the bigger idea. A **source** is something that tells us about
 
 About 8 minutes.
 
-- On one sheet draw this chart, a small sign with its sound beside each. Rough is fine: **n** a wavy line of water; **r** an open mouth, like a long lemon; **t** a half circle, a loaf of bread; **p** a square, a stool; **m** an owl; **b** a leg with a foot; **d** a hand; **s** a hook like a cane, a folded cloth; **k** a basket with a handle; **f** a snake with two horns; **l** a lying lion; **g** a jar stand, like a tall triangle with a line across; **h** a square with one side open, a shelter; **sh** a long, flat box, a pool; **i** (also for *a* and *e*) a feather shape, a reed; **w** (also for *u* and *o*) a baby bird; **y** two reeds side by side.
+- On one sheet draw a chart, a small sign with its sound beside each. Do just the sounds in your child's first name and two or three other names they love. Rough is fine: **n** a wavy line of water; **r** an open mouth, like a long lemon; **t** a half circle, a loaf of bread; **p** a square, a stool; **m** an owl; **b** a leg with a foot; **d** a hand; **s** a hook like a cane, a folded cloth; **k** a basket with a handle; **f** a snake with two horns; **l** a lying lion; **g** a jar stand, like a tall triangle with a line across; **h** a square with one side open, a shelter; **sh** a long, flat box, a pool; **i** (also for *a* and *e*) a feather shape, a reed; **w** (also for *u* and *o*) a baby bird; **y** two reeds side by side.
 - On another sheet draw only a mouth with a wavy line under it.
 - 4 "sources" from home that tell something about themselves: a coin, a book, a food package, and an old card, ticket or letter.
 - Paper, crayons and a clock.
