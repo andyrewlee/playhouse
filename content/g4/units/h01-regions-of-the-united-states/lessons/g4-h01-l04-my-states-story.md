@@ -153,7 +153,7 @@ Turn the cards around before you begin. Questions 1 to 3 are about your own stat
 
 - Do three cards: *Long before*, *A big change*, *Now*.
 - Give question starters on a card: Who wanted ... ? Who lost ... ? Why did ... ? How did they feel when ... ?
-- Practice on family history first. "When did Grandpa move here?" is quick. "Why did he leave?" is deep.
+- Practice on you first. "When did you get your first job?" is quick. "Why did you leave it?" is deep.
 
 ## If your child is ready for more
 
@@ -192,7 +192,7 @@ Design a new license plate for your state that shows something the real one leav
 
 ## Connect to life
 
-Your state's story is on signs, in place names and in people's heads. When you pass a historical marker, stop once in a while. Read it and ask what it leaves out. If someone in your family came to the state in your lifetime, they belong on the last card.
+Your state's story is on signs, in place names and in people's heads. When you pass a historical marker, stop once in a while. Read it and ask what it leaves out. Anyone at home who moved here belongs on the last card. A child who has lived in another state may want to make five cards for that one too.
 
 ## Sources
 

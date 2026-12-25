@@ -71,7 +71,7 @@
       { "type": "show", "say": "The country can be divided into regions. Let's see what you remember about where people live.", "show": [{ "text": "Northeast" }, { "text": "Midwest" }, { "text": "South" }, { "text": "West" }] },
       {
         "type": "choose",
-        "say": "The West has about half of the country's land, but much of it is desert, mountains and empty land. About how many of the country's people live there?",
+        "say": "The West has about half of the country's land, but much of it is desert and mountains. About how many of the country's people live there?",
         "options": [{ "text": "about half" }, { "text": "fewer than a quarter" }, { "text": "almost all" }],
         "answer": 1,
         "hints": ["Does more land always mean more people?", "Think of Alaska: huge, with less than one bean out of 100."]

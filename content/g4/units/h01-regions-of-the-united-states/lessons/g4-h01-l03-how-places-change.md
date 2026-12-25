@@ -27,7 +27,7 @@ About 10 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "What's one thing in our neighborhood that wasn't there when you were little?"
+- **Warm-up:** "Think of a place you know well, here or somewhere you've lived. What's one thing in it that hasn't always been there?"
 - **Ask, don't tell:** "Is that a change in the land, or a change in what people do?" "What made it happen?" "What stayed the same under all of it?"
 - **If your child is stuck:** "Point to one thing on this layer that isn't on the last one. Who put it there?"
 - **When they get it right:** "What if there had been no coal in the hills? Which layers would look different?"

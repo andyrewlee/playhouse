@@ -119,7 +119,7 @@ Would you rather have your own side of an island, or a bakery on every corner? T
 
 **Say:** "Oil is in the ground. Is it a land reason or a people reason?"
 
-**Your child:** May want it in both. Good: "Oil is from the land. Deciding to drill for it is people."
+**Your child:** May want it in both. Good: "Oil is from the land. Deciding to drill for it is people." For your town they may say "because somebody else decided". That counts, and it's a people reason.
 
 ### Step 4. Write: why here? (12 min)
 
@@ -187,7 +187,7 @@ One player zooms in on a place very close, with the name covered. The other may 
 
 ## Connect to life
 
-Whenever you travel, even across town, notice what people have settled around: a river, a highway exit, a school, a row of shops. Ask relatives why they live where they do. Most answers will have some land in them and a lot of people.
+Whenever you travel, even across town, notice what people have settled around: a river, a highway exit, a school, a row of shops. Ask people you know why they live where they do. Most answers will have some land in them and a lot of people.
 
 ## Sources
 
