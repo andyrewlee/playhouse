@@ -10,8 +10,9 @@ Earlier this year your child added and subtracted positive and negative numbers.
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m04-l01-cards-to-cut.pdf), or write them by hand.
 - Tear 20 small scraps of paper or sticky notes and write "I owe $1" on each. These are IOU slips. Coins work too if you call each one a dollar owed.
 - Make a paper number line from −20 to 20 with a ruler and a marker, about 2 cm per step, with 0 in bold.
 - A coin or button to use as a marker on the number line.

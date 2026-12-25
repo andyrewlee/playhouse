@@ -10,8 +10,9 @@ Angle facts let your child find angles nobody measured, just by reasoning, the w
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m08-l04-cards-to-cut.pdf), or write them by hand.
 - On one sheet, draw four angle pairs in a 2 by 2 grid, each labeled with its measures. A: 30° and 60° side by side, sharing a side, filling a square corner. B: 70° and 110° side by side along a straight line. C: two straight lines crossing in an X, with the two 40° angles across from each other labeled. D: a 25° angle and a 65° angle drawn far apart, not touching.
 - Two strands of uncooked spaghetti (or two pencils), a sheet of blank paper, and a protractor.
 - A pair of scissors that open wide.

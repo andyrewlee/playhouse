@@ -10,8 +10,9 @@ These are the percent problems adults meet every week: the tax on a receipt, the
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m02-l02-cards-to-cut.pdf), or write them by hand.
 - Find a real receipt that shows a subtotal, the tax and a total (a grocery or restaurant receipt is best).
 - Put $35 on the table: a $20 bill, a $10 bill and a $5 bill (slips of paper marked $20, $10 and $5 work fine).
 - Set out 8 quarters and 8 dimes.

@@ -10,8 +10,9 @@ Grade 7 turns the revising question around: not "Is my writing good?" but "Is it
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w02-l05-cards-to-cut.pdf), or write them by hand.
 - A TAP card: an index card with lines for Task, Audience, Purpose, Style and What my reader should feel or know at the end.
 - An editing checklist on a second card: 1. Capitals. 2. Usage (I and me, its and it's, one tense all the way, and a clear answer to "who?" for every he, she, it and they). 3. Sentences (run-ons, fragments, modifiers next to what they describe). 4. Punctuation (end marks, commas, quotation marks, apostrophes). 5. Spelling.
 - Praise, Question and Polish sticky notes in three colors, three of each.

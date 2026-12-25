@@ -10,8 +10,9 @@ In the last two lessons your child learned what the products and quotients of si
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m04-l04-cards-to-cut.pdf), or write them by hand.
 - A calculator for the parent.
 - On index cards, write single factors to slide around: −4, 7, −25, −2.5, −13, 4.
 - A grocery receipt or flyer with a price that ends in .99 or .98 (or write "Juice box 6-pack, 2.99" on a card).

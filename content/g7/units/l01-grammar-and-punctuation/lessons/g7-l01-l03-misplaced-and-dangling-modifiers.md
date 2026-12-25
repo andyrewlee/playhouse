@@ -10,8 +10,9 @@ Modifier mix-ups are funny when you notice them and confusing when you don't. In
 
 ## Prep
 
-About 10 minutes.
+About 4 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-l01-l03-cards-to-cut.pdf), or write them by hand.
 - On an index card, write a lost-and-found poster: "LOST: Gray umbrella by a woman with a broken handle. Reward!"
 - Cut four long paper strips and write one sentence on each, leaving space between the chunks: "Ngozi served pancakes to the twins on paper plates." "Haruto found a wallet walking the dog." "We gave the hamster to our neighbor in a shoebox." "The coach told us about the new rules with a whistle."
 - On a fifth strip, write "Ines painted the fence." Write "only" on a small separate slip.

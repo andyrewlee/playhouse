@@ -10,8 +10,9 @@ In the last lesson your child saw that a proportional relationship has the same 
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m01-l03-cards-to-cut.pdf), or write them by hand.
 - A tape measure that shows centimeters (100 centimeters is 1 meter) and a strip of masking tape (or a sock) to mark a start line, in a hallway, driveway or sidewalk with room for 20 steps.
 - A grocery shelf tag, receipt or package that shows a unit price, such as "$3.59, 16 oz, 22.4¢ per oz". A phone photo of one from the last shopping trip works.
 - On grid paper, number the x-axis "steps" 0 to 20 and the y-axis "meters" 0 to 14.

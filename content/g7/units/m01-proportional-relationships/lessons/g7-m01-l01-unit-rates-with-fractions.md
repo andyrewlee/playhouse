@@ -10,8 +10,9 @@ In Grade 6 your child found unit rates with whole numbers ($75 for 15 hamburgers
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m01-l01-cards-to-cut.pdf), or write them by hand.
 - At the kitchen counter: a 1/4 cup, a 1/2 cup and a 1-cup measure, about 3 cups of dry rice in its bag, two cereal bowls and a baking sheet to catch spills.
 - Label one bowl "milk" and the other "flour" with sticky notes or a marker on a scrap of paper. The rice plays both.
 - Write the pancake recipe line on an index card: "3/4 cup of flour for every 1/2 cup of milk".

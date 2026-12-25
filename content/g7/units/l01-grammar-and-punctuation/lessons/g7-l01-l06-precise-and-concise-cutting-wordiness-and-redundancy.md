@@ -10,8 +10,9 @@ This lesson brings the unit together: once your child can build, punctuate and s
 
 ## Prep
 
-About 20 minutes, or 10 if your child writes the padding cards and the five labels as you read them out, and you both read the two wordy notes from this page, pointing to the wasted words instead of highlighting them.
+About 12 minutes if you print the cards, 20 if you write them, or 10 if your child writes the padding cards and the five labels as you read them out, and you both read the two wordy notes from this page, pointing to the wasted words instead of highlighting them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-l01-l06-cards-to-cut.pdf), or write them by hand.
 - Sugar, a teaspoon, a tablespoon and a 1-cup measure on the kitchen counter.
 - Copy or print the article The Mission Lost to a Mix-Up of Units from the reading passage below. It's on the practice page, paragraphs numbered.
 - On lined paper, write the wordy twin of the article's first two sentences: "At this point in time, it is important to note that on the date of December 11 in the year 1998, a rocket basically lifted off and went up from Cape Canaveral, Florida, and it was carrying a spacecraft that was robotic and was called by the name of the Mars Climate Orbiter. The purpose of the spacecraft was for the purpose of circling around Mars for a whole entire Martian year in order to make a study of the dust storms and clouds and atmosphere, which was thin, of the planet."

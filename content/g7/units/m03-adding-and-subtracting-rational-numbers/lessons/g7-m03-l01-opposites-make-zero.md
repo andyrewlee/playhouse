@@ -10,8 +10,9 @@ Last year your child learned that every number has an opposite the same distance
 
 ## Prep
 
-About 15 minutes.
+About 11 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m03-l01-cards-to-cut.pdf), or write them by hand.
 - Cut 30 small squares of paper, about 3 cm each. Mark 15 with + and 15 with −, on two colors of paper if you have them. Keep them in an envelope: they are the tiles for the whole unit.
 - Make the paper number line: a strip about 1 meter long, marked with a ruler every 5 cm from −10 to 10. It is used all unit too.
 - Blow up and tie a balloon. Rubbing works best on a dry day. Use a wool or fleece sleeve if your child would rather keep their hair out of it.

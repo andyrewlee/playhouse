@@ -20,8 +20,9 @@ Government was only one part of life. Churches and temples ran schools, cared fo
 
 ## Prep
 
-About 15 minutes.
+About 11 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-h01-l03-cards-to-cut.pdf), or write them by hand.
 - Copy the 12 clue cards from Day 1, Step 4 onto slips.
 - Two long loops of string, for two overlapping circles on the floor.
 - A map that shows both western Europe and Japan, ideally with mountains.

@@ -20,6 +20,7 @@ So when an ecosystem is damaged, there is a design problem to solve, much like f
 
 About 15 minutes. It's a messy lesson, so go outside or use a bathtub.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-s03-l04-cards-to-cut.pdf), or write them by hand.
 - Three empty 2-liter bottles, laid on their sides. **Adult only:** cut a window out of the top side of each, about as long and as wide as your hand, put tape over the sharp edges, and take off the caps. These are the "trays". The water will run out of the neck into a glass, so set them on a step or a box with the necks sticking out over the edge, and prop up the other end with a book.
 - About 12 cups of garden soil: 3 for each hill, and 3 more for the design. Bank it up at the neck end until it reaches the lower edge of the opening. If it is lower than that, the water makes a pond behind the neck and never comes out. Use less soil under the turf, so that its top is at the same height.
 - A piece of turf or moss to cover one tray, and dead leaves or straw for another.

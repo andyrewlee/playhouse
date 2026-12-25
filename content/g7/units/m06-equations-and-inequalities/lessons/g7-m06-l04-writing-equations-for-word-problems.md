@@ -10,8 +10,9 @@ How many hours did the plumber charge for? How many months until the phone is pa
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m06-l04-cards-to-cut.pdf), or write them by hand.
 - Write four equations on index cards, one per card: 12.5m + 25 = 112.5; 4(t + 2.5) = 58; 6r − 4 = −31; 3x + 5 = 20.
 - Write the pizza story on a card: "Our order: a $4.50 delivery fee plus some pizzas at $12.75 each. The bill was $55.50. How many pizzas did we order?"
 - Have a pad of sticky notes, a marker, paper and a pencil. Draw a vertical number line on paper from 10 at the top down to −40.

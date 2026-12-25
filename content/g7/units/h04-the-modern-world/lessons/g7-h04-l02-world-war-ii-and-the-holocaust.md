@@ -22,6 +22,7 @@ Give yourself 30 minutes, most of it for reading.
 
 **How to talk about this:**
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-h04-l02-cards-to-cut.pdf), or write them by hand.
 - The facts are told truthfully here, without pictures of the dead. Don't let your child search for images alone.
 - Never act it out or make it a game, a model or a "what would you have done" exercise. The United States Holocaust Memorial Museum advises this strongly, because it can't show what it was like and makes it smaller than it was.
 - Say "Jewish people were murdered", not "died". Speak of people: names, jobs, jokes, schools. Jewish life didn't begin or end with the Holocaust.

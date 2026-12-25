@@ -10,8 +10,9 @@ Stores buy items at one price and sell them at a higher one (a markup), then low
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m02-l03-cards-to-cut.pdf), or write them by hand.
 - Write a sale sign on paper: "Jacket $100. 20% off, and take another 20% off at checkout!"
 - Set out 10 dimes and 20 pennies.
 - Put three household items on the table, such as a mug, a book and a lamp, with a sticky note on each giving what the store paid: mug $6, book $10, lamp $40.

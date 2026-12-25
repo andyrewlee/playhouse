@@ -12,6 +12,7 @@ A drill bit is marked 3/8 inch, and the digital tool that measures the hole says
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m04-l05-cards-to-cut.pdf), or write them by hand.
 - Three small plates and two $1 bills (or two slips of paper marked $1).
 - 20 dimes and 20 pennies. If you don't have that many, cut paper slips and mark them 10¢ and 1¢.
 - A calculator.

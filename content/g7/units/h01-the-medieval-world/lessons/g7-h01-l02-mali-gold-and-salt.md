@@ -20,8 +20,9 @@ One hard truth runs through the story. Enslaved people dug the salt at the deser
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-h01-l02-cards-to-cut.pdf), or write them by hand.
 - 40 dried beans (the gold) and 6 slips of paper marked "one fine robe".
 - A map of Africa, in an atlas or on a screen.
 - A big sheet of paper and three crayons. Tape it up tall, not wide.

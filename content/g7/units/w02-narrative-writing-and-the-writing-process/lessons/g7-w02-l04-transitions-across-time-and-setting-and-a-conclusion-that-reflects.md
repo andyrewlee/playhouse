@@ -10,8 +10,9 @@ Grade 7 stories move in more directions: a memory, a jump ahead, a cut to anothe
 
 ## Prep
 
-About 12 minutes.
+About 7 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w02-l04-cards-to-cut.pdf), or write them by hand.
 - Cut index cards in half to make 30 transition cards, ten per marker color. Your child can write some of them. Order: first / next / after that / finally / a moment later / by the end of lunch / as soon as the bell rang / until the light blinked off / once the door closed / before anyone could speak. Time: last August / years ago / when I was six / back in second grade / two summers later / three weeks later / the next Monday / that same night / long before the storm / now. Place: meanwhile / across town / back in the studio / on the other side of the door / downstairs / out in the yard / at the far end of the hall / ten miles away / inside the tent / down by the river.
 - On four more cards write "Meanwhile, across town", "Three summers later", "As soon as the bell rang" and "When I was six".
 - A piece of string about a meter long, sticky notes, Low Tide (from lesson 1), the unit story draft, a highlighter, slips of paper, lined paper, a pencil and a colored pencil.

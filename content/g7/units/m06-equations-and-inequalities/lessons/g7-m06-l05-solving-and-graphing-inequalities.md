@@ -10,8 +10,9 @@ Many real questions ask for a limit, not one number. A bus card holds $50, each 
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m06-l05-cards-to-cut.pdf), or write them by hand.
 - Make a number line on the floor with masking tape (or on a long paper strip), marked from −10 to 10, with big enough gaps that two people can stand on it.
 - Make two circle markers: a coin for a closed circle and a paper ring for an open circle.
 - Write on index cards: 3x + 4 > 19; −2x < 6; −4x + 10 > −6; 0.5x + 1.5 ≥ 4; (2/3)x − 1 < 3.

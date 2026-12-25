@@ -12,6 +12,7 @@ Adding two expressions is just combining like terms. Subtracting one is where ne
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m05-l03-cards-to-cut.pdf), or write them by hand.
 - Make flip tiles: cut 8 long strips (about 1 inch by 3 inches) and 12 small squares (1 inch) from plain paper. Write x on both sides of each strip. Color one side of every tile with a marker. Colored side up means positive; blank side up means negative.
 - On a sheet of paper, write your own "worked answer" for the hook, with its mistake: (7a + 2) − (3a − 6) = 7a + 2 − 3a − 6 = 4a − 4. Keep it face down.
 - Have paper, a pencil and a die.

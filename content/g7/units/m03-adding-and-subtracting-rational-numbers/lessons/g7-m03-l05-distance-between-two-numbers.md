@@ -10,8 +10,9 @@ Your child will learn that the distance between two rational numbers on the numb
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m03-l05-cards-to-cut.pdf), or write them by hand.
 - Lay a tape measure or yardstick marked in inches flat on the floor or a table. Put a sticky note marked 0 at the 20-inch mark. Add notes marked −10, −5, 5 and 10 at the 10, 15, 25 and 30 inch marks. Now every inch is one step on a number line: the 17-inch mark is −3 and the 26-inch mark is 6.
 - 2 coins.
 - Write these pairs on index cards, one pair per card: −3 and 5; −9 and −2; 6 and −6; −2.5 and 3.5; −4 and 7; −10 and −4.

@@ -20,8 +20,9 @@ If your family is Catholic, Protestant, or neither, say so, and be fair to all. 
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-h02-l02-cards-to-cut.pdf), or write them by hand.
 - Copy the six person cards from Day 1, Step 4 onto slips. Read them first.
 - 24 coins or beans.
 - A sheet of paper with four corners labeled FAITH, MONEY, POWER, FEAR AND FRIENDS.

@@ -10,8 +10,9 @@ An allusion packs a whole story into a few words. "The tiny school faced a David
 
 ## Prep
 
-About 20 minutes. Short of time? Write only the name on each card, and read the story and meaning aloud from this page when it's time to turn the card.
+About 8 minutes if you print the cards, 20 if you write them. Short of time? Write only the name on each card, and read the story and meaning aloud from this page when it's time to turn the card.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-l02-l05-cards-to-cut.pdf), or write them by hand.
 - A small box with a lid, taped shut, with "FREE GIFT" written on top. Inside, a folded note: "Surprise! By opening this box, you agreed to unload the dishwasher tonight."
 - Allusion cards: the name on the front; the story and the meaning on the back.
 - **Achilles' heel** (Greek myth): Achilles could be wounded only in the heel his mother held when she dipped him in a magic river, and an arrow there killed him. A weak spot in something strong.

@@ -12,6 +12,7 @@ So far your child has found probabilities for one action at a time: one roll, on
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m10-l05-cards-to-cut.pdf), or write them by hand.
 - Three paper bags (or two bags and a bowl). On index cards write a drink bag: "milk" and "juice". Write a snack bag: "popcorn", "apples" and "pretzels". Then two more cards for a third bag: "cookie" and "no cookie".
 - Two number cubes in different colors (or one cube rolled twice, called "first" and "second").
 - On grid paper, draw an empty 7 by 7 grid: leave the top-left square blank, write 1 to 6 across the top (blue cube) and 1 to 6 down the side (red cube).

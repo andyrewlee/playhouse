@@ -18,8 +18,9 @@ Picture a family moving into its first home while two huge neighbors lean over t
 
 ## Prep
 
-About 15 minutes.
+About 12 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-h04-l03-cards-to-cut.pdf), or write them by hand.
 - A pinch of salt in a dish.
 - Copy the four country cards and the eight method slips from Day 1.
 - A world map, with sticky notes or small coins in two colors.

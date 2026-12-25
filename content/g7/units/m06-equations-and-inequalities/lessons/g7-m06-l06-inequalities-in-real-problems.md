@@ -10,8 +10,9 @@ Many real questions are not "exactly how many?" but "at most how many?" or "at l
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m06-l06-cards-to-cut.pdf), or write them by hand.
 - A kitchen scale, a basket or tote bag, and 7 cans or jars of the same size (soup, beans, tomatoes).
 - Without your child, weigh the basket with all 7 cans in it, then write a basket rule on a card with a limit about 100 grams below that weight, so that 7 cans is just too many. A 350 g basket and seven 425 g cans weigh 3,325 g, so the card here says "This basket's handle holds at most 3.2 kg." If your limit is different, use it wherever this lesson says 3.2 kg.
 - If your scale can't hold the full basket, weigh the basket and one can on their own, and let your child work out each total. With no scale at all, use the weights on this page the same way.

@@ -10,8 +10,9 @@ The grade 7 reading standards end the year with a goal: read stories, plays, poe
 
 ## Prep
 
-About 12 minutes.
+About 10 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r02-l08-cards-to-cut.pdf), or write them by hand.
 - Read the poem and the biography ahead of time and print them in large type, the poem on its own page. They're on the practice page. (6 min)
 - Copy the help menu (it is in Step 2) onto an index card, and set out five coins for each reader. (2 min)
 - Make a reading log with columns for Date, Title, Kind, Minutes, Coins and what they bought, and A claim with a quote. (2 min)

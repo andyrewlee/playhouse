@@ -12,6 +12,7 @@ In grade 6 your child learned to state a theme and point to details that show it
 
 About 12 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r01-l02-cards-to-cut.pdf), or write them by hand.
 - Read The Starter once. It begins on the way home from a grandmother's funeral, so if your family is grieving, choose the week. Then say to yourself, in one sentence, what it says about life.
 - Print the story from the practice page. Its paragraphs are numbered 1 to 21. If you copy the story out instead, every new line counts as one, even a single line of talk; the list on the recipe card is 14.
 - Write four sentences on four index cards for the hook: "Grief." "Always share your things." "Lena keeps a jar on the refrigerator." "Something you love survives by being shared."

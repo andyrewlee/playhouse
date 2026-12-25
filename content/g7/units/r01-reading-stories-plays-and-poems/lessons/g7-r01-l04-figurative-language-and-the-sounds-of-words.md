@@ -10,8 +10,9 @@ In grade 6 your child explained how word choice creates tone. Grade 7 adds the e
 
 ## Prep
 
-About 12 minutes.
+About 9 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r01-l04-cards-to-cut.pdf), or write them by hand.
 - Read Night Freight aloud to yourself twice and Hail once. Practice slowing down on the broken refrain at the end of the poem.
 - Print the practice page under Printables. It has both texts, with every fifth line of the poem numbered.
 - Kitchen sound kit: a pot, a wooden spoon, a bowl, a cup of dry rice or beans, and a drinking glass with a metal spoon. Set them out of your child's sight for the hook.

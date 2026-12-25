@@ -10,8 +10,9 @@ Words make the most sense in pairs. If your child knows that an ally is a friend
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-l02-l06-cards-to-cut.pdf), or write them by hand.
 - Five cups or glasses of water on a tray: one with ice, one cold from the tap, one at room temperature, one warm from the tap, one hot from the tap (hot to touch, not to burn).
 - Word cards for a temperature scale: frigid, cold, cool, lukewarm, warm, hot, scorching.
 - Four sentence cards, with the target word underlined: "Unlike his talkative sister, Theo was taciturn at dinner, answering every question with a nod." "The guide warned us that the trail was treacherous, or dangerous, after the rain." "The rules at Grandma's house are lenient, but at our house they're strict." "The once placid lake became turbulent when the storm hit, and waves crashed against the dock."

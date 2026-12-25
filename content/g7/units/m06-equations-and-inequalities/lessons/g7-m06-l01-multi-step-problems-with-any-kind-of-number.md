@@ -10,8 +10,9 @@ Real problems don't come with all their numbers in one form: 25% off, a board 8 
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m06-l01-cards-to-cut.pdf), or write them by hand.
 - Pick a door (or a stretch of wall) and something to hang on it in the center: a poster, a picture frame or a large flat book. Have a tape measure and a few sticky notes.
 - Write three "Is it reasonable?" cards: "A 15% tip on a $48.60 meal is $72.90." "It is 2.5 °C at 6 p.m. and drops 1 1/2 degrees an hour for 5 hours, so it will be 10 °C at 11 p.m." "A $42.80 stock loses 1/4 of its value, then gains $3.15, so it is worth about $35."
 - On a fourth card write two prices: "Frame: $18.40, 15% off" and "Frame: $24, 25% off".

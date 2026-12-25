@@ -10,8 +10,9 @@ Nobody labels a chair leg (2x + 10)°, and your child may well say so. The figur
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m08-l05-cards-to-cut.pdf), or write them by hand.
 - Set up an ironing board, folding chair or drying rack whose legs cross in an X. Open scissors work too.
 - On paper, sketch that X large, as two crossing lines. Label one angle (2x + 10)° and the angle right next to it 110°.
 - On three sticky notes (or scraps), write "(3x + 15)°", "(4x − 10)°" and "74°".

@@ -10,8 +10,9 @@ Split a dinner bill, find the side of a square from the fence around it, or work
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m05-l04-cards-to-cut.pdf), or write them by hand.
 - Get out the envelopes from lesson 2 (you need 12, so fold 2 more paper pockets if needed) and 18 pennies or dried beans.
 - On a sheet of paper, write four expressions in a 2 by 2 grid: 6(2x + 3), 12x + 18, 3(4x + 6) and 2(6x + 8).
 - Cut a piece of string or yarn about 4 feet long, and have a ruler or tape measure.

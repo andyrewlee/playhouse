@@ -10,8 +10,9 @@ Strong math students rarely work a long problem left to right. They look at it f
 
 ## Prep
 
-About 15 minutes.
+About 12 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m03-l06-cards-to-cut.pdf), or write them by hand.
 - Number cards: write each number with its own sign on its own index card, in these sets, and clip each set together: 6, −9, 9; −8, 13, 8; 2.7, −5, 0.3; 25, −37, 75, −63; −3/4, 5, −1/4.
 - A lemonade stand set of six cards: +18 (sales), −12.50 (cups and lemons), +22 (sales), −3 (refund), +7.50 (sales), −2 (ice).
 - 16 more cards for the game: 4, −4, 3, −3, 3/4, −3/4, 2.5, −1.5, −1, 6, −6.5, 0.5, −2, 1.5, 1 1/4, −0.25.

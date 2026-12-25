@@ -10,8 +10,9 @@ Science and technical texts rarely say everything in sentences. The key numbers 
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r03-l05-cards-to-cut.pdf), or write them by hand.
 - Read Keeping Cocoa Hot yourself and look at the table, graph and diagram. (4 min)
 - Print the practice page under Printables. It has the text, the table, the graph and the diagram. (4 min)
 - Gather two matching mugs, a small plate to cover one, warm tap water, a kitchen thermometer if you have one, a timer and colored pencils. (2 min)

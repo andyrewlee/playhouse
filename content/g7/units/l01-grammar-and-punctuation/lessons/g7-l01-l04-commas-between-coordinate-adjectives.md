@@ -10,8 +10,9 @@ Description is a big part of middle school writing, in stories, science observat
 
 ## Prep
 
-About 10 minutes.
+About 5 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-l01-l04-cards-to-cut.pdf), or write them by hand.
 - Pull three or four food packages from the pantry (cereal, crackers, soup, cookies). Look for one with two describing words before a noun. If none have one, write two labels on index cards: "Rich, creamy hot chocolate" and "Crisp green apples."
 - Index cards and a marker. Write one adjective or noun per card: warm, friendly, smile; old, wooden, chair; dark, stormy, night; big, red, barn; steep, rocky, trail; sweet, juicy, peach. Write one card that says "and".
 - Five paper clips. A paper clip is a comma.

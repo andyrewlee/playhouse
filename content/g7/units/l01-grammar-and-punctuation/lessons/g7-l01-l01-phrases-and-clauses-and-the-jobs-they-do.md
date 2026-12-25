@@ -10,8 +10,9 @@ In grade 6, your child added openers and joined ideas with when and because. Thi
 
 ## Prep
 
-About 15 minutes.
+About 9 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-l01-l01-cards-to-cut.pdf), or write them by hand.
 - Sticky notes (or index cards and tape) and a marker. For the hook, write three notes as if they were texts: "after the game", "after the game ended", "The game ended."
 - For the sort, write eight more notes, one per note: "with a red scarf", "who wore a red scarf", "to win the race", "because the bus was late", "during the storm", "when the storm hit", "the storm hit", "covered in mud".
 - On one sheet of paper, write five sentences with a gap in each, spaced well apart: "The bench ______ needs paint." "We ate lunch ______." "I want ______." "We drove to the lake ______." "Saturday is the best day ______." Write two more sticky notes: "in the park" and "to swim".

@@ -24,6 +24,7 @@ Afterward the numbers fall back. How quickly they do is called **recovery**, and
 
 About 5 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-s02-l04-cards-to-cut.pdf), or write them by hand.
 - A clear space for exercise, a timer, water to drink, and comfortable clothes.
 - Paper with a table: rest, just after, 1 minute, 2, 3, 4 and 5 minutes; and two columns, beats and breaths.
 - Practice finding a pulse: two fingers (not the thumb) on the inside of the wrist below the thumb, or gently on one side of the neck. If you lose it, press more lightly, or put a flat hand or an ear on the left side of the chest and count there.

@@ -10,8 +10,9 @@ A table only lists a few pairs and a graph is only as exact as its drawing, but 
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m01-l04-cards-to-cut.pdf), or write them by hand.
 - Set up a pantry shop on the counter: a granola bar, a juice box and a pack of gum (or any three things sold by the item). Give each a sticky-note price tag: "$0.75 each", "$1.25 each", "$2 each".
 - On paper, write a juice box table: boxes 1, 2, 3, 4 and cost $1.25, $2.50, $3.75, $5.00.
 - One more sticky note, kept face down for now: "$2 delivery on every order".

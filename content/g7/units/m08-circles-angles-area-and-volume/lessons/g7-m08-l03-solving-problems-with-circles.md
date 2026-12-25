@@ -10,8 +10,9 @@ Real problems don't say "use the area formula." Your child has to picture the si
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m08-l03-cards-to-cut.pdf), or write them by hand.
 - Two paper plates the same size (or two paper circles traced from a dinner plate). Measure across one: the script uses 24 cm, so swap in your own number. Leave both whole.
 - A bowl or jar lid clearly smaller than the plate, and a piece of string about 1 meter long.
 - On five scraps of paper, write these jobs, one per scrap: "Fence a half-circle garden 10 m across." "Frost the top of a round cake 20 cm across." "Sew lace along the curved top of an arched window 1 m wide." "Lay a quarter-circle rug with a 2 m radius in a corner." "How many turns does a bike wheel 70 cm across make in 1 km?"

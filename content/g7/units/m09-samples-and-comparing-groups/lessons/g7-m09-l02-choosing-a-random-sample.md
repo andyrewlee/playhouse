@@ -12,6 +12,7 @@ Your child will choose a random sample in a planned way: number every member of 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m09-l02-cards-to-cut.pdf), or write them by hand.
 - On an index card, copy this grid of 36 words in 6 rows and 6 columns. Number the rows 1 to 6 down the left and the columns 1 to 6 across the top. Keep this card for lesson 4.
 
 | | 1 | 2 | 3 | 4 | 5 | 6 |

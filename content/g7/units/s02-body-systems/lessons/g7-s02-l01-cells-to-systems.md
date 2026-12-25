@@ -26,6 +26,7 @@ Muscles can pull, but they can't push. So they work in pairs across a joint: one
 
 About 10 minutes, plus cleaning up.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-s02-l01-cards-to-cut.pdf), or write them by hand.
 - One raw whole chicken wing, with the tip on, dried with a paper towel. No meat at home? See the other way to do it in the support section.
 - A cutting board or tray, small sharp scissors, two toothpicks, paper towels.
 - Disposable gloves if you have them, hot water, soap and a kitchen cleaning spray.

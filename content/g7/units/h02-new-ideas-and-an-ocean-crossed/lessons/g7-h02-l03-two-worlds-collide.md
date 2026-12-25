@@ -20,6 +20,7 @@ How do we know? Mostly from sources that Europeans wrote. It's like hearing abou
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-h02-l03-cards-to-cut.pdf), or write them by hand.
 - Write 20 food and animal names on slips: tomato, potato, corn, chocolate, chili pepper, peanut, vanilla, turkey, pumpkin, pineapple; wheat, rice, sugar cane, coffee, apple, banana, onion, cow, pig, horse. The first ten come from the Americas, the last ten from Europe, Asia or Africa. Mix them up.
 - One more slip that says 1492, for the game.
 - A world map, or an outline you've sketched.

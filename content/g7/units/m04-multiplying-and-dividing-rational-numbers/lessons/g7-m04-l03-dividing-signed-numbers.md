@@ -10,8 +10,9 @@ Division answers questions like "how much each time?" and "how many times?", and
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m04-l03-cards-to-cut.pdf), or write them by hand.
 - The IOU slips from the first lesson (or write "I owe $1" on 24 scraps of paper).
 - Four cups, bowls or mugs.
 - Cut a triangle from paper, about the size of your hand. Write −24 in the top corner and 6 and −4 in the bottom corners.

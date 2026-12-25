@@ -18,8 +18,9 @@ Think of a busy kitchen in a shared house. Nobody invented every ingredient, but
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-h01-l01-cards-to-cut.pdf), or write them by hand.
 - A globe and 60 cm (2 feet) of string. No globe? Use any ball about the size of a basketball, and masking tape.
 - A flat world map, in an atlas or on a screen.
 - If you use a ball, mark a North Pole with tape. Then mark New York (or your own town) and Mecca. New York is a bit less than halfway from the equator to the pole; Mecca is about a quarter of the way up. Mecca is a little less than a third of the way around the ball, to the east.

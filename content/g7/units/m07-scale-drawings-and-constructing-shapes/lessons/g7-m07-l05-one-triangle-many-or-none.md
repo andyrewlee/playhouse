@@ -10,8 +10,9 @@ Last lesson, three side lengths fixed exactly one triangle. Today's question is 
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m07-l05-cards-to-cut.pdf), or write them by hand.
 - On plain paper, draw a triangle with a 4 cm base, a 40° angle at the left end and a 60° angle at the right end. Label it "My triangle: 40°, 60°, 80°". Keep it out of sight until Step 1.
 - Draw a second large triangle of any shape, about 12 cm across, cut it out and color its three corners in three colors.
 - Write these conditions on index cards, one per card: "Angles 40°, 60°, 90°"; "Sides 5 cm and 7 cm with a 40° angle between them"; "A 6 cm side with angles of 50° and 60° at its ends"; "A 30° angle, an 8 cm side along it, and a 5 cm side opposite the 30° angle".

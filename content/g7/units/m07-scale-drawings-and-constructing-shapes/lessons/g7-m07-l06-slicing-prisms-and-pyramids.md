@@ -12,6 +12,7 @@ A CT scan shows a body as a stack of slices, a 3D printer builds an object one s
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m07-l06-cards-to-cut.pdf), or write them by hand.
 - Have a block of cheese, a stick of butter or a kitchen sponge, and a knife for you to use in Step 1.
 - Shape modeling clay into a block about 8 cm long, 5 cm wide and 3 cm tall. Make two more, or plan to squish and reshape between cuts.
 - Shape a pyramid with a square base about 6 cm on each side and a top point about 6 cm above the middle of the base: roll a thick lump, set it down and press four sides flat toward a point. Make a second one if you have enough clay.

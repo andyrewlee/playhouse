@@ -125,6 +125,7 @@ def mixed(cards, seed):
 
 def shown(text):
     """The words as they are printed: a sum stays on one line, and a 6 or 9 that could be read upside down gets a line under it."""
+    text = re.sub(r"(?<=[●■]) (?=[●■])", "\u00a0", text)       # a row of dots stays one row
     if re.fullmatch(r"[01689]*[69][01689]*", text):
         return f"_{text}_"
     if re.search(r"\d", text) and not re.search(r"[A-Za-z]{2}", text):
@@ -136,7 +137,8 @@ def shown(text):
 def markup(text):
     text = re.sub(r"(^|[\s(\"])'", "\\1\u2018", text)
     text = re.sub(r'(^|[\s(])"', "\\1\u201c", text).replace('"', "\u201d").replace("'", "\u2019")
-    return UNDER.sub(r"<u>\1</u>", escape(text)).replace(" // ", "<br/>")
+    text = UNDER.sub(r"<u>\1</u>", escape(text)).replace(" // ", "<br/>")
+    return re.sub(r"([●■\u00a0]*[●■])", r'<font name="Sans">\1</font>', text)      # Andika has no dots
 
 
 def para(text, size, bold=False):
@@ -150,7 +152,7 @@ def fits(text, size, w, bold=False):
     if not text:
         return 0
     font = "Reader-Bold" if bold else "Reader"
-    if max(pdfmetrics.stringWidth(z, font, size) for z in UNDER.sub(r"\1", text).split(" ")) > w:
+    if max(pdfmetrics.stringWidth(z, font, size) for z in re.sub("[●■]", "M", UNDER.sub(r"\1", text)).split(" ")) > w:
         return None
     return para(text, size, bold).wrap(w, 9999)[1]
 
@@ -278,8 +280,9 @@ def draw_pages(c, lesson, sets, scale, dry=False):
             c.showPage()
         pages += 1
         c.setFillColor(R.INK)
-        c.setFont("Sans-Bold", 10)
-        c.drawString(X0, TOP - 8, f"Cards to cut · {title}" + (f" · page {pages}" if pages > 1 else ""))
+        head = f"Cards to cut · {title}" + (f" · page {pages}" if pages > 1 else "")
+        c.setFont("Sans-Bold", min(10, 10 * W / pdfmetrics.stringWidth(head, "Sans-Bold", 10)))
+        c.drawString(X0, TOP - 8, head)
         y = TOP - 14
         if pages == 1:
             c.setFont("Sans", NOTE)
@@ -315,7 +318,7 @@ def draw_pages(c, lesson, sets, scale, dry=False):
 
 def missing_glyphs(sets):
     known = pdfmetrics.getFont("Reader").face.charToGlyph
-    return sorted({ch for one in sets for card in one["cards"] for ch in card["front"] + card["back"] if ord(ch) not in known})
+    return sorted({ch for one in sets for card in one["cards"] for ch in card["front"] + card["back"] if ord(ch) not in known and ch not in "●■"})
 
 
 def load(content=R.CONTENT, data=DATA):

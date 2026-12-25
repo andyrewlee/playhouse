@@ -24,6 +24,7 @@ There is evidence in **embryos**, too: young ones before birth or hatching. Some
 
 About 15 minutes. **Adult only:** cook the wings and take the meat off while they're warm.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-s05-l02-cards-to-cut.pdf), or write them by hand.
 - 2 whole chicken wings with tips, boiled for 40 minutes. Scrub the bones with dish soap, rinse them in hot water, and let them dry. Wash hands and surfaces. No meat at home? Print or copy a clear picture of the bones in a bird's wing, and color it in Step 2.
 - Dark paper, white pencil or chalk, glue or tape, and colored pencils in four colors.
 - For Day 2, open the dolphin embryo pictures (the second link in Sources) and look at them first.

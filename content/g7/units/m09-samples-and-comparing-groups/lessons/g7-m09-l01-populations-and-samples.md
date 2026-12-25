@@ -10,8 +10,9 @@ Most questions worth asking are about groups too big to ask everyone: every stud
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m09-l01-cards-to-cut.pdf), or write them by hand.
 - A clear jar or plastic container with a lid. Pour about 30 pennies into the bottom, then gently lay about 30 other coins (or beans of another color) on top without mixing. Put on the lid.
 - Four question cards, one question each: "How many hours do Maple Middle School students sleep on a school night?", "What percent of the town's voters support a new library?", "How long do the light bulbs made in this factory last?" and "What is the favorite fruit of the kids in our family?"
 - Four "way to choose" cards for picking 50 of Maple's 600 students: "The 50 students on the cross-country team", "The first 50 students to arrive in the morning", "The first 50 students to answer an online survey" and "50 names drawn from a box holding all 600 names".

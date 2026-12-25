@@ -12,6 +12,7 @@ Your child will learn that a negative number times a negative number is positive
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m04-l02-cards-to-cut.pdf), or write them by hand.
 - In a hallway or along one wall, lay a strip of masking tape on the floor about 12 steps long. The steps can be as short as 30 cm, which makes the strip about 3.6 meters. Mark the middle "0 = our house". Stick a sticky note at each step: 2, 4, 6, 8, 10, 12 to the right (east) and −2, −4 and so on to −12 to the left (west). One step is 2 blocks.
 - A sticky note and a pencil for the sealed guess.
 - On paper, write a column: (−3) × 3 = −9, (−3) × 2 = −6, (−3) × 1 = −3, (−3) × 0 = ___, (−3) × (−1) = ___, (−3) × (−2) = ___, (−3) × (−3) = ___.

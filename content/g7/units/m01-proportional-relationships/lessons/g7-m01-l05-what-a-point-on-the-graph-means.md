@@ -12,6 +12,7 @@ A graph is only useful if you can read it. Over this unit your child has found u
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m01-l05-cards-to-cut.pdf), or write them by hand.
 - A 1-cup measuring cup, a big bowl or pot, and a phone stopwatch, at the kitchen sink.
 - Two sheets of grid paper, a ruler, colored pencils and a pencil.
 - On one grid, draw the strawberry graph: the x-axis "pounds of strawberries" numbered 0 to 6, the y-axis "cost in dollars" numbered 0 to 24, and a line from (0, 0) through (1, 4), (2, 8) and (3, 12).

@@ -10,8 +10,9 @@ In Grade 6 your child built tables of equivalent ratios (such as 2:3 and 4:6) an
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m01-l02-cards-to-cut.pdf), or write them by hand.
 - About 30 coins of one kind (pennies are best), a ruler with millimeters, and a paperback book about 2 cm thick, on a table.
 - On paper, draw a table headed "coins", "height on the table (mm)" and "height on the book (mm)", with room for two more columns. Write 5, 10, 15, 20 under "coins".
 - Two sheets of grid paper. On one, number the x-axis "coins" 0 to 20 and the y-axis "millimeters" 0 to 60 by fives. On the other, number both axes 0 to 16 for the coin squares.

@@ -12,6 +12,7 @@ A plan with good headings is only a skeleton. Grade 7 raises the bar on what goe
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w01-l05-cards-to-cut.pdf), or write them by hand.
 - A pillowcase or bag with one kitchen tool inside that your child can't see: a garlic press, a whisk, a can opener or a cheese grater.
 - Both drafts of Letters That Changed the World (below) in large type, and highlighters in five colors. They're on the practice page, paragraphs numbered.
 - Five labeled index cards: Fact, Definition, Concrete detail, Quotation, Example.

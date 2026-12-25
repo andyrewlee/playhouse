@@ -10,8 +10,9 @@ In grade 6 your child learned to judge whether a source is credible. Grade 7 ask
 
 ## Prep
 
-About 20 minutes, mostly reading a source.
+About 16 minutes if you print the cards, 20 if you write them, mostly reading a source.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w01-l02-cards-to-cut.pdf), or write them by hand.
 - A box or bottle from the kitchen or bathroom with a bragging claim ("Dentist recommended," "Clinically proven").
 - Marcus's essay (below) in large type, and highlighters in three colors. It is about hearts that stop. If your family has just been through that, say so before you read, or wait a few weeks. It's on the practice page, paragraphs numbered.
 - An index card with the five source questions: Who wrote it? How do they know? Why did they publish it? When was it published? Can I find it in a second credible source?

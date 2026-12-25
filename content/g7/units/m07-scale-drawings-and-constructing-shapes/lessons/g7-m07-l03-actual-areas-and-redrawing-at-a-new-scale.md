@@ -10,8 +10,9 @@ People need real areas all the time: carpet for a room, seed for a lawn, the siz
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m07-l03-cards-to-cut.pdf), or write them by hand.
 - On grid paper, draw a lawn plan: a rectangle 6 cm by 4 cm, labeled "Scale: 1 cm represents 2 m".
 - Gather about 30 square tiles of one size: square crackers, sticky notes, or squares cut from paper.
 - Write the story from Step 1 on an index card so your child can reread it.

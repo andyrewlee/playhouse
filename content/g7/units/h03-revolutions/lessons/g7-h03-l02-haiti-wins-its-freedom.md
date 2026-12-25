@@ -18,8 +18,9 @@ When a big tree falls, you can ask why it was going to fall, and why it fell *th
 
 ## Prep
 
-About 15 minutes.
+About 12 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-h03-l02-cards-to-cut.pdf), or write them by hand.
 - Graph paper, or a 10 by 10 grid drawn by hand, and three colored pencils.
 - Copy the six cause cards from Day 1, Step 4.
 - A map of the Caribbean.

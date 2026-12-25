@@ -24,8 +24,9 @@ It's like tasting a soup while you cook. You don't write the perfect recipe firs
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-s05-l04-cards-to-cut.pdf), or write them by hand.
 - About 100 small paper fish, or squares, and a pencil. Write a size on 20 of them: two 4s, five 5s, six 6s, five 7s, two 8s.
 - A die, a calculator, graph paper.
 - Two copies of the table from Step 2.

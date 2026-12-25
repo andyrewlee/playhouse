@@ -12,6 +12,7 @@ Grade 7 asks your child to hold two views at once and see how an author sets the
 
 About 12 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r01-l06-cards-to-cut.pdf), or write them by hand.
 - Read The Ball in the Greenhouse and the film shot list once.
 - Print the practice page under Printables. It has both, with the story's paragraphs numbered 1 to 20.
 - Pick a doorway at home with a step or two if you have one, such as the front door or a stairway. Have a ball ready.

@@ -10,8 +10,9 @@ Grade 7 adds a harder test to formal style: staying formal and respectful while 
 
 ## Prep
 
-About 12 minutes.
+About 9 minutes if you print the cards, 12 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w01-l07-cards-to-cut.pdf), or write them by hand.
 - Owen's two drafts (below) in large type, and a red pencil. They're on the practice page, paragraphs numbered.
 - The formal style checklist on an index card: No slang or chatty sayings. No contractions. No text-speak or extra punctuation. No exaggeration or loaded words. Precise words. Respect for the reader and for people who disagree. In informative writing, facts, not opinions. The same style from the first sentence to the last.
 - Two envelopes labeled Formal and Too casual, and eight phrase cards: "a no-brainer"; "the evidence shows"; "literally a death trap"; "drivers stopped for waiting students only 11 of 30 times"; "can't"; "cannot"; "Obviously, anyone who disagrees..."; "Some members may be concerned about the cost..."

@@ -10,8 +10,9 @@ Many words mean nearly the same thing but feel different: a character who trudge
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w02-l03-cards-to-cut.pdf), or write them by hand.
 - Put four or five kitchen things with strong smells, sounds or textures in a paper bag: a lemon, a cinnamon stick, a crumpled ball of foil, a dry sponge.
 - Fill a jar with at least eight quick write jobs on slips, such as "Science: watch an ice cube melt for five minutes and write exactly what happens", "History: a diary entry by a twelve-year-old arriving at Ellis Island in 1907", "A thank-you note to a coach" and "A bedtime story for a six-year-old about a lost sock".
 - Write six plain sentences on index cards for the Precise word duel ("The car went down the street." "She ate the sandwich." "He said no.").

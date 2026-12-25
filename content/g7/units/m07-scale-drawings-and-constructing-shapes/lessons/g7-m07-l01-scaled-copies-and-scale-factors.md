@@ -12,6 +12,7 @@ Photos printed at two sizes, model airplanes and maps are scaled copies; a photo
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m07-l01-cards-to-cut.pdf), or write them by hand.
 - From a cereal box or card stock, cut four rectangles and write the size on the back of each: 4 cm by 6 cm, 6 cm by 9 cm, 8 cm by 12 cm and 6 cm by 8 cm. Mix them up face down.
 - On plain paper, draw a right triangle with legs (the two sides that make the square corner) of 6 cm and 8 cm (its slanted side is 10 cm). Label it "Triangle A".
 - Have a long ruler or a piece of uncooked spaghetti, a centimeter ruler, a protractor, scissors, grid paper with 1 cm squares, colored pencils and a pencil.

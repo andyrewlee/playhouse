@@ -10,8 +10,9 @@ The first three lessons gave your child three ways to make a strong guess. A str
 
 ## Prep
 
-About 12 minutes, plus a few minutes outside for dirt.
+About 10 minutes if you print the cards, 12 if you write them, plus a few minutes outside for dirt.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-l02-l04-cards-to-cut.pdf), or write them by hand.
 - Print or copy the reading passage below, and set out two highlighters. It's on the practice page, paragraphs numbered.
 - Two plates with a thin layer of dry dirt from outside (or flour) on each. On the second plate, cover the dirt with a layer of grass clippings or torn lettuce leaves. A drinking straw for each of you.
 - Ten pennies, dried beans or buttons. They only show how sure your child is, and nobody wins them. If your family would rather not say "bet", say "How sure are you, 1 to 5?"

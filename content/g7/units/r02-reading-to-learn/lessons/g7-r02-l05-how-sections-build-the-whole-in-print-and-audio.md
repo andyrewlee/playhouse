@@ -12,6 +12,7 @@ Grade 6 asked how one part fits into a text. Grade 7 asks how the major sections
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r02-l05-cards-to-cut.pdf), or write them by hand.
 - Read both texts yourself, and practice the radio script aloud once with its voices, pauses and sounds. Keep the script out of sight until Step 4.
 - Print the article in large type. The practice page under Printables has it and the radio script, with the paragraphs numbered.
 - For the sounds: a spoon, a pot lid and a metal tray, a glass of water and an empty cup.

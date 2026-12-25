@@ -10,8 +10,9 @@ In the last lesson your child placed chances on a line from 0 to 1, often by eye
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m10-l02-cards-to-cut.pdf), or write them by hand.
 - Cut index cards into small tiles. Write BANANA on six tiles, one letter each, and put them in one paper bag. Write CAT on three tiles and put them in a second bag.
 - About 10 more blank tiles and a marker, for your child's own name.
 - A paper plate spinner: draw a line across the middle and color one half red, then split the other half into a blue quarter and a yellow quarter. A paper clip held at the center with a pencil tip is the pointer.

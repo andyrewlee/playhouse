@@ -10,8 +10,9 @@ Five shirts at $20 with $3 off each is 5(20 − 3), and a store that takes the $
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m05-l02-cards-to-cut.pdf), or write them by hand.
 - Gather 10 envelopes (or 10 squares of paper folded into pockets), about 40 pennies or dried beans, and a few paper clips. Write 4 slips: "IOU 5 pennies" on three of them and "IOU 7 pennies" on the last.
 - Before the lesson, secretly put 4 pennies into each of 3 envelopes and seal them. Your child must not see how many.
 - Have grid paper, colored pencils in two colors, paper and a pencil.

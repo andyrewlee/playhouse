@@ -12,6 +12,7 @@ The first four lessons of this unit were about how to rewrite expressions. This 
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m05-l05-cards-to-cut.pdf), or write them by hand.
 - Find a receipt that shows a discount ("You saved $15.00"). If you have none, write one: "Sneakers $60.00. Sale 25% off: −$15.00. You pay: $45.00."
 - Choose four things in the house to "sell" and stick a price tag on each with a sticky note: a book $12, a pair of shoes $45, a board game $30, a mug $8.
 - Have a paper wall calendar or a printed month page, a calculator for checking, paper and a pencil.

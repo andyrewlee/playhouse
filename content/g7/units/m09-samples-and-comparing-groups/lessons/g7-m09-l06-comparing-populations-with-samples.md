@@ -10,8 +10,9 @@ This lesson puts the unit together: sample each population at random, summarize,
 
 ## Prep
 
-About 15 minutes.
+About 10 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m09-l06-cards-to-cut.pdf), or write them by hand.
 - Two books written for different ages (a picture book and an adult novel work well), and slips numbered 0 to 9 in a bag.
 - Two word cards. "Random sample of 15 words from a grade 7 science book (letters): 2, 3, 4, 4, 5, 5, 6, 6, 7, 7, 8, 8, 9, 10, 12." "Random sample of 15 words from a grade 4 book: 2, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 6, 6, 7, 8."
 - A card: "Farah's five more pairs of samples. Grade 7 medians: 6, 6, 5, 7, 6. Grade 4 medians: 4, 4, 4, 5, 4."

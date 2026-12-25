@@ -10,8 +10,9 @@ News stories, sports pages and science reports describe change in percents: pric
 
 ## Prep
 
-About 10 minutes.
+About 9 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m02-l04-cards-to-cut.pdf), or write them by hand.
 - Gather about 50 building bricks of one size, such as LEGO (checkers, poker chips or crackers stack just as well).
 - Write on index cards: "A town of 2,400 grows 15%", "After a 30% increase there are 520 students" and "From 5 to 20".
 - Have graph paper, a pencil, a calculator for checking and a tape measure if you want to check heights.

@@ -10,10 +10,11 @@ A reader learning something new has to hold many facts at once, and transitions 
 
 ## Prep
 
-About 15 minutes.
+About 11 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w01-l06-cards-to-cut.pdf), or write them by hand.
 - An empty aluminum soda can, an empty steel soup can (rinsed) and a fridge magnet.
-- Jonah's report, Around Again: How an Aluminum Can Is Recycled (below), in large type, and highlighters in four colors. It's on the practice page, paragraphs numbered.
+- Jonah's report, Around Again: How an Aluminum Can Is Recycled (below), in large type, and highlighters in four colors (or one pencil and four marks: circle, box, underline, wavy line). It's on the practice page, paragraphs numbered.
 - Transition cards, one per index card, in four labeled piles: Sequence (first, next, then, after that, once, finally); Cause and effect (because, so, as a result, therefore); Comparison and contrast (unlike, in contrast, similarly, like); Example and restatement (for example, for instance, in other words, that is).
 - Six sentence strips, one sentence each: "Glass bottles arrive at the plant." "They are sorted by color." "Clear glass is kept apart from green and brown glass." "Colored glass cannot be made into clear glass." "The glass is crushed into small pieces called cullet." "The cullet is melted and formed into new bottles."
 - Lined paper, a pencil and your child's informative piece from lessons 4 and 5.

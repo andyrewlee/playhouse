@@ -10,8 +10,9 @@ Your child will compare two numerical data sets with about the same variability 
 
 ## Prep
 
-About 15 minutes.
+About 12 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m09-l05-cards-to-cut.pdf), or write them by hand.
 - Fold two paper airplanes: a narrow, pointed dart and a wide-winged glider. Mark a throwing line with tape in a hallway or outside.
 - Write two cards. "Dart flights (feet): 24, 26, 27, 28, 30, 30, 32, 33, 34, 36." "Glider flights (feet): 29, 32, 33, 35, 36, 36, 37, 39, 40, 43."
 - Write two more pairs. "Popcorn brand A, unpopped kernels per bag: 14, 16, 18, 20, 20, 22, 24, 26" and "Popcorn brand B: 16, 18, 20, 22, 22, 24, 26, 28". "Bean plants in shade, height in cm: 10, 11, 12, 13, 13, 14, 15, 16" and "Bean plants in sun: 16, 17, 18, 19, 19, 20, 21, 22".

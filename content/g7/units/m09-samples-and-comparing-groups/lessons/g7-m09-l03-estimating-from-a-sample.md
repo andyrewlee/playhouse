@@ -10,8 +10,9 @@ This is the reason samples exist: to learn something about a population we can't
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m09-l03-cards-to-cut.pdf), or write them by hand.
 - A bag of 8 to 12 potatoes (or apples, onions or oranges), all the same kind. Cover or cut off the weight label. Put a numbered sticky note on each one.
 - A kitchen scale, and slips numbered to match the potatoes in a cup. No kitchen scale? Do Steps 2 and 3 at the store: weigh the four potatoes and then the bag on the produce scale.
 - On a sheet of paper, draw 40 small boxes in 4 rows of 10.

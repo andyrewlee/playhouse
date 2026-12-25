@@ -10,8 +10,9 @@ The second half of this unit turns from arguing to explaining. In grade 6 your c
 
 ## Prep
 
-About 20 minutes, most of it finding a source.
+About 18 minutes if you print the cards, 20 if you write them, most of it finding a source.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w01-l04-cards-to-cut.pdf), or write them by hand.
 - An instruction booklet from the house: the manual for the microwave, a toy, a bike or a board game.
 - Samir's report, Hurricanes: Giant Engines of Wind and Water (below), in large type. It's on the practice page, paragraphs numbered.
 - Four strategy cards, one per index card: "Definition: What is it? What are its parts?" "Classification: What kinds are there?" "Comparison and contrast: How are they alike and different?" "Cause and effect: Why does it happen? What happens next?"

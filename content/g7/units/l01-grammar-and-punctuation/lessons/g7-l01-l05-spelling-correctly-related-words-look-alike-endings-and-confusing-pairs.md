@@ -10,8 +10,9 @@ In grade 6, your child learned the suffix rules (doubling, dropping e, changing 
 
 ## Prep
 
-About 15 minutes.
+About 9 minutes if you print the cards, 15 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-l01-l05-cards-to-cut.pdf), or write them by hand.
 - Lined paper and a pencil for the hook. Have these six words ready to say: visible, comfortable, magnificent, exceed, muscle, dessert.
 - Index cards and a marker. Write nine short words, one per card: sign, muscle, bomb, compose, preside, history, grammar, democrat, invite. On cards of another color (or marked with a star), write their cousins: signature, muscular, bombard, composition, president, historical, grammatical, democracy, invitation.
 - Sticky notes and a strip of paper with these word starts for Step 3: comfort, depend, accept, fashion, vis, poss, terr, ed, aud.

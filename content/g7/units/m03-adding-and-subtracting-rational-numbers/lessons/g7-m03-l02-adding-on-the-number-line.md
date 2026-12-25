@@ -10,8 +10,9 @@ Adding with negative numbers is where many students start memorizing rules they 
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m03-l02-cards-to-cut.pdf), or write them by hand.
 - Make a floor number line: 21 sticky notes (or scraps of paper and tape) numbered −10 to 10, laid in a straight row, one shoe length apart (about 6 meters in all), with 0 in the middle. No room, or no wish to walk it? Use the paper number line from the last lesson and a coin.
 - Write these sums on index cards, one per card: 3 + 4, −3 + 5, 4 + (−7), −2 + (−6), 6 + (−6), −5 + 5, −8 + 3, 2 + (−9).
 - A deck of playing cards with the face cards taken out, for the games (red cards are negative, black are positive, ace is 1).

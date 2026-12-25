@@ -23,8 +23,9 @@ That is the point of the lesson: when one part fails, look for the effects somew
 
 ## Prep
 
-About 10 minutes.
+About 7 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-s01-l04-cards-to-cut.pdf), or write them by hand.
 - An envelope marked NUCLEUS, with a recipe card inside: eight items in a row, such as *bean, coin, coin, pasta, bean, pasta, coin, bean*.
 - A bowl with about 40 each of dry beans, coins and short pasta. These are the amino acids.
 - 12 slips marked SUGAR, 12 marked OXYGEN, and about 60 small paper scraps for energy.

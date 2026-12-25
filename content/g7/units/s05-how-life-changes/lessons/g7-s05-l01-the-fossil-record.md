@@ -20,8 +20,9 @@ The hard part is the amount of time. If the Earth's history were one year, anima
 
 ## Prep
 
-About 10 minutes.
+About 6 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-s05-l01-cards-to-cut.pdf), or write them by hand.
 - A string 4 and a half meters long, 8 small cards and tape. A long hallway or a yard.
 - 11 strips of paper with the fossil names for the three cliffs in Step 3.
 - A meter stick marked in millimeters.

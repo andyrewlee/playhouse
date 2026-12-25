@@ -18,8 +18,9 @@ Imagine a room full of people carrying cans of gasoline because they're afraid o
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-h04-l01-cards-to-cut.pdf), or write them by hand.
 - Copy the seven event cards from Day 1, Step 2, without the dates in order. Shuffle them.
 - Copy the five deep-cause cards from Day 1, Step 4 on another color.
 - A map of Europe in 1914, from a library book or the web.

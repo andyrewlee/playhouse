@@ -10,8 +10,9 @@ Grade 7 books describe a character for half a page before naming the trait, flip
 
 ## Prep
 
-About 10 minutes.
+About 3 minutes if you print the cards, 11 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-l02-l01-cards-to-cut.pdf), or write them by hand.
 - Write the futile paragraph on paper, one sentence per line, and cut it into four strips: "For an hour, Tomasz tried to get his kite into the air." / "He ran across the field, he tossed it from the top of the slide, and he even climbed onto the picnic table." / "Every time, the kite flopped back onto the grass." / "Finally he admitted that his efforts were futile and packed the kite away until a windier day."
 - Cut the affable paragraph the same way: "Everyone expected the new coach to be harsh." / "She had a fierce reputation at her old school, and the first practice began with laps in the rain." / "By the end of the week, though, the team had learned that she was affable." / "She stayed late to help anyone who asked, joked with players between drills, and never raised her voice."
 - On index cards: "The town needed $2 million to rebuild the bridge. The bake sale raised $600. It was a drop in the bucket, but the mayor thanked everyone anyway." "For weeks, two neighbors argued about branches falling into each other's yards. Things finally came to a head when one called the city and the other hired a lawyer." "Kenji is the most articulate member of the debate team." "At the start of each round, Kenji will articulate his team's main argument in one clear sentence."

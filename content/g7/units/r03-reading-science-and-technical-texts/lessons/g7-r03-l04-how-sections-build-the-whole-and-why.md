@@ -12,6 +12,7 @@ Science texts are built on purpose. A textbook chapter, a lab report and a magaz
 
 About 10 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r03-l04-cards-to-cut.pdf), or write them by hand.
 - Read Life from Nothing? yourself. (5 min)
 - Print it in large type, one section per page if you can, so pages can be covered or moved. It's on the practice page, paragraphs numbered. (3 min)
 - Gather sticky notes, a pencil, a sheet of paper and a can of soup or beans from the pantry. (2 min)

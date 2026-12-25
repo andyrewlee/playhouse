@@ -10,8 +10,9 @@ Your child will learn that subtracting a rational number is the same as adding i
 
 ## Prep
 
-About 10 minutes.
+About 8 minutes if you print the cards, 10 if you write them.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m03-l04-cards-to-cut.pdf), or write them by hand.
 - Write four hook cards: "5 − (−3)", "5 + 3", "−3 + 5", "2".
 - Write the pattern on six more cards: 5 − 2, 5 − 1, 5 − 0, 5 − (−1), 5 − (−2), 5 − (−3).
 - Write these subtractions on more cards: 6 − 10, 3 − (−8), −7 − (−2), −4 − 6, 2 − 5, 2 − (−3).

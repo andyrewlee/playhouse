@@ -12,6 +12,7 @@ Real measurements are rarely whole numbers. Bank balances have cents, depths and
 
 About 15 minutes.
 
+- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m03-l03-cards-to-cut.pdf), or write them by hand.
 - A clear 2-cup liquid measuring cup with 1/4 cup marks, a 1/4 cup scoop, a pitcher or the kitchen tap, and a bowl to pour into.
 - Turn the measuring cup into a number line: run a strip of masking tape up the side and, with a marker, write 0 beside the 1 1/2 cup line. Label the other quarter-cup lines from there: 1/4 and 1/2 above it, and −1/4, −1/2, −3/4, −1 and −1 1/4 below it. Fill the cup to the 0 line.
 - Write three story cards: "A submarine at −35.5 m rises 12.75 m." "Yusuf's balance is −18.40 dollars. Yusuf deposits 25 dollars." "A pond's water level changes −3/8 inch on Monday and +5/8 inch on Tuesday."
