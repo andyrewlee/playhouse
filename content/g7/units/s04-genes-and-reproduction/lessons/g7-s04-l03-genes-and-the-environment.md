@@ -42,7 +42,7 @@ Most traits that matter to us, such as height, have hundreds of genes behind the
 
 **Do:** Before the closet is opened, your child draws what they think the seedlings inside look like next to the ones on the windowsill.
 
-**Say:** "They've had no light at all for a week. Taller or shorter? What color?"
+**Say:** "They've had no light at all for a week. Taller or shorter? Darker or paler?"
 
 **Your child:** Most say shorter, or dead. If yours says taller, ask "What good would that do a seed?" and come back to it in Step 5. Bring them out.
 
