@@ -71,59 +71,111 @@
     "screens": [
       {"type": "show", "say": "Data for a statistical question has a distribution. Describe it by its center, its spread and its shape.", "show": [{"text": "Center: a typical value"}, {"text": "Spread: how far apart the values are"}, {"text": "Shape: where the dots pile up"}]},
       {
-        "type": "order",
-        "say": "Put the steps of a statistics project in order, first step first.",
-        "items": [{"text": "Ask a statistical question"}, {"text": "Collect the data"}, {"text": "Organize it in a dot plot"}, {"text": "Describe the center, spread and shape"}],
+        "type": "choose",
+        "say": "Here is a list: 2, 5, 3, 3, 6, 3, 4, 2, 3. Which dot plot shows it? Each X is one value.",
+        "options": [
+          {"model": {"kind": "number-line", "from": 1, "to": 7, "point": 1, "xs": [0, 1, 1, 1, 1, 1, 0]}},
+          {"model": {"kind": "number-line", "from": 1, "to": 7, "point": 1, "xs": [0, 2, 3, 1, 1, 1, 0]}},
+          {"model": {"kind": "number-line", "from": 1, "to": 7, "point": 1, "xs": [0, 2, 4, 1, 1, 1, 0]}},
+          {"model": {"kind": "number-line", "from": 1, "to": 7, "point": 1, "xs": [0, 1, 1, 1, 4, 2, 0]}}
+        ],
+        "answer": 2,
         "hints": [
-          "What do you need before you know what data to collect?",
-          "You can't draw a dot plot until you have data, and you can't describe a dot plot until it is drawn."
+          "How many times is each number in the list? How many Xs should there be in all?",
+          "How tall should the stack above 3 be? What about the stack above 2?"
         ]
       },
       {
         "type": "choose",
-        "say": "Theo read these minutes on 15 days: 20, 25, 25, 30, 30, 30, 35, 35, 35, 35, 40, 40, 45, 45, 60. Which value best describes a typical day?",
-        "options": [{"text": "About 60 minutes"}, {"text": "About 35 minutes"}, {"text": "About 20 minutes"}],
-        "answer": 1,
+        "say": "Each X is one dog walk. In which plot is the middle value 3 minutes?",
+        "options": [
+          {"model": {"kind": "number-line", "from": 0, "to": 6, "point": 0, "xs": [0, 5, 1, 2, 1, 0, 1]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 6, "point": 0, "xs": [1, 1, 1, 1, 1, 5, 0]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 6, "point": 0, "xs": [0, 4, 1, 1, 2, 1, 2]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 6, "point": 0, "xs": [0, 0, 0, 3, 3, 5, 0]}}
+        ],
+        "answer": 2,
         "hints": [
-          "The values are already in order. Which value is in the middle of the list?",
-          "Where do most of the dots pile up on a dot plot of these values?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Theo's minutes again: 20, 25, 25, 30, 30, 30, 35, 35, 35, 35, 40, 40, 45, 45, 60. Which sentence describes the spread?",
-        "options": [{"text": "The values go from 20 to 60 minutes, and most days are from 25 to 45 minutes."}, {"text": "A typical day is about 35 minutes."}, {"text": "Theo read on 15 days."}],
-        "answer": 0,
-        "hints": [
-          "Spread is about how far apart the values are. Which sentence talks about the least and greatest values?",
-          "One sentence tells the center and one just counts the days. Which one is left?"
+          "Is the middle value always under the tallest stack? Cross off one X from each end, again and again.",
+          "In each plot, which X is left at the end? Read the number under it."
         ]
       },
       {
         "type": "sort",
-        "say": "Does each sentence describe the center, the spread or the shape of a distribution?",
+        "say": "Does each sentence describe the center, the spread or the shape?",
         "bins": [{"text": "Center"}, {"text": "Spread"}, {"text": "Shape"}],
         "items": [
           {"text": "A typical value is about 35.", "bin": 0},
           {"text": "The values go from 20 to 60.", "bin": 1},
           {"text": "The dots pile up in the middle and thin out on both sides.", "bin": 2},
-          {"text": "The middle value of the ordered list is 35.", "bin": 0},
           {"text": "Most values are from 25 to 45.", "bin": 1},
-          {"text": "There is one value far away from all the others.", "bin": 2}
+          {"text": "The middle value of the ordered list is 35.", "bin": 0},
+          {"text": "One dot sits far away from all the others.", "bin": 2}
         ],
         "hints": [
-          "Center answers 'what is typical?' Spread answers 'how far apart?' Shape answers 'what does the whole plot look like?'",
-          "A sentence about the least and greatest values is about spread. A sentence about where the dots pile up or stand alone is about shape."
+          "Which sentences say what is typical? Which say how far the values reach?",
+          "Which ones could you say just by looking at the outline of the dots, without any numbers?"
         ]
       },
       {
         "type": "choose",
-        "say": "Kai read 34, 35, 35, 35, 35, 35, 35, 35, 36 minutes. Lin read 15, 20, 25, 30, 35, 40, 45, 50, 55 minutes. What is different about the two distributions?",
-        "options": [{"text": "The center: Kai's typical day is much longer than Lin's."}, {"text": "The number of days: Lin read on more days."}, {"text": "The spread: Kai's values are close together and Lin's are far apart."}],
+        "say": "Each plot shows how many minutes late one bus was. All four buses have a center of 5. Which bus is the easiest to plan for?",
+        "options": [
+          {"model": {"kind": "number-line", "from": 0, "to": 10, "point": 0, "xs": [1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 10, "point": 0, "xs": [4, 0, 0, 0, 0, 1, 0, 0, 0, 0, 4]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 10, "point": 0, "xs": [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 10, "point": 0, "xs": [0, 0, 0, 0, 1, 7, 1, 0, 0, 0, 0]}}
+        ],
+        "answer": 3,
+        "hints": [
+          "If the centers are the same, what is different about the four buses?",
+          "Which bus would surprise you least? Where would its dots be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Fifteen catches go from 9 to 17 centimeters, with a middle value of 14. You drop the ruler once more and miss, so it counts as 30. What happens?",
+        "options": [
+          {"text": "The center jumps to about 22, and the spread stays the same."},
+          {"text": "The center hardly moves, but now the values go all the way to 30."},
+          {"text": "Both the center and the spread stay the same."},
+          {"text": "The center and the spread both double."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Where is the new dot? Is it near the others?",
+          "Put the new value at the end of the ordered list. How far does the middle move?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Mia caught the ruler at 14, then 12, then 17. Mia put the first dot above 1, the second above 2 and the third above 3. What should Mia fix?",
+        "options": [
+          {"text": "Mia should put the values in order before plotting."},
+          {"text": "Mia needs at least 15 catches to make a dot plot."},
+          {"text": "The line shows centimeters, so the dots go above 14, 12 and 17."},
+          {"text": "The dots should be stacked above 3, because there are 3 catches."}
+        ],
         "answer": 2,
         "hints": [
-          "What is the middle value of each list? Is it the same or different?",
-          "Both lists have the same middle value and the same number of days. What else could be different?"
+          "What do the numbers under the line stand for: centimeters, or which drop it was?",
+          "If you saw a dot above 1, how far would you think the ruler fell?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Theo read these minutes on 9 days: 20, 25, 30, 35, 35, 35, 40, 45, 90. Which sentences are true? Choose every one.",
+        "options": [
+          {"text": "A typical day is about 35 minutes."},
+          {"text": "A typical day is about 90 minutes, the greatest value."},
+          {"text": "The values go from 20 to 90 minutes."},
+          {"text": "The spread is 9, because there are 9 days."},
+          {"text": "One day is far from the rest."}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "Check each sentence against the list. What is the middle value? What are the ends?",
+          "Is any value a long way from its nearest neighbor?"
         ]
       },
       {

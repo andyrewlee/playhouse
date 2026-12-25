@@ -79,26 +79,28 @@
     "screens": [
       {"type": "show", "say": "A measure of center tells what is typical. A measure of variation tells how much the values vary. The range is the greatest value minus the least.", "show": [{"text": "Center: mean, median"}, {"text": "Variation: range = greatest - least"}]},
       {
-        "type": "equation",
-        "say": "Ben's greatest score was 18 points and the least was 2 points. Subtract to find the range.",
-        "a": 18,
-        "b": 2,
-        "op": "-",
-        "options": [12, 16, 20],
-        "answer": 16,
+        "type": "choose",
+        "say": "Find the range of 12, 5, 9, 20, 14.",
+        "options": [{"text": "2"}, {"text": "5 to 20"}, {"text": "11"}, {"text": "15"}, {"text": "25"}],
+        "answer": 3,
         "hints": [
-          "The range is the greatest value take away the least value. Which number do you start with?",
-          "Count up from the least score to the greatest score. How far is it?"
+          "Which value is the least? Which is the greatest? Are they the first and the last?",
+          "How far is it from the least to the greatest?"
         ]
       },
       {
         "type": "choose",
-        "say": "Ava scored 9, 10, 10, 10, 11 points. Ben scored 2, 6, 10, 14, 18. Both means are 10. Who is the more consistent scorer?",
-        "options": [{"text": "Ben, because Ben's best game was higher"}, {"text": "Ava, because Ava's scores have a much smaller range"}, {"text": "They are the same, because the means are the same"}],
+        "say": "Every plot shows five throws with a mean of 5. Which one has a range of 4?",
+        "options": [
+          {"model": {"kind": "number-line", "from": 0, "to": 10, "point": 0, "xs": [0, 0, 0, 0, 1, 3, 1, 0, 0, 0, 0]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 10, "point": 0, "xs": [0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 0]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 10, "point": 0, "xs": [0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 10, "point": 0, "xs": [1, 0, 0, 0, 0, 3, 0, 0, 0, 0, 1]}}
+        ],
         "answer": 1,
         "hints": [
-          "Consistent means about the same every game. Whose scores stay close together?",
-          "The means match, so look at the variation. Find each player's greatest minus least. Which range is smaller?"
+          "In each plot, find the X farthest left and the X farthest right.",
+          "How far apart are those two? Count the jumps between them."
         ]
       },
       {
@@ -106,49 +108,72 @@
         "say": "Is each one a measure of center or a measure of variation?",
         "bins": [{"text": "Measure of center"}, {"text": "Measure of variation"}],
         "items": [
-          {"text": "Mean", "bin": 0},
-          {"text": "Median", "bin": 0},
-          {"text": "Range", "bin": 1},
-          {"text": "The greatest value minus the least value", "bin": 1},
-          {"text": "The middle value in order", "bin": 0},
+          {"text": "The fair share of the total", "bin": 0},
+          {"text": "The greatest value minus the least", "bin": 1},
+          {"text": "A typical wait is 6 minutes.", "bin": 0},
+          {"text": "The highs were spread over 36 degrees.", "bin": 1},
+          {"text": "The value in the middle, in order", "bin": 0},
           {"text": "How wide the whole data set is", "bin": 1}
         ],
         "hints": [
-          "Does it tell you what is typical, or how much the values differ from each other?",
-          "The mean and the median both find one typical value. Anything about how far apart the values are is variation."
+          "Does it tell you what is typical, or how much the values differ?",
+          "If every value were the same, which ones would come out as 0?"
         ]
       },
       {
         "type": "choose",
-        "say": "One week's high temperatures in a town were 52, 60, 70, 75, 80, 88 and 65 degrees. Which statement describes variation?",
-        "options": [{"text": "The mean high was 70 degrees."}, {"text": "The high was 75 degrees on one day."}, {"text": "The highs went from 52 to 88 degrees, a range of 36 degrees."}],
+        "say": "The mornings in Fargo were -3, 2, 5, 8 and 1 degrees. What is the range?",
+        "options": [
+          {"text": "4 degrees"},
+          {"text": "5 degrees"},
+          {"text": "8 degrees"},
+          {"text": "11 degrees"},
+          {"text": "13 degrees"}
+        ],
+        "answer": 3,
+        "hints": [
+          "Which morning was the coldest? Which was the warmest?",
+          "How many degrees is it from the coldest up to 0? How many more to the warmest?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "The cheapest bike helmet costs $25. The prices have a range of $10. Which helmet prices could be in this store? Choose every one.",
+        "options": [{"text": "$15"}, {"text": "$25"}, {"text": "$30"}, {"text": "$35"}, {"text": "$40"}],
+        "answer": [1, 2, 3],
+        "hints": [
+          "Is $25 the least or the greatest price? Which way does the range go from there?",
+          "What is the most expensive helmet? Could a price be outside those two?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Throws of 88, 90, 95, 99 and 101 inches have a range of 13. One wild throw goes only 45 inches. What is fair to say?",
+        "options": [
+          {"text": "The range is still 13, because five throws didn't change."},
+          {"text": "The range is now 56, so all the throws vary a lot."},
+          {"text": "The range is now 56, but one outlier caused it. Most throws are 88 to 101."},
+          {"text": "The range is now 43, from 45 to 88."}
+        ],
         "answer": 2,
         "hints": [
-          "Variation is about how much the values differ. Which statement uses more than one day's temperature to show that?",
-          "One statement gives a typical value and one gives a single day. Which one tells how spread out the week was?"
-        ]
-      },
-      {
-        "type": "equation",
-        "say": "In another town, the week's warmest high was 72 degrees and the coldest high was 68 degrees. What is the range?",
-        "a": 72,
-        "b": 68,
-        "op": "-",
-        "options": [2, 4, 6],
-        "answer": 4,
-        "hints": [
-          "Which is the greatest value and which is the least?",
-          "Count up from the coldest high to the warmest high. How many degrees is that?"
+          "What are the least and the greatest now?",
+          "Cover the wild throw with your hand. Do the other throws still land close together?"
         ]
       },
       {
         "type": "choose",
-        "say": "The data 10, 11, 11, 12, 12, 13, 40 has a range of 30. Why can that range be misleading?",
-        "options": [{"text": "One outlier makes the data look far more spread out than most of the values are."}, {"text": "The range should always be smaller than the mean."}, {"text": "The range only works with an even number of values."}],
-        "answer": 0,
+        "say": "Two towns both have a mean high of 70 degrees this week. Town A's range is 4. Town B's range is 36. What should you pack?",
+        "options": [
+          {"text": "The same bag for both, because the means match."},
+          {"text": "T-shirts for Town A. A jacket and shorts for Town B."},
+          {"text": "A jacket and shorts for Town A. T-shirts for Town B."},
+          {"text": "A coat for Town B, because it is colder there."}
+        ],
+        "answer": 1,
         "hints": [
-          "Look at the values from 10 to 13. How spread out are they?",
-          "The range uses only the greatest and least values. Is the greatest value like the others?"
+          "Which number tells you what is typical? Which tells you how different the days are?",
+          "In which town could one day be much colder than another?"
         ]
       },
       {

@@ -79,68 +79,112 @@
       {"type": "show", "say": "Words for shape: symmetric, skewed, peak, cluster, gap and outlier. A skew is named for the side of its long tail.", "show": [{"text": "Symmetric: both sides match"}, {"text": "Skewed right: long tail toward bigger numbers"}, {"text": "Cluster, gap, outlier"}]},
       {
         "type": "choose",
-        "say": "Ages of 13 people at a family picnic: 6, 7, 8, 8, 9, 10, 12, 35, 36, 38, 40, 41, 44. Which describes the shape?",
-        "options": [{"text": "Symmetric, with one peak in the middle"}, {"text": "One cluster with no gaps"}, {"text": "Two clusters with a big gap between them"}],
-        "answer": 2,
+        "say": "Which dot plot is skewed left?",
+        "options": [
+          {"model": {"kind": "number-line", "from": 0, "to": 6, "point": 0, "xs": [5, 4, 2, 1, 1, 0, 1]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 6, "point": 0, "xs": [1, 2, 4, 5, 4, 2, 1]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 6, "point": 0, "xs": [4, 3, 0, 0, 0, 3, 4]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 6, "point": 0, "xs": [1, 0, 1, 1, 2, 4, 5]}}
+        ],
+        "answer": 3,
         "hints": [
-          "Picture the dot plot from 0 to 50. Is there a long stretch with no dots at all?",
-          "Look at the ages from 13 to 34. How many people are there? What does that make between the two groups?"
+          "Put your finger on the long, thin tail in each plot. Which way does it stretch?",
+          "A skew is named for the side of its tail, not its peak. Whose tail points to the smaller numbers?"
         ]
       },
       {
         "type": "choose",
-        "say": "Why might the picnic ages make two groups with a gap?",
-        "options": [{"text": "The picnic had more people than usual."}, {"text": "Children came with their parents, and no teenagers or young adults came."}, {"text": "Someone wrote the ages down wrong."}],
+        "say": "People at a bus stop usually wait 1 to 3 minutes, and once in a while much longer. Which plot would you expect?",
+        "options": [
+          {"model": {"kind": "number-line", "from": 0, "to": 7, "point": 0, "xs": [0, 0, 1, 1, 1, 3, 5, 4]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 7, "point": 0, "xs": [0, 4, 5, 3, 1, 1, 0, 1]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 7, "point": 0, "xs": [1, 2, 3, 4, 4, 3, 2, 1]}},
+          {"model": {"kind": "number-line", "from": 0, "to": 7, "point": 0, "xs": [4, 3, 0, 0, 0, 0, 3, 4]}}
+        ],
         "answer": 1,
         "hints": [
-          "Who could the people aged 6 to 12 be? Who could the people aged 35 to 44 be?",
-          "A gap means no one of those ages was there. Which choice explains who was there and who wasn't?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Scores out of 10 on an easy quiz: 3, 5, 7, 7, 8, 8, 8, 8, 9, 9, 9, 9, 9, 9, 10, 10, 10, 10, 10. Which describes the shape?",
-        "options": [{"text": "Skewed left: the dots pile up near the top scores, with a long tail toward the low scores."}, {"text": "Skewed right: the peak is on the right, so it is skewed right."}, {"text": "Symmetric: both sides look the same."}],
-        "answer": 0,
-        "hints": [
-          "Where do the dots pile up? Which way does the thin part stretch out?",
-          "A skew is named for the side of the long tail, not the side of the peak. Which side is the tail on?"
+          "Where should most of the Xs be?",
+          "What would the few long waits look like, and on which side?"
         ]
       },
       {
         "type": "sort",
         "say": "Sort each data set by the shape you would expect.",
-        "bins": [{"text": "Symmetric"}, {"text": "Skewed right"}, {"text": "Skewed left"}],
+        "bins": [{"text": "About symmetric"}, {"text": "Skewed right"}, {"text": "Skewed left"}],
         "items": [
-          {"text": "Bean plant heights: most near 10 cm, about as many a little taller as a little shorter", "bin": 0},
-          {"text": "Pets per home: most homes have 0, 1 or 2, and a few have 5 or more", "bin": 1},
-          {"text": "Scores on an easy quiz: most near the top score, and a few much lower", "bin": 2},
-          {"text": "Minutes waiting for a bus: usually 1 to 3, and once in a while 15", "bin": 1},
-          {"text": "Lengths of newborn babies: most near 20 inches, about as many a bit longer as a bit shorter", "bin": 0}
+          {"text": "Heights of bean plants: most near 10 cm, as many a little taller as a little shorter", "bin": 0},
+          {"text": "Pets in each home: most have 0, 1 or 2, a few have 6 or more", "bin": 1},
+          {"text": "Scores on an easy quiz: most near the top, a few very low", "bin": 2},
+          {"text": "The sum of two dice, rolled 1,000 times", "bin": 0},
+          {"text": "Minutes at the doctor's: mostly short waits, now and then a very long one", "bin": 1},
+          {"text": "The bigger of two dice, rolled 1,000 times", "bin": 2}
         ],
         "hints": [
-          "For each one, where would the dots pile up? Would a few values stretch far out on one side?",
-          "If the few far values are big numbers, the tail goes right. If they are small numbers, the tail goes left. If both sides match, it's symmetric."
+          "Where would the values pile up? Would a few values stretch far out on one side?",
+          "Think of the dice strips. Which sums came up most? Which bigger numbers hardly ever came up?"
         ]
       },
       {
         "type": "choose",
-        "say": "Pumpkin weights in pounds: 8, 9, 9, 10, 10, 11, 12, 31. Which value is an outlier?",
-        "options": [{"text": "12 pounds"}, {"text": "8 pounds"}, {"text": "31 pounds"}],
+        "say": "Noor says, \"The peak is on the left, so this plot is skewed left.\" The long tail goes to the right. What would you tell Noor?",
+        "options": [
+          {"text": "Noor is right. A skew is named for its peak."},
+          {"text": "It is skewed right, because a skew is named for its tail."},
+          {"text": "It is symmetric, because it has only one peak."},
+          {"text": "It has no shape, because the sides don't match."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Which part of the plot gives a skew its name?",
+          "Trace the thin, stretched-out end with your finger. Which side is it on?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Ages at a picnic: 6, 7, 8, 8, 9, 10, 12, 35, 36, 38, 40, 41, 44. The middle value is 12. Which are true? Choose every one.",
+        "options": [
+          {"text": "There are two clusters with a gap between them."},
+          {"text": "A typical person at the picnic is about 12."},
+          {"text": "Children may have come with their parents."},
+          {"text": "It is better to describe each cluster than to give one center."},
+          {"text": "The gap means that someone lost the data."}
+        ],
+        "answer": [0, 2, 3],
+        "hints": [
+          "Picture the dots from 0 to 50. Where are they, and where is it empty?",
+          "Is anyone else close to 12, or do most people fall in two other groups? Who could each group be?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Pumpkin weights are 8, 9, 9, 10, 10, 11, 12 and 31 pounds. What should you do about the 31?",
+        "options": [
+          {"text": "Cross it out, because it doesn't fit."},
+          {"text": "Change it to 13, because that is what they must have meant."},
+          {"text": "Check it first. It could be a mistake or a real giant pumpkin."},
+          {"text": "Leave it out of the dot plot, but say nothing."},
+          {"text": "Nothing. 31 is close enough to the others."}
+        ],
         "answer": 2,
         "hints": [
-          "Most of the weights are close together. Which ones are they?",
-          "An outlier is far from all the others. Which weight is a long way from its nearest neighbor?"
+          "Do you know for sure why the 31 is so far from the rest?",
+          "How could you find out whether it is a mistake?"
         ]
       },
       {
         "type": "choose",
-        "say": "A dot plot has its peak near the left end and a long, thin tail stretching to the right. What is its shape?",
-        "options": [{"text": "Skewed right"}, {"text": "Skewed left"}, {"text": "Symmetric"}],
+        "say": "The prices of toys at a store make two clusters, with a gap from $20 to $60. Which story explains it best?",
+        "options": [
+          {"text": "The store sells small toys and bikes."},
+          {"text": "Every toy is a little different in price."},
+          {"text": "One toy has the wrong price tag."},
+          {"text": "Most toys cost about $40."},
+          {"text": "The store has a sale on every toy."}
+        ],
         "answer": 0,
         "hints": [
-          "Which side is the long tail on?",
-          "The skew is named for the tail. The tail here stretches toward the bigger numbers."
+          "What would have to be true for no toy to cost between $20 and $60?",
+          "Two clusters often mean two kinds of things were mixed. What two kinds could these be?"
         ]
       },
       {

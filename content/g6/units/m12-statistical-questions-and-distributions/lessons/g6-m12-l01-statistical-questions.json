@@ -73,55 +73,109 @@
         "bins": [{"text": "Statistical question"}, {"text": "Not a statistical question"}],
         "items": [
           {"text": "How many pets do the families on our street have?", "bin": 0},
-          {"text": "How many pets does our neighbor have?", "bin": 1},
-          {"text": "How long were the songs on my playlist?", "bin": 0},
-          {"text": "How many days are in a week?", "bin": 1},
-          {"text": "What were the high temperatures in our town each day last July?", "bin": 0},
-          {"text": "At what temperature does water freeze?", "bin": 1}
+          {"text": "How tall is the tallest building in the world?", "bin": 1},
+          {"text": "How many minutes did I read each day last month?", "bin": 0},
+          {"text": "At what temperature does water freeze?", "bin": 1},
+          {"text": "How long are the songs on this album?", "bin": 0},
+          {"text": "How many families live on our street?", "bin": 1}
         ],
         "hints": [
-          "For each question, ask: would the answer be one number, or a list of numbers that are different?",
-          "A question about many families, many songs or many days usually needs a list. A question about one thing has one answer."
+          "If you went to find out, would you write down one answer or a list of answers?",
+          "Would the answers on your list be different from each other?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which of these is a statistical question?",
-        "options": [{"text": "How many hours did I sleep last night?"}, {"text": "How many hours do the students in my class sleep on a school night?"}, {"text": "How many hours are in a day?"}],
-        "answer": 1,
-        "hints": [
-          "Which question would get a different answer from different people?",
-          "Two of these questions have exactly one answer. Which one needs a list of answers from many people?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Jo asks: How many minutes did I practice piano each day last month? Is it a statistical question?",
-        "options": [{"text": "No, because it is only about one person."}, {"text": "No, because a month has an exact number of days."}, {"text": "Yes, because the minutes change from day to day, so the answer is a set of data that varies."}],
-        "answer": 2,
+        "say": "Jo asks: \"How many minutes did I practice piano each day last month?\" Is it statistical?",
+        "options": [
+          {"text": "No, because it is about only one person."},
+          {"text": "No, because Jo could look it up in a notebook."},
+          {"text": "Yes, because the answer is a number."},
+          {"text": "Yes, because the minutes change from day to day."}
+        ],
+        "answer": 3,
         "hints": [
           "Would Jo practice the very same number of minutes every single day?",
-          "A statistical question needs data that varies. Here the data is one number for each day. Does it vary?"
+          "What makes a question statistical: who it is about, or whether the answers vary?"
         ]
       },
       {
         "type": "choose",
-        "say": "How tall is Sam? Which rewrites it as a statistical question?",
-        "options": [{"text": "How tall are the players on Sam's soccer team?"}, {"text": "How tall was Sam on Sam's last birthday?"}, {"text": "Is Sam taller than the kitchen counter?"}],
-        "answer": 0,
+        "say": "\"How tall is Sam?\" Choose every question that turns it into a statistical question.",
+        "options": [
+          {"text": "How tall are the players on Sam's soccer team?"},
+          {"text": "How tall was Sam on Sam's last birthday?"},
+          {"text": "How tall was Sam on each birthday so far?"},
+          {"text": "Is Sam taller than the kitchen counter?"},
+          {"text": "How many inches are in Sam's height?"}
+        ],
+        "answer": [0, 2],
         "hints": [
-          "Which question asks about many people instead of one?",
-          "A statistical question expects different answers. Which question would give you a list of different heights?"
+          "Which questions need a list of answers?",
+          "Can one person give many answers if you measure at many times?"
         ]
       },
       {
         "type": "choose",
-        "say": "What data would answer this question: How long are the songs on my playlist?",
-        "options": [{"text": "The name of my favorite song"}, {"text": "How many songs are on the playlist"}, {"text": "The length of each song, in minutes and seconds"}],
+        "say": "Rafi says, \"What is the favorite pizza topping in our class? That's not statistical. The answer is just one topping.\" What would you tell Rafi?",
+        "options": [
+          {"text": "Rafi is right: one topping means one answer."},
+          {"text": "Rafi is right: a topping is a word, not a number."},
+          {"text": "To find out, you must ask everyone, and their answers vary. So it is statistical."},
+          {"text": "It is statistical only if every topping gets the same number of votes."}
+        ],
         "answer": 2,
         "hints": [
-          "The question asks how long. What would you measure for every song?",
-          "You need one value for each song, and the value is a length of time. Which choice gives that?"
+          "How would you find the favorite topping? Who would you ask?",
+          "Would everyone you ask say the same thing?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Four people time how long they brush their teeth. They write 2, 95, 1 and a half, and 130. What went wrong?",
+        "options": [
+          {"text": "The numbers should all be the same."},
+          {"text": "They didn't agree on the units before they started."},
+          {"text": "Four people are too few to have data."},
+          {"text": "The question has only one answer."}
+        ],
+        "answer": 1,
+        "hints": [
+          "Did one person really brush about 60 times as long as another?",
+          "What could the 2 mean? What could the 95 mean?"
+        ]
+      },
+      {
+        "type": "place",
+        "say": "Match each question to the data that would answer it.",
+        "items": [
+          {"text": "How long are the songs on my playlist?"},
+          {"text": "How far do my friends live from the library?"},
+          {"text": "How warm was each day last week?"},
+          {"text": "How heavy are the potatoes in this bag?"}
+        ],
+        "spots": [{"text": "Grams, one number for each potato"}, {"text": "Degrees, one number for each day"}, {"text": "Minutes and seconds, one time for each song"}, {"text": "Blocks, one distance for each friend"}],
+        "answer": [2, 3, 1, 0],
+        "layout": "column",
+        "hints": [
+          "What does each question ask you to measure: a time, a distance, a weight or a temperature?",
+          "Who or what gives you one value each time: a song, a friend, a day or a potato?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Which questions are hard to answer but still not statistical? Choose every one.",
+        "options": [
+          {"text": "How deep is the deepest part of the ocean?"},
+          {"text": "How many hours do sixth graders sleep on school nights?"},
+          {"text": "How many bones does a giraffe's neck have?"},
+          {"text": "How heavy are the dogs at the dog park?"},
+          {"text": "How far is the moon from Earth right now?"}
+        ],
+        "answer": [0, 2, 4],
+        "hints": [
+          "Is a question statistical just because you don't know the answer?",
+          "Which ones have a single answer that someone could find or look up?"
         ]
       },
       {

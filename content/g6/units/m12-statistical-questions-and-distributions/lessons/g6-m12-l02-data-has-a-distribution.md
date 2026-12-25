@@ -97,7 +97,7 @@ Your child works the printed page. Every problem uses this data: the summer read
 
 **Answer key:** 1. Yes, the members read different numbers of books, so the answers vary. 2. Dots: 1 at 2, 2 at 3, 3 at 4, 5 at 5, 2 at 6, 1 at 7, 1 at 8, 1 at 14. 3. 16 dots, one for each member (count them, or cross off each value as you plot it). 4. 5, with 5 dots. 5. 2 and 14. 6. From 3 to 7 (13 of the 16 members). 7. In order: 2, 3, 3, 4, 4, 4, 5, 5, 5, 5, 5, 6, 6, 7, 8, 14. The two middle values (8th and 9th) are both 5, so a typical member read about 5 books. 8. One peak at 5; the dots pile up from 3 to 7, and one value, 14, is far to the right of the rest. 9. The spread changes more: the greatest value drops from 14 to 8. The center stays about 5. 10. For example: "A typical member read about 5 books. The values go from 2 to 14 books, but most members read 3 to 7. The dots pile up around 5, with one member far out at 14."
 
-In the app game (about 8 minutes) your child drags dots onto a number line the way they stacked coins. If your child kept a Family Question Log after the last lesson, finish by turning it into a dot plot and describing it in three sentences.
+In the app game (about 8 minutes) your child reads dot plots and describes them, with an X for each value where they stacked a coin. If your child kept a Family Question Log after the last lesson, finish by turning it into a dot plot and describing it in three sentences.
 
 ## If your child needs more support
 

@@ -115,7 +115,7 @@ The app game (about 9 minutes) asks for ranges and for whether a number is cente
 ## If your child is ready for more
 
 - Preview the mean absolute deviation: find how far each of Town B's highs is from 70 (18, 10, 0, 5, 10, 18, 5), then the mean of those distances (66 ÷ 7, about 9.4). Do the same for Town A (6 ÷ 7, under 1). Ask "What does this new number tell you?"
-- Ask "If everyone moves the throw line 3 inches closer, so every throw measures 3 inches longer, what happens to the mean? To the range?" (The mean goes up by 3; the range stays the same.)
+- Ask "Suppose the tape measure slipped, so every throw reads 3 inches longer than it really was. What happens to the mean? To the range?" (The mean goes up by 3; the range stays the same.)
 
 ## Computer science twist
 

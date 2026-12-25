@@ -97,7 +97,7 @@ Your child works the printed page, showing the total and the division for each m
 
 **Answer key:** 1. 24 ÷ 4 = 6 blocks. 2. In order 3, 6, 6, 9; the middle values are 6 and 6, so the median is 6. 3. 60 ÷ 5 = 12 chapters. 4. In order 9, 10, 12, 14, 15; the median is 12. 5. In order 3, 4, 4, 6, 9, 10; the middle values are 4 and 6, so the median is 5. 6. 36 ÷ 6 = 6. 7. Mean $40 ÷ 4 = $10; median halfway between $6 and $7, which is $6.50. The median is better: three friends have $5 to $7, and the $22 pulls the mean up above what three of the four friends have. 8. 5 × 80 = 400. 9. The total must be 4 × 7 = 28; 5 + 6 + 8 = 19, so the fourth day had 28 - 19 = 9 tomatoes. 10. The mean is what each value would be if the total were shared out equally, so everyone gets the same amount.
 
-The app game (about 9 minutes) has stacks to level and lists to put in order, like the candy plates. Play it after the page.
+The app game (about 9 minutes) asks for means and medians from lists and from dot plots. Play it after the page, with paper ready for putting the values in order.
 
 ## If your child needs more support
 

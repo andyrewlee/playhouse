@@ -22,9 +22,10 @@ The unit runs about five weeks at one lesson a week, each over two days of about
 
 Everything is household or paper. Keep the number line strips and data cards in an envelope for the whole unit:
 
-- Long strips of paper for number lines, and a ruler
+- Long strips of paper for number lines, and a 30-centimeter ruler
 - Small sticky dots, or markers in two colors
-- About 30 linking cubes, coins or dry beans
+- About 40 linking cubes, coins or wrapped candies, with about 10 pennies and 10 dimes among them
+- Six small plates or paper cups, and masking tape
 - Index cards, small sticky notes and a marker
 - A tape measure, and a kitchen scale if you have one
 - Two dice, a deck of playing cards and a calculator
