@@ -16,11 +16,11 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Pour a thin layer of salt, sugar or rice into a baking tray (sugar if your child still tastes everything). On a sheet of primary writing paper, trace the top line in blue, the dashed middle line in green and the bottom line in brown: sky, fence and ground. Pull 12 letter cards for the game: B, D, E, G, M, R and b, f, g, h, p, y. Write your child's letter guess on a sticky note in Step 1.
+Five minutes. Pour a thin layer of salt, sugar or rice into a baking tray (sugar if your child still tastes everything). On a sheet of primary writing paper, trace the top line in blue, the dashed middle line in green and the bottom line in brown: sky, fence and ground. Pull 12 letter cards for the game: B, D, E, G, M, R and b, f, g, h, p, y. Have a sticky note ready for Step 1.
 
 ## Questions to ask
 
-- **Warm-up:** "How many letters do you think you can write without looking? Guess!" Write your child's guess on the sticky note. A big guess and a small guess are both fine.
+- **Warm-up:** "Which letter is easy for you to write? Which one is tricky?" Write the tricky one on the sticky note. If they can't pick one, small y and small g are good ones to watch.
 - **Ask, don't tell:** "Why do you think we start letters at the top?" "Is small h tall or small? How do you know?" "Where does the tail of a g go?" Then a mistake to catch: write a small n twice as tall as the fence. "Is it h or n? How can you tell?"
 - **If your child is stuck:** Narrow it to the first stroke: "Put your pencil at the top. What goes first, a line down or a magic c?" Then say the strokes with their hand on yours, once, and let them write the next letter alone.
 - **When they get it right:** "How did you know where to start?" "Can you write it with your eyes closed in the salt?" Then try it somewhere new: a capital on a birthday card, a small letter on the shopping list.
@@ -30,13 +30,13 @@ Five minutes. Pour a thin layer of salt, sugar or rice into a baking tray (sugar
 
 *Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
 
-### Step 1. Hook: how many can you write? (2 min)
+### Step 1. Hook: where does your pencil start? (2 min)
 
-**Do:** Put the sticky note on the table. Say a letter name and see if your child can write it in the air, then on paper: try big M and small y.
+**Do:** Say a letter name. Your child writes it big in the air, then on paper: try big M and small y. Then write one letter they find tricky on the sticky note.
 
-> **Say:** "There are 26 big letters and 26 small letters. How many do you think you can write without looking at the chart? Guess, and we'll find out at the end of the week."
+> **Say:** "Write me a big M in the air. Where did your finger start, at the top or at the bottom? Now small y. ... Which letter feels tricky? We'll put it on this note and visit it all week."
 
-**Your child says or does:** Most children guess "all of them" or a small number like 5. Write their guess on the note. If they write y as a short v with a stick, smile and say "Let's find out where y's tail goes."
+**Your child says or does:** Many children start M at the bottom and go up. Say "Try it from the top, like rain falling." If they write y as a short v with a stick, smile and say "Let's find out where y's tail goes."
 
 ### Step 2. Read: The Letter House (3 min)
 
@@ -74,7 +74,7 @@ Five minutes. Pour a thin layer of salt, sugar or rice into a baking tray (sugar
 
 ## Day 2: Practice
 
-On day 2, write three letters in the salt tray, then play Big or Small? (below), the worksheet and the app game. At the end, count the different letters your child printed this week and compare with their sticky-note guess.
+On day 2, write three letters in the salt tray, then play Big or Small? (below), the worksheet and the app game. At the end, take the sticky note and let your child write the tricky letter once more, starting at the top.
 
 ### Worksheet: Start at the Top
 

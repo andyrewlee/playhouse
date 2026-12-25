@@ -118,14 +118,20 @@
         "say": "I ride the bus ___ school. Off, on or to?",
         "options": [{"text": "off"}, {"text": "on"}, {"text": "to"}],
         "answer": 2,
-        "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
+        "hints": [
+          "When you ride there, is the school where you start or where you end up?",
+          "Which word goes with pointing your arm forward?"
+        ]
       },
       {
         "type": "choose",
         "say": "I got a letter ___ Grandma. From, in or off?",
         "options": [{"text": "from"}, {"text": "in"}, {"text": "off"}],
         "answer": 0,
-        "hints": ["Act it out with a toy. Where does it go?", "Inside, on top, or away?"]
+        "hints": [
+          "Did the letter start at Grandma's house, or end up there?",
+          "Which word goes with pointing back at where it started?"
+        ]
       },
       {"type": "draw", "say": "Listen and draw. Draw a fish in a bowl."},
       {"type": "draw", "say": "Draw a cat on a bed."},

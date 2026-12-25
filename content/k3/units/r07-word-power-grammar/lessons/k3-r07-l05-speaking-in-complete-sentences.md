@@ -44,7 +44,7 @@ Five minutes. Pull 4 naming cards and 4 action cards from the first lesson's set
 
 **Do:** Say some whole sentences and some pieces. Your child gives a thumbs up for a whole sentence and a thumbs down for a piece. Fix each piece together.
 
-> **Say:** "'The cat.' Thumbs up or down? ... 'Jumps on the bed.' Up or down? Who jumps? ... 'My sister jumps on the bed.'"
+> **Say:** "'The cat.' Thumbs up or down? ... 'Jumps on the bed.' Up or down? Who jumps? ... 'The frog jumps on the bed.'"
 
 **Your child says or does:** Thumbs down for "The cat," and "The cat naps!" The hardest piece is the one with no who part, like "Jumps on the bed," because it sounds busy. Ask "Who jumps? I don't know who!"
 
