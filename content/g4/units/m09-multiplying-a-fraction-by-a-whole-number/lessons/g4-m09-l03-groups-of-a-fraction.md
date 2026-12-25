@@ -14,7 +14,7 @@ About 10 minutes.
 
 - Three small plates or bowls.
 - Two paper strips the same length, each labeled "1 granola bar". Cut one into 5 equal pieces (4.8 centimeters each on a 24 centimeter strip) and label each piece 1/5. Leave the other whole. Cut one more strip into fifths, so you have 10 fifth pieces in all.
-- Cut two strips into fourths and three into thirds, and label the pieces, for the game.
+- For the game, use the fourth pieces from lesson 1, and cut and label three more strips in thirds.
 - A real granola bar, if you have one, to show at the start.
 - A die, index cards, colored pencils, paper and a pencil.
 
