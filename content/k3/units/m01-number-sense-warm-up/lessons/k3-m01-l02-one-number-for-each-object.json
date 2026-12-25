@@ -223,7 +223,8 @@
       },
       {
         "type": "debug",
-        "say": "The robot counted the ducks. One number is wrong. Tap it. The robot counted 3 ducks: 1, 2, 4. Which number is wrong?",
+        "say": "The robot counted these ducks: 1, 2, 4. One number is wrong. Tap it.",
+        "look": {"picture": "duck", "dots": 3},
         "steps": [{"numeral": 1}, {"numeral": 2}, {"numeral": 4}],
         "wrong": 2,
         "fix": {"numeral": 3},
@@ -234,7 +235,8 @@
       },
       {
         "type": "debug",
-        "say": "The robot counted 4 apples: 1, 2, 3, 5. Which number is wrong?",
+        "say": "The robot counted these apples: 1, 2, 3, 5. Which number is wrong?",
+        "look": {"picture": "apple", "dots": 4},
         "steps": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}, {"numeral": 5}],
         "wrong": 3,
         "fix": {"numeral": 4},

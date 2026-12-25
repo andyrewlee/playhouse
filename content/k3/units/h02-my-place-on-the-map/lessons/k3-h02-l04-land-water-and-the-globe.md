@@ -128,7 +128,7 @@ Ask your child to tell you who won, land or water, and how you found out. Read "
 2. "Find me an island. How do you know that it's an island?" **Answer:** Points to one; it has water all around it
 3. "Why is a globe round when a map is flat?" **Answer:** Because the Earth is round, and the globe is a model of it
 
-**Mastery:** 3 of 3. If not yet, leave the globe where you eat, and visit one new place each day.
+**Mastery:** 3 of 3 (a slip your child puts right when you ask again counts). If not yet, leave the globe where you eat, and visit one new place each day.
 
 ## Hands-on activities
 

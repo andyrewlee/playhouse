@@ -91,7 +91,8 @@
     "screens": [
       {
         "type": "count",
-        "say": "How many are in the basket? Tap the number. None means zero.",
+        "say": "We tipped out this basket. How many apples came out? Tap the number. None means zero.",
+        "look": {"picture": "basket"},
         "picture": "apple",
         "count": 3,
         "options": [0, 2, 3],
@@ -104,20 +105,22 @@
       },
       {
         "type": "count",
-        "say": "How many are in the basket? Tap the number. None means zero.",
+        "say": "We tipped out this basket. How many apples came out? Tap the number. None means zero.",
+        "look": {"picture": "basket"},
         "picture": "apple",
         "count": 0,
         "options": [0, 1, 2],
         "answer": 0,
         "arrangement": "scatter",
         "hints": [
-          "Look in the basket. Is there even one?",
+          "Look under the basket. Did even one apple come out?",
           "When there are none at all, what number do we say?"
         ]
       },
       {
         "type": "count",
-        "say": "How many are in the basket? Tap the number. None means zero.",
+        "say": "We tipped out this basket. How many fish came out? Tap the number. None means zero.",
+        "look": {"picture": "basket"},
         "picture": "fish",
         "count": 1,
         "options": [0, 1, 2],
@@ -130,28 +133,30 @@
       },
       {
         "type": "count",
-        "say": "How many are in the basket? Tap the number. None means zero.",
+        "say": "We tipped out this basket. How many fish came out? Tap the number. None means zero.",
+        "look": {"picture": "basket"},
         "picture": "fish",
         "count": 0,
         "options": [1, 0, 5],
         "answer": 0,
         "arrangement": "line",
         "hints": [
-          "Look in the basket. Is there even one fish?",
+          "Look under the basket. Did even one fish come out?",
           "When there are none at all, what number do we say?"
         ]
       },
       {
         "type": "count",
-        "say": "How many are in the basket? Tap the number. None means zero.",
+        "say": "We tipped out this basket. How many stars came out? Tap the number. None means zero.",
+        "look": {"picture": "basket"},
         "picture": "star",
         "count": 5,
         "options": [0, 4, 5],
         "answer": 5,
         "arrangement": "dice",
         "hints": [
-          "Picture the dots again. Did they make a shape you know, like a line, a triangle or a square?",
-          "How many dots are in that shape? Was there one in the middle?"
+          "Look at the four corners first. How many stars are in the corners?",
+          "There is one more in the middle. What number comes after 4?"
         ]
       },
       {

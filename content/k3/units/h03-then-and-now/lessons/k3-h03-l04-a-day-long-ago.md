@@ -131,7 +131,7 @@ Check the sock. Is it dry? Ask your child to tell you all the steps they remembe
 2. "Why did children run after the ice wagon, when we wouldn't?" **Answer:** Ice was a rare treat for them; we can get it at home any day
 3. "What is the same about children then and children now?" **Answer:** Such as liking treats, playing, getting hot or having chores
 
-**Mastery:** 3 of 3. If not yet, do one more old-time job together, such as sweeping a rug or mashing potatoes by hand, and talk about what a child back then would think of it.
+**Mastery:** 3 of 3 (a slip your child puts right when you ask again counts). If not yet, do one more old-time job together, such as sweeping a rug or mashing potatoes by hand, and talk about what a child back then would think of it.
 
 ## Hands-on activities
 

@@ -125,7 +125,7 @@ Put the old things away. Can your child name the four kinds of clues with their 
 2. "What can an old photo tell us? What can't it tell us?" **Answer:** Who was there or what they wore; not what they said, thought or smelled
 3. "We found a bottle with a note in it. Why did the museum look for one more clue?" **Answer:** To be sure that it was really that old; clues that agree are better than one alone
 
-**Mastery:** 3 of 3. If not yet, look at one old thing a day, and say one "I see" and one "I think" about it.
+**Mastery:** 3 of 3 (a slip your child puts right when you ask again counts). If not yet, look at one old thing a day, and say one "I see" and one "I think" about it.
 
 ## Hands-on activities
 

@@ -204,7 +204,7 @@
       },
       {
         "type": "choose",
-        "say": "Two pawns race. Tap the number of the pawn ahead.",
+        "say": "Two pawns race to 10. One is on 4 and one is on 7. Tap the number of the pawn that is ahead.",
         "options": [{"numeral": 4}, {"numeral": 7}],
         "answer": 1,
         "hints": [
@@ -214,7 +214,7 @@
       },
       {
         "type": "choose",
-        "say": "Two pawns race. Tap the number of the pawn ahead.",
+        "say": "Two pawns race to 10. One is on 9 and one is on 6. Tap the number of the pawn that is ahead.",
         "options": [{"numeral": 9}, {"numeral": 6}],
         "answer": 0,
         "hints": [
@@ -224,7 +224,7 @@
       },
       {
         "type": "choose",
-        "say": "Two pawns race. Tap the number of the pawn ahead.",
+        "say": "Two pawns race to 10. One is on 3 and one is on 2. Tap the number of the pawn that is ahead.",
         "options": [{"numeral": 3}, {"numeral": 2}],
         "answer": 0,
         "hints": [
@@ -234,7 +234,7 @@
       },
       {
         "type": "choose",
-        "say": "Two pawns race. Tap the number of the pawn ahead.",
+        "say": "Two pawns race to 10. One is on 8 and one is on 10. Tap the number of the pawn that is ahead.",
         "options": [{"numeral": 8}, {"numeral": 10}],
         "answer": 1,
         "hints": [

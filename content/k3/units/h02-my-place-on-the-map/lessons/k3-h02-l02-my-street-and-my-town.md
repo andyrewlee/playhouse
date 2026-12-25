@@ -131,7 +131,7 @@ First, tell your child the pizza driver is calling again, and let them give dire
 2. "Show me on your map: what comes just before our door?" **Answer:** Points to the right thing
 3. "Which is bigger, our town or our street? How do you know?" **Answer:** The town; our street is inside it, with other streets
 
-**Mastery:** 3 of 3. If not yet, name three things in order every time you go out this week, and then draw the map again.
+**Mastery:** 3 of 3 (a slip your child puts right when you ask again counts). If not yet, name three things in order every time you go out this week, and then draw the map again.
 
 ## Hands-on activities
 

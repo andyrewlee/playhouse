@@ -129,7 +129,7 @@ Ask your child to take someone on a tour of the timeline. Then turn away from it
 2. "Tell me something that happened to you before your last birthday, and something that happened after it." **Answer:** Any two true things in the right order
 3. "Here's a photo of you. Where does it go on your timeline? Why?" **Answer:** Puts it about right, and gives a clue such as size or what they could do
 
-**Mastery:** 3 of 3. If not yet, tell three parts of the day in order every evening for a week, and add one new card to the timeline each day.
+**Mastery:** 3 of 3 (a slip your child puts right when you ask again counts). If not yet, tell three parts of the day in order every evening for a week, and add one new card to the timeline each day.
 
 ## Hands-on activities
 

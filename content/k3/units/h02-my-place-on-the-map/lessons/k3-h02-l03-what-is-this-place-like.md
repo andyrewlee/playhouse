@@ -125,7 +125,7 @@ Look at yesterday's postcard, then turn it over. Read "Mail by Mule" aloud, and 
 2. "Is a river something nature made or something people made? What about the boat on it?" **Answer:** Nature made the river; people made the boat
 3. "Why does the mail come to Supai by mule?" **Answer:** It's at the bottom of a canyon, and there's no road
 
-**Mastery:** 3 of 3. If not yet, name one nature clue and one people clue in every place you go for a week.
+**Mastery:** 3 of 3 (a slip your child puts right when you ask again counts). If not yet, name one nature clue and one people clue in every place you go for a week.
 
 ## Hands-on activities
 

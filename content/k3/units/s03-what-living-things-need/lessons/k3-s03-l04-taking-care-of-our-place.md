@@ -135,7 +135,7 @@ Before anything else, ask, "How many cups ran out in ten counts? How many with t
 2. "Tell me one way to be kind to the land and one way to be kind to an animal near us." **Answer:** Any real ones, such as picking up trash, and putting out water for birds
 3. "You've got a good idea for helping. How can you get other people to do it?" **Answer:** Tell them, show them, or make a sign
 
-**Mastery:** 3 of 3 correct, in their own words. If not yet, pick one habit together, do it every day for a week, and let your child teach it to someone at the end.
+**Mastery:** 3 of 3 correct (a slip your child puts right when you ask again counts), in their own words. If not yet, pick one habit together, do it every day for a week, and let your child teach it to someone at the end.
 
 ## Hands-on activities
 

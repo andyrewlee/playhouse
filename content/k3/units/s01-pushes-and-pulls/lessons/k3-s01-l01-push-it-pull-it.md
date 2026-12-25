@@ -130,7 +130,7 @@ First, without looking at yesterday's picture, ask your child to tell you how Te
 2. "You kick a ball. Is a kick a push or a pull?" **Answer:** A push; the ball goes away from the foot
 3. "The ball is over by the wall. Where should you stand to push it to me?" **Answer:** On the far side of the ball, so that the push goes toward you
 
-**Mastery:** 3 of 3 correct, by showing, pointing or telling. If not yet, name one push and one pull at each meal for a few days, then ask again.
+**Mastery:** 3 of 3 correct (a slip your child puts right when you ask again counts), by showing, pointing or telling. If not yet, name one push and one pull at each meal for a few days, then ask again.
 
 ## Hands-on activities
 

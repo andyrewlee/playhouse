@@ -123,7 +123,7 @@ Start by asking your child to tell someone what was wrong with Blip. Read "The B
 2. "At the library we put books back in the basket. What is that rule for?" **Answer:** So the next person can find them; it takes care of the place
 3. "What might happen if a playground had no rule about waiting for the slide?" **Answer:** Pushing, bumping or someone getting hurt, or some children never getting a turn
 
-**Mastery:** 3 of 3 with a reason that isn't "you'd get in trouble". If not yet, pick one rule a day and ask "What would happen if nobody did it?"
+**Mastery:** 3 of 3 (a slip your child puts right when you ask again counts) with a reason that isn't "you'd get in trouble". If not yet, pick one rule a day and ask "What would happen if nobody did it?"
 
 ## Hands-on activities
 

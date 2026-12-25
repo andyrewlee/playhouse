@@ -126,7 +126,8 @@
       },
       {
         "type": "choose",
-        "say": "Two red trapezoids put together make which shape?",
+        "say": "This is a red trapezoid. Two of them put together make which shape?",
+        "look": {"token": "trapezoid-red"},
         "options": [
           {"shape": "hexagon", "size": 1},
           {"shape": "square", "size": 1},
@@ -140,7 +141,8 @@
       },
       {
         "type": "choose",
-        "say": "Two green triangles put together make which shape?",
+        "say": "This is a green triangle. Two of them put together make which shape?",
+        "look": {"token": "triangle-green"},
         "options": [
           {"shape": "circle", "size": 0.75},
           {"shape": "hexagon", "size": 0.75},
@@ -182,7 +184,8 @@
       },
       {
         "type": "choose",
-        "say": "How many pieces does it take? Listen and choose. How many green triangles cover the yellow hexagon?",
+        "say": "Here is the yellow hexagon. How many green triangles cover it? You can use your blocks.",
+        "look": {"token": "hexagon-yellow"},
         "options": [{"numeral": 2}, {"numeral": 3}, {"numeral": 6}],
         "answer": 2,
         "hints": [
@@ -192,7 +195,8 @@
       },
       {
         "type": "choose",
-        "say": "How many blue rhombuses cover the yellow hexagon?",
+        "say": "How many blue rhombuses cover the yellow hexagon? You can use your blocks.",
+        "look": {"token": "hexagon-yellow"},
         "options": [{"numeral": 3}, {"numeral": 4}, {"numeral": 6}],
         "answer": 0,
         "hints": [
@@ -202,7 +206,8 @@
       },
       {
         "type": "choose",
-        "say": "How many red trapezoids cover the yellow hexagon?",
+        "say": "How many red trapezoids cover the yellow hexagon? You can use your blocks.",
+        "look": {"token": "hexagon-yellow"},
         "options": [{"numeral": 1}, {"numeral": 2}, {"numeral": 3}],
         "answer": 1,
         "hints": [

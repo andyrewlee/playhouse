@@ -176,7 +176,7 @@
       },
       {
         "type": "program",
-        "say": "The carrot is next to the bunny, but a rock is in the way. Plan a path around it.",
+        "say": "The carrot is straight across from the bunny, but a rock is in the way. Plan a path around it.",
         "grid": {
           "size": 4,
           "start": {"row": 1, "col": 0},

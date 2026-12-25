@@ -132,7 +132,7 @@ Start by asking your child to tell someone the best thing that they learned in t
 2. "What do children today do that children back then did too?" **Answer:** Such as playing outside, singing, or asking for one more story
 3. "How could you find out what games people played fifty years ago?" **Answer:** Ask somebody who was a child then
 
-**Mastery:** 3 of 3. If not yet, trade one small story about being little at supper each night, and ask, "Same or different?"
+**Mastery:** 3 of 3 (a slip your child puts right when you ask again counts). If not yet, trade one small story about being little at supper each night, and ask, "Same or different?"
 
 ## Hands-on activities
 

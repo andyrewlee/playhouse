@@ -208,9 +208,9 @@
         "bins": [{"text": "rolls"}, {"text": "stacks"}, {"text": "both"}],
         "items": [
           {"picture": "can", "bin": 2},
-          {"picture": "globe", "bin": 0},
-          {"picture": "gift", "bin": 1},
-          {"picture": "drum", "bin": 2}
+          {"picture": "orange", "bin": 0},
+          {"picture": "block", "bin": 1},
+          {"picture": "coin", "bin": 2}
         ],
         "hints": [
           "Does it have a round part that could roll? Does it have a flat part to stack on?",
@@ -222,7 +222,7 @@
         "say": "Does it roll, stack, or do both? Sort it.",
         "bins": [{"text": "rolls"}, {"text": "stacks"}, {"text": "both"}],
         "items": [
-          {"picture": "candle", "bin": 2},
+          {"picture": "drum", "bin": 2},
           {"picture": "ball", "bin": 0},
           {"picture": "book", "bin": 1}
         ],

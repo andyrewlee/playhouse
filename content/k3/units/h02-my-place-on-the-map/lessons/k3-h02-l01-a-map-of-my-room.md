@@ -129,7 +129,7 @@ First, ask your child to tell you how you made the map. Read "The Pigeon with a 
 2. "Show me on your map where the door is. Now what's near it?" **Answer:** Points to the door and names something that's really near it
 3. "Why did we leave some things off the map?" **Answer:** They move around, or they aren't needed to find your way
 
-**Mastery:** 3 of 3, pointing or telling. If not yet, map one small thing a day from above, such as a lunch tray or a drawer.
+**Mastery:** 3 of 3 (a slip your child puts right when you ask again counts), pointing or telling. If not yet, map one small thing a day from above, such as a lunch tray or a drawer.
 
 ## Hands-on activities
 

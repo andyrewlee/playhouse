@@ -188,8 +188,8 @@
       },
       {
         "type": "sort",
-        "say": "What solid shape is each thing? Put it in the right group.",
-        "bins": [{"text": "sphere"}, {"text": "cube"}],
+        "say": "Is it a sphere or a cube? Put each thing with its solid shape.",
+        "bins": [{"shape": "sphere"}, {"shape": "cube"}],
         "items": [
           {"picture": "ball", "bin": 0},
           {"picture": "dice", "bin": 1},
@@ -203,13 +203,13 @@
       },
       {
         "type": "sort",
-        "say": "What solid shape is each thing? Put it in the right group.",
-        "bins": [{"text": "cylinder"}, {"text": "cone"}],
+        "say": "Is it a cylinder or a cone? Put each thing with its solid shape.",
+        "bins": [{"shape": "cylinder"}, {"shape": "cone"}],
         "items": [
           {"picture": "can", "bin": 0},
           {"picture": "cone", "bin": 1},
           {"picture": "drum", "bin": 0},
-          {"picture": "candle", "bin": 0}
+          {"picture": "log", "bin": 0}
         ],
         "hints": [
           "Picture the real thing. Does it roll all over like a ball, have square sides like a box, or circles on the ends like a can?",
@@ -218,8 +218,8 @@
       },
       {
         "type": "sort",
-        "say": "What solid shape is each thing? Put it in the right group.",
-        "bins": [{"text": "sphere"}, {"text": "cube"}, {"text": "cylinder"}, {"text": "cone"}],
+        "say": "Is it a sphere, a cube, a cylinder or a cone? Put each thing with its solid shape.",
+        "bins": [{"shape": "sphere"}, {"shape": "cube"}, {"shape": "cylinder"}, {"shape": "cone"}],
         "items": [
           {"picture": "globe", "bin": 0},
           {"picture": "dice", "bin": 1},

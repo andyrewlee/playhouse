@@ -140,7 +140,7 @@ Check the forecast you looked at yesterday. Was it right? Read "Flashlight Suppe
 2. "You're outside and you hear thunder. What do you do?" **Answer:** Go inside a building right away
 3. "The forecast says a big storm is coming tomorrow. Tell me one thing you'd ask, and one thing you'd do." **Answer:** Any real question, and any sensible way to get ready
 
-**Mastery:** 3 of 3 correct. Number 2 is a safety rule, so go over it until it's quick and sure. If not yet, play the "what should we do?" game with one forecast each morning.
+**Mastery:** 3 of 3 correct (a slip your child puts right when you ask again counts). Number 2 is a safety rule, so go over it until it's quick and sure. If not yet, play the "what should we do?" game with one forecast each morning.
 
 ## Hands-on activities
 

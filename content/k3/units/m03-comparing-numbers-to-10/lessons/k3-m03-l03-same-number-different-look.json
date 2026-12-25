@@ -217,13 +217,13 @@
         "answer": 6,
         "arrangement": "dice",
         "hints": [
-          "Picture the dots again. Did they make a shape you know, like a line, a triangle or a square?",
-          "How many dots are in that shape? Was there one in the middle?"
+          "The apples stand in two lines. How many are in one line?",
+          "Start at 3 and count on the other line: 4, 5... What number do you land on?"
         ]
       },
       {
         "type": "choose",
-        "say": "Listen and think. Did the number change? Mia had 6 cars in a line. She spread them all over the rug. How many cars now?",
+        "say": "Listen and think. Did the number change? Mia had 6 cars in a line. She spread them all over the rug. How many cars now: more than 6, just 6, or fewer than 6?",
         "options": [{"text": "More than 6"}, {"numeral": 6}, {"text": "Fewer than 6"}],
         "answer": 1,
         "hints": [

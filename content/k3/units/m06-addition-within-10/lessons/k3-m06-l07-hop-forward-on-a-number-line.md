@@ -136,7 +136,7 @@ Write a little program: "Start on 5. Repeat 3 times: hop 1." Your child predicts
 2. On the number line: "Start on 3. Hop 4. Where do you land?" **Answer:** 7
 3. "5 cars are parked. 2 more drive in. Use the number line. How many now?" **Answer:** 7
 
-**Mastery:** 3 of 3 correct, with the first hop landing on the next number.
+**Mastery:** 3 of 3 correct (a slip your child puts right when you ask again counts), with the first hop landing on the next number.
 
 ## Hands-on activities
 

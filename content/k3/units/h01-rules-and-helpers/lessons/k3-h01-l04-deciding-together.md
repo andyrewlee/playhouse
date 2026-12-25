@@ -130,7 +130,7 @@ Get out the talking spoon and use it for the whole lesson. Read "The Bees Pick a
 2. "Five people vote. Three want soup and two want pizza. What do they have? How do you know?" **Answer:** Soup; it got more votes
 3. "Two of us want different books at bedtime. Tell me a fair way to decide." **Answer:** Take turns, read a bit of both or pick another that we both like
 
-**Mastery:** 3 of 3. If not yet, use the talking spoon at supper for one question each night, and try number 3 again with a real choice.
+**Mastery:** 3 of 3 (a slip your child puts right when you ask again counts). If not yet, use the talking spoon at supper for one question each night, and try number 3 again with a real choice.
 
 ## Hands-on activities
 

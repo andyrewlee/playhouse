@@ -128,7 +128,7 @@ If your kind deed isn't finished, finish it first. Read "The Little Box of Books
 2. "Two children want the same swing. Tell me something kind and fair that they could do." **Answer:** Take turns, count to twenty and swap, or something like that
 3. "You spilled water and nobody saw. What should you do? Why?" **Answer:** Tell someone and help wipe it up, so nobody slips; it's honest
 
-**Mastery:** 3 of 3, said or shown with toys. If not yet, act out one small problem with the toys each evening, and let your child choose the ending.
+**Mastery:** 3 of 3 (a slip your child puts right when you ask again counts), said or shown with toys. If not yet, act out one small problem with the toys each evening, and let your child choose the ending.
 
 ## Hands-on activities
 

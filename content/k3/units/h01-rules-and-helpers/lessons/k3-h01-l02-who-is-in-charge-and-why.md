@@ -127,7 +127,7 @@ First ask, "What did the Snack Captain have to do?" Read "A Dog for Mayor" aloud
 2. "Why do people listen to a lifeguard?" **Answer:** It's the lifeguard's job to keep swimmers safe, and they have learned how
 3. "A mayor sleeps through every meeting. What's wrong with that?" **Answer:** The mayor isn't doing the job of listening and helping the town decide
 
-**Mastery:** 3 of 3, with a job named each time. If not yet, make your child captain of one small thing a day, and talk about its "have to" side at bedtime.
+**Mastery:** 3 of 3 (a slip your child puts right when you ask again counts), with a job named each time. If not yet, make your child captain of one small thing a day, and talk about its "have to" side at bedtime.
 
 ## Hands-on activities
 

@@ -293,27 +293,27 @@
           {"shape": "square", "text": "Not a triangle"}
         ],
         "examples": [
-          {"shape": "triangle", "group": 0, "looks": ["red", "small"], "name": "small red triangle"},
-          {"shape": "square", "group": 1, "looks": ["blue", "big"], "name": "big blue square"}
+          {"token": "triangle-red", "group": 0, "looks": ["red"], "name": "red triangle"},
+          {"token": "square-blue", "group": 1, "looks": ["blue"], "name": "blue square"}
         ],
         "tests": [
           {
-            "shape": "triangle",
+            "token": "triangle-red",
             "rotate": 180,
             "group": 0,
-            "looks": ["red", "small"],
+            "looks": ["red"],
             "name": "upside-down red triangle"
           },
-          {"shape": "triangle", "group": 0, "looks": ["blue", "big"], "name": "big blue triangle"},
+          {"token": "triangle-blue", "group": 0, "looks": ["blue"], "name": "blue triangle"},
           {
-            "shape": "square",
+            "token": "square-blue",
             "rotate": 45,
             "group": 1,
-            "looks": ["blue", "small"],
-            "name": "small blue square"
+            "looks": ["blue"],
+            "name": "blue square on its corner"
           },
           {
-            "shape": "triangle",
+            "token": "triangle-yellow",
             "rotate": 90,
             "group": 0,
             "looks": ["yellow"],
@@ -322,7 +322,7 @@
         ],
         "hints": [
           "Count the sides on this shape. How many are there?",
-          "Does a triangle stay a triangle when it is big, blue or turned? So where does it go?"
+          "Does a triangle stay a triangle when it is blue, yellow or turned? So where does it go?"
         ]
       },
       {
