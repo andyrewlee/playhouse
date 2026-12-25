@@ -80,7 +80,7 @@
       {
         "type": "choose",
         "say": "Two Greek cities have a mountain between them. Both have harbors. How would a trader send heavy jars?",
-        "options": [{ "text": "over the mountain by donkey" }, { "text": "by ship around the coast" }, { "text": "through a tunnel" }],
+        "options": [{ "text": "over the mountain by donkey" }, { "text": "by ship around the coast" }, { "text": "by cart over the mountain" }],
         "answer": 1,
         "hints": ["Which way can carry a lot of weight without a climb?", "The path by water may be longer, but is it easier?"]
       },
@@ -105,21 +105,21 @@
       {
         "type": "choose",
         "say": "In 508 BCE Athens began to let its citizens rule. What was happening in the rest of the world?",
-        "options": [{ "text": "People in many places were building cities and empires" }, { "text": "Nothing, because history began in Greece" }, { "text": "Everyone was waiting for Rome" }],
+        "options": [{ "text": "People in many places were building cities and empires" }, { "text": "Nothing, because history began in Greece" }, { "text": "The rest of the world had no cities yet" }],
         "answer": 0,
         "hints": ["Were there people in China, Persia and Mexico then?", "Look below the line on your timeline. What did you put there?"]
       },
       {
         "type": "choose",
         "say": "An old ship has four cups and four oil jugs. What is the best thing to say?",
-        "options": [{ "text": "Four hundred people sailed on it" }, { "text": "There is nothing we can learn" }, { "text": "There were probably four people on board" }],
+        "options": [{ "text": "Exactly four people sailed on it" }, { "text": "There is nothing we can learn" }, { "text": "There were probably four people on board" }],
         "answer": 2,
         "hints": ["How many cups does one person need?", "We can't be certain, so which small word helps?"]
       },
       {
         "type": "choose",
         "say": "Why did some Greeks sail away and start new cities?",
-        "options": [{ "text": "There wasn't enough farmland at home" }, { "text": "The sea was drying up" }, { "text": "One king ordered all of Greece to move" }],
+        "options": [{ "text": "There wasn't enough farmland at home" }, { "text": "They were tired of living by the sea" }, { "text": "One king ordered all of Greece to move" }],
         "answer": 0,
         "hints": ["What do small valleys between mountains run out of?", "Families grow. What does a bigger family need more of?"]
       },

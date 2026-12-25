@@ -101,7 +101,7 @@
         "say": "A soldier and a shepherd disagree about a new fort. What should a historian ask?",
         "options": [
           { "text": "Which of them is lying?" },
-          { "text": "Who shouted louder?" },
+          { "text": "Which of them is more important?" },
           { "text": "How did the fort change each one's life?" }
         ],
         "answer": 2,
@@ -121,7 +121,7 @@
       {
         "type": "choose",
         "say": "A farmer hated a road. Then he began to sell his grain along it, and he liked it. What changed his point of view?",
-        "options": [{ "text": "The road got shorter" }, { "text": "What the road did for him" }, { "text": "The road turned into a river" }],
+        "options": [{ "text": "The road was moved off his field" }, { "text": "What the road did for him" }, { "text": "His neighbors told him to like it" }],
         "answer": 1,
         "hints": ["It's the same road. What is different in the farmer's life?", "Look at what he gains now that he didn't before."]
       },

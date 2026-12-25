@@ -101,7 +101,7 @@
       {
         "type": "choose",
         "say": "Two friends both want the last seat by the window. Neither has a better reason. What is a fair way to decide?",
-        "options": [{ "text": "Flip a coin" }, { "text": "The louder one gets it" }, { "text": "The older one always gets it" }],
+        "options": [{ "text": "Flip a coin" }, { "text": "The one who had it last time gets it" }, { "text": "The older one always gets it" }],
         "answer": 0,
         "hints": ["Which way gives them both the same chance?", "When nobody has a better claim, luck can be fair."]
       },
@@ -109,7 +109,7 @@
         "type": "choose",
         "say": "A club votes on everything, and the same small group loses every time. What is the problem?",
         "options": [
-          { "text": "They should stop counting votes" },
+          { "text": "They haven't voted enough times yet" },
           { "text": "A vote can leave some people out again and again" },
           { "text": "There is no problem, because most people are happy" }
         ],

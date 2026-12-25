@@ -82,21 +82,21 @@
       {
         "type": "choose",
         "say": "A Roman aqueduct had no pump. What made the water move?",
-        "options": [{ "text": "Donkeys pulled it" }, { "text": "The channel sloped gently downhill" }, { "text": "The wind pushed it" }],
+        "options": [{ "text": "Donkeys pulled it" }, { "text": "The channel sloped gently downhill" }, { "text": "The arches pushed it along" }],
         "answer": 1,
         "hints": ["What happened to the water in your foil channel?", "Which way does water always run by itself?"]
       },
       {
         "type": "choose",
         "say": "You make your channel very steep. What is the trouble?",
-        "options": [{ "text": "The water splashes out" }, { "text": "The water runs uphill" }, { "text": "The water stops" }],
+        "options": [{ "text": "The water splashes out" }, { "text": "The water moves too slowly" }, { "text": "The water stops" }],
         "answer": 0,
         "hints": ["Does steep make water faster or slower?", "What does fast water do at a bump or a bend?"]
       },
       {
         "type": "choose",
         "say": "How do we know that a soldier in Roman Britain was sent socks?",
-        "options": [{ "text": "Somebody guessed" }, { "text": "He told a reporter" }, { "text": "The letter was found in wet ground" }],
+        "options": [{ "text": "It is in a Roman history book" }, { "text": "His family passed the story down" }, { "text": "The letter was found in wet ground" }],
         "answer": 2,
         "hints": ["What did people write on at the fort?", "Thin wood usually rots. Why didn't these pieces?"]
       },
