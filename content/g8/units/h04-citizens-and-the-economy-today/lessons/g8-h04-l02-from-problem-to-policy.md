@@ -45,7 +45,7 @@ About 10 minutes.
 
 **Say:** "Someone had to fight for that slope. Who do you think it was for? Who uses it now?"
 
-**Your child:** Says wheelchairs, then strollers, suitcases, bikes, delivery carts. "Is there anybody it could make things *harder* for?" Leave the question open. The passage answers it.
+**Your child:** Says wheelchairs, then strollers, suitcases, bikes, delivery carts. "Is there anybody it could make things *harder* for?" Leave the question open. The passage answers it. If your child or someone close to you uses a wheelchair or a cane, they're the expert here, if they feel like it: ask what the slopes near you get wrong.
 
 ### Step 2. Predict: will the vote be fair? (5 min)
 
@@ -201,7 +201,7 @@ On six slips write problems: *litter at the park, noisy evenings, slow lunch lin
 
 **You need:** a notebook, a pencil, a helper with a stroller or a suitcase on wheels if you have one
 
-Walk six corners near home. Record ramps, bumps, cracks, poles in the way and how long the light gives you to cross. Which corner would be the hardest for someone in a wheelchair? For someone who can't see? If one is unsafe, find out who in your town fixes it, and report it.
+Visit six corners near home. Record ramps, bumps, cracks, poles in the way and how long the light gives you to cross. Which corner is the hardest in a wheelchair? Which is the hardest if you can't see? Anyone who knows from experience gets the last word. If one is unsafe, find out who in your town fixes it, and report it.
 
 ## Connect to life
 
