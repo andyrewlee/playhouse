@@ -12,8 +12,8 @@
   "checks": [
     {
       "id": "g1-m04-check-01",
-      "prompt": "Write 46. Say: 'What is 10 more than 46? What is 10 less? How do you know?'",
-      "lookFor": "56 and 36, said without counting by ones, and a reason such as 'one ten more, so the 4 tens become 5 tens and the 6 ones stay'.",
+      "prompt": "Write 83. Say: 'What is 10 more than 83? What is 10 less? How do you know?'",
+      "lookFor": "93 and 73, said without counting by ones, and a reason such as 'one ten more, so the 8 tens become 9 tens and the 3 ones stay'.",
       "ifNotYet": "Revisit g1-m04-l01. Play Ten Up, Ten Down with bundles a few times a week, then ask this item again on a new day.",
       "standards": ["1.NBT.C.5"],
       "lessons": ["g1-m04-l01"]
@@ -28,8 +28,8 @@
     },
     {
       "id": "g1-m04-check-03",
-      "prompt": "Write 80 - 50. Say: 'Solve it. Show me how you know.'",
-      "lookFor": "30, by taking 5 bundles from 8 bundles, crossing out 5 of 8 long lines, or jumping back 5 rows on the chart.",
+      "prompt": "Write 60 - 40. Say: 'Solve it. Show me how you know.'",
+      "lookFor": "20, by taking 4 bundles from 6 bundles, crossing out 4 of 6 long lines, or jumping back 4 rows on the chart.",
       "ifNotYet": "Revisit g1-m04-l03. Play Bundle Takeaway for a week, saying each subtraction in tens, then ask again.",
       "standards": ["1.NBT.C.6"],
       "lessons": ["g1-m04-l03"]
@@ -60,8 +60,8 @@
     },
     {
       "id": "g1-m04-check-07",
-      "prompt": "Say: 'What is 60 - 60? What is 90 - 20?'",
-      "lookFor": "0 and 70, worked out in tens (9 tens take away 2 tens is 7 tens).",
+      "prompt": "Say: 'What is 30 - 30? What is 90 - 50?'",
+      "lookFor": "0 and 40, worked out in tens (9 tens take away 5 tens is 4 tens).",
       "ifNotYet": "Revisit g1-m04-l03. Play Tens Fact Families for a week, then ask again.",
       "standards": ["1.NBT.C.6"],
       "lessons": ["g1-m04-l03"]

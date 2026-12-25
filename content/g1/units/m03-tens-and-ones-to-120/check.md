@@ -17,7 +17,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 1. **Count past 100 (1.NBT.A.1).** "Start at 97 and count to 104." **Answer:** 97, 98, 99, 100, 101, 102, 103, 104
 2. **Make a ten (1.NBT.B.2.a).** Give your child a pile of loose sticks. "How many ones make one ten? Show me by making a ten." **Answer:** 10, with exactly 10 sticks in the bundle
 3. **Teen number (1.NBT.B.2.b).** Write 16. "Show me 16 with a bundle and loose sticks. What does the 1 mean?" **Answer:** 1 bundle and 6 loose sticks; the 1 means one ten
-4. **Compare by tens (1.NBT.B.3).** Write 74 ___ 47. "Which sign goes in the blank? How do you know?" **Answer:** >, because 7 tens is more than 4 tens
+4. **Compare by tens (1.NBT.B.3).** Write 84 ___ 48. "Which sign goes in the blank? How do you know?" **Answer:** >, because 8 tens is more than 4 tens
 5. **Tens with no ones (1.NBT.B.2.c).** Show 8 bundles. "How many sticks? How many tens and how many ones?" **Answer:** 80; 8 tens and 0 ones
 6. **Write past 100 (1.NBT.A.1).** "Write one hundred six. Then write one hundred sixteen." **Answer:** 106 and 116
 7. **Tens and ones (1.NBT.B.2.a).** Write 63. "How many tens and how many ones? Show me with bundles and loose sticks." **Answer:** 6 tens and 3 ones

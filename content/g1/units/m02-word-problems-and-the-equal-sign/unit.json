@@ -20,16 +20,16 @@
     },
     {
       "id": "g1-m02-check-02",
-      "prompt": "Write 7 = 4 + 3. Say: 'What does the equal sign mean here? Is this equation true?'",
-      "lookFor": "The equal sign means 'is the same as' (both sides are the same amount), and it is true because 4 + 3 is 7.",
+      "prompt": "Write 9 = 7 + 2. Say: 'What does the equal sign mean here? Is this equation true?'",
+      "lookFor": "The equal sign means 'is the same as' (both sides are the same amount), and it is true because 7 + 2 is 9.",
       "ifNotYet": "Revisit g1-m02-l03. Play Hanger Balance for a week, then ask again on a new day.",
       "standards": ["1.OA.D.7"],
       "lessons": ["g1-m02-l03"]
     },
     {
       "id": "g1-m02-check-03",
-      "prompt": "Write 8 + ? = 11. Say: 'What number makes this true?'",
-      "lookFor": "3, by counting on from 8 or making a ten. Your child reads 8 + 3 = 11 to check.",
+      "prompt": "Write 9 + ? = 14. Say: 'What number makes this true?'",
+      "lookFor": "5, by counting on from 9 or making a ten. Your child reads 9 + 5 = 14 to check.",
       "ifNotYet": "Revisit g1-m02-l05. Play Mystery Box Equations with addition for a week, then ask again on a new day.",
       "standards": ["1.OA.D.8"],
       "lessons": ["g1-m02-l05"]
@@ -44,16 +44,16 @@
     },
     {
       "id": "g1-m02-check-05",
-      "prompt": "Write these one at a time: 5 + 2 = 2 + 5, then 4 + 1 = 5 + 2, then 8 = 10 - 2. For each, say: 'True or false?'",
-      "lookFor": "True, false, true, with both sides worked out each time (7 and 7; 5 and 7; 8 and 8).",
+      "prompt": "Write these one at a time: 5 + 4 = 4 + 5, then 2 + 4 = 6 + 3, then 8 = 10 - 2. For each, say: 'True or false?'",
+      "lookFor": "True, false, true, with both sides worked out each time (9 and 9; 6 and 9; 8 and 8).",
       "ifNotYet": "Revisit g1-m02-l04. Play True or False Flip for a week, building each side on its own plate, then ask again on a new day.",
       "standards": ["1.OA.D.7"],
       "lessons": ["g1-m02-l04"]
     },
     {
       "id": "g1-m02-check-06",
-      "prompt": "Write 5 = ? - 3. Say: 'What number goes where the ? is?'",
-      "lookFor": "8, because putting the 3 back gives 5 + 3 = 8. Not 2.",
+      "prompt": "Write 4 = ? - 9. Say: 'What number goes where the ? is?'",
+      "lookFor": "13, because putting the 9 back gives 4 + 9 = 13. Not 5.",
       "ifNotYet": "Revisit g1-m02-l06. Play Mystery Box Equations with take-aways, using the cup for the part taken away, then ask again on a new day.",
       "standards": ["1.OA.D.8"],
       "lessons": ["g1-m02-l06"]
@@ -76,8 +76,8 @@
     },
     {
       "id": "g1-m02-check-09",
-      "prompt": "Write 6 + 6 = ? and 14 - ? = 6. Say: 'Find each missing number.'",
-      "lookFor": "12, then 8 (because 6 + 8 = 14).",
+      "prompt": "Write 9 + 9 = ? and 16 - ? = 9. Say: 'Find each missing number.'",
+      "lookFor": "18, then 7 (because 9 + 7 = 16).",
       "ifNotYet": "Revisit g1-m02-l05 and g1-m02-l06. Do two missing-number equations a day with the cup for a week, then ask again.",
       "standards": ["1.OA.D.8"],
       "lessons": ["g1-m02-l05", "g1-m02-l06"]
@@ -92,9 +92,9 @@
     },
     {
       "id": "g1-m02-check-m2",
-      "prompt": "Write 9 = ? + 4. Say: 'What number makes this true? Read the equation with your number in it and tell me why it is true.'",
-      "lookFor": "5. Your child reads '9 is the same as 5 + 4' and says both sides are 9.",
-      "ifNotYet": "Revisit g1-m02-l03 and g1-m02-l05. Put 9 pennies in one cup of the balance and 4 in the other, then add pennies until it is level. Try the item again in a week.",
+      "prompt": "Write 12 = ? + 4. Say: 'What number makes this true? Read the equation with your number in it and tell me why it is true.'",
+      "lookFor": "8. Your child reads '12 is the same as 8 + 4' and says both sides are 12.",
+      "ifNotYet": "Revisit g1-m02-l03 and g1-m02-l05. Put 12 pennies in one cup of the balance and 4 in the other, then add pennies until it is level. Try the item again in a week.",
       "standards": ["1.OA.D.7", "1.OA.D.8"],
       "lessons": ["g1-m02-l03", "g1-m02-l05"]
     }

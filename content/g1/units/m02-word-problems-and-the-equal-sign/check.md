@@ -16,16 +16,16 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 ## The check
 
 1. **Three-group story (1.OA.A.2).** "There are 3 cats, 4 dogs and 2 rabbits at the pet shop. How many animals are there in all? Show me with counters or a drawing." **Answer:** 9
-2. **The equal sign (1.OA.D.7).** Write 7 = 4 + 3. "What does the equal sign mean here? Is this equation true?" **Answer:** "is the same as" (both sides the same amount); true
-3. **Missing number in addition (1.OA.D.8).** Write 8 + ? = 11. "What number makes this true?" **Answer:** 3
+2. **The equal sign (1.OA.D.7).** Write 9 = 7 + 2. "What does the equal sign mean here? Is this equation true?" **Answer:** "is the same as" (both sides the same amount); true
+3. **Missing number in addition (1.OA.D.8).** Write 9 + ? = 14. "What number makes this true?" **Answer:** 5
 4. **Add a ten first (1.OA.A.2).** "Eli finds 7 acorns, 5 pinecones and 3 leaves. How many things does Eli find in all? Which two numbers did you add first?" **Answer:** 15, ideally adding 7 + 3 first
-5. **True or false (1.OA.D.7).** Write 5 + 2 = 2 + 5, then 4 + 1 = 5 + 2, then 8 = 10 - 2. "True or false?" **Answer:** true, false, true
-6. **Missing start in subtraction (1.OA.D.8).** Write 5 = ? - 3. "What number goes where the ? is?" **Answer:** 8
+5. **True or false (1.OA.D.7).** Write 5 + 4 = 4 + 5, then 2 + 4 = 6 + 3, then 8 = 10 - 2. "True or false?" **Answer:** true, false, true
+6. **Missing start in subtraction (1.OA.D.8).** Write 4 = ? - 9. "What number goes where the ? is?" **Answer:** 13
 7. **Story with an equation (1.OA.A.2).** "6 kids play tag. 6 more kids join. Then 4 more kids join. How many kids are playing now? Write an equation with a ? for the number you don't know." **Answer:** 16, with 6 + 6 + 4 = ?
 8. **Both sides (1.OA.D.7).** Write 10 = 6 + 4 and 6 + 4 = 5 + 6. "True or false? How do you know?" **Answer:** true (10 and 10), false (10 and 11)
-9. **Two missing numbers (1.OA.D.8).** Write 6 + 6 = ? and 14 - ? = 6. "Find each missing number." **Answer:** 12, 8
+9. **Two missing numbers (1.OA.D.8).** Write 9 + 9 = ? and 16 - ? = 9. "Find each missing number." **Answer:** 18, 7
 10. **Mixed: story and the equal sign (1.OA.A.2, 1.OA.D.7).** "Jo has 3 red cars, 7 blue cars and 4 green cars." Write 3 + 7 + 4 = 10 + 4. "Is this equation true? How many cars does Jo have?" **Answer:** true; 14 cars
-11. **Mixed: missing number and the equal sign (1.OA.D.7, 1.OA.D.8).** Write 9 = ? + 4. "What number makes this true? Read it with your number and tell me why it is true." **Answer:** 5; "9 is the same as 5 + 4", both sides are 9
+11. **Mixed: missing number and the equal sign (1.OA.D.7, 1.OA.D.8).** Write 12 = ? + 4. "What number makes this true? Read it with your number and tell me why it is true." **Answer:** 8; "12 is the same as 8 + 4", both sides are 12
 
 ## Record sheet
 
@@ -35,14 +35,14 @@ Date: ____________
 | --- | --- | --- | --- | --- |
 | 1 | 1.OA.A.2 | 9 | | |
 | 2 | 1.OA.D.7 | the same as; true | | |
-| 3 | 1.OA.D.8 | 3 | | |
+| 3 | 1.OA.D.8 | 5 | | |
 | 4 | 1.OA.A.2 | 15 | | |
 | 5 | 1.OA.D.7 | true, false, true | | |
-| 6 | 1.OA.D.8 | 8 | | |
+| 6 | 1.OA.D.8 | 13 | | |
 | 7 | 1.OA.A.2 | 16 | | |
 | 8 | 1.OA.D.7 | true, false | | |
-| 9 | 1.OA.D.8 | 12, 8 | | |
+| 9 | 1.OA.D.8 | 18, 7 | | |
 | 10 | 1.OA.A.2, 1.OA.D.7 | true; 14 | | |
-| 11 | 1.OA.D.7, 1.OA.D.8 | 5 | | |
+| 11 | 1.OA.D.7, 1.OA.D.8 | 8 | | |
 
 **Total Got it:** ______ of 11
