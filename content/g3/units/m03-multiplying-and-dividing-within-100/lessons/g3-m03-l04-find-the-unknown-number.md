@@ -85,7 +85,7 @@ Your child works the printed page, writing the unknown and the check.
 
 **Answer key:** 1. 8 (3 × 8 = 24). 2. 7 (7 × 5 = 35). 3. 54. 4. 4 (28 ÷ 4 = 7). 5. 32 (32 ÷ 8 = 4). 6. 18 (18 ÷ 2 = 9). 7. 8 (8 × 8 = 64). 8. 7 (42 ÷ 7 = 6). 9. 81 (81 ÷ 9 = 9). 10. No. Elena took 5 away from 40. The question is "40 divided by what is 5?", and 5 × 8 = 40, so ? is 8. Check: 40 ÷ 8 = 5.
 
-The app game shows equations with a box in different places. Ask your child to read each one aloud as a "what" question before tapping.
+The app game shows equations with the ? in different places. Ask your child to read each one aloud as a "what" question before tapping.
 
 ## If your child needs more support
 

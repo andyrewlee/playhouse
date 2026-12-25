@@ -84,14 +84,11 @@
         "show": [{"model": {"kind": "array", "rows": 3, "columns": 5}}]
       },
       {
-        "type": "count",
+        "type": "choose",
         "say": "Unit squares tile this rectangle. Count by rows. What is its area in square units?",
-        "picture": "block",
-        "count": 12,
-        "arrangement": "array",
-        "columns": 4,
-        "options": [7, 12, 16],
-        "answer": 12,
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 4}},
+        "options": [{"numeral": 12}, {"numeral": 7}, {"numeral": 16}],
+        "answer": 0,
         "hints": [
           "How many rows are there? How many squares are in each row?",
           "Skip count by the squares in one row, once for each row."
@@ -100,12 +97,12 @@
       {
         "type": "equation",
         "say": "A rectangle has sides of 4 units and 9 units. Tile it with 4 rows of 9. What is its area in square units?",
+        "look": {"model": {"kind": "array", "rows": 4, "columns": 9}},
         "a": 4,
         "b": 9,
         "op": "×",
         "options": [13, 27, 36],
         "answer": 36,
-        "picture": "block",
         "hints": ["How many rows of squares are there? How many squares are in each row?", "Skip count by 9s, once for each row."]
       },
       {
@@ -122,12 +119,12 @@
       {
         "type": "equation",
         "say": "A rectangle is 3 units wide and 8 units long. What is its area in square units?",
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 8}},
         "a": 3,
         "b": 8,
         "op": "×",
         "options": [11, 21, 24],
         "answer": 24,
-        "picture": "block",
         "hints": [
           "Picture 3 rows of unit squares, with 8 squares in each row.",
           "Skip count by 8s, once for each row."
@@ -146,12 +143,12 @@
       {
         "type": "equation",
         "say": "Tile a rectangle 6 units by 7 units. How many square units cover it?",
+        "look": {"model": {"kind": "array", "rows": 6, "columns": 7}},
         "a": 6,
         "b": 7,
         "op": "×",
         "options": [13, 42, 48],
         "answer": 42,
-        "picture": "block",
         "hints": [
           "How many rows are there, and how many squares are in each row?",
           "Break it apart: find 6 × 5 and 6 × 2, then put them together."

@@ -85,9 +85,9 @@ Your child works the printed page, using the paper shapes, the ruler and the cor
 9. Find three things at home that are rectangles. Is any of them also a square?
 10. Draw a rhombus that is not a square.
 
-**Answer key:** 1. 4. 2. A rectangle (and a quadrilateral). 3. A rhombus (and a quadrilateral). 4. A square, a rhombus and a rectangle (and a quadrilateral). 5. No; a rectangle needs only square corners, and many rectangles have sides that are not all equal. 6. Yes; a square always has 4 equal sides. 7. No; a quadrilateral has 4 sides, and each piece has 3. 8. They both have 4 sides (they are both quadrilaterals). 9. Answers vary, such as a door, a book or a phone; a square floor tile or sticky note is also a square. 10. A leaning shape with 4 equal sides and no square corners.
+**Answer key:** 1. 4. 2. A rectangle (and a quadrilateral). 3. A rhombus (and a quadrilateral). 4. A square, a rhombus and a rectangle (and a quadrilateral). 5. No; a rectangle needs only square corners, and many rectangles have sides that are not all equal. 6. Yes; a square always has 4 equal sides. 7. No; a quadrilateral has 4 sides, and each piece has 3. 8. They both have 4 sides (they are both quadrilaterals). "The sides across from each other are the same length" is right too. 9. Answers vary, such as a door, a book or a phone; a square floor tile or sticky note is also a square. 10. A leaning shape with 4 equal sides and no square corners.
 
-The app game asks for every name a shape has. Keep the rule cards on the table so your child can check each rule before tapping.
+The app game asks which names fit a shape. Keep the rule cards on the table so your child can check each rule before tapping.
 
 ## If your child needs more support
 
@@ -127,7 +127,7 @@ You are a robot that learns only from examples. Your child shows you the two lon
 1. Hold up a rectangle that is not a square. "Is this a rectangle? A rhombus? A quadrilateral?" **Answer:** Rectangle yes, rhombus no, quadrilateral yes
 2. "A shape has 4 equal sides and no square corners. What is it?" **Answer:** A rhombus (and a quadrilateral)
 3. "Is a square a rectangle? How do you know?" **Answer:** Yes, it has 4 square corners
-4. "What do all rhombuses, rectangles and squares have in common?" **Answer:** They all have 4 sides; they are all quadrilaterals
+4. "What do all rhombuses, rectangles and squares have in common?" **Answer:** They all have 4 sides; they are all quadrilaterals. "The sides across from each other are the same length" is right too.
 
 **Mastery:** 3 of 4 correct, with each answer backed by checking sides or corners. If not yet, play Rule Cards this week with the paper shapes, testing every side and corner.
 

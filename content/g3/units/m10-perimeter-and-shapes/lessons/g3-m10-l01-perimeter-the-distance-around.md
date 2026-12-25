@@ -87,7 +87,7 @@ Your child works the printed page, ticking off each side on the pictures as they
 
 **Answer key:** 1. 9 cm. 2. 20 inches. 3. 22 cm. 4. 25 m. 5. A standard index card is 3 inches by 5 inches, so 16 inches. 6. 42 feet. 7. 48 cm. 8. No, Bao added only two sides; it is 10 + 5 + 10 + 5 = 30 cm. 9. 100 cm. 10. Answers vary: check that every side is measured and added once, with the unit.
 
-In the app game your child adds up side lengths on fences and frames. Have them trace each side with a finger before tapping, the same way they ticked sides in Step 3.
+In the app game your child adds up the side lengths of triangles, squares and rectangles. Have them trace each side with a finger before tapping, the same way they ticked sides in Step 3.
 
 ## If your child needs more support
 

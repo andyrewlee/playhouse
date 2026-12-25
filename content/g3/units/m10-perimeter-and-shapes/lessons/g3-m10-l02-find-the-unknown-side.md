@@ -90,7 +90,7 @@ Your child works the printed page: sketch and label each shape, write an equatio
 
 **Answer key:** 1. 6 cm. 2. 5 inches. 3. 6 m. 4. 9 cm. 5. 3 cm. 6. 6 feet. 7. 7 cm. 8. 8 meters. 9. 7 cm. 10. Any two of 8 and 1, 7 and 2, 6 and 3, or 5 and 4 (in cm), because the length and width add to 9.
 
-The app game hides one side of a fence or frame and gives the perimeter. Have your child say the equation out loud, like Step 2, before tapping.
+The app game hides one side of a shape and gives the perimeter. Have your child say the equation out loud, like Step 2, before tapping.
 
 ## If your child needs more support
 

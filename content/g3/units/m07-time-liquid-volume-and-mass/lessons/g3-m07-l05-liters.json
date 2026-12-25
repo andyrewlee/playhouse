@@ -130,11 +130,11 @@
       {
         "type": "choose",
         "say": "You fill a bucket using a 1-liter bottle. It takes 9 full bottles to fill it. How much does the bucket hold?",
-        "options": [{"text": "9 liters"}, {"text": "1 liter"}, {"text": "9 kilograms"}],
+        "options": [{"text": "9 liters"}, {"text": "1 liter"}, {"text": "9 grams"}],
         "answer": 0,
         "hints": [
           "Each full bottle is 1 liter. How many did you pour?",
-          "The question is about how much liquid the bucket holds. Is that liters or kilograms?"
+          "The question is about how much liquid the bucket holds. Is that liters or grams?"
         ],
         "praise": "You measured by counting full liters, and you used the right unit."
       },

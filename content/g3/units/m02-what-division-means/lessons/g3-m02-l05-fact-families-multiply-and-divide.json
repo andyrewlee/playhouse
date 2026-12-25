@@ -99,7 +99,7 @@
       {
         "type": "choose",
         "say": "Sam says 48 ÷ 6 = 9. Multiply to check. Is Sam right?",
-        "options": [{"text": "No. 6 × 9 = 54, so 48 ÷ 6 = 8."}, {"text": "Yes. 6 × 9 = 48."}],
+        "options": [{"text": "No. 6 × 9 = 54, so 48 ÷ 6 = 8."}, {"text": "Yes. 6 × 9 = 48, so 48 ÷ 6 = 9."}],
         "answer": 0,
         "hints": [
           "To check, multiply Sam's answer by 6. What is 6 × 9?",

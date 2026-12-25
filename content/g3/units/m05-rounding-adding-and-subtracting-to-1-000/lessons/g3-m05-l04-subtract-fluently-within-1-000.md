@@ -101,7 +101,7 @@ Your child works the printed page and checks at least four answers by adding, in
 
 **Answer key:** 1. 343. 2. 314. 3. 344. 4. 356. 5. 446. 6. 467. 7. 518 craft sticks. 8. 834 ears of corn. 9. 234 children. 10. No. Teddy took the smaller digit from the bigger one in each place. 336 are left, and 336 + 167 = 503.
 
-The app game asks "Is there enough?" one place at a time. Keep the scissors and a spare hundred square nearby so your child can cut one if a screen problem gets confusing.
+In the app game, ask "Is there enough?" one place at a time. Keep the scissors and a spare hundred square nearby so your child can cut one if a screen problem gets confusing.
 
 ## If your child needs more support
 

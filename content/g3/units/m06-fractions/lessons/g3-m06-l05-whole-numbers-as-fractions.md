@@ -85,7 +85,7 @@ Your child works the printed page. Keep the long number line and the plates near
 
 **Answer key:** 1. 1. 2. 8. 3. 6/1. 4. 9. 5. 2/2 and 6/6. 6. 1/2, 2/2 (at 1), 3/2, 4/2 (at 2). 7. 2. 8. 6 (6/3 = 2). 9. 6. 10. No; 5/5 is one whole (5 fifths fill one whole), but 5/1 is 5 wholes.
 
-The app game asks where fractions like 8/4 land. Keep the long line out so your child can hop the toy before tapping.
+The app game asks which whole number fractions like 8/8 and 8/1 land on. Keep the long line out so your child can hop the toy before tapping.
 
 ## If your child needs more support
 

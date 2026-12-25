@@ -102,7 +102,6 @@
         "op": "÷",
         "options": [2, 3, 12],
         "answer": 3,
-        "picture": "apple",
         "hints": [
           "Give each of the 6 children 1 apple. How many apples are left to share?",
           "Keep dealing rounds, one apple to each child. Count the rounds until the apples run out."
@@ -126,7 +125,6 @@
         "op": "÷",
         "options": [6, 7, 8],
         "answer": 7,
-        "picture": "pencil",
         "hints": [
           "Try 5 in each cup. 4 cups of 5 is 20. Are there pencils left over?",
           "Try 6 in each cup. 4 cups of 6 is 24. Are there still pencils left?"

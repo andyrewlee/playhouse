@@ -128,7 +128,7 @@
       },
       {
         "type": "choose",
-        "say": "Teddy looks at Sam's row and says, Sam picked 3 apples. What did Teddy forget?",
+        "say": "Teddy looks at Sam's row and says, 'Sam picked 3 apples.' What did Teddy forget?",
         "look": {"model": {"kind": "graph", "as": "picture", "title": "Apples picked", "step": 10, "bars": [{"label": "Sam", "value": 30}, {"label": "Lea", "value": 45}, {"label": "Max", "value": 20}]}},
         "options": [{"text": "To use the key"}, {"text": "To count the circles"}, {"text": "Nothing, Teddy is right"}],
         "answer": 0,

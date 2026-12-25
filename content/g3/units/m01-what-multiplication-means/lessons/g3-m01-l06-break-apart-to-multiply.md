@@ -89,7 +89,7 @@ Your child writes the two smaller facts and the product for each problem on the 
 
 **Answer key:** 1. 15 + 6 = 21. 2. 30 + 6 = 36. 3. 20 + 8 = 28 pages. 4. 49, for example 7 × 5 + 7 × 2 = 35 + 14. 5. 40 + 32 = 72 orange slices. 6. 40 plants, for example 5 × 5 + 5 × 3 = 25 + 15. 7. 54, for example 9 × 5 + 9 × 1 = 45 + 9 and 10 × 6 take away 6 = 60 - 6. 8. 60 - 6 = 54 dollars. 9. Teddy forgot to multiply the 3: 7 × 8 = 7 × 5 + 7 × 3 = 35 + 21 = 56. 10. Answers vary; check that the two parts add up to the broken factor.
 
-The app's game shows arrays with a line through them, like the pencil on the cereal. Before each tap, ask "What are the two small facts?"
+The app's game starts with an array in two colors, like the two parts of the cereal. Before each tap, ask "What are the two small facts?"
 
 ## If your child needs more support
 

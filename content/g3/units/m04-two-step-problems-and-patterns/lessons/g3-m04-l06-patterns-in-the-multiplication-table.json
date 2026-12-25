@@ -117,7 +117,7 @@
       {
         "type": "choose",
         "say": "The 9s row starts 9, 18, 27, 36, 45. What do you notice about the digits?",
-        "options": [{"text": "The two digits add up to 9."}, {"text": "Every product is even."}, {"text": "Every product ends in 9."}],
+        "options": [{"text": "The digits add up to 9."}, {"text": "Both digits are always even."}, {"text": "The last digit is always 9."}],
         "answer": 0,
         "hints": [
           "Add the digits of 18: 1 + 8. Now try 27.",

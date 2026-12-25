@@ -129,7 +129,7 @@ Your child reads the table aloud: "The pot held about 4 liters, the bowl about 3
 ## Quick check
 
 1. "Which holds about 1 liter: a big water bottle, a teaspoon or a swimming pool?" **Answer:** A big water bottle
-2. "Would you measure the juice in a pitcher in liters or kilograms?" **Answer:** Liters
+2. "Which unit measures the liquid volume of the juice in a pitcher: liters or kilograms?" **Answer:** Liters
 3. "Which is the better estimate for a bathtub full of water: 2 liters or 200 liters?" **Answer:** 200 liters
 4. "It took 7 full 1-liter bottles to fill a bucket. How much does the bucket hold?" **Answer:** 7 liters
 

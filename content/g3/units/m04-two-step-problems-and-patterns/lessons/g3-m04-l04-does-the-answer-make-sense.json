@@ -100,7 +100,7 @@
       {
         "type": "choose",
         "say": "Kai says 61 + 28 - 19 = 98. Is that answer reasonable?",
-        "options": [{"text": "Yes. It looks close enough."}, {"text": "No. About 60 + 30 - 20 is 70, and 98 is far from 70."}],
+        "options": [{"text": "Yes. About 60 + 30 + 20 is 110, and 98 is close to 110."}, {"text": "No. About 60 + 30 - 20 is 70, and 98 is far from 70."}],
         "answer": 1,
         "hints": [
           "Estimate: 61 is about 60, 28 is about 30, 19 is about 20.",

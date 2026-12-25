@@ -152,7 +152,7 @@
       {
         "type": "choose",
         "say": "A tub has 7 liters of water in it. You pour in 5 more liters. How much water is in the tub now?",
-        "options": [{"text": "12 liters"}, {"text": "12 kilograms"}, {"text": "2 liters"}],
+        "options": [{"text": "12 liters"}, {"text": "12 grams"}, {"text": "2 liters"}],
         "answer": 0,
         "hints": [
           "Is water being added or taken away?",

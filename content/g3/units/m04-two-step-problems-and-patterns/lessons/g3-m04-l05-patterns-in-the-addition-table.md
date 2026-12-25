@@ -82,7 +82,7 @@ Use the finished addition table for 1 to 5. For 6 to 8, answer without adding.
 
 **Answer key:** 1. 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16. 2. Any three of 0 + 9, 1 + 8, 2 + 7, 3 + 6, 4 + 5 (or the same facts turned around). 3. They have the same number, 9 each: you can add in any order and get the same sum. 4. 14 even, 14 even, 11 odd. 5. They are all even, and they go up by 2 each time (0, 2, 4 ... 20). 6. Yes: odd plus odd is even (62 kids). 7. No: even plus odd is odd (71 books), so one book is left over. 8. Each odd number can be put in pairs with one left over. The two leftovers make one more pair, so nothing is left over.
 
-The app game ends with an even and odd sort. After it, ask your child to explain one of the sorts with counters, the way the leftovers paired up on Day 1.
+The app game has an even and odd sort near the end. After it, ask your child to explain one of the sorts with counters, the way the leftovers paired up on Day 1.
 
 ## If your child needs more support
 

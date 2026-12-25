@@ -80,14 +80,11 @@
     "screens": [
       {"type": "show", "say": "Area is how much flat space a shape covers. A square with sides of one unit is a unit square. It covers one square unit.", "show": [{"text": "unit square"}, {"text": "area: 1 square unit"}]},
       {
-        "type": "count",
+        "type": "choose",
         "say": "Unit squares cover this rectangle with no gaps and no overlaps. What is its area in square units?",
-        "picture": "block",
-        "count": 6,
-        "arrangement": "array",
-        "columns": 3,
-        "options": [5, 6, 9],
-        "answer": 6,
+        "look": {"model": {"kind": "array", "rows": 2, "columns": 3}},
+        "options": [{"numeral": 5}, {"numeral": 6}, {"numeral": 9}],
+        "answer": 1,
         "hints": [
           "Touch each square once as you count. How many are in the top row?",
           "Count the top row, then keep counting along the bottom row."
@@ -114,14 +111,11 @@
         ]
       },
       {
-        "type": "count",
+        "type": "choose",
         "say": "No gaps, no overlaps. What is the area of this rectangle in square units?",
-        "picture": "block",
-        "count": 16,
-        "arrangement": "array",
-        "columns": 4,
-        "options": [8, 12, 16],
-        "answer": 16,
+        "look": {"model": {"kind": "array", "rows": 4, "columns": 4}},
+        "options": [{"numeral": 8}, {"numeral": 12}, {"numeral": 16}],
+        "answer": 2,
         "hints": [
           "How many squares are in one row? How many rows are there?",
           "Count the first row, then keep counting through the next rows."

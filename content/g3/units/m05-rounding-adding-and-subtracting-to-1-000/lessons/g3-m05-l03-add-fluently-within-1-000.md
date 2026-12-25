@@ -91,7 +91,7 @@ Your child works the printed page, using columns or adding by place on scrap pap
 
 **Answer key:** 1. 476. 2. 685. 3. 833. 4. 635. 5. 802. 6. 737. 7. 1,000 pieces. 8. 699 bagels. 9. 852 books. 10. No. 4 tens and 7 tens and the new ten make 12 tens, which is 1 hundred and 2 tens; Bashir forgot the new hundred. The total is 924 cans.
 
-The app game asks "which places need a trade?" before your child adds. Let them answer it out loud, then check by thinking of the bank.
+Before each sum in the app game, ask "Which places need a trade?" Let your child answer out loud, then check by thinking of the bank.
 
 ## If your child needs more support
 

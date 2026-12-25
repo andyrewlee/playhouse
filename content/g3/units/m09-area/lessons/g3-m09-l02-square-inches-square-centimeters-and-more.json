@@ -83,14 +83,11 @@
     "screens": [
       {"type": "show", "say": "A unit square can be different sizes. Square centimeters, square inches, square feet and square meters are all unit squares.", "show": [{"text": "square centimeter"}, {"text": "square inch"}, {"text": "square foot"}, {"text": "square meter"}]},
       {
-        "type": "count",
+        "type": "choose",
         "say": "Each tile is a square inch. How many square inches cover this card?",
-        "picture": "block",
-        "count": 8,
-        "arrangement": "array",
-        "columns": 4,
-        "options": [6, 8, 12],
-        "answer": 8,
+        "look": {"model": {"kind": "array", "rows": 2, "columns": 4}},
+        "options": [{"numeral": 6}, {"numeral": 8}, {"numeral": 12}],
+        "answer": 1,
         "hints": [
           "How many tiles are in the top row?",
           "Count the top row, then keep counting along the next row."
@@ -117,14 +114,11 @@
         ]
       },
       {
-        "type": "count",
+        "type": "choose",
         "say": "Each square is a square centimeter. What is the area of this rectangle in square centimeters?",
-        "picture": "block",
-        "count": 18,
-        "arrangement": "array",
-        "columns": 6,
-        "options": [12, 18, 24],
-        "answer": 18,
+        "look": {"model": {"kind": "array", "rows": 3, "columns": 6}},
+        "options": [{"numeral": 24}, {"numeral": 12}, {"numeral": 18}],
+        "answer": 2,
         "hints": [
           "How many squares are in one row? How many rows are there?",
           "Count the first row, then keep counting through the next two rows."

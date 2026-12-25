@@ -109,7 +109,7 @@
       },
       {
         "type": "choose",
-        "say": "Sam ate 1/2 of a small pizza. Lee ate 1/4 of a large pizza. Sam says, I ate more because 1/2 > 1/4. Is that a fair way to compare?",
+        "say": "Sam ate 1/2 of a small pizza. Lee ate 1/4 of a large pizza. Sam says, 'I ate more because 1/2 > 1/4.' Is that a fair way to compare?",
         "options": [{"text": "Yes"}, {"text": "No, the pizzas are not the same size"}],
         "answer": 1,
         "hints": [

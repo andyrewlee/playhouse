@@ -85,7 +85,7 @@ Your child works the printed page, using a ruler or a fraction strip to space th
 
 **Answer key:** 1. 1/2 in the middle. 2. 1/4, 2/4, 3/4 and 1 (or 4/4). 3. At 1/3, one third of the way from 0 to 1. 4. 3/8. 5. Four lengths of 1/6 from 0, at the fourth mark. 6. 6. 7. 6/8. 8. 2 lengths, landing at 2/3. 9. Femi counted 0 as a part. 0 is the start; the first mark after it is 1/4. 10. 7/8; it is only 1/8 away from 1.
 
-In the app game, your child places points on lines like the roads from Day 1. Keep the car handy so they can drive it on a paper road before tapping.
+In the app game, your child names points on lines like the roads from Day 1. Keep the car handy so they can drive it on a paper road before tapping.
 
 ## If your child needs more support
 
