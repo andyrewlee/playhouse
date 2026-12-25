@@ -21,11 +21,11 @@
   ],
   "vocabulary": [
     {"word": "simple sentence", "meaning": "A sentence with one independent clause. It can still have two subjects or two verbs: Maya and Leo built a raft and painted it."},
-    {"word": "compound sentence", "meaning": "A sentence with two or more independent clauses joined by a comma and a word such as and, but, or, so or yet, or by a semicolon."},
+    {"word": "compound sentence", "meaning": "A sentence with two or more independent clauses joined by a comma and a word such as 'and', 'but', 'or', 'so' or 'yet', or by a semicolon."},
     {"word": "complex sentence", "meaning": "A sentence with one independent clause and at least one dependent clause: Because the raft leaked, we bailed water."},
     {"word": "compound-complex sentence", "meaning": "A sentence with two or more independent clauses and at least one dependent clause."},
     {"word": "coordinating conjunction", "meaning": "A joining word that links equal ideas: for, and, nor, but, or, yet, so."},
-    {"word": "subordinating conjunction", "meaning": "A word that starts a dependent clause and shows how it connects to the main idea, such as because, although, when, if, until or since."}
+    {"word": "subordinating conjunction", "meaning": "A word that starts a dependent clause and shows how it connects to the main idea, such as 'because', 'although', 'when', 'if', 'until' or 'since'."}
   ],
   "prerequisites": ["g7-l01-l01"],
   "checks": [

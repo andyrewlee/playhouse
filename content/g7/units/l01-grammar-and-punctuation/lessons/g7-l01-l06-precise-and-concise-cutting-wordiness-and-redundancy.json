@@ -28,9 +28,9 @@
     {"word": "concise", "meaning": "Saying an idea in as few words as it needs, with nothing wasted."},
     {"word": "precise", "meaning": "Exact: using the specific word, number or unit that says what you mean, such as 57 kilometers instead of very low."},
     {"word": "wordiness", "meaning": "Using more words than an idea needs, such as due to the fact that instead of because."},
-    {"word": "redundancy", "meaning": "Saying the same thing twice, as in return back or red in color."},
-    {"word": "filler phrase", "meaning": "A long phrase that can be replaced by one or two words, such as in order to (to) or at this point in time (now)."},
-    {"word": "buried verb", "meaning": "An action hidden inside a noun, as in made a decision. Digging out the verb (decided) makes the sentence tighter."}
+    {"word": "redundancy", "meaning": "Saying the same thing twice, as in 'return back' or 'red in color'."},
+    {"word": "filler phrase", "meaning": "A long phrase that can be replaced by one or two words, such as 'in order to' (to) or 'at this point in time' (now)."},
+    {"word": "buried verb", "meaning": "An action hidden inside a noun, as in 'made a decision'. Digging out the verb (decided) makes the sentence tighter."}
   ],
   "prerequisites": ["g7-l01-l02", "g7-l01-l05"],
   "checks": [

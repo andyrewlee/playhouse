@@ -26,8 +26,8 @@
     {"word": "greeting", "meaning": "The hello at the start of a letter, like Dear Grandpa, with a comma after it."},
     {"word": "closing", "meaning": "The goodbye at the end of a letter, like Love, or Your friend, with a comma after it."},
     {"word": "geographic name", "meaning": "What a real place is called, like a city, river or ocean. It starts with a capital letter."},
-    {"word": "informal", "meaning": "Relaxed words we use with friends and family, like Hi! and Thanks a lot!"},
-    {"word": "formal", "meaning": "Careful and polite, like the words we use with a teacher: Good morning. Thank you very much."}
+    {"word": "informal", "meaning": "Relaxed words we use with friends and family, like 'Hi!' and 'Thanks a lot!'"},
+    {"word": "formal", "meaning": "Careful and polite, like the words we use with a teacher: 'Good morning. Thank you very much.'"}
   ],
   "prerequisites": ["g2-l01-l06", "g2-l01-l05"],
   "checks": [

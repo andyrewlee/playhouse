@@ -22,10 +22,10 @@
   ],
   "vocabulary": [
     {"word": "context", "meaning": "The words and sentences around a word, which can help you work out what it means."},
-    {"word": "cause-and-effect clue", "meaning": "A clue that tells why something happened or what happened because of it, often with because, so, since or as a result."},
-    {"word": "comparison clue", "meaning": "A clue that tells what a word is like, often with like, similar to or just as."},
-    {"word": "contrast clue", "meaning": "A comparison clue that tells what a word is not like, often with unlike, but, however or instead of."},
-    {"word": "signal word", "meaning": "A word that shows how two ideas are connected, such as because, like or unlike."},
+    {"word": "cause-and-effect clue", "meaning": "A clue that tells why something happened or what happened because of it, often with 'because', 'so', 'since' or 'as a result'."},
+    {"word": "comparison clue", "meaning": "A clue that tells what a word is like, often with 'like', 'similar to' or 'just as'."},
+    {"word": "contrast clue", "meaning": "A comparison clue that tells what a word is not like, often with 'unlike', 'but', 'however' or 'instead of'."},
+    {"word": "signal word", "meaning": "A word that shows how two ideas are connected, such as 'because', 'like' or 'unlike'."},
     {"word": "frugal", "meaning": "Careful not to waste money or things."}
   ],
   "prerequisites": ["g5-l01-l07", "g5-r01-l04"],

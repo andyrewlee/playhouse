@@ -21,12 +21,12 @@
     "A timer"
   ],
   "vocabulary": [
-    {"word": "phrase", "meaning": "A group of words that works together but has no subject-and-verb pair, such as after the game or covered in mud."},
-    {"word": "clause", "meaning": "A group of words with its own subject and verb, such as after the game ended (game is the subject, ended is the verb)."},
+    {"word": "phrase", "meaning": "A group of words that works together but has no subject-and-verb pair, such as 'after the game' or 'covered in mud'."},
+    {"word": "clause", "meaning": "A group of words with its own subject and verb, such as 'after the game ended' ('game' is the subject, 'ended' is the verb)."},
     {"word": "independent clause", "meaning": "A clause that can stand alone as a sentence: The storm hit."},
-    {"word": "dependent clause", "meaning": "A clause that starts with a word such as because, when, if, although, who, which or that, so it cannot stand alone: when the storm hit."},
-    {"word": "prepositional phrase", "meaning": "A phrase that starts with a preposition such as in, on, with, after or during and ends with a noun: in the park."},
-    {"word": "infinitive phrase", "meaning": "A phrase that starts with to and a verb: to win the race."}
+    {"word": "dependent clause", "meaning": "A clause that starts with a word such as 'because', 'when', 'if', 'although', 'who', 'which' or 'that', so it cannot stand alone: 'when the storm hit'."},
+    {"word": "prepositional phrase", "meaning": "A phrase that starts with a preposition such as 'in', 'on', 'with', 'after' or 'during' and ends with a noun: 'in the park'."},
+    {"word": "infinitive phrase", "meaning": "A phrase that starts with 'to' and a verb: 'to win the race'."}
   ],
   "prerequisites": ["g6-l01-l07"],
   "checks": [
