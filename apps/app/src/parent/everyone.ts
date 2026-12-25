@@ -7,6 +7,7 @@ import {
 	gradeOfLevel,
 	habitKind,
 	isElementary,
+	levelOfId,
 	minutesOf,
 	type Block,
 	type LevelId,
@@ -37,12 +38,17 @@ export interface KidDay {
  * day of a lesson, their own reading, most of their writing and practice. The first day of a lesson, the
  * middle day of a science or history lesson, word work and the checks need the grown-up. In Grades 1 and 2
  * it is the practice games, which speak, and writing. Before that it is only play.
+ *
+ * A lesson from a lower grade goes by that grade: a Grade 1 lesson is written for a grown-up to teach, whoever
+ * does it. Word lessons beside a child's English are for one who can't read alone yet.
  */
 export function onTheirOwn(level: LevelId, b: Block): boolean {
 	const grade = gradeOfLevel(level) ?? 0
 	if (b.kind === "step")
 		return (
 			grade >= 3 &&
+			(gradeOfLevel(levelOfId(b.step.unitId) ?? level) ?? 0) >= 3 &&
+			b.track.id !== "phonics" &&
 			b.step.lessonId !== undefined &&
 			b.step.sessions > 1 &&
 			b.step.session === b.step.sessions

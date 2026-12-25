@@ -13,6 +13,7 @@ import {
 } from "@playhouse/curriculum"
 import { courseLesson, courseLevel } from "../course/data"
 import { DEFAULT_SETTINGS, type Settings } from "../engine/settings"
+import { onTheirOwn } from "./everyone"
 import { catchUpFor, setupOf, withCatchUp, withSetup, withSubject } from "../state/setup"
 import {
 	childLessons,
@@ -232,6 +233,29 @@ describe("reading words, in Grade 4", () => {
 		const half = after(Math.floor(g1.length / 2))
 		expect(half).toBeGreaterThan(80)
 		expect(half).toBeLessThanOrEqual(90)
+	})
+
+	test("lower-grade lessons written for a grown-up to teach aren't left to the child", () => {
+		const alone = (from: "g1" | "g4", level: "g3" | "g6") => {
+			const math = withCatchUp(withSubject(at(level), "math", from), {
+				math: true,
+				extraMath: true,
+			})
+			const last = dayOn(math, [], "2027-01-05").plan.blocks.filter(
+				(b) => b.kind === "step" && b.step.track === "math" && b.step.session === b.step.sessions,
+			)
+			expect(last.length).toBe(1)
+			return onTheirOwn(level, last[0]!)
+		}
+		expect(alone("g1", "g3")).toBe(false)
+		expect(alone("g4", "g6")).toBe(true)
+		const words = withCatchUp(at("g5"), { reading: "g3" })
+		const lastDays = dayOn(words, [], START).plan.blocks.flatMap((b) =>
+			b.kind === "step" && b.track.id === "phonics"
+				? [{ ...b, step: { ...b.step, session: 2, sessions: 2 } }]
+				: [],
+		)
+		expect(lastDays.map((b) => onTheirOwn("g5", b))).toEqual([false])
 	})
 
 	test("a start picked by hand in their own grade doesn't hold back word or math lessons chosen since", () => {
