@@ -22,7 +22,7 @@
     {"word": "number", "meaning": "A word or a sign that tells how many, like three or 3."},
     "road",
     "spin",
-    "land on",
+    {"word": "land on", "meaning": "To stop on a space at the end of your move."},
     {"word": "next", "meaning": "The one that comes right after."},
     {"word": "farther", "meaning": "A longer way along the path."}
   ],

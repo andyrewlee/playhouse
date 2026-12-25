@@ -26,7 +26,7 @@
     {"word": "bridge", "meaning": "A road that goes over water."},
     {"word": "troll", "meaning": "A grumpy make-believe creature in old stories."},
     "goat",
-    "trip-trap"
+    {"word": "trip-trap", "meaning": "The sound of goat feet on a bridge."}
   ],
   "review": ["k1-u04-l3"],
   "prerequisites": ["k1-u03-l3", "k1-u04-l3"],

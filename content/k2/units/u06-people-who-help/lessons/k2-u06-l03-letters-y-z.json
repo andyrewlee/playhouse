@@ -41,8 +41,8 @@
     "tail",
     "zig-zag",
     "buzz",
-    "hiss",
-    "glide",
+    {"word": "hiss", "meaning": "The sound a snake makes: sss."},
+    {"word": "glide", "meaning": "To slide smoothly from one sound into the next."},
     "yes"
   ],
   "review": ["k2-u06-l02", "k2-u05-l02", "k2-u03-l03", "k2-u02-l03"],

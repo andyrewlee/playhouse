@@ -41,8 +41,8 @@
     {"word": "sound", "meaning": "What a letter says when we read. M says /m/."},
     {"word": "vowel", "meaning": "One of the letters a, e, i, o and u. Almost every word has one."},
     {"word": "starts with", "meaning": "Has that sound at the very beginning. Sun starts with /s/."},
-    "puff",
-    "tail",
+    {"word": "puff", "meaning": "A tiny push of air from your lips."},
+    {"word": "tail", "meaning": "The part of a letter that hangs down below the line, as in p."},
     "dot"
   ],
   "review": ["k2-u02-l01", "k2-u01-l03", "k2-u01-l02"],

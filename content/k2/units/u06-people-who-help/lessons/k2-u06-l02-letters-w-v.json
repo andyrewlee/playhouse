@@ -32,7 +32,7 @@
   "vocabulary": [
     "W",
     "V",
-    "double-u",
+    {"word": "double-u", "meaning": "The name of the letter W."},
     {"word": "letter", "meaning": "A mark we use to write words. Each letter has a name and a sound."},
     {"word": "sound", "meaning": "What a letter says when we read. M says /m/."},
     {"word": "first sound", "meaning": "The sound at the very start of a word. Sun starts with /s/."},

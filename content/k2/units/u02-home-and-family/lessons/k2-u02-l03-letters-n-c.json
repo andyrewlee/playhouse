@@ -36,8 +36,8 @@
     {"word": "lowercase", "meaning": "The little way to write a letter, like b."},
     "hill",
     "open",
-    "buzz",
-    "click"
+    {"word": "buzz", "meaning": "The tickle you feel when your voice is on."},
+    {"word": "click", "meaning": "A quick, quiet sound at the back of your mouth. C makes it."}
   ],
   "review": ["k2-u02-l02", "k2-u02-l01", "k2-u01-l03"],
   "checks": [
