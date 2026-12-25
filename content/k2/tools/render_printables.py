@@ -435,6 +435,9 @@ def cut_line(c, x, y, w):
     c.line(x + 22, y, x + w, y)
     c.restoreState()
     draw_pic(c, "scissors", x + 9, y, 18)
+    c.setFont(F, 8)
+    c.setFillColor(SOFT)
+    c.drawRightString(x + w, y - 9, "Print this page on one side of the paper.")
 
 
 def item_kind(s):
@@ -959,6 +962,8 @@ def b_pattern_strip(sec, num, seed):
         if t in PICS:
             pic(t)
     cell, gap = 58, 6
+    if len(seq) == 9:   # one more than fits: a little smaller, so the row is not broken
+        cell, gap = 53, 5
     per = int((CW - 12) // (cell + gap))
     nrows = math.ceil(len(seq) / per)
     ph = prompt_height(sec["prompt"]) + 10

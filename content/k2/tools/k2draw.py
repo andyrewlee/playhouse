@@ -7,7 +7,7 @@ Used by make_manipulatives.py. Pure Python 3 + reportlab + Pillow.
   Color Emoji font with Pillow to transparent PNGs (cached in the system temp
   folder), then drawn into the PDF.
 - Doc: a US Letter PDF with a page header, light gray dashed cut lines and a
-  footer "<id>  page n/N  Pre-K 4" on every page.
+  footer on every page: the name, how to print it, "Pre-K 4, page n of N".
 """
 
 import json
@@ -255,6 +255,9 @@ def grid_cells(x0, y0, cols, rows, w, h):
 SAFE = 0.4 * inch
 FOOTER_Y = 0.46 * inch   # footer baseline; content should stay above ~0.62 in
 
+TWO_SIDED = {"syllable-cards"}   # it has a page of backs for each page of cards
+
+
 class _NumberedCanvas(rl_canvas.Canvas):
     def __init__(self, *a, **kw):
         self._doc_id = kw.pop("doc_id")
@@ -280,9 +283,10 @@ class _NumberedCanvas(rl_canvas.Canvas):
         self.setFillColor(SOFT)
         self.setFont("Andika", 8)
         # baseline FOOTER_Y keeps descenders >= 0.4 in from the paper edge
-        self.drawString(0.5 * inch, FOOTER_Y, self._doc_id)
-        self.drawCentredString(pw / 2, FOOTER_Y, "page %d/%d" % (i, n))
-        self.drawRightString(pw - 0.5 * inch, FOOTER_Y, "Pre-K 4")
+        sides = "" if self._doc_id in TWO_SIDED else ", on one side of the paper"
+        self.drawString(0.5 * inch, FOOTER_Y, self._doc_id.replace("-", " ").capitalize()
+                        + ". Print at full size (100%)" + sides + ".")
+        self.drawRightString(pw - 0.5 * inch, FOOTER_Y, "Pre-K 4, page %d of %d" % (i, n))
         self.restoreState()
 
 
