@@ -27,7 +27,7 @@
     {"word": "model", "meaning": "A simpler shape or equation that stands for a real object so you can work with it."},
     {"word": "rate", "meaning": "How much of one thing happens for each unit of another, such as liters per minute."},
     {"word": "unit price", "meaning": "The cost of one unit, such as the cost of one cubic centimeter. It shows which choice is the better buy."},
-    {"word": "capacity", "meaning": "How much a container can hold."}
+    {"word": "capacity", "meaning": "How much a container can hold, often given in liters, milliliters or gallons."}
   ],
   "prerequisites": ["g8-m11-l04", "g8-m11-l03"],
   "checks": [

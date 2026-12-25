@@ -31,7 +31,7 @@
     {"word": "radius of a sphere", "meaning": "The distance from the center of the sphere to any point on its surface."},
     {"word": "hemisphere", "meaning": "Half of a sphere, cut through its center, like a dome or a bowl."},
     {"word": "r³", "meaning": "Read as 'r cubed': the radius times itself three times, r × r × r."},
-    {"word": "displacement", "meaning": "The water pushed up when an object sinks into it. The rise equals the object's volume."}
+    {"word": "displacement", "meaning": "The water an object pushes out of the way when it sinks. Its volume equals the object's volume."}
   ],
   "prerequisites": ["g8-m11-l02"],
   "checks": [
