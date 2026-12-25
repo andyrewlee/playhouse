@@ -78,7 +78,7 @@
       {
         "type": "choose",
         "say": "Why is 4 times a number always even?",
-        "options": [{"text": "Because 4 is a small number."}, {"text": "Because 7 is odd."}, {"text": "4 groups split into 2 equal halves, so everything pairs up."}],
+        "options": [{"text": "4 × 3, 4 × 5 and 4 × 7 all came out even, so the rest must be too."}, {"text": "The number you multiply by 4 is always even."}, {"text": "4 groups split into 2 equal halves, so everything pairs up."}],
         "answer": 2,
         "hints": [
           "Picture 4 rows of counters. Can you match row 1 with row 2 and row 3 with row 4?",

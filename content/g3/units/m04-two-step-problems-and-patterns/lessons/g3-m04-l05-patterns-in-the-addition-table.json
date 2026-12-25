@@ -92,7 +92,7 @@
       {
         "type": "choose",
         "say": "In the table, 3 + 8 and 8 + 3 both show 11. Why are they the same?",
-        "options": [{"text": "You can add in any order and get the same sum."}, {"text": "Because 8 is bigger than 3."}],
+        "options": [{"text": "You can add in any order and get the same sum."}, {"text": "Because both sums are odd."}],
         "answer": 0,
         "hints": [
           "Put 3 counters and 8 counters side by side. Turn the row around. Did the total change?",

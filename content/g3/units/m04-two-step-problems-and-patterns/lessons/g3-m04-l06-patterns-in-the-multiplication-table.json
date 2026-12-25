@@ -127,7 +127,7 @@
       {
         "type": "choose",
         "say": "In the table, 3 × 8 and 8 × 3 both show 24. Why are they the same?",
-        "options": [{"text": "Because 8 is the bigger number."}, {"text": "3 rows of 8 turned on its side is 8 rows of 3."}],
+        "options": [{"text": "Because both facts have an 8 in them."}, {"text": "3 rows of 8 turned on its side is 8 rows of 3."}],
         "answer": 1,
         "hints": [
           "Picture 3 rows of 8 counters. What do you see if you turn the paper sideways?",

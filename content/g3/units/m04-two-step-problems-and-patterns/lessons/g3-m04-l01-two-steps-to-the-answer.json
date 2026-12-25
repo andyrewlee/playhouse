@@ -95,7 +95,7 @@
       {
         "type": "choose",
         "say": "Leo has 28 cards. Ana has 14 more cards than Leo. How many cards do they have together? What is the hidden question?",
-        "options": [{"text": "How many cards come in a pack?"}, {"text": "How many fewer cards does Leo have?"}, {"text": "How many cards does Ana have?"}],
+        "options": [{"text": "How many cards does Leo have?"}, {"text": "How many fewer cards does Leo have?"}, {"text": "How many cards does Ana have?"}],
         "answer": 2,
         "hints": [
           "To add their cards together, you need both numbers. Which number does the story not tell you?",
@@ -132,7 +132,7 @@
       {
         "type": "choose",
         "say": "50 children go on a trip. 22 ride the bus and 19 ride in vans. The rest walk. Which plan finds how many walk?",
-        "options": [{"text": "Add 50, 22 and 19."}, {"text": "Add 22 and 19, then take that away from 50."}, {"text": "Take 19 away from 22."}],
+        "options": [{"text": "Add 50, 22 and 19."}, {"text": "Add 22 and 19, then take that away from 50."}, {"text": "Take 22 away from 50, then add 19."}],
         "answer": 1,
         "hints": [
           "The walkers are the children left over. Do you start with all 50?",

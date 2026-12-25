@@ -12,7 +12,7 @@ These games are for any day of the unit, on top of the lessons. Story Builder an
 
 **You need:** two dice, index cards, paper and a pencil for each player
 
-Write each of these on its own card: "buys packs of", "eats", "gets more", "shares equally", "gives away". Shuffle the cards face down. On your turn, flip two cards and roll the dice for the numbers. You may swap one card for a new one if you don't like your pair. Tell a two-step story that uses both cards in order, such as "Kim buys 4 packs of 6 stickers, then gives away 5", and ask its question. The other player says the hidden question first, then writes the story as one equation with a letter (4 × 6 - 5 = s) and solves it. A right answer scores 2 points for the solver. A story that works, with one clear answer, scores 1 point for the teller. First to 10 points wins.
+Write each of these on its own card: "buys packs of", "eats", "gets more", "shares equally", "gives away". Shuffle the cards face down. On your turn, flip two cards and roll the dice once for each card. Use one die or both, and change a number by 1 or 2 if a share doesn't come out even. You may swap one card for a new one if you don't like your pair. Tell a two-step story that uses both cards in order, such as "Kim buys 4 packs of 6 stickers, then gives away 5", and ask its question. The other player says the hidden question first, then writes the story as one equation with a letter (4 × 6 - 5 = s) and solves it. A right answer scores 2 points for the solver. A story that works, with one clear answer, scores 1 point for the teller. First to 10 points wins.
 
 **Make it easier:** Use only the "gets more", "eats" and "gives away" cards, so every step adds or subtracts.
 

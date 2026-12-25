@@ -130,7 +130,7 @@
       {
         "type": "choose",
         "say": "Ben estimates 4 bags of 9 oranges as about 40. Then he works it out and gets 63. What should Ben do?",
-        "options": [{"text": "Check again, because 63 is far from 40."}, {"text": "Keep 63, because any answer is fine."}],
+        "options": [{"text": "Check again, because 63 is far from 40."}, {"text": "Change the estimate to 60, so the two match."}],
         "answer": 0,
         "hints": [
           "Is 63 close to the estimate of 40?",
