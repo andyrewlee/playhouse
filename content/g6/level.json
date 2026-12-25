@@ -1126,7 +1126,7 @@
       "id": "g6-ready-177",
       "prompt": "Write always, sometimes or never for each sentence. Give examples or a reason. A. The opposite of a number is negative. B. The absolute value of a number is less than 0. C. If one number is less than another, its absolute value is less too. D. A number and its opposite are the same distance from 0.",
       "lookFor": "A: Sometimes. The opposite of 4 is −4, but the opposite of −4 is 4 (and the opposite of 0 is 0). B: Never. Absolute value is a distance, and a distance is 0 or more. C: Sometimes. 2 < 5 and |2| < |5|. But −5 < 2 and |−5| > |2|. D: Always. That is what opposite means on the number line.",
-      "ifNotYet": "Go back to the Grade 6 unit 'Negative numbers and absolute value', lessons 2 and 6 (Opposites on the number line; Absolute value or order?). Play it with a debt story: who has less money, and who owes more?",
+      "ifNotYet": "Go back to the Grade 6 unit 'Negative numbers and absolute value', lessons 2, 5 and 6 (Opposites on the number line; Absolute value as distance from zero; Absolute value or order?). Play it with a debt story: who has less money, and who owes more?",
       "standards": [
         "6.NS.C.6.a",
         "6.NS.C.7.c",

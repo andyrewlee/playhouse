@@ -175,7 +175,7 @@
       "id": "g7-ready-34",
       "prompt": "'Two angles are complementary, and one is 34°. What is the other?' Then: 'Two lines cross and one of the angles is 115°. What are the other three? Why are the opposite angles always equal?' Then: 'Two supplementary angles measure x° and 3x°. Find both.'",
       "lookFor": "56°. 65°, 115° and 65°: each pair of angles side by side adds to 180°, so the opposite (vertical) angles are both 180° minus the same angle. x + 3x = 180, so x = 45: 45° and 135°.",
-      "ifNotYet": "Go back to the unit 'Circles, angles, area and volume', lesson 4 (Angle relationships). Draw two crossing lines with a ruler, measure all four angles with a protractor, and name each pair.",
+      "ifNotYet": "Go back to the unit 'Circles, angles, area and volume', lessons 4 and 5 (Angle relationships; Equations for unknown angles). Draw two crossing lines with a ruler, measure all four angles with a protractor, and name each pair.",
       "standards": [
         "7.G.B.5"
       ]
@@ -184,7 +184,7 @@
       "id": "g7-ready-36",
       "prompt": "'A box is 8 cm long, 5 cm wide and 3 cm tall. What is its surface area?' Then draw a triangular prism whose ends are triangles with sides 5, 5 and 6 cm and a height of 4 cm on the 6 cm side, and whose length is 10 cm. 'What are its surface area and its volume?'",
       "lookFor": "2 × (8 × 5 + 8 × 3 + 5 × 3) = 2 × 79 = 158 square centimeters. Each triangle is 1/2 × 6 × 4 = 12 square centimeters. Surface area: 2 × 12 + (5 + 5 + 6) × 10 = 24 + 160 = 184 square centimeters. Volume: 12 × 10 = 120 cubic centimeters.",
-      "ifNotYet": "Go back to the unit 'Circles, angles, area and volume', lesson 6 (Area and surface area of prisms). Unfold a real cereal box into its net, label each face's area, and add them.",
+      "ifNotYet": "Go back to the unit 'Circles, angles, area and volume', lessons 6 and 7 (Area and surface area of prisms; Volume of right prisms). Unfold a real cereal box into its net, label each face's area, and add them.",
       "standards": [
         "7.G.B.6"
       ]
@@ -277,7 +277,7 @@
       "id": "g7-ready-58",
       "prompt": "'A box is 5 inches long, 3 inches wide and 4 inches tall. If you slice it parallel to its base, what shape is the slice, and what is its area? If you slice it parallel to the 3 by 4 face? What are the box's volume and surface area?'",
       "lookFor": "A 5 by 3 rectangle, 15 square inches. A 3 by 4 rectangle, 12 square inches. Volume 5 × 3 × 4 = 60 cubic inches. Surface area 2 × (15 + 20 + 12) = 94 square inches.",
-      "ifNotYet": "Go back to the unit 'Scale drawings and constructing shapes', lesson 6 (Slicing prisms and pyramids) and the unit 'Circles, angles, area and volume', lesson 6 (Area and surface area of prisms). Slice a clay box, trace the slice, and compare its area with the matching face.",
+      "ifNotYet": "Go back to the unit 'Scale drawings and constructing shapes', lesson 6 (Slicing prisms and pyramids) and the unit 'Circles, angles, area and volume', lessons 6 and 7 (Area and surface area of prisms; Volume of right prisms). Slice a clay box, trace the slice, and compare its area with the matching face.",
       "standards": [
         "7.G.A.3",
         "7.G.B.6"
@@ -1032,7 +1032,7 @@
       "id": "g7-ready-173",
       "prompt": "Write always, sometimes or never for each sentence. Give examples or a reason. A. A negative number minus a positive number is negative. B. A negative number minus a negative number is negative. C. The product of three negative numbers is positive. D. The sum of a positive number and a negative number is negative.",
       "lookFor": "A: Always. You start below 0 and move further down. B: Sometimes. −5 − (−3) = −2, but −3 − (−5) = 2. C: Never. Two of them make a positive, and the third makes it negative again. D: Sometimes. 2 + (−5) = −3, but 5 + (−2) = 3. For sometimes your child needs an example of each kind.",
-      "ifNotYet": "Go back to the Grade 7 unit 'Adding and subtracting rational numbers', lesson 4 (Subtracting is adding the opposite) and the unit 'Multiplying and dividing rational numbers', lesson 2 (Why a negative times a negative is positive). Take turns making up a sentence about positive and negative numbers for the other person to break.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Adding and subtracting rational numbers', lessons 2 and 4 (Adding on the number line; Subtracting is adding the opposite) and the unit 'Multiplying and dividing rational numbers', lesson 2 (Why a negative times a negative is positive). Take turns making up a sentence about positive and negative numbers for the other person to break.",
       "standards": [
         "7.NS.A.1.c",
         "7.NS.A.1.b",
@@ -1115,7 +1115,7 @@
       "id": "g7-ready-181",
       "prompt": "Give your child A River Runs Free, What Dams Do, Keep the Pond, The Town Engineer's Report on the Harlow Dam, and Questions to Answer on Your Own (in the readiness check guide). They read all four and answer in writing, with no help. Question 1: 'Which two sentences state central ideas of A River Runs Free? Copy one sentence that supports each.'",
       "lookFor": "Part A: B, removing a dam can bring a river back to life, and D, recovery can be slow and costly, so its value depends on what people care about. Part B, for B: a sentence about the fish returning to the 17 miles above Augusta, or about the birds. For D: a sentence about the thick brown water, the many more years, or the high or fair price. C is wrong because the text says dams had been taken down before. Both ideas with one good sentence is Getting there.",
-      "ifNotYet": "Go back to the Grade 7 unit 'Reading to learn', lesson 2 (Two or more central ideas and an objective summary). Read one article a week and write two sentences about it: one big idea, and a second one that complicates it.",
+      "ifNotYet": "Go back to the Grade 7 unit 'Reading to learn', lesson 2 (Two central ideas and an objective summary). Read one article a week and write two sentences about it: one big idea, and a second one that complicates it.",
       "standards": [
         "RI.7.2",
         "RI.7.1",
@@ -1126,7 +1126,7 @@
       "id": "g7-ready-182",
       "prompt": "On their own, in writing. Question 2: 'What does released mean in A River Runs Free? What does the writer of What Dams Do mean by the cheapest choice until the day it becomes the most expensive one?'",
       "lookFor": "Part A: B, let go something that was held. The clue is that the sand and mud had piled up behind the dams for a century. Part B: doing nothing costs no money now, but if the dam breaks, the damage, and perhaps the loss of lives, will cost far more than a repair. One part right is Getting there.",
-      "ifNotYet": "Go back to the unit 'Word meanings', lesson 1 (Context clues in harder sentences) and the unit 'Reading to learn', lesson 4 (Technical words, tone and how word choice shapes meaning). Pick one common word with several meanings, such as charge or bank, and collect a sentence for each.",
+      "ifNotYet": "Go back to the unit 'Word meanings', lesson 1 (Context clues for words and phrases) and the unit 'Reading to learn', lesson 4 (Word choice, meaning and tone). Pick one common word with several meanings, such as charge or bank, and collect a sentence for each.",
       "standards": [
         "RI.7.4",
         "L.7.4.a"
@@ -1136,7 +1136,7 @@
       "id": "g7-ready-183",
       "prompt": "On their own, in writing. Question 3: 'How is What Dams Do organized? What does the section called Growing old add to the first section, and why does the writer end with Each is a separate argument?'",
       "lookFor": "It goes from what dams do for people, to the problem that they age, to how to choose. Growing old turns the benefits into a problem: something useful can become dangerous and costly, so somebody has to choose. The last sentence sums up the main point, that no one rule fits every dam. The order told without what the section adds is Getting there.",
-      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 5 (How the parts build the whole, and comparing media). Cover the headings of an article, write your own for each section, and then say why the sections come in that order.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 5 (How sections build the whole, in print and audio). Cover the headings of an article, write your own for each section, and then say why the sections come in that order.",
       "standards": [
         "RI.7.5",
         "RI.7.3"
@@ -1146,7 +1146,7 @@
       "id": "g7-ready-184",
       "prompt": "On their own, in writing. Question 4: 'Ruth Adeyemi writes that when a roof leaks, sensible people mend the roof and don't knock down the house. What is she comparing? Is it a fair comparison? Give a reason from another source.'",
       "lookFor": "She compares the dam to a leaking roof, and removing it to knocking down a house. Not quite fair, because people still use a house, but this dam has had no work to do since the mill closed in 1961 (the report), or because some old dams aren't worth even a small repair (What Dams Do). Fair is fine with a reason, such as: people still use the pond the dam makes. An opinion with no source is Getting there.",
-      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 6 (Author's position and judging arguments). Listen for comparisons in speeches and advertisements, and for each one ask 'How are these two things alike, and how are they different?'",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 6 (Point of view and judging an argument). Listen for comparisons in speeches and advertisements, and for each one ask 'How are these two things alike, and how are they different?'",
       "standards": [
         "RI.7.8",
         "RI.7.6"
@@ -1156,7 +1156,7 @@
       "id": "g7-ready-185",
       "prompt": "On their own, in writing. Question 5: 'Adeyemi says that repairs cost less than removal. What does she leave out? About how many years would it take for the repaired dam to cost as much as removing it, without any grant?'",
       "lookFor": "She leaves out the $40,000 a year the town would pay after a repair, and that the state might give up to $800,000 toward removal. The difference is $700,000 (2,600,000 minus 1,900,000), and 700,000 divided by 40,000 is 17.5, so about 17 or 18 years. A strong answer may add that the grant isn't promised, or that dirty mud could make removal cost more. What she leaves out, without the years, is Getting there.",
-      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 6 (Author's position and judging arguments) and lesson 1 (Several pieces of evidence for what an article says and suggests). When you see a price, ask 'What will it cost after the first day?' Try it with a pet or a phone.",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 6 (Point of view and judging an argument) and lesson 1 (Citing several pieces of evidence). When you see a price, ask 'What will it cost after the first day?' Try it with a pet or a phone.",
       "standards": [
         "RI.7.8",
         "RI.7.1"
@@ -1166,7 +1166,7 @@
       "id": "g7-ready-186",
       "prompt": "On their own, in writing. Question 6: 'A River Runs Free and Keep the Pond both use the Kennebec River. How does each writer use it? Which facts does each one stress, and why?'",
       "lookFor": "A River Runs Free uses it as proof that a river can recover, and stresses the 17 miles and the millions of alewives. Adeyemi uses it to show how different Harlow is, and stresses size: a mighty river against a stream a child can throw a stone across. Each stresses what helps the point they are making. How only one writer uses it is Getting there.",
-      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 7 (Two writers, one topic). Read two reviews of the same film or game and list the facts that only one of them mentions. Why did the other leave them out?",
+      "ifNotYet": "Go back to the unit 'Reading to learn', lesson 7 (Two authors, one topic). Read two reviews of the same film or game and list the facts that only one of them mentions. Why did the other leave them out?",
       "standards": [
         "RI.7.9",
         "RI.7.6"
