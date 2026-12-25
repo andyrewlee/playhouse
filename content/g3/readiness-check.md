@@ -400,7 +400,7 @@ C. If two rectangles have the same area, do they always have the same perimeter?
 
 **163.** Kofi's bus leaves at 8:15 in the morning. Kofi needs 25 minutes to get dressed and eat. Then Kofi has 3 jobs to do, and each one takes 4 minutes. After that it takes 10 minutes to walk to the bus. What is the latest time Kofi can get up? Show how you know.
 
-**164.** A picture graph shows the books three friends read. Each star stands for 6 books. Ana has 3 stars, Ben has 5 stars, and Cal has 2 and a half stars. Write true or false for each sentence. Fix the false ones.
+**164.** A picture graph shows the books three friends read. Each circle stands for 6 books. Ana has 3 circles, Ben has 5 circles, and Cal has 2 and a half circles. Write true or false for each sentence. Fix the false ones.
 
 A. Ana read 3 books.
 

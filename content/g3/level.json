@@ -1015,8 +1015,8 @@
     },
     {
       "id": "g3-ready-164",
-      "prompt": "A picture graph shows the books three friends read. Each star stands for 6 books. Ana has 3 stars, Ben has 5 stars, and Cal has 2 and a half stars. Write true or false for each sentence. Fix the false ones. A. Ana read 3 books. B. Ben read 12 more books than Ana. C. Cal read 15 books. D. The three friends read 60 books in all.",
-      "lookFor": "A: False. Ana read 3 × 6 = 18 books. B: True, because 30 - 18 = 12 (or 2 more stars, 2 × 6). C: True. 2 stars are 12 books, and half a star is 3. D: False. 18 + 30 + 15 = 63 books. A usual slip is to count the stars and forget the key.",
+      "prompt": "A picture graph shows the books three friends read. Each circle stands for 6 books. Ana has 3 circles, Ben has 5 circles, and Cal has 2 and a half circles. Write true or false for each sentence. Fix the false ones. A. Ana read 3 books. B. Ben read 12 more books than Ana. C. Cal read 15 books. D. The three friends read 60 books in all.",
+      "lookFor": "A: False. Ana read 3 × 6 = 18 books. B: True, because 30 - 18 = 12 (or 2 more circles, 2 × 6). C: True. 2 circles are 12 books, and half a circle is 3. D: False. 18 + 30 + 15 = 63 books. A usual slip is to count the circles and forget the key.",
       "ifNotYet": "Go back to the Grade 3 unit 'Picture graphs, bar graphs and line plots', lessons 1 and 4 (Read scaled picture graphs; How many more and how many fewer). Draw a graph of something you count at home, change the key from 2 to 4 to 6, and ask how the numbers change.",
       "standards": [
         "3.MD.B.3",
