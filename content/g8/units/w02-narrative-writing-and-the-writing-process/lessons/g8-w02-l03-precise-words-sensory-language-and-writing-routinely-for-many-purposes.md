@@ -15,7 +15,7 @@ About 12 minutes.
 - On four index cards, write crept, slunk, tiptoed and stomped.
 - On eight sticky notes, write these bus station details: "the wall clock is four minutes fast", "a vending machine hums", "burnt coffee smell", "a pigeon walks under the benches", "her phone says 6 percent", "a man sleeps with one hand on his suitcase", "the floor is gray tile", "a poster for a dentist".
 - A clear glass of warm tap water, an ice cube in a bowl in the freezer, and a phone timer.
-- Make a subject quick write jar: about 12 jobs on folded slips, such as "History: a diary entry by a thirteen-year-old the day the first train came through town in the 1800s," "Math: how you solved this week's hardest problem, for a younger student" and "Art: describe a painting for a friend who can't see it."
+- Make a subject quick write jar: one job on each folded slip. Your child can write half of them. Science: how rust forms; the moon tonight; what a pet or bird does in five minutes. History: a diary entry the day the first train came through town in the 1800s; a letter home from someone starting a new life in another country; an ad for an invention when it was new. Math: this week's hardest problem, for a younger student; when you'd use a percent. Art: a painting, for a friend who can't see it. Life: how to do a job you're good at; a complaint to a company; a review of a meal.
 - A quick write notebook, a calendar page, the unit story draft, Swarm (from lesson 1), Inventory (from lesson 2), lined paper, colored pencils and a pencil.
 
 ## Questions to ask
@@ -70,7 +70,7 @@ About 12 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page. Items 8 and 9 are timed quick writes, so have the timer and the calendar page ready.
+Your child works the printed page. Items 8 and 9 are timed quick writes, so have the timer and the calendar page ready. Each can be its own day, and so can 10.
 
 1. Replace each weak verb and adverb with one precise verb: "ate quickly", "said quietly", "looked carefully".
 2. Which verb captures the action best, and why? "The cat (moved, went, pounced) onto the toy mouse."

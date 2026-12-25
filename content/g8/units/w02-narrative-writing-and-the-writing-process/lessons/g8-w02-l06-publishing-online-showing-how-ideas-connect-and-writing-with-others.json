@@ -72,7 +72,7 @@
           {"type": "problem", "text": "Which source is most reliable for a fact about bees, and why?\n(a) a pest-control company's ad\n(b) a university's agriculture extension page\n(c) an anonymous comment on a video", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Put the five parts of a citation in order, using this made-up source: the date 2023, the organization Northfield Science Museum, the link, the title \"How Bees Talk,\" the website Northfield Science Museum.", "answer": "lines", "lines": 2},
           {"type": "problem", "text": "Make a small table for Inventory with two columns, \"Object\" and \"What it shows about a character,\" with at least three rows.", "answer": "none", "visual": {"kind": "table", "rows": [["Object", "What it shows about a character"], ["", ""], ["", ""], ["", ""]], "size": 15, "min_cell": 3.2}},
-          {"type": "problem", "text": "Your cousin wrote, in your shared story, that \"honeybees die after one sting no matter what they sting.\" Write a kind, specific comment that names the problem and points to a reliable source.", "answer": "lines", "lines": 3},
+          {"type": "problem", "text": "Suppose a cousin wrote, in your shared story, that \"honeybees die after one sting no matter what they sting.\" Write a kind, specific comment that names the problem and points to a reliable source.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "List five kinds of information you would never put in a shared document or a published story.", "answer": "lines", "lines": 3},
           {"type": "problem", "text": "Look back at your writing folder and quick write notebook. Write three sentences comparing your quick writes with your unit story: how long each took, who each was for and what the long story let you do.", "answer": "lines", "lines": 4}
         ]
@@ -167,7 +167,7 @@
       },
       {
         "type": "choose",
-        "say": "In your shared story collection, your cousin wrote that swarms are at their angriest when they leave the hive. What should you do?",
+        "say": "Suppose a cousin wrote, in your shared story collection, that swarms are at their angriest when they leave the hive. What should you do?",
         "options": [
           {"text": "Delete the sentence and type the right fact."},
           {"text": "Say nothing, because the story belongs to your cousin."},

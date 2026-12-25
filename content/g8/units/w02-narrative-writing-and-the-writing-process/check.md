@@ -2,10 +2,11 @@
 
 ## How to run the check
 
-Do the check after lesson 6, over four sittings of about 40 minutes each: items 1 and 2, then items 3 and 4, then items 5, 7 and 8, then items 13 to 15. The other items follow one whole story from draft to finished copy, and most families can score them from a story that is already written.
+Do the check after lesson 6, over seven sittings of 20 to 35 minutes: item 1, item 2, items 3 and 4, items 5 and 8, item 7, items 13 and 15, item 14. A fast writer can do two in a day. The other items follow one whole story from draft to finished copy, and most families can score them from a story that is already written.
 
 - **Count what your child has already written.** Items 6, 9 to 12 and 16 ask for a whole story: drafted, finished, revised and made ready to share. Look in the writing folder first. If your child took a story that far in the unit mostly on their own, with a hint or two at most, score these items from it and don't ask for another. If not, let them write the story they plan in item 1, a step a day in the daily writing time over about two weeks: items 9, 10, 11 and 12, then 6 and 16. M1 and M2 are extra: leave them out if your child has had enough.
 - **Before you start:** have lined paper, a pencil, colored pencils, the transition cards, the TAPS card, the editing checklist, the Praise, Question and Polish sticky notes, the subject quick write jar, a timer, a copy of Inventory from lesson 2, and the computer or tablet with a simple writing program. Read the items below yourself.
+- **You don't have to be a writer to mark this.** Read the piece once for pleasure. Then take the answer's list one thing at a time and put your finger on the place in the page that does it. A finger on all of them is Got it. No place to point to means that part is not yet.
 - **Your child writes on their own.** Spelling the best they can is fine on items 1 to 5, 7 to 11, 14 and M1; you are checking the parts of each story and how they fit together. Capitals, usage, sentences, punctuation and spelling count on items 12 and 13, which include editing. If you can't read a word, ask your child to read it to you.
 - **Some items build on others.** Items 1, 9, 10, 11, 12, 6 and 16 take one story from plan to draft to finished story to revision to a published piece. Keep every piece in the writing folder.
 - **Ask each item once.** You may repeat it once. Count to five in your head before helping. If your child is stuck, give one light hint, score the item as "with help", and move on cheerfully.

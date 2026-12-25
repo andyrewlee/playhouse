@@ -126,7 +126,7 @@ She wrote in the notebook that night. I didn't read the page until years later, 
 
 ## Day 2: Practice
 
-Your child works the printed page. Items 9 and 10 take longest; the Day 1 arc is a good model.
+Your child works the printed page. Items 9 and 10 take longest. The Day 1 arc is a good model, and they can wait for another day.
 
 1. What are the two parts of point of view in this lesson? Say what each one decides.
 2. In the moment or looking back? "Years later, I would learn that the coach had already picked the team before tryouts even started."
@@ -210,4 +210,4 @@ Your child tells the family story twice: as the youngest person in it, in the mo
 
 ## Connect to life
 
-When Grandpa starts a story with "When I was your age," ask your child afterward what he knows now that he didn't know then. After a missed bus or a burnt dinner, ask "What was the clock? Which part was a choice, and which part just happened?"
+When somebody older starts a story with "When I was your age," ask your child afterward what that person knows now that they didn't know then. After a missed bus or a burnt dinner, ask "What was the clock? Which part was a choice, and which part just happened?"

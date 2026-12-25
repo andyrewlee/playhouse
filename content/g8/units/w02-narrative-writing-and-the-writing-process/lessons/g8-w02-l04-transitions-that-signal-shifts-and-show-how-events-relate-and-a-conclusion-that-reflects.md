@@ -155,7 +155,7 @@ Two or more players tell one story aloud, starting from "The power went out in t
 
 ### Echo endings (10 min)
 
-**You need:** 6 books from your shelf that both players have read
+**You need:** 6 books that both players have read, or 6 films you both know (tell the last scene and say how it began)
 
 Take turns. On your turn, secretly pick a book, open it to the last page and read the final paragraph aloud. The other player names something from the beginning that it echoes, and what has changed. A real echo scores a point, and naming the change scores another; the reader judges, with the first chapter open to check. After three turns each, the player with more points wins.
 

@@ -225,9 +225,9 @@ For 2 or more players. Each player secretly picks a real event from the family's
 
 ### Reshape it (12 min)
 
-**You need:** a family story everyone knows, paper, a pencil
+**You need:** a story you all know, from home or from a book, paper, a pencil
 
-Your child tells the same family event three ways: as four text messages, as a five-line poem that ends with its first line, and as a short paragraph with a narrator. Read all three aloud and ask "Which shape was funniest? Which was saddest? What did each one leave out?"
+Your child tells the same event three ways: as four text messages, as a five-line poem that ends with its first line, and as a short paragraph with a narrator. Read all three aloud and ask "Which shape was funniest? Which was saddest? What did each one leave out?"
 
 ## Connect to life
 

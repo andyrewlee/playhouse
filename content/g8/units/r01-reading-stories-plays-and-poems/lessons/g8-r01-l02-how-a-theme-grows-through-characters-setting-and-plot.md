@@ -218,9 +218,9 @@ Your child writes pseudocode such as: FOR each sentence in the summary: IF it co
 
 ### Editorial! (10 min)
 
-**You need:** paper, pencils, a family event everyone remembers (a trip, a lost pet, a power outage)
+**You need:** paper, pencils, an event you all remember (a trip, a lost pet, a power outage)
 
-For 2 or more players. Each player secretly writes a five-sentence summary of the same family event. You may plant up to three opinion words in it on purpose, or none. Swap papers and read your opponent's summary aloud slowly. The listener calls "Editorial!" on any word they think is an opinion. A correct call scores 1 point for the caller. A wrong call, on a word that's a plain fact, scores 1 for the writer, and so does every planted word nobody caught. The choice for writers is how sneaky to be ("finally" is harder to catch than "annoying"); the choice for callers is when to risk a call. Most points after two rounds wins.
+For 2 or more players. Each player secretly writes a five-sentence summary of the same event. You may plant up to three opinion words in it on purpose, or none. Swap papers and read your opponent's summary aloud slowly. The listener calls "Editorial!" on any word they think is an opinion. A correct call scores 1 point for the caller. A wrong call, on a word that's a plain fact, scores 1 for the writer, and so does every planted word nobody caught. The choice for writers is how sneaky to be ("finally" is harder to catch than "annoying"); the choice for callers is when to risk a call. Most points after two rounds wins.
 
 ### Weather Swap (15 min)
 

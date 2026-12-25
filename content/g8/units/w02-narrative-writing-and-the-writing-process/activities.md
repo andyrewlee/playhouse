@@ -40,11 +40,11 @@ Your child directs a short film on paper. They draw an 8-box storyboard and mark
 
 **You need:** a computer or tablet with a writing program, a shared online document you set up, a relative or family friend who will write too
 
-Over several weeks, your child and a writing partner (a cousin, a grandparent, a family friend) build a collection of true family stories in a shared online document. Each story includes one fact about its time or place, such as what a bus fare cost in 1985 or when a bridge in town was built, checked in a reliable source, cited and linked on descriptive words. Your child keeps a task list at the top with each writer's jobs, does a privacy scan with you before each story goes in, and comments kindly on the partner's stories in suggesting mode. When the collection has four stories, your child adds a timeline of the years they happened and a table of contents with a link to each title. Print it as a book for both families.
+Over several weeks, your child and a writing partner (a cousin, a grandparent, a family friend) build a collection of true stories, about their families or anyone they know, in a shared online document. Each story includes one fact about its time or place, such as what a bus fare cost in 1985 or when a bridge in town was built, checked in a reliable source, cited and linked on descriptive words. Your child keeps a task list at the top with each writer's jobs, does a privacy scan with you before each story goes in, and comments kindly on the partner's stories in suggesting mode. When the collection has four stories, your child adds a timeline of the years they happened and a table of contents with a link to each title. Print it as a book for both writers.
 
 **Make it easier:** Stories are one or two paragraphs long, you help find each source, and you type the parts your child dictates.
 
-**Make it harder:** Your child interviews the relative whose story it is, writes it from that person's point of view looking back, and explains the choice of distance in a comment.
+**Make it harder:** Your child interviews the person whose story it is, writes it from that person's point of view looking back, and explains the choice of distance in a comment.
 
 ## Twenty-minute writing club
 

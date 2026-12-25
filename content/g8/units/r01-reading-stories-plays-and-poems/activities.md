@@ -34,9 +34,9 @@ A game for 2 or more players. On your turn, draw one story card and one tone car
 
 **Standards:** RL.8.5, RL.8.2
 
-**You need:** a family event everyone remembers, sticky notes, paper, a pencil, the refrigerator
+**You need:** an event you all remember, or one from a book, sticky notes, paper, a pencil, the refrigerator
 
-Your child tells the same family event in two structures. First, as six sticky notes between two family members, posted on the refrigerator in order with times, leaving at least one important thing unsaid. Second, as a short poem in a surprising shape: a recipe, a list, or a poem that ends with its first line. Read both aloud at dinner and let the family guess what the notes left out. Then your child states the theme of the event as a full sentence and explains which structure carried it better, and why.
+Your child tells the same event in two structures. First, as six sticky notes between two people who were there, posted on the refrigerator in order with times, leaving at least one important thing unsaid. Second, as a short poem in a surprising shape: a recipe, a list, or a poem that ends with its first line. Read both aloud at dinner and let the family guess what the notes left out. Then your child states the theme of the event as a full sentence and explains which structure carried it better, and why.
 
 **Make it easier:** Your child writes only the notes version, and you write the poem together.
 

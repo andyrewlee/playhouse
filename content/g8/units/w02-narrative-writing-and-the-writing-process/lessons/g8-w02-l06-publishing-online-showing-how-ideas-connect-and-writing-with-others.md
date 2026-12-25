@@ -13,8 +13,8 @@ In grade 7 your child published online with links and citations. Grade 8 adds th
 About 15 minutes, plus 10 minutes once to set up the shared document.
 
 - On one index card, write Kai's afternoon as a paragraph: "At 2:15 Hive 2 swarmed, and within twenty minutes the bees had clustered on the plum tree, so Kai called Nana, got the box, shook the branch and watched the fanners call the bees in before Nana got back at 3:50." On a second card, draw the same events as a timeline. A phone stopwatch.
-- A computer or tablet with a writing program; learn how to insert a link, a table and alt text.
-- A shared online document for a family story collection, shared only with your child and one or two relatives who agreed to write. Find comments, suggesting mode and version history.
+- A computer or tablet with a writing program (a phone or a library computer works too); learn how to insert a link, a table and alt text.
+- A shared online document for a family story collection, shared only with your child and one or two relatives or family friends who agreed to write. Find comments, suggesting mode and version history.
 - The revised and edited unit story, the "One fact to check" line from the lesson 1 plan, the writing folder, the quick write notebook and the calendar page.
 
 ## Questions to ask
@@ -45,7 +45,7 @@ About 15 minutes, plus 10 minutes once to set up the shared document.
 
 ### Step 3. Build: the published story (12 min)
 
-**Do:** Read this model author's note for Swarm aloud: "Kai, Nana Ruth and Mr. Dale are made up, but the bees behave like real honeybees. When a hive gets crowded, the old queen leaves with more than half of the workers, and with bellies full of honey and no home to defend, a swarm is usually calm." Sketch its table on paper: In the story, and Real or invented, with rows for the characters (invented) and the crowded hive swarming (real). Your child types the final unit story with a title and first name only, an author's note of two to four sentences, a small table or a timeline, one link on descriptive words and a citation for each source. They save it with a clear name.
+**Do:** Read this model author's note for Swarm aloud: "Kai, Nana Ruth and Mr. Dale are made up, but the bees behave like real honeybees. When a hive gets crowded, the old queen leaves with more than half of the workers, and with bellies full of honey and no home to defend, a swarm is usually calm." Sketch its table on paper: In the story, and Real or invented, with rows for the characters (invented) and the crowded hive swarming (real). The typing can take a few days, a page at a time; today is for the parts around the story. Your child types a title and their first name only, an author's note of two to four sentences, a small table or a timeline, one link on descriptive words and a citation for each source. They save it with a clear name.
 
 **Say:** "What does your note tell a reader that the story can't? Read only your table. Can I get it in five seconds? Which words should hold the link?"
 
@@ -80,7 +80,7 @@ Your child works the printed page. For items 2 and 3, have your child sketch the
 5. Which source is most reliable for a fact about bees, and why? (a) a pest-control company's ad, (b) a university's agriculture extension page, (c) an anonymous comment on a video.
 6. Put the five parts of a citation in order, using this made-up source: the date 2023, the organization Northfield Science Museum, the link, the title "How Bees Talk," the website Northfield Science Museum.
 7. Make a small table for Inventory with two columns, "Object" and "What it shows about a character," with at least three rows.
-8. Your cousin wrote, in your shared story, that "honeybees die after one sting no matter what they sting." Write a kind, specific comment that names the problem and points to a reliable source.
+8. Suppose a cousin wrote, in your shared story, that "honeybees die after one sting no matter what they sting." Write a kind, specific comment that names the problem and points to a reliable source.
 9. List five kinds of information you would never put in a shared document or a published story.
 10. Look back at your writing folder and quick write notebook. Write three sentences comparing your quick writes with your unit story: how long each took, who each was for and what the long story let you do.
 
