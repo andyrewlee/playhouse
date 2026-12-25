@@ -24,7 +24,14 @@ import { ps } from "../../components/parentStyles"
 import { courseUnit } from "../../course/data"
 import { fillText } from "../../course/personalize"
 import { addDays } from "../../engine/mastery"
-import { dateIn, gradeReached, levelTracks, startsOf, touchedBefore } from "../../parent/year"
+import {
+	dateIn,
+	gradeReached,
+	levelTracks,
+	startsOf,
+	touchedBefore,
+	weeksToReach,
+} from "../../parent/year"
 import { Attempts, Log, Played, Settings } from "../atoms"
 import { ChoiceRow } from "../shared/ChoiceRow"
 import { setupOf } from "../../state/setup"
@@ -124,6 +131,7 @@ export const YearPage = Html.component({
 		const days = settings.weeklyGoal > 0 ? settings.weeklyGoal : 5
 		const left = weeksLeft(track, done, days, from)
 		const reached = gradeReached({ settings, attempts, played, log }, track.id, h.props.today)
+		const far = weeksToReach({ settings, attempts, played, log }, track.id, h.props.today) > 52
 		const units = unitWeeks(track, done)
 		const here = units.find((u) => u.done < u.steps)?.unitId
 		return sx(h.div, undefined, ps.page).children(
@@ -144,7 +152,7 @@ export const YearPage = Html.component({
 						)
 				: null,
 			sx(h.p, undefined, ps.muted, styles.dates).children(
-				`${track.name}: ${track.perWeek} ${track.perWeek > 5 ? "lessons" : track.perWeek === 1 ? "day" : "days"} a week${track.perWeek < 5 && track.id !== "world" && track.id !== "lessons" ? ", and practice on the others" : ""}. ${track.catchUp ? (reached ? `It reaches ${LEVEL_NAMES[level]} about ${reached}. That can be more than a year away, and it's no shame.` : `It has reached ${LEVEL_NAMES[level]}.`) : `You are in week ${weekReached(track, done, from)}.`}${left > 0 ? ` At ${days} school days a week with no weeks off, its lessons last until about ${dateIn(h.props.today, left)}.` : ""}`,
+				`${track.name}: ${track.perWeek} ${track.perWeek > 5 ? "lessons" : track.perWeek === 1 ? "day" : "days"} a week${track.perWeek < 5 && track.id !== "world" && track.id !== "lessons" ? ", and practice on the others" : ""}. ${track.catchUp ? (reached ? `It reaches ${LEVEL_NAMES[level]} about ${reached}.${far ? " That's more than a year away, and it's no shame." : ""}` : `It has reached ${LEVEL_NAMES[level]}.`) : `You are in week ${weekReached(track, done, from)}.`}${left > 0 ? ` At ${days} school days a week with no weeks off, its lessons last until about ${dateIn(h.props.today, left)}.` : ""}`,
 			),
 			track.id === "math" &&
 				catchUp?.math &&
@@ -157,7 +165,8 @@ export const YearPage = Html.component({
 						h.a.attr("href", "#/settings").children("Change it in Settings"),
 						".",
 					),
-			track.catchUp && KnownUnit(h, { key: "known", props: { today: h.props.today } }),
+			track.catchUp &&
+				KnownUnit(h, { key: "known", props: { today: h.props.today, track: track.id } }),
 			sx(h.ol, undefined, styles.list).children(
 				units.map((u) => UnitRow(h, u, settings.name, u.unitId === here)),
 			),

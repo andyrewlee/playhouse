@@ -47,7 +47,7 @@ describe("Today on TestHost (HtmlPlay)", () => {
 
 	test("only a family catching up is asked about going past a unit the child may know", async () => {
 		const apart = withSubject(withSetup(DEFAULT_SETTINGS, { level: "g6" }), "math", "g4")
-		const known = HtmlLocator.role("button", { name: "go past this unit" })
+		const known = HtmlLocator.role("button", { name: "Go past this unit" })
 		for (const catching of [true, false]) {
 			const registry = AtomRegistry.make()
 			registry.set(settingsAtom, catching ? withCatchUp(apart, { math: true }) : apart)
@@ -59,7 +59,10 @@ describe("Today on TestHost (HtmlPlay)", () => {
 					})
 					if (!catching) return yield* play.expect(known).toBeAbsent()
 					yield* play.click(known)
-					expect(registry.get(logAtom)).toMatchObject([{ day: "2026-12-16", key: "g4-m01:check" }])
+					expect(registry.get(logAtom)).toMatchObject([
+						{ day: "2026-12-16", key: "g4-m01:check", minutes: 0 },
+					])
+					yield* play.expect(HtmlLocator.role("button", { name: /^Undo going past/ })).toExist()
 				}).pipe(
 					Effect.provide(
 						Layer.succeed(AtomRegistry.AtomRegistry, registry).pipe(
