@@ -114,6 +114,31 @@ class Specs(unittest.TestCase):
         self.assertEqual(bad, [])
 
 
+class Faults(unittest.TestCase):
+    def warned(self, *items):
+        render.WARNINGS.clear()
+        render.check_spec({"id": "g3-m01-l01", "spec": {"worksheets": [{"items": list(items)}]}})
+        out = [w.split(": ", 1)[1] for w in render.WARNINGS]
+        render.WARNINGS.clear()
+        return out
+
+    def test_a_field_or_value_nothing_draws_is_a_warning(self):
+        faults = [({"kind": "clock", "hours": 3, "size": 1}, "clock has a field nothing draws: hours"),
+                  ({"kind": "number-line", "from": 0, "to": 5, "marks": [7]}, "number-line from 0 to 5 has no place for 7"),
+                  ({"kind": "shapes", "shapes": ["star"]}, "unknown shape star"),
+                  ({"kind": "coordinate", "size": 5, "points": [{"x": 6, "y": 1}]}, "the grid has no place for (6, 1)"),
+                  ({"kind": "bar-graph", "labels": ["a"], "values": [9], "max": 8}, "a bar is taller than the graph's 8"),
+                  ({"kind": "pie"}, "unknown visual kind pie")]
+        for visual, said in faults:
+            self.assertEqual(self.warned({"type": "problem", "text": "How many?", "visual": visual}), [said])
+        self.assertEqual(self.warned({"type": "problem", "text": "How many?", "picture": "cat"}), ["problem has a field nothing draws: picture"])
+
+    def test_words_that_point_at_a_drawing_need_one(self):
+        ask = {"type": "problem", "text": "What is this shape called?"}
+        self.assertEqual(len(self.warned(ask)), 1)
+        self.assertEqual(self.warned({**ask, "visual": {"kind": "shapes", "shapes": ["hexagon"]}}), [])
+
+
 class Pages(unittest.TestCase):
     def test_fresh_render_matches_the_committed_pdfs_and_draws_cleanly(self):
         stale, missing, long_, warnings = [], [], [], []

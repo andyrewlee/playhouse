@@ -13,6 +13,8 @@ python3 -I tools/worksheets/test_render.py             # the checks (also run by
 
 These need `reportlab`. Without it, put `uv run -q --no-project --with reportlab==5.0.0 python` in place of `python3`. The fonts are the project's own, in `packages/printables/assets/fonts`.
 
+`check_spec` in `render.py` reads each spec before it is drawn and warns about anything that would be left off the page: a field the drawing code doesn't read, a point or mark that falls outside the drawing, a name it doesn't know, or words such as "this shape" with nothing drawn. The checks fail on any warning. When you teach a drawing a new field, add it to `VISUAL_FIELDS` or `ITEM_FIELDS`.
+
 A file is rewritten only when its content changes, and reportlab runs in invariant mode, so a second run changes nothing. `test_render.py` fails while a committed PDF differs from a fresh render: after changing a spec, render that lesson and commit the PDF with it.
 
 ## The page matches the teacher's edition

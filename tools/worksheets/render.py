@@ -1379,6 +1379,135 @@ def v_card(c, v, x, top, w, h, g, color):
     draw_text(c, v.get("text"), x + 10, y, fs, w - 20)
 
 
+# ----------------------------------------------------------------------------------------------- what a spec may say
+# Every field the drawing code reads. A field that is not here would be left off the page without a word, so
+# check_spec warns about it, and test_render.py fails on any warning.
+SHAPE_NAMES = {"triangle", "square", "hexagon", "pentagon", "octagon", "circle", "half-circle", "quarter-circle", "rectangle",
+               "right-triangle", "rhombus", "parallelogram", "trapezoid", "quadrilateral", "cube", "rectangular-prism",
+               "cylinder", "cone", "sphere", "line", "ray", "segment", "point", "parallel", "perpendicular", "intersecting"}
+VISUAL_FIELDS = {
+    "number-line": "from to step labels label_every marks marks_above blank denominator rays",
+    "double-number-line": "top bottom title",
+    "box-plot": "from to step denominator labels label_every blank rows title plots",
+    "spinner": "size sections title pointer",
+    "figure": "width height shapes",
+    "fraction": "shape parts shaded count size width label_parts",
+    "array": "rows cols",
+    "grid": "rows cols cell cell_width cells shaded label edges",
+    "clock": "size hour minute",
+    "base-ten": "hundreds tens ones",
+    "table": "rows header size min_cell",
+    "bar-graph": "labels values max step title blank touching",
+    "picture-graph": "labels values each title blank",
+    "line-plot": "from to step denominator labels label_every xs title",
+    "shapes": "shapes size",
+    "coordinate": "size min points segments label_every x_label y_label x_step y_step x_start y_start hide_numbers",
+    "coins": "coins",
+    "ruler": "length unit marks object",
+    "card": "title text width",
+    "angle": "degrees arc",
+}
+VISUAL_FIELDS = {k: set(v.split()) for k, v in VISUAL_FIELDS.items()}
+FIGURE_PARTS = {"rect", "circle", "poly", "line", "text"}
+FIGURE_FIELDS = FIGURE_PARTS | {"at", "fill", "stroke", "width", "dash", "arrow", "size", "bold", "align"}
+ITEM_FIELDS = {
+    "problem": "text answer big lines box_width space work visual",
+    "write": "text lines visual",
+    "oral": "text big visual",
+    "choice": "text choices visual",
+    "info": "title text visual",
+    "equation": "text expression expressions box_width work visual",
+    "vertical": "text numbers op rows top bottom work visual",
+    "match": "text left right visual",
+    "passage": "section part numbered title figures",
+}
+ITEM_FIELDS = {k: {"type"} | set(v.split()) for k, v in ITEM_FIELDS.items()}
+# Words that point at a drawing on this page. "The graph" alone can be one the child draws, so it isn't here.
+POINTS_AT = re.compile(r"\b(this (shape|picture|graph|clock|map|diagram|array|number line|grid|triangle|rectangle|angle|chart|ruler|spinner)"
+                       r"|(picture|graph|clock|map|diagram|array|number line|grid|chart|table|shape|figure)s? (is |are )?(shown|below|above|here))\b", re.I)
+
+
+def spec_faults(v):
+    """What a visual says that would not reach the page."""
+    k = v.get("kind")
+    if k not in VISUAL_FIELDS:
+        return [f"unknown visual kind {k}"]
+    out = [f"{k} has a field nothing draws: {f}" for f in v if f not in VISUAL_FIELDS[k] | {"kind", "_code"}]
+    lo, hi = num(v.get("from"), 0), num(v.get("to"), 10)
+    if k in ("number-line", "line-plot", "box-plot"):
+        put = list(v.get("marks") or []) + list(v.get("xs") or []) + list(v.get("blank") if isinstance(v.get("blank"), list) else [])
+        put += [r.get("at") for r in v.get("rays") or []] + [p.get(f) for p in v.get("plots") or [] for f in ("min", "q1", "median", "q3", "max")]
+        out += [f"{k} from {s(lo)} to {s(hi)} has no place for {s(z)}" for z in put if z is None or not lo - 1e-9 <= num(z) <= hi + 1e-9]
+        if v.get("labels", "all") not in ("all", "ends", "wholes", "none"):
+            out.append(f"{k} labels {v['labels']!r} is not all, ends, wholes or none")
+    if k in ("bar-graph", "picture-graph"):
+        labels, values = v.get("labels") or [], v.get("values") or []
+        if len(labels) != len(values) and not v.get("blank"):
+            out.append(f"{k} has {len(labels)} labels and {len(values)} values")
+        if k == "bar-graph" and v.get("max") and any(num(z) > num(v["max"]) for z in values):
+            out.append(f"a bar is taller than the graph's {s(v['max'])}")
+    if k == "fraction":
+        if v.get("shape", "bar") not in ("bar", "circle"):
+            out.append(f"fraction shape {v['shape']!r} is not bar or circle")
+        if num(v.get("shaded")) > num(v.get("parts"), 1) * num(v.get("count"), 1):
+            out.append("a fraction shades more parts than it has")
+    if k == "grid":
+        r, c = int(num(v.get("rows"), 1)), int(num(v.get("cols"), 1))
+        out += [f"a {r} by {c} grid has no square {z}" for z in v.get("cells") or [] if not (0 <= z[0] < r and 0 <= z[1] < c)]
+        if num(v.get("shaded")) > r * c:
+            out.append(f"a {r} by {c} grid can't shade {s(v['shaded'])}")
+    if k == "clock" and (v.get("hour") is None) != (v.get("minute") is None):
+        out.append("a clock needs both hour and minute, or neither")
+    if k == "coins":
+        out += [f"unknown coin {z}" for z in v.get("coins") or [] if z not in ("penny", "nickel", "dime", "quarter", "dollar", "five", "ten")]
+    if k == "ruler" and v.get("unit", "in") not in ("in", "cm"):
+        out.append(f"ruler unit {v['unit']!r} is not in or cm")
+    if k == "shapes":
+        names = [z.get("name") if isinstance(z, dict) else z for z in v.get("shapes") or []]
+        out += [f"unknown shape {z}" for z in names if z not in SHAPE_NAMES]
+        out += [f"a shape has a field nothing draws: {f}" for z in v.get("shapes") or [] if isinstance(z, dict) for f in z if f not in ("name", "label")]
+    if k == "coordinate":
+        a, b = min(0, num(v.get("min"), 0)), num(v.get("size"), 10)
+        at = lambda z, ax: (num(z) - num(v.get(ax + "_start"), 0)) / (num(v.get(ax + "_step"), 1) or 1)
+        ends = [(p.get("x"), p.get("y")) for p in v.get("points") or []]
+        ends += [(z.get("x" + n), z.get("y" + n)) for z in v.get("segments") or [] for n in "12"]
+        out += [f"the grid has no place for ({s(x)}, {s(y)})" for x, y in ends
+                if x is None or y is None or not (a - 1e-9 <= at(x, "x") <= b + 1e-9 and a - 1e-9 <= at(y, "y") <= b + 1e-9)]
+    if k == "figure":
+        for z in v.get("shapes") or []:
+            out += [f"a figure's shape has a field nothing draws: {f}" for f in z if f not in FIGURE_FIELDS]
+            if not FIGURE_PARTS & set(z):
+                out.append(f"a figure's shape draws nothing: {z}")
+            for f in ("fill", "stroke"):
+                name = z.get(f)
+                if isinstance(name, str) and name not in FIGURE_FILLS and name not in ("none", "color", "soft") and not re.fullmatch(r"#[0-9a-fA-F]{6}", name):
+                    out.append(f"unknown figure color {name}")
+    return out
+
+
+def check_spec(L):
+    """Warn about anything in a lesson's worksheet that would be missing from the page."""
+    for ws in L["spec"].get("worksheets") or []:
+        items = [it for it in ws.get("items") or [] if isinstance(it, dict)]
+        drawn = any(it.get("visual") or it.get("figures") or it.get("type") == "passage" for it in items)
+        for i, it in enumerate(items):
+            here = f"{L['id']} item {i + 1}"
+            known = ITEM_FIELDS.get(it.get("type"))
+            for f in it if known else ():
+                if f not in known:
+                    warn(f"{here}: {it['type']} has a field nothing draws: {f}")
+            vis = it.get("visual")
+            seen = list(vis) if isinstance(vis, list) else [vis] if vis else []
+            for v in (it.get("figures") or {}).values():
+                seen += v if isinstance(v, list) else [v]
+            for v in seen:
+                for z in spec_faults(v) if isinstance(v, dict) else [f"a visual is not an object: {v!r}"]:
+                    warn(f"{here}: {z}")
+            said = POINTS_AT.search(s(it.get("text")))
+            if said and not drawn:
+                warn(f"{here}: says {said.group(0)!r}, and nothing is drawn on the page")
+
+
 # ----------------------------------------------------------------------------------------------- items -> blocks
 class Block:
     """One placed thing: `h` is its height, draw(c, x, top, w) draws it."""
@@ -2014,6 +2143,7 @@ def render_worksheet_pdf(L, path):
     wss = [w for w in (L["spec"].get("worksheets") or []) if isinstance(w, dict)]
     if not wss:
         return False
+    check_spec(L)
 
     def build(tmp):
         c = rl_canvas.Canvas(tmp, pagesize=letter, invariant=1, pageCompression=1)
