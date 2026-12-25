@@ -145,7 +145,7 @@ Your child draws a flowchart: an oval "Start", a box "Stand on p", a diamond "Is
 4. "What number added to −17 makes 0? What is it called?" **Answer:** 17, the additive inverse (opposite) of −17
 5. Bonus: "Without working it out, is −38 + 25 positive or negative? How do you know?" **Answer:** Negative, because −38 is farther from 0 than 25, so the move left from 0 is longer than the move right
 
-**Mastery:** 3 of 4 correct, with each answer explained as a start and a move on the number line.
+**Mastery:** 3 of 4 correct, with each answer explained as a start and a move on the number line. If not yet, walk it: stand on the first number, let the second one tell you which way to face, and count steps, not marks. Play Land on It for a few days and ask again.
 
 ## Hands-on activities
 

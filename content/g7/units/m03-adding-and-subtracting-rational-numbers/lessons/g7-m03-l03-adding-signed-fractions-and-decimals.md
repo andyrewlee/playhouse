@@ -153,7 +153,7 @@ Write this rule, which a pretend banking app uses to add two numbers: "If the si
 3. "What is 1 1/2 + (−2 3/4)?" **Answer:** −1 1/4
 4. "A diver is at −9.5 meters and rises 3.75 meters. Where is the diver, and what does that mean?" **Answer:** −5.75 meters: still 5.75 meters below the surface
 
-**Mastery:** 3 of 4 correct, with the sign predicted before working each one out.
+**Mastery:** 3 of 4 correct, with the sign predicted before working each one out. If not yet, round to whole numbers and say the sign first: −3 and 2 is below zero. Then work it out as money or scoops. Play Out of the Red this week and try again.
 
 ## Hands-on activities
 

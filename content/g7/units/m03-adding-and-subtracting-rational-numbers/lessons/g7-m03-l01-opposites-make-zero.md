@@ -144,7 +144,7 @@ Draw a box at the top of the page labeled `balloonCharge` with 0 inside, for a b
 3. "A pile has 8 + tiles and 3 − tiles. Remove the zero pairs. What is left?" **Answer:** 5 + tiles, so the pile is worth 5
 4. "Why does a hydrogen atom have a total charge of 0?" **Answer:** Its proton (+1) and electron (−1) are opposites: 1 + (−1) = 0
 
-**Mastery:** 3 of 4 correct, with each answer explained as opposites that are the same size and go in opposite directions.
+**Mastery:** 3 of 4 correct, with each answer explained as opposites that are the same size and go in opposite directions. If not yet, push one + tile and one − tile together at a time and say "zero", then count what's left. Ask of each pair, "Same size? Opposite ways?" Play Balloon Balance and ask again.
 
 ## Hands-on activities
 

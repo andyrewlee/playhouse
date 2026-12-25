@@ -157,7 +157,7 @@ Your child writes the error for each day as |guess − real|, then finds the tot
 3. "A freezer is at −18 °C and the kitchen is at 21 °C. How many degrees warmer is the kitchen?" **Answer:** 39 degrees, because |21 − (−18)| = 39
 4. "Why do we take the absolute value of the difference to find a distance?" **Answer:** p − q and q − p are opposites, so one of them may be negative; the absolute value gives the same positive distance either way
 
-**Mastery:** 3 of 4 correct, with each distance written as the absolute value of a difference.
+**Mastery:** 3 of 4 correct, with each distance written as the absolute value of a difference. If not yet, put a coin on each number on the tape measure and count the steps between. For −15 and −6, ask, "Are they on the same side of 0?" Then play Gap Grab.
 
 ## Hands-on activities
 

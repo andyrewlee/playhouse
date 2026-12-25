@@ -154,7 +154,7 @@ Agree on a key of +3. Your child encrypts the word MATH by adding 3 to each lett
 3. "What is −9 − 6?" **Answer:** −15 (−9 + (−6))
 4. "What is −1.5 − (−0.5)?" **Answer:** −1 (−1.5 + 0.5)
 
-**Mastery:** 3 of 4 correct, with each one rewritten as adding the opposite.
+**Mastery:** 3 of 4 correct, with each one rewritten as adding the opposite. If not yet, circle only the number after the minus sign. Copy the first number, write +, then the opposite of the circled one. Do three a day, play Minus Duel and check again.
 
 ## Hands-on activities
 

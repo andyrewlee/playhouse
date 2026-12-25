@@ -151,7 +151,7 @@ Write these 10 transactions on cards: +15, −8.25, +4, −15, +3.75, −6, +8.2
 3. "What is −3/5 + 4 − 2/5?" **Answer:** 3 ((−3/5 + (−2/5)) + 4 = −1 + 4)
 4. "Rewrite 7 − 15 so you can switch the order, then switch it. What is the value?" **Answer:** 7 + (−15) = −15 + 7 = −8
 
-**Mastery:** 3 of 4 correct, with each grouping explained.
+**Mastery:** 3 of 4 correct, with each grouping explained. If not yet, write each number with its own sign on a card and move whole cards to find pairs. In item 4, write 7 + (−15) before switching. Then play Zero Sweep.
 
 ## Hands-on activities
 
