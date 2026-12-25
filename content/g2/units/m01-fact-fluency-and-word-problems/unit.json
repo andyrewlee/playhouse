@@ -46,7 +46,7 @@
     {
       "id": "g2-m01-check-05",
       "prompt": "Say these one at a time, quickly: '9 + 6, 8 + 4, 6 + 7, 5 + 9, 8 + 8.'",
-      "lookFor": "15, 12, 13, 14, 16, each within about 3 seconds, without fingers or counting.",
+      "lookFor": "15, 12, 13, 14, 16, each started within about 3 seconds, without fingers or counting.",
       "ifNotYet": "Revisit g2-m01-l03. Put any slow fact in the Learning box and practice the box for 2 minutes a day for two weeks, then ask again.",
       "standards": ["2.OA.B.2"],
       "lessons": ["g2-m01-l03"]

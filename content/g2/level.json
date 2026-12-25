@@ -24,7 +24,7 @@
     {
       "id": "g2-ready-01",
       "prompt": "'Answer as fast as you can: 8 + 7, 14 - 6, 9 + 4, 17 - 8, 6 + 7, 11 - 5, 7 + 9, 13 - 4.'",
-      "lookFor": "15, 8, 13, 9, 13, 6, 16, 9, each in about 3 seconds, without counting on fingers one at a time. By the end of Grade 2, every sum of two one-digit numbers should be known by heart.",
+      "lookFor": "15, 8, 13, 9, 13, 6, 16, 9, each started within about 3 seconds, without counting on fingers one at a time. By the end of Grade 2, every sum of two one-digit numbers should be known by heart.",
       "ifNotYet": "Go back to the Grade 2 unit 'Fact fluency and word problems', lessons 1 and 3 (Doubles, near doubles and make a ten; Know your facts by heart). Play a fact game for 5 minutes a day, such as flipping two cards and saying the sum, and put the facts your child still counts on a short list to practice. Check these facts again in 2 weeks.",
       "standards": [
         "2.OA.B.2"
@@ -417,7 +417,7 @@
     {
       "id": "g2-ready-44",
       "prompt": "Write: because, been, could, does, friend, once, should, would, again, laugh. 'Read these words as fast as you can.'",
-      "lookFor": "Reads each word right, in about 3 seconds or less, without sounding it out.",
+      "lookFor": "Reads each word right, starting within about 3 seconds, without sounding it out.",
       "ifNotYet": "Go back to the unit 'Prefixes, suffixes and tricky words', lesson 6 (Tricky words for second grade). Put 5 tricky words on cards, read them each day, and swap a word out once it is quick for 3 days in a row.",
       "standards": [
         "RF.2.3.f"

@@ -19,7 +19,7 @@ Do the check after lesson 6, on a day when your child is rested. It takes about 
 2. **Missing change story (2.OA.A.1).** "Jada had 28 shells. She found some more. Now she has 34. How many did she find? Write an equation with a ? for the number you don't know." **Answer:** 6 (28 + ? = 34)
 3. **Think addition (2.OA.B.2).** "What is 15 - 7? Which adding fact helps?" **Answer:** 8, because 7 + 8 = 15
 4. **Compare, more means take away (2.OA.A.1).** "Sam has 32 marbles. Sam has 9 more marbles than Theo. How many marbles does Theo have?" **Answer:** 23 (32 - 9 = 23)
-5. **Sums from memory, quickly (2.OA.B.2).** "9 + 6, 8 + 4, 6 + 7, 5 + 9, 8 + 8." **Answer:** 15, 12, 13, 14, 16, each within about 3 seconds
+5. **Sums from memory, quickly (2.OA.B.2).** "9 + 6, 8 + 4, 6 + 7, 5 + 9, 8 + 8." **Answer:** 15, 12, 13, 14, 16, each started within about 3 seconds
 6. **Two-step story (2.OA.A.1).** "Leo had 15 grapes. He ate 7. Then his mom gave him 30 more. How many grapes does Leo have now?" **Answer:** 38 (15 - 7 = 8, 8 + 30 = 38)
 7. **Subtract in your head (2.OA.B.2).** "What is 16 - 9? Go back to ten or think addition, and tell me how." **Answer:** 7 (9 + 7 = 16)
 8. **Missing start story (2.OA.A.1).** "Some kids were in the pool. 7 got out. Now 34 kids are in the pool. How many kids were in the pool at first?" **Answer:** 41 (? - 7 = 34)
