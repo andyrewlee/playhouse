@@ -77,11 +77,11 @@ About 10 minutes.
 
 ### Step 4. Read: what do the lines say? (7 min)
 
-**Do:** Ask your child to point as they answer.
+**Do:** This text is harder than most, so read it twice. Ask your child to point as they answer. After the end, your child rereads the paragraph that begins "Economists continue to disagree" alone and says why the same numbers don't settle it.
 
-**Say:** "When were things worst? When did prices stop falling? What happened in 1938? What can't this graph tell us?"
+**Say:** "When were things worst? When did prices stop falling? What happened in 1938? What can't this graph tell us?" Later: "What does it mean that people can 'make their own prediction come true'?"
 
-**Your child:** 1933; 1934; joblessness jumped again; and who was out of work, or why.
+**Your child:** 1933; 1934; joblessness jumped again; and who was out of work, or why. The 1930s happened once, so nobody can see what they would have been like without the New Deal. If enough people expect a bank to fail and take out their money, it does fail.
 
 ### Step 5. Record: a headline and a doubt (8 min)
 
@@ -95,23 +95,23 @@ About 10 minutes.
 
 ### The Week Without Banks
 
-On the morning of Monday, March 6, 1933, you couldn't get your money. Nobody could. Every bank in the United States was shut, from the marble ones on Wall Street to the brick ones on Main Street, by order of the president. He had been in the job for less than two days.
+*Words to know: a deposit is money put into a bank; savings are money kept for later; credit is letting someone buy now and pay later; solvent means having enough to pay what you owe; a pension is money paid regularly to an older person; confidence is trust that things will go well; an economist studies how people make, sell and buy things.*
 
-It sounds like the worst thing he could have done. To see why he did it, you have to know what a bank does with your money. It doesn't keep it. It puts a little in the drawer and lends out the rest, so that somebody can build a barn or open a shop. On an ordinary day that works well, because not everybody wants their cash at once.
+On the morning of Monday, March 6, 1933, nobody in the United States could withdraw money from a bank. Every bank in the country had been closed by order of the president, Franklin Roosevelt, who had been in office for less than two days.
 
-But these weren't ordinary days. Over three years thousands of banks had failed, and people who had money in them had lost their savings. So whenever a rumor began, people ran to get their cash while there was some. Even a healthy bank can't pay everybody on the same afternoon. The fear of failure made banks fail. By early March the lines had reached the biggest banks in the country.
+This may sound like the most damaging thing he could have done. To understand why he did it, you have to know what a bank does with the money that people deposit. It does not store all of it. It keeps a small part available and lends out the rest, so that a farmer can build a barn or a family can open a shop. Under ordinary conditions this arrangement is useful to everyone, because it is very unlikely that all the depositors will want their cash at the same time.
 
-Franklin Roosevelt closed them all to stop the lines. For a week people got by. Shops let customers buy on credit. In Boston, police were posted at the doors to explain, and a newspaper said that many people "thought it was a great joke" that they couldn't get in. Others weren't laughing. It's hard to feed a family with a paycheck that no one will cash.
+Conditions were not ordinary. During the previous three years thousands of banks had failed, and many people had lost their savings. As a result, whenever there was a rumor that a bank was in trouble, depositors hurried to withdraw their money while some was left. For each person this was a sensible decision. When everyone made it at once, it was disastrous, since even a solvent bank cannot repay all of its depositors in a single afternoon. The fear of failure made banks fail. By early March the panic had reached the largest banks in the country.
 
-Meanwhile government men went through the banks' books to see which were sound. Congress passed an emergency law. Then on Sunday evening, March 12, the president did something new. He talked to the country by radio, in a plain voice, about banking. He explained how a bank works, and what had gone wrong, and which banks would open the next day. "I can assure you," he said, "that it is safer to keep your money in a reopened bank than under the mattress."
+Roosevelt closed the banks in order to interrupt this cycle. For a week people managed without them. Shops sold goods on credit, and a Boston newspaper reported that many people "thought it was a great joke" that they could not get in. For others it was no joke, because a family cannot buy food with a paycheck that nobody will cash. Meanwhile, government officials examined the banks' records to determine which were sound, and Congress passed an emergency law.
 
-Nobody knew if it would work. On Monday morning there were lines again. But this time people were putting money back.
+On Sunday evening, March 12, the president spoke to the country by radio. In plain language he explained how a bank works, what had gone wrong, and which banks would reopen the next day. "I can assure you," he said, "that it is safer to keep your money in a reopened bank than under the mattress." On Monday morning lines formed outside the banks again, but this time people were returning their money. Much had been done that week, but the most important change was in confidence, and for a bank confidence is almost as important as cash.
 
-That week is one of the clearest successes of the New Deal. Other parts are harder to judge. Millions of people got work building schools, bridges and parks. The Social Security Act of 1935 gave pensions to older people. A new law protected the right to join a union. But those laws left out farm workers and household workers, which meant that a great many Black Americans and Mexican Americans got nothing from them. And unemployment was still high in 1938, five years on.
+That week is among the clearest successes of the New Deal, the name given to Roosevelt's programs. Other parts are harder to evaluate. Millions of people were employed to build schools, bridges and parks. The Social Security Act of 1935 established pensions for older people, and another law protected the right to join a union. Both, however, excluded farm workers and household workers, which meant that a great many Black Americans and Mexican Americans received nothing from them. In 1938, moreover, five years after the banks reopened, unemployment was still high.
 
-Some economists say the programs were too small, and that huge spending on the war finished the job. Others say that some of them got in the way, by keeping prices and wages from adjusting. Others point to changes in the supply of money. They have been going over the same numbers for ninety years.
+Economists continue to disagree about the reasons. Some argue that the programs were too small, and that the economy recovered fully only when the government spent far larger sums on the Second World War. Others argue that certain programs delayed the recovery by preventing prices and wages from adjusting. Still others emphasize changes in the supply of money. All of them have access to the same statistics. The difficulty is that the 1930s happened only once. Nobody can run the decade again without the New Deal and compare the two results, so each explanation depends partly on a judgment about what would otherwise have occurred.
 
-What no one disputes is what Roosevelt saw that March. An economy is made of numbers, but it runs on what people believe will happen tomorrow.
+There is wider agreement about what the banking crisis demonstrated. An economy can be described in numbers, but it depends on what people expect. If enough people believe that a bank will fail, they can make their own prediction come true. The reverse is also possible, as the lines on that Monday morning showed.
 
 ## Day 2: Read and explain
 

@@ -93,25 +93,25 @@ About 10 minutes.
 
 ### Six Inches
 
-An ordinary curb is about six inches high. You've stepped off thousands of them without a thought. To a person in a wheelchair, one disability activist said, six inches "might as well be Mount Everest."
+*Words to know: accessible means easy for everyone to reach or use; a policy is a plan or rule that a group agrees to follow; to advocate is to speak up for something; unanimous means that everyone agrees; discrimination is treating people unfairly because of who they are; unintended means not planned; to implement is to put a plan into action.*
 
-In 1945 a lot of people in Battle Creek, Michigan, were finding that out. There was an army hospital in the town for soldiers who had lost arms or legs in the war. They wanted to go downtown, to see a movie or buy a sandwich. The curbs stopped them. So the city cut slopes into the corners. In nearby Kalamazoo a lawyer named Jack Fisher, who had been hurt in the war himself, asked his city to do it too, and it put in ramps downtown. It was a good idea. It worked. And for twenty-five years, hardly anybody else copied it.
+An ordinary curb is about six inches high, and most people step off one without noticing it. For a person in a wheelchair, one disability activist said, six inches "might as well be Mount Everest."
 
-A good idea isn't a policy. Somebody has to push.
+In 1945 this had become obvious in Battle Creek, Michigan, where an army hospital was treating soldiers who had lost arms or legs in the war. When they tried to go downtown, the curbs stopped them, so the city cut slopes into the corners. In nearby Kalamazoo a lawyer named Jack Fisher, who had been injured in the war himself, persuaded his own city to install ramps as well. The solution was inexpensive and effective. Yet for the next twenty-five years hardly any other city adopted it. A good idea does not become a policy merely because it works. Someone has to advocate for it, and someone with authority has to agree.
 
-In Berkeley, California, in the late 1960s, a group of students who used wheelchairs called themselves the Rolling Quads. One was Ed Roberts, who had been paralyzed by polio at fourteen. The university had once turned him away because it didn't know where to put him. When powered wheelchairs came along, he could go where he liked, as far as the next curb.
+In the late 1960s, a group of students in Berkeley, California, who used wheelchairs called themselves the Rolling Quads. Among them was Ed Roberts, who had been paralyzed by polio at the age of fourteen. The university had at first refused to admit him because it did not know where he could live. Powered wheelchairs allowed the students to travel independently, but only as far as the next curb.
 
-There are stories that the Rolling Quads went out at night with sledgehammers and smashed the curbs. People who were there say that the stories have grown. A few helpers did mix some concrete in the dark. But mostly they did something that makes a much duller movie. They went to a meeting.
+According to a popular story, the Rolling Quads went out at night and smashed the curbs with sledgehammers. People who were there say that the story has been exaggerated, although a few helpers did pour some concrete in the dark. What actually changed the city was less dramatic. On September 28, 1971, the students and their supporters attended a meeting of the Berkeley city council and argued for ramps. The council voted unanimously that streets and sidewalks in the main shopping areas should be made accessible, and that curb cuts should be built immediately at fifteen corners. The decision then had to be implemented, which required maps, budgets and construction workers.
 
-On September 28, 1971, they and their friends came to the Berkeley city council and argued for ramps. The council voted that streets and sidewalks in the main shopping areas should be built so that disabled people could get around, and that curb cuts should be made right away at fifteen corners. The vote was unanimous. After that came maps, budgets, and people pouring concrete.
+Extending the policy to the whole country took nearly twenty more years. A federal law passed in 1973 prohibited discrimination in programs that received federal money, but years of protest were needed before the rules that would enforce it were signed. The Americans with Disabilities Act of 1990 went considerably further.
 
-It took nearly twenty more years to reach the whole country. A law in 1973 banned discrimination in anything that got federal money, but it needed years of protest before its rules were signed. In 1990 the Americans with Disabilities Act went much further.
+Then something happened that no one had put in the plan. Once the ramps existed, everybody used them, including parents with strollers, travelers with suitcases, and skateboarders. A change designed for a small group had turned out to benefit almost everyone, a result that is now known as the curb cut effect.
 
-Then something happened that no one had put in the plan. Once the ramps were there, everybody used them. Parents pushed strollers up them. Travelers pulled suitcases. Skateboarders were delighted. A change made for a few turned out to help almost everyone, and people now call that the curb cut effect.
+There was a second unintended consequence, and it was harmful. Some blind people had depended on the curb. When they felt its edge with a cane or a foot, they knew where the sidewalk ended and the street began. Without that edge, a person could walk into traffic without realizing it. The remedy that was eventually adopted was a patch of small raised bumps that can be felt through a shoe or with a cane. Even this took years of argument, in which blind people themselves did not all agree.
 
-There was a problem as well. Some blind people had been using the curb. With a cane or a foot, the edge told them, *The street begins here.* Take the edge away, and a person could walk into traffic without knowing it. The fix took years of argument, and blind people didn't all agree about it: patches of small raised bumps that you can feel through a shoe or with a cane. You've probably walked over them and wondered what they were for.
+It would be easy to conclude that the people who demanded ramps had been careless, or that those who objected were being difficult. Neither conclusion is fair. Each group understood something from its own daily experience that the other did not. The students knew what a curb prevented, and blind pedestrians knew what it provided. No amount of good intention could have supplied the missing information. It had to come from the people who had it.
 
-So the story doesn't end with a victory. It ends with a repair. The people who made the ramps weren't careless, and the blind people who spoke up weren't being difficult. Each knew something that the others didn't. A good policy gets made by people who keep listening after they've won.
+For this reason a policy should not be judged only by its purpose, or only on the day it is adopted. It has to be examined after it has been put into practice, when its real consequences can be observed, and somebody has to be willing to repair it. The history of the curb ramp ends not with a victory but with a correction, and that may be the most useful part of it.
 
 ## Day 2: Read and explain
 
@@ -125,11 +125,11 @@ So the story doesn't end with a victory. It ends with a repair. The people who m
 
 ### Step 2. Read: Six Inches (13 min)
 
-**Do:** Read together. Stop after "Then something happened that no one had put in the plan."
+**Do:** This text is harder than most, so read it twice. Read together. Stop after "Then something happened that no one had put in the plan." After the end, your child rereads the paragraph that begins "It would be easy to conclude" alone and says what each group knew that the other didn't.
 
-**Say:** "What do you think it was? Good or bad?"
+**Say:** "What do you think it was? Good or bad?" Later: "Why does the text say a policy shouldn't be judged only on the day it is adopted?"
 
-**Your child:** Guesses strollers from Day 1. Ask for one more, a bad one.
+**Your child:** Guesses strollers from Day 1. Ask for one more, a bad one. The students knew what a curb stopped, and blind people knew what it told them. On the first day you can see only what a rule is meant to do. What it really does shows later, and then someone has to fix it.
 
 ### Step 3. Trace: the life of a policy (11 min)
 

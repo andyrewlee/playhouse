@@ -91,25 +91,23 @@ About 10 minutes.
 
 ### The President and the Steel Mills
 
-On the night of April 8, 1952, President Harry Truman told the country that the government was taking over its steel mills.
+*Words to know: to seize is to take by force or by order; an emergency is a sudden danger that needs action at once; an attorney is a lawyer; a statute is a written law passed by lawmakers; to dissent is to disagree officially; authority is the right to give orders; to restrain is to hold back.*
 
-He had a reason. American soldiers were fighting in Korea, and wars use steel: for tanks, ships, shells and trucks. The steelworkers' union and the steel companies had been arguing for months about pay, and a strike was hours away. If the mills went cold, Truman believed, soldiers would be put in danger. So he ordered his secretary of commerce, Charles Sawyer, to take charge. The workers would keep working. The companies' own managers would run the mills for the government.
+On the night of April 8, 1952, President Harry Truman informed the country that the government was taking control of its steel mills.
 
-Truman could have done it another way. In 1947, Congress had passed a law that let a president ask a court to delay a strike for 80 days. While writing that law, Congress had thought about letting presidents seize factories to end strikes, and had decided against it. Truman had vetoed that law, and Congress had passed it over his veto. Now he went around it.
+He believed that he had a compelling reason. American soldiers were fighting in Korea, and the army depended on steel for tanks, ships, shells and trucks. For months the steelworkers' union and the steel companies had been unable to agree about pay, and a strike was only hours away. Truman was convinced that an interruption in production would put soldiers in danger. He therefore ordered his secretary of commerce, Charles Sawyer, to take charge of the mills. The workers would continue to work, and the companies' own managers would operate the mills on behalf of the government.
 
-The companies didn't send guards. They sent lawyers. Within half an hour of the speech, their attorneys were at a judge's house.
+A legal alternative was available to him. Under a statute passed in 1947, a president could ask a court to delay a strike for 80 days. While Congress was writing that law, it had considered allowing presidents to seize factories in order to end strikes, and it had rejected the idea. Truman had vetoed the law, and Congress had passed it over his veto. Now, instead of using it, he went around it. That history would prove important, because it meant that Congress had not simply forgotten to give the president this power. It had deliberately declined to do so.
 
-The case moved to the Supreme Court in weeks instead of the usual months or years. The companies said that only Congress could have given the president this power, and it hadn't. The government's lawyers said that a president must be able to act in an emergency, and that he commands the armed forces. Both arguments were serious. If a president must wait for Congress, a crisis may not wait with him. But if saying "emergency" is enough to take private property, what else would it be enough for?
+The companies responded with lawyers. Within half an hour of the president's speech, their attorneys were at a judge's house, and the case reached the Supreme Court in weeks rather than the usual months or years. The companies argued that only Congress could have authorized the seizure, and that it had not. The government's lawyers replied that a president must be able to act in an emergency, and that the Constitution makes him commander of the armed forces. Neither argument was foolish. If a president always has to wait for Congress, a crisis may become a catastrophe in the meantime. But if declaring an emergency is enough to justify taking private property, it is difficult to say what it would not justify, particularly since the president would be the one to decide when an emergency existed.
 
-On June 2 the Court decided, six to three, against the president. Justice Hugo Black's opinion began from a short rule. The president's power "must stem either from an act of Congress or from the Constitution itself." He could find neither one. To command an army was not to command a steel company. Taking property to settle a strike was the kind of thing that lawmakers decide. The founders, he wrote, "entrusted the law making power to the Congress alone in both good and bad times."
+On June 2 the Court decided against the president, by six votes to three. Justice Hugo Black's opinion rested on a simple principle: the president's power "must stem either from an act of Congress or from the Constitution itself." Black could find neither. Commanding an army, he reasoned, did not include commanding the nation's steel companies, and deciding whether property may be taken to settle a strike was a matter for lawmakers. The founders had "entrusted the law making power to the Congress alone in both good and bad times." Three justices dissented. They emphasized the danger that the country faced and pointed out that earlier presidents had acted first in a crisis.
 
-Three justices disagreed. Look at the danger, they said, and at how often earlier presidents had acted first.
+What happened next is easily overlooked, because it was so quiet. Truman was astonished by the decision and continued to believe that it was mistaken. He commanded an army, and the Court commanded nothing. It had no means of forcing him to obey. He returned the mills at once.
 
-Then came the part that is easy to miss. Truman was stunned by the ruling. He commanded an army. The Court had none. He gave the mills back at once.
+The strike then began, and it lasted 53 days. Nobody gained everything they had wanted. The workers won much of what they had asked for, but only after weeks without wages. The companies recovered their mills and had to endure a strike. Truman never received the power he had claimed.
 
-The strike began, and it lasted 53 days. Truman went on believing he had been right, and Congress still didn't give him the power he wanted. Nobody in this story got everything. The workers won much of what they had asked for, but only after weeks without pay. The companies got their mills back, and a strike with them.
-
-Madison had written that government must be made to "control itself". He didn't mean that leaders would be modest. He meant that when one of them reached too far, somebody else would have both the right and a reason to say no, and that the first one would have to stop.
+Madison had written that a government must be obliged to "control itself". He was not predicting that leaders would be modest. On the contrary, he assumed that they would be ambitious, and he wanted a system in which each branch had both the authority and a motive to restrain the others. The steel case shows that system at work. It also shows what the system cannot supply for itself. A court's decision is only words on paper unless those who hold power, and the public that watches them, accept that the law applies to everyone.
 
 ## Day 2: Read and explain
 
@@ -123,11 +121,11 @@ Madison had written that government must be made to "control itself". He didn't 
 
 ### Step 2. Read: The President and the Steel Mills (15 min)
 
-**Do:** Read together. Stop before "On June 2 the Court decided".
+**Do:** This text is harder than most, so read it twice. Read together. Stop before "On June 2 the Court decided". After the end, your child rereads the paragraph that begins "What happened next is easily overlooked" alone and says why it matters that Truman obeyed.
 
-**Say:** "You're a justice. How do you vote, and which argument worries you most?"
+**Say:** "You're a justice. How do you vote, and which argument worries you most?" Later: "Congress had thought about giving presidents this power and said no. Why did that make Truman's case weaker?" "What can't the system 'supply for itself'?"
 
-**Your child:** Commits to a side. Write the vote and the reason, then read on.
+**Your child:** Commits to a side. Write the vote and the reason, then read on. Congress hadn't forgotten; it had decided against it. The Court has no army, so its ruling works only if leaders and the public accept that the law binds everyone. That is what the system can't supply.
 
 ### Step 3. Connect: four big ideas (10 min)
 

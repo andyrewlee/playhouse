@@ -83,25 +83,25 @@ Explain that *Negro* was the respectful word at the time, and that we don't use 
 
 ### Fifty Thousand Leaflets
 
-Jo Ann Robinson had been waiting for this night, and she was ready.
+*Words to know: segregation is separating people by race; a boycott is refusing to buy or use something in order to bring about change; a leaflet is a printed sheet handed out to people; to humiliate is to make someone feel ashamed; to draft is to write a first version; a network is a group of people who are connected and can act together; spontaneous means happening without being planned.*
 
-She taught English at Alabama State College, in Montgomery. She was also president of the Women's Political Council, a group of Black women, many of them teachers. For years they had been writing to the city about the buses. Black riders paid at the front, then had to get off and go in by the back door. They stood over empty seats that were kept for white riders. They were shouted at. In May 1954 Robinson warned the mayor in a letter that plans were being made to ride less, "or not at all, on our buses." The mayor didn't act.
+When Rosa Parks was arrested in Montgomery, Alabama, on Thursday, December 1, 1955, Jo Ann Robinson had been preparing for such a moment for years.
 
-In March 1955 the police pulled a fifteen-year-old girl, Claudette Colvin, off a bus because she wouldn't give up her seat. The council thought about calling the boycott then. Its leaders weren't sure that the city's Black community would stand together behind the case, and they let it pass. It can't have been easy for Colvin to watch.
+Robinson taught English at Alabama State College and was president of the Women's Political Council, an organization of Black women, many of them teachers. The council had complained repeatedly to the city about its buses. Black passengers paid at the front and then had to get off and enter again by the back door. They were required to stand beside empty seats that were reserved for white passengers, and drivers shouted at them. In May 1954 Robinson had warned the mayor, in a letter, that plans were being made to ride less, "or not at all, on our buses." He did not act.
 
-On Thursday, December 1, Rosa Parks was arrested. That night the phone rang at Robinson's home. A few hours later she had drafted a leaflet. She called a colleague, John Cannon, who could get into the room where the college kept its copying machine. He'd been humiliated on the buses himself. He said yes.
+An earlier opportunity had already come and gone. In March 1955 the police removed a fifteen-year-old girl, Claudette Colvin, from a bus because she refused to give up her seat. The council considered calling a boycott then. Its leaders were uncertain, however, whether the city's Black community would unite behind the case, and they let it pass. The decision may have been wise as strategy, but it is reasonable to ask what it cost Colvin to be told, in effect, that her case was not the right one.
 
-They met in the middle of the night with two of her students. They fitted three messages on each page and cranked out page after page. It was a state college, and the machine and the paper belonged to the state of Alabama. If anyone found out, she could lose her job. While the city slept they cut the pages, tied them in bundles and planned the routes.
+On the night of Parks's arrest, Robinson drafted a leaflet that called on people to stay off the buses. She telephoned a colleague, John Cannon, who had access to the college's copying machine and who had been humiliated on the buses himself. In the middle of the night they met two of her students there. They printed three messages on each page, cut the pages, tied them in bundles and planned the delivery routes. All of this involved a serious risk. The college, the machine and the paper belonged to the state of Alabama, and if the group had been discovered, Robinson could have lost her position.
 
-She taught her eight o'clock class. Then she and the students drove across the city. At schools, shops, barbershops and factories, someone was waiting at the door to take a bundle. The council had worked out long before who that would be. By that evening, tens of thousands of people knew.
+After teaching her eight o'clock class, she drove across the city with the students. At schools, shops and factories, someone was waiting at the door to receive a bundle, because the council had decided long before who those people would be. By that evening tens of thousands of people had been informed.
 
-On Monday morning the buses rolled through the Black neighborhoods almost empty. About nine riders in ten had stayed off. That night a crowd filled a church and the streets around it, and voted to keep going. They elected a young minister to lead them. His name was Martin Luther King Jr., and he was twenty-six.
+On Monday morning about nine out of ten of the usual Black passengers stayed off the buses. That night a crowd that filled a church and the surrounding streets voted to continue. They chose as their leader a minister who was twenty-six years old, Martin Luther King Jr.
 
-They kept going for more than a year. They walked in the rain. They were threatened, fined and arrested. Four women, one of them Claudette Colvin, went to federal court to say that the bus laws broke the Constitution. They won, and the Supreme Court agreed. On December 21, 1956, Black riders got on at the front and sat where they liked.
+The boycott lasted for more than a year. The people who took part walked in the rain, and they were threatened, fined and arrested. At the same time, four women, one of whom was Claudette Colvin, challenged the bus laws in federal court. The two methods put pressure on different targets. The boycott cost the bus company money, while the lawsuit required judges to decide whether segregation on the buses was permitted by the Constitution. The women won, and the Supreme Court upheld the decision. On December 21, 1956, Black passengers entered at the front and sat where they chose.
 
-Robinson was careful to stay out of the photographs. She had a job to protect, and the college to think of. So for years most people who told the story left her out. She finally told it herself, in a book, when she was in her seventies.
+Robinson took care to stay out of the photographs, in order to protect her job and the college. This was prudent, but it had a lasting consequence. Later writers relied on the pictures and the famous names, and for years most of them left her out. She finally told the story herself, in a book published when she was in her seventies.
 
-You'll often hear that one woman sat down and started a movement. She did a brave thing. But it became a movement because, when she did, somebody already had a list.
+The boycott is often described as if it had been spontaneous: one woman was tired, she remained in her seat, and a movement began. That version is appealing because it is simple, and it does give Parks credit for courage. But it makes the result look like an accident, and it hides the skill of the people who produced it. Parks's arrest was the occasion for the boycott. What turned an arrest into a movement was a network of people who had already written the letters, chosen the routes and agreed on who would be standing at each door.
 
 ## Day 2: Read and explain
 
@@ -115,11 +115,11 @@ You'll often hear that one woman sat down and started a movement. She did a brav
 
 ### Step 2. Read: Fifty Thousand Leaflets (13 min)
 
-**Do:** Read together. Stop after "They let it pass."
+**Do:** This text is harder than most, so read it twice. Read together. Stop after "and they let it pass." After the end, your child rereads the paragraph that begins "The boycott is often described" alone and says what is wrong with the simple version.
 
-**Say:** "Was that a wise choice, an unfair one, or both? What would you have said to Claudette Colvin?"
+**Say:** "Was that a wise choice, an unfair one, or both? What would you have said to Claudette Colvin?" Later: "How did the boycott and the lawsuit push different people?" "Why did Robinson's own caution help to hide her from history?"
 
-**Your child:** May be angry for her. That's a fair response. "What were the leaders afraid of?"
+**Your child:** May be angry for her. That's a fair response. "What were the leaders afraid of?" The simple version makes a planned success look like luck. The boycott cost the company money, and the lawsuit made judges decide. Later writers used the photographs, and she had stayed out of them.
 
 ### Step 3. Compare: then and later (13 min)
 

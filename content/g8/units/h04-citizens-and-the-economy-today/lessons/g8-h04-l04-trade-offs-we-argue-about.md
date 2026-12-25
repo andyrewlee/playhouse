@@ -92,25 +92,23 @@ About 12 minutes.
 
 ### The Trouble with Washing Machines
 
-Nobody writes songs about washing machines. But if you want to see what people mean when they argue about trade, there's hardly a better place to look.
+*Words to know: a tariff is a tax on goods from other countries; an import is something bought from another country; domestic means inside one's own country; a commission is a group chosen to study a question; to estimate is to work out a number that is close but not exact; a criterion is a standard used to judge something; a subsidy is money a government gives to help a business or group.*
 
-For years American companies that made washers had complained about cheap ones from abroad. When the government put a tariff on machines from one country, the foreign companies moved their factories to another. In 2017 a government commission studied it and found that the flood of imports was seriously harming the makers at home. In early 2018 a new tariff began, and this time it covered almost every country at once.
+Few products seem less exciting than washing machines. For anyone who wants to understand why people argue about trade, however, there is hardly a better example.
 
-Say that you worked in a washer factory in Ohio. You'd have been glad. You had watched other plants close. When one goes, it's not only the workers who suffer. The diner loses its lunch crowd. The school loses families. People don't just pick up and become computer programmers. A country that can't make things, you might add, is in trouble when there's a war or a shortage and the ships stop coming.
+For years, American companies that made washers had complained about inexpensive machines from abroad. When the government placed a tariff on washers from one country, the foreign companies moved their production to another. In 2017 a government commission concluded that the increase in imports was seriously harming domestic manufacturers. In early 2018 a new tariff took effect, and this time it covered almost every country at once.
 
-And some of it worked. Two foreign companies made washers in new American plants. People were hired.
+Consider the policy first from the position of a worker in an Ohio washer factory. You have watched other plants close, and you know that the damage does not stop at the factory gate. The restaurant loses its customers, the school loses families, and workers in their fifties cannot easily begin new careers. You might add that a country that no longer manufactures things is vulnerable if a war or a shortage interrupts its supplies. From this position the tariff looks like protection that should have come sooner. To some extent, moreover, it achieved its aim. Two foreign companies made washers in new American plants, and people were hired.
 
-Now say that you're a parent in Arizona with four children and a broken washer. Nobody asked you. The new one costs about eighty-six dollars more than it would have. You need a dryer as well, and that's gone up too, by about ninety-two dollars, though there's no tariff on dryers. Shops like to sell the two as a matching pair at a matching price.
+Now consider it from the position of a parent in Arizona who has four children and a broken washer. The replacement costs about eighty-six dollars more than it would have without the tariff. A new dryer costs about ninety-two dollars more, although there is no tariff on dryers. Because the two machines are usually sold as a pair, at matching prices, stores raised the price of both. Nobody consulted this parent, and nothing on the receipt explains the increase.
 
-Three economists added it all up. They estimated that buyers paid an extra one and a half billion dollars in a year. For that, the country gained around 1,800 jobs. They put the cost at about $815,000 for each job, many times what any of the workers earned. You could have sent every one of them a very large check and had money left over.
+Three economists attempted to measure the whole effect. They estimated that buyers paid an additional one and a half billion dollars in a single year, and that the country gained around 1,800 jobs. That amounts to about $815,000 for each job, many times what any of the workers earned. For that sum, the government could have paid every one of those workers a very generous salary and still had money left over.
 
-So that settles it? Not quite. If you think that the point of trade is to get good things cheaply, the numbers are damning. If you think that a country should keep the skills and factories it may need one day, or that a town is worth more than its price tag, you may say that some extra cost is fair. You may also say that this was the wrong tariff, not that all tariffs are wrong. Someone else may say that it would be better to help the workers directly. All of these people can read the same study.
+Does this settle the argument? It does not, because the study answers one kind of question and the argument includes another. How much the tariff cost and how many jobs it created are questions of fact, and evidence can answer them, at least approximately. Whether the result was worth the cost depends on the criteria that a person applies. Someone who believes that the main purpose of trade is to provide good products cheaply will find the numbers damning. Someone who believes that a country should preserve certain skills and factories, or that the survival of a town has a value that no price can express, may accept a considerable cost. A third person may agree with the goal but reject the method, and argue that a subsidy or direct help for the workers would achieve more for less. All three can accept every figure in the study.
 
-Notice what the study did do. It took away the easy answers. Nobody who has read it can say that the tariff cost nothing. Nobody can say that it created no jobs.
+This does not mean that the study is useless, or that one opinion is as good as another. The evidence eliminates the easy answers. Nobody who has read it can honestly claim that the tariff cost buyers nothing, and nobody can claim that it created no jobs. It also has limits. It examined one tariff, on one product, at one time, so it cannot prove that all tariffs are mistaken or that all of them are wise.
 
-There's one more question, and it's the one people forget. Who should decide? The factory workers? The parents with laundry? Experts on a commission? A president? Congress, which speaks for all of them, slowly and noisily?
-
-You'll be asked to help answer questions like this one for the rest of your life. You don't have to be an economist. You have to be willing to ask, every time, who gains, who pays, and who isn't in the room.
+A final question is often forgotten: who should make such a decision? The possibilities include the workers, the buyers, a commission of experts, the president, and Congress, which represents all of these people, slowly and noisily. Each would bring different knowledge and different interests. As a citizen you will be asked to judge questions of this kind for the rest of your life. You do not have to be an economist to do it responsibly. You do have to ask, every time, who gains, who pays, and who has not been heard.
 
 ## Day 2: Read and explain
 
@@ -124,11 +122,11 @@ You'll be asked to help answer questions like this one for the rest of your life
 
 ### Step 2. Read: The Trouble with Washing Machines (12 min)
 
-**Do:** Read together. Stop after "had money left over."
+**Do:** This text is harder than most, so read it twice. Read together. Stop after "had money left over." After the end, your child rereads the paragraph that begins "Does this settle the argument?" alone and sorts its questions into two kinds.
 
-**Say:** "Has the author made up your mind? What hasn't been said yet?"
+**Say:** "Has the author made up your mind? What hasn't been said yet?" Later: "Three people accept every number and still disagree. How can that be?"
 
-**Your child:** Leans against the tariff at this point. Read on, then ask whether the lean has changed.
+**Your child:** Leans against the tariff at this point. Read on, then ask whether the lean has changed. How much it cost and how many jobs it made are questions of fact. Whether it was worth it depends on what you think trade is for. People who agree on the facts can still weigh them differently.
 
 ### Step 3. Weigh and decide: a higher minimum wage (14 min)
 

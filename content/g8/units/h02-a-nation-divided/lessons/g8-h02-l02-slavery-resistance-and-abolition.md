@@ -89,25 +89,25 @@ About 10 minutes.
 
 ### Nearly Seven Years
 
-Harriet Jacobs could sew, and she could read, because a woman who had owned her as a child had taught her. When that woman died, Harriet was left in a will, like a chair. She was sent to the house of Dr. James Norcom, a well-known doctor in Edenton, North Carolina.
+*Words to know: a narrative is a story, true or made up; an advertisement here is a public notice in a newspaper; provocation is something done to make a person angry; to conceal is to hide; an editor prepares someone else's writing to be printed; fiction is writing about invented people and events; credible means able to be believed.*
 
-As she grew up, he wouldn't leave her alone. He was her enslaver, and no law protected her from him. When she had two children, he threatened to send them to a plantation. She came to believe that if she disappeared, he would lose interest in keeping them and might sell them to someone kinder. So in 1835 she ran. She didn't go far. Family and friends hid her, and then she climbed into a space above a storeroom at her grandmother's house.
+Harriet Jacobs learned to read and to sew as a child, from the woman who owned her. When that woman died, Harriet was passed on in a will, as if she had been a piece of furniture, and was sent to the household of Dr. James Norcom, a well-known physician in Edenton, North Carolina.
 
-It was nine feet long, seven feet wide, and three feet high at its tallest. It had no window. In summer it baked, and in winter it froze. With a small hand tool that had been left there, she bored holes in the wall, and then she could see the street, and her children in it. Nobody had told them she was there.
+As she grew older, Norcom pursued her relentlessly. He was her enslaver, and no law protected her from him. After she had two children, he threatened to send them to a plantation. Jacobs came to believe that if she disappeared, he would lose his reason for keeping the children and might sell them to somebody kinder. In 1835, therefore, she ran away, but she did not go far. After relatives and friends had hidden her for a time, she climbed into a space above a storeroom at her grandmother's house.
 
-Norcom put his advertisement in the newspaper and traveled to New York to look for her. She helped to fool him. She wrote letters, and friends carried them north and mailed them from there. All the while she was within a short walk of his house.
+It was nine feet long, seven feet wide, and three feet high at its tallest point. It had no window, and it was stifling in summer and freezing in winter. With a small hand tool that had been left there, she bored holes in the wall, through which she could see the street and sometimes her own children, who had not been told that she was there. Norcom published an advertisement for her capture and traveled as far as New York to search for her. Jacobs encouraged his mistake by writing letters that friends carried north and mailed from there. In reality she was within a short walk of his house.
 
-She stayed for nearly seven years. In 1842 she escaped by ship to the North, and in time her children joined her. Norcom's family went on hunting her for ten years more, until a friend paid them to give up their claim. Jacobs was grateful, and angry. She had not wanted to be bought.
+She remained in that space for nearly seven years. In 1842 she escaped by ship to the North, where her children eventually joined her. Norcom's family continued to pursue her for another ten years, until a friend paid them to surrender their claim. Jacobs was grateful, but she was also angry, because she had not wished to be bought.
 
-She decided to write it all down. It took her years, working at night after her job as a nursemaid. The book came out in 1861 under another name. A white abolitionist, Lydia Maria Child, had edited it.
+She resolved to write an account of her life, and she worked on it at night, after her duties as a nursemaid. It was published in 1861 under an invented name, with the assistance of a white abolitionist, Lydia Maria Child, who acted as editor. The names of people and places in the book had been changed as well.
 
-Then something happened that tells us a good deal about how history gets made. People stopped believing it. The book was too well written, some said. It read like a novel. Nobody could survive seven years in such a space. By the twentieth century, many scholars were calling it fiction and saying that Child must have made it up.
+What happened to the book afterward reveals a good deal about how history is made. People stopped believing it. Some objected that it was too well written, or that it resembled a novel. Others insisted that nobody could have survived for so long in such a space. By the twentieth century many scholars had classified it as fiction and assumed that Child had invented it. Their doubts were based less on evidence than on an assumption about what a formerly enslaved woman was capable of writing.
 
-In the 1980s a scholar named Jean Fagan Yellin went looking. She found letters in Jacobs's own hand. She matched the made-up names in the book to real people in Edenton, in wills, letters and court papers. She found that Dr. Flint, the villain of the story, was James Norcom. His letters survive as well. In them he appears as a loving but domineering father and husband, a serious doctor, and a man with a terrible temper. Nobody had ever needed convincing that *he* was real.
+In the 1980s a scholar named Jean Fagan Yellin decided to test that assumption. She located letters in Jacobs's own handwriting. She compared the invented names in the book with wills, letters and court records from Edenton, and matched them to real people. Dr. Flint, the villain of the narrative, proved to be James Norcom. His own letters survive too. They present a loving but domineering husband and father, a serious physician, and a man with a violent temper. The contrast is instructive. Nobody had ever demanded proof that Norcom's papers were credible.
 
-Think about what we would have if Jacobs hadn't written, or if Yellin hadn't searched. We'd have an advertisement. It would tell us that a clever young woman with nice clothes ran away one day, "without any known cause or provocation."
+Consider what we would know if Jacobs had not written, or if Yellin had not investigated. The principal source would be Norcom's advertisement. It would inform us that an intelligent, well-dressed young woman had run away "without any known cause or provocation." That sentence is not a neutral record. It was written by the man who was himself the cause, for neighbors whose good opinion he wanted to keep.
 
-The cause was known. He knew it. She wrote it down, and it took more than a hundred years for the people who write history to believe her.
+Historians depend on the sources that survive, and survival is not accidental. Enslavers could write, owned property, and left behind papers that courts and libraries preserved. Most enslaved people were prevented from learning to write, and when one of them succeeded in telling her own story, more than a century passed before the people who write history accepted that it was true.
 
 ## Day 2: Read and explain
 
@@ -121,11 +121,11 @@ The cause was known. He knew it. She wrote it down, and it took more than a hund
 
 ### Step 2. Read: Nearly Seven Years (14 min)
 
-**Do:** Read together. Stop after "People stopped believing it."
+**Do:** This text is harder than most, so read it twice. Read together. Stop after "People stopped believing it." After the end, your child rereads the paragraph that begins "Consider what we would know" alone and says why Norcom's sentence isn't a neutral record.
 
-**Say:** "Why might readers doubt her and not him? What would it take to prove that she was telling the truth?"
+**Say:** "Why might readers doubt her and not him? What would it take to prove that she was telling the truth?" Later: "What does 'survival is not accidental' mean?"
 
-**Your child:** Says "racism", which is a fair answer. Push for how it works: "What did people think an enslaved woman couldn't do?"
+**Your child:** Says "racism", which is a fair answer. Push for how it works: "What did people think an enslaved woman couldn't do?" Norcom was the cause himself, and he was writing for neighbors who might think badly of him. Papers last when someone has the power to write them and keep them. Enslavers had that power, and most enslaved people were kept from it.
 
 ### Step 3. Sort: ways to change a country (11 min)
 

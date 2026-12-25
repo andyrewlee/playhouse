@@ -96,25 +96,23 @@ About 10 minutes.
 
 ### The House in Beaufort
 
-Before dawn on May 13, 1862, a Confederate supply ship called the *Planter* moved out through Charleston harbor. The officers were asleep on shore. At the wheel was Robert Smalls, who was twenty-three and enslaved. He knew the harbor better than most free men did. His own family was hidden on board, with others who belonged to the crew. They passed one fort after another, and at each one he gave the right signal. When the ship was out of range of the last guns, he raised a white flag and sailed to the Union navy.
+*Words to know: to navigate is to steer a ship along a safe route; a constitution is the basic law of a state or country; a convention is a large official meeting; a bribe is money given to get an unfair favor; a pardon is official forgiveness for a crime; to intimidate is to frighten people in order to control them; to suppress is to hold down by force.*
 
-He was a hero in the North overnight. He went on to serve as a pilot through the war, in the thick of the fighting. Before it was over he had bought a house in his home town of Beaufort, South Carolina. He knew the place well. He had been born behind it, to a woman who was enslaved there.
+Before dawn on May 13, 1862, a Confederate supply ship called the *Planter* moved out through Charleston harbor while its officers were asleep on shore. At the wheel was Robert Smalls, who was twenty-three years old and enslaved. Hidden on board were his own family and others belonging to the crew. Smalls navigated past one fort after another, giving the correct signal at each. Once the ship was beyond the range of the last guns, he raised a white flag and delivered it to the Union navy.
 
-If you wanted a picture of what Reconstruction could mean, that might be it: a man holding the key to the house where his mother had been held.
+The escape made him famous in the North, and he served as a pilot for the rest of the war. Before it ended, he had bought a house in his home town of Beaufort, South Carolina. He knew the property well. He had been born behind it, to a woman who was enslaved there. If Reconstruction could be represented by a single image, it might be this one: a man holding the key to the house in which his mother had been held.
 
-He opened a store. He started a school for Black children. In 1868 he helped to write a new constitution for South Carolina. In a state where it had been a crime to teach enslaved people to write, it promised public schools open to all. Black men voted for the first time, and they were most of the voters. They elected Smalls to the state house, then the state senate, and then, five times, to the Congress of the United States.
+For several years the promise seemed to be coming true. Smalls opened a store and founded a school for Black children. In 1868 he helped to write a new constitution for South Carolina. In a state where it had once been a crime to teach enslaved people to write, the new constitution promised public schools open to all. Black men, who made up most of the state's voters, voted for the first time. They elected Smalls to the state house of representatives, to the state senate, and eventually, five times, to the Congress of the United States.
 
-None of it came quietly. Armed groups of white men in red shirts rode to political meetings to frighten Black voters away. Opponents who had taken over the state had Smalls arrested on a charge of taking a bribe. He was found guilty. His supporters said it was a political trial, meant to ruin him, and he was later pardoned. Elections grew more dangerous, and fewer Black men could reach the polls.
+These gains met organized resistance. Armed groups of white men in red shirts rode to political meetings in order to intimidate Black voters. After opponents of Reconstruction had gained control of the state, Smalls was arrested, charged with taking a bribe, and convicted. His supporters maintained that the trial was political and was intended to ruin him, and he was later pardoned. Elections became more dangerous, and fewer Black men could reach the polls. The Fifteenth Amendment, which prohibited states from denying the vote because of race, had not been repealed. It was simply no longer being enforced.
 
-In 1895 the state called another convention, to write another constitution. The purpose was hardly a secret: to take the vote from Black citizens without saying so. By now only six of all the delegates were Black. One of them was Robert Smalls. He was fifty-six.
+In 1895 the state summoned another convention to write another constitution. Its purpose was hardly concealed: to take the vote away from Black citizens without openly saying so, since openly saying so would have violated the amendment. Only six of the delegates were Black. One of them was Smalls, who was then fifty-six. "My race needs no special defense," he told the convention, "for the past history of them in this country proves them to be equal of any people anywhere. All they need is an equal chance in the battle of life." The new rules were adopted in spite of him, and he refused to sign the document.
 
-"My race needs no special defense," he told the others, "for the past history of them in this country proves them to be equal of any people anywhere. All they need is an equal chance in the battle of life."
+The two constitutions, written twenty-seven years apart by conventions in the same state, make it tempting to describe Reconstruction as a failure. That description, however, hides an important distinction. A plan can fail because it does not work, or it can be defeated because it does. In South Carolina, Black citizens had voted, held office and established schools, and it was precisely because they were succeeding that their opponents used violence and changed the law in order to suppress them.
 
-He lost. The new rules passed. He refused to put his name to the document.
+Nor was everything lost. Children continued to attend school. The three amendments remained in the Constitution, ignored for the time being but not erased. About ninety years after they were written, lawyers and marchers in the civil rights movement would rely on them to demand what had been promised. A right that exists only on paper protects nobody, as the citizens of South Carolina had discovered. Yet the paper mattered in the end, because it gave a later generation something to enforce.
 
-It would be easy to end there, and to call it a failure. But look at what was left standing. Children were still going to school. The three amendments were still in the Constitution, ignored for the moment but not erased. Ninety years after they were written, lawyers and marchers would pick them up and use them.
-
-And Smalls still had his house. He lived in it until he died, in 1915.
+Smalls himself kept his house. He was still living in it when he died, in 1915.
 
 ## Day 2: Read and explain
 
@@ -128,11 +126,11 @@ And Smalls still had his house. He lived in it until he died, in 1915.
 
 ### Step 2. Read: The House in Beaufort (13 min)
 
-**Do:** Read together. Stop after "fewer Black men could reach the polls."
+**Do:** This text is harder than most, so read it twice. Read together. Stop after "fewer Black men could reach the polls." After the end, your child rereads the paragraph that begins "The two constitutions" alone and explains the two ways that a plan can end.
 
-**Say:** "The Fifteenth Amendment is still the law. What is a law worth if no one enforces it?"
+**Say:** "The Fifteenth Amendment is still the law. What is a law worth if no one enforces it?" Later: "The text takes a side here. Which facts does it use, and what would someone say who disagrees?"
 
-**Your child:** "Nothing." Hold on to that until you reach the end, then ask again.
+**Your child:** "Nothing." Hold on to that until you reach the end, then ask again. A plan can fail because it doesn't work, or be beaten because it does. The text points to voting, offices and schools. Someone might answer that a plan that can't protect its own voters has failed, whoever is to blame.
 
 ### Step 3. Organize: build the argument (12 min)
 
