@@ -21,7 +21,7 @@ About 10 minutes.
 ## Questions to ask
 
 - **Warm-up:** "The driver's note says (8, 4). What would you need to know to find that place?"
-- **Ask, don't tell:** "On this map, what does the 8 in (8, 4) tell you? What does the 4 tell you?" "If you drive north, which coordinate changes? Does it get bigger or smaller?" "Your cousin says the bakery is 12 blocks from the town square, because 8 + 4 = 12. Is your cousin right? What if a bird flew there instead?"
+- **Ask, don't tell:** "On this map, what does the 8 in (8, 4) tell you? What does the 4 tell you?" "If you drive north, which coordinate changes? Does it get bigger or smaller?" "Teddy says the bakery is 12 blocks from the town square, because 8 + 4 = 12. Is Teddy right? What if a bird flew there instead?"
 - **If your child is stuck:** Do one direction at a time. "Drive east to the first number. Stop. Now drive north to the second." For a distance: "Which number is the same for both places? Then which way do you drive?" Drive one trip together, counting blocks aloud, then give them a new one.
 - **When they get it right:** "Say it in map words: how many blocks, and which way?" "How do you know without driving it?" Then: "If 1 unit were 100 meters instead of 1 block, what would (8, 4) mean?"
 - **Come back to it:** In two days, ask "On our town map, what does (5, 1) mean?" Next week, sketch a map of your street together and give each house coordinates.
