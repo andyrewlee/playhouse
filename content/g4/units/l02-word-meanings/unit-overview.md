@@ -27,7 +27,10 @@ Each lesson runs over two days of about 30 minutes: day 1 teaches, day 2 practic
 - Sticky notes
 - Scissors and tape
 - A large sheet of paper for word webs
-- A long strip of paper for a word line
+- Masking tape or a long strip of paper for a word line
+- About 25 building bricks in two colors, or more index cards (lesson 2)
+- A bag with a cotton ball, sandpaper or a nail file, an ice cube, a smooth rock and a feather or tissue (lesson 4)
+- Three clear cups and some ice (lesson 6)
 - Paper folded in half for drawing, and crayons or colored pencils
 - A small bag or bowl for drawing cards
 - A children's dictionary or student dictionary

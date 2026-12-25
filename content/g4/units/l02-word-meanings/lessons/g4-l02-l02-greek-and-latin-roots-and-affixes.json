@@ -82,7 +82,7 @@
       {
         "type": "choose",
         "say": "Auto means self and graph means write. The singer signed her autograph on my notebook. What is an autograph?",
-        "options": [{"text": "a person's name written by that person"}, {"text": "a map for a car trip"}, {"text": "a photo of the sky"}],
+        "options": [{"text": "a person's name written by that person"}, {"text": "the story of a person's life"}, {"text": "a picture of a person made with light"}],
         "answer": 0,
         "hints": ["Auto means self. Who did the writing?", "Graph means write, and the singer signed it. What did she write?"],
         "praise": "Yes. Self plus write: your own name in your own writing."
@@ -137,7 +137,7 @@
       {
         "type": "choose",
         "say": "Trans means across and port means carry. Big trucks transport fruit from farms to stores. What does transport mean?",
-        "options": [{"text": "to grow food"}, {"text": "to keep in one place"}, {"text": "to carry from one place to another"}],
+        "options": [{"text": "to grow food on a farm"}, {"text": "to sell things at a store"}, {"text": "to carry from one place to another"}],
         "answer": 2,
         "hints": ["What does port mean?", "The trucks take fruit from the farm across to the store. What are they doing with it?"],
         "praise": "Right. Across plus carry."

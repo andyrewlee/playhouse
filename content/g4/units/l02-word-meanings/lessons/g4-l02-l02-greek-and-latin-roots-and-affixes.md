@@ -62,7 +62,7 @@ About 12 minutes.
 
 **Say:** "Port means carry and trans means across. A truck transports apples from the farm to the store. What is it doing? Inter means between and rupt means break. What does it mean to interrupt your sister?"
 
-**Your child:** "Carrying them across. Interrupt is breaking in between her words." The likely slip is reading only the root: "A spectator means look." Point at the -or brick: "Who is doing the looking?" A person who watches.
+**Your child:** "Carrying them across. Interrupt is breaking in between her words." The likely slip is reading only the root: "A spectator means look." Point at the -or brick: "Who is doing the looking?" A person who watches. (The letters a and t in the middle of spectator are just glue that holds the two parts together.)
 
 ### Step 5. Test: does the meaning fit? (6 min)
 
@@ -140,7 +140,7 @@ Your child writes steps for a machine that only knows the bricks: "1. Find a roo
 
 **You need:** the bricks in a bag, a dictionary, paper for the score
 
-Each player draws 5 bricks. On your turn, draw one more, then either build a real word from your bricks and say what it means, or pass and keep collecting. A word scores 1 point for each brick in it, so transport scores 2 and transportation scores 3, but you have to say the meaning to score. Used bricks go back in the bag. If the other player doubts your word, check the dictionary: a real word scores double, a fake one scores nothing. The choice: build a short word now, or hold your bricks for a longer one. First to 12 points wins.
+Each player draws 5 bricks. On your turn, draw one more, then either build a real word from your bricks and say what it means, or pass and keep collecting. A word scores 1 point for each brick in it, so transport scores 2 and interruption scores 3, but you have to say the meaning to score. Used bricks go back in the bag. If the other player doubts your word, check the dictionary: a real word scores double, a fake one scores nothing. The choice: build a short word now, or hold your bricks for a longer one. First to 12 points wins.
 
 ### Root spotting around the house (8 min)
 
