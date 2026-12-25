@@ -51,7 +51,7 @@ Third, what it means today. That sound still runs beneath London's streets. Many
 
 So, London built its sewers to stop a smell, and they stopped a deadly disease. [Slow down.] Sometimes people do the right thing for the wrong reason, and science catches up later. My next research question is: how do Bazalgette's tunnels cope with a city that now has more than three times as many people?
 
-[Slide 4: Works Cited. Adeyemi, Thomas. The River and the City: London's Water, 1800 to 1900. Northgate University Press, 2018. "The Doctor and the Water Pump." Inkwell Science Magazine. Raman, Priya. "Under the Streets: London's Victorian Sewers." Thameside Museum of the City, May 2023.]
+[Slide 4: Works Cited. Adeyemi, Thomas. The River and the City: London's Water, 1800 to 1900. Northgate University Press, 2018. "The Doctor and the Water Pump." Inkwell Science Magazine. "The Great Stink of 1858." Encyclopedia of World History. Raman, Priya. "Under the Streets: London's Victorian Sewers." Thameside Museum of the City, May 2023.]
 
 Thank you. I would be happy to answer your questions.
 
