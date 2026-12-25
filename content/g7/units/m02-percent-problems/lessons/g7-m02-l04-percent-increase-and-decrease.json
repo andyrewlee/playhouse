@@ -76,87 +76,84 @@
     "screens": [
       {"type": "show", "say": "Percent change compares the change with the original amount. From 40 to 50, the change is 10, and 10 out of 40 is 25%. So it is a 25% increase.", "show": [{"text": "percent change = change ÷ original"}, {"text": "40 to 50: 10 ÷ 40 = 25% increase"}]},
       {
-        "type": "equation",
-        "say": "A price went from $40 to $50. How many dollars did it change by?",
-        "a": 50,
-        "b": 40,
-        "op": "-",
-        "options": [10, 90, 25],
-        "answer": 10,
+        "type": "choose",
+        "say": "A tree grew from 48 inches to 84 inches. What is the percent increase?",
+        "options": [{"text": "36%"}, {"text": "42.9%"}, {"text": "175%"}, {"text": "75%"}],
+        "answer": 3,
         "hints": [
-          "The change is the difference between the new price and the old price.",
-          "Subtract the smaller price from the bigger one."
+          "How many inches did it grow? Which height is the original?",
+          "Compare the growth with the starting height. Is it more or less than half of it?"
         ]
       },
       {
         "type": "choose",
-        "say": "A price went from $40 to $50. What is the percent increase?",
-        "options": [{"text": "25%"}, {"text": "20%"}, {"text": "10%"}],
-        "answer": 0,
-        "hints": [
-          "The change is $10. Which price is the original amount?",
-          "Compare the change with the original: 10 out of 40. What percent is that?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A price went from $50 down to $40. What is the percent decrease?",
-        "options": [{"text": "25%"}, {"text": "20%"}, {"text": "10%"}],
+        "say": "A price goes from $40 up to $50. By what percent must it fall to get back to $40?",
+        "options": [{"text": "25%"}, {"text": "20%"}, {"text": "10%"}, {"text": "80%"}],
         "answer": 1,
         "hints": [
-          "The change is $10 again. But which price is the original this time?",
-          "Compare the change with the original: 10 out of 50. What percent is that?"
+          "The change is $10 both ways. Which price is the original on the way down?",
+          "How many $10 chunks fit in that price?"
         ]
       },
       {
         "type": "choose",
-        "say": "A town of 2,400 people grows by 15%. How many people live there now?",
-        "options": [{"text": "360"}, {"text": "2,415"}, {"text": "2,760"}],
-        "answer": 2,
+        "say": "After a 35% increase, a club has 540 members. How many did it have before?",
+        "options": [{"text": "400"}, {"text": "351"}, {"text": "505"}, {"text": "729"}],
+        "answer": 0,
         "hints": [
-          "First find 15% of 2,400. Is that the new population or just the growth?",
-          "The growth is 360 people. Add it to the original, or multiply 2,400 by 1.15."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "After a 30% increase, a school has 520 students. How many students did it have before?",
-        "options": [{"text": "364"}, {"text": "490"}, {"text": "400"}],
-        "answer": 2,
-        "hints": [
-          "The new number is 130% of the original. Write 520 = 1.3 × n.",
-          "Divide 520 by 1.3. Check by finding 30% of your answer and adding it."
+          "Should the old number be more or less than 540?",
+          "540 is what percent of the old number? Write an equation, then test your answer going forward."
         ]
       },
       {
         "type": "sort",
-        "say": "Is each change an increase or a decrease?",
-        "bins": [{"text": "Increase"}, {"text": "Decrease"}],
+        "say": "How big is each percent increase?",
+        "bins": [{"text": "Less than 50%"}, {"text": "Exactly 50%"}, {"text": "More than 50%"}],
         "items": [
-          {"text": "From 12 to 15", "bin": 0},
-          {"text": "From 15 to 12", "bin": 1},
-          {"text": "Multiply by 1.08", "bin": 0},
-          {"text": "Multiply by 0.92", "bin": 1},
-          {"text": "Now 80% of the original", "bin": 1},
-          {"text": "Now 120% of the original", "bin": 0}
+          {"text": "From 12 to 18", "bin": 1},
+          {"text": "From 20 to 28", "bin": 0},
+          {"text": "From 8 to 14", "bin": 2},
+          {"text": "From 60 to 90", "bin": 1},
+          {"text": "From 200 to 290", "bin": 0},
+          {"text": "From 5 to 20", "bin": 2}
         ],
         "hints": [
-          "Does the amount end up bigger or smaller than it started?",
-          "Multiplying by more than 1, or ending at more than 100%, makes it bigger. Less than 1, or less than 100%, makes it smaller."
+          "What is half of each starting number?",
+          "Is the change less than, equal to or more than that half?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Site A went from 200 visitors to 260. Site B went from 1,500 to 1,620. Which grew by a bigger percent?",
+        "options": [{"text": "Site B, because it gained 120 and Site A gained only 60"}, {"text": "Site B, because it has more visitors"}, {"text": "Site A, because its gain is a bigger share of where it started"}, {"text": "They grew the same, because both went up"}],
+        "answer": 2,
+        "hints": [
+          "What was each site's change? What was its starting number?",
+          "How many of Site B's changes would fit in its starting number? How many of Site A's?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A video went from 800 views to 2,400. What is the percent increase?",
+        "options": [{"text": "300%"}, {"text": "200%"}, {"text": "66.7%"}, {"text": "1,600%"}],
+        "answer": 1,
+        "hints": [
+          "How many views were added? How many copies of 800 is that?",
+          "One whole copy of the original is 100%. Did you count the copy it started with?"
         ]
       },
       {
         "type": "order",
-        "say": "Put these changes in order from the smallest percent increase to the largest.",
+        "say": "Put these in order from the smallest percent increase to the largest.",
         "items": [
-          {"text": "From 10 to 12"},
-          {"text": "From 20 to 25"},
-          {"text": "From 50 to 65"},
-          {"text": "From 8 to 12"}
+          {"text": "From 50 to 60"},
+          {"text": "From 8 to 10"},
+          {"text": "From 100 to 130"},
+          {"text": "From 20 to 27"}
         ],
         "hints": [
-          "For each one, find the change and divide it by the starting number.",
-          "10 to 12 is 2 out of 10, which is 20%. 50 to 65 is 15 out of 50, which is 30%. Work out the other two."
+          "The biggest change in number may not be the biggest percent. What do you divide by?",
+          "Write each one as change over starting number. Can you make each one \"out of 100\"?"
         ]
       },
       {"type": "done", "say": "You found percent increases and decreases by comparing the change with the original amount, and worked back to an original.", "offscreen": "Measure something that changes over a week, such as the height of a plant or the number of steps you walk, and find the percent change from the first day to the last."}

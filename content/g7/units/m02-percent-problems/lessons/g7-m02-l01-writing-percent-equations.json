@@ -79,73 +79,83 @@
       {"type": "show", "say": "Every percent problem fits one equation: part = percent × whole. Write the percent as a decimal. 15% of 80 is 0.15 × 80, which is 12. The same equation finds a missing part, a missing percent or a missing whole.", "show": [{"text": "part = percent × whole"}, {"text": "15% of 80 = 0.15 × 80 = 12"}]},
       {
         "type": "choose",
-        "say": "Which expression finds 35% of 60?",
-        "options": [{"text": "0.35 × 60"}, {"text": "35 × 60"}, {"text": "60 ÷ 0.35"}],
-        "answer": 0,
-        "hints": [
-          "35% means 35 out of every 100. How do you write that as a decimal?",
-          "35 out of 100 is 0.35. Finding a percent of a number means multiplying the number by that decimal."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "What is 17% of 300?",
-        "options": [{"text": "5.1"}, {"text": "51"}, {"text": "510"}],
-        "answer": 1,
-        "hints": [
-          "1% of 300 is 3. You need 17 of those.",
-          "Multiply 17 by 3. Is your answer less than 300, as it should be?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "42 is what percent of 56?",
-        "options": [{"text": "133%"}, {"text": "14%"}, {"text": "75%"}],
+        "say": "84 is what percent of 56?",
+        "options": [{"text": "28%"}, {"text": "66.7%"}, {"text": "150%"}, {"text": "1.5%"}],
         "answer": 2,
         "hints": [
-          "The whole is 56 and the part is 42. Is the part less than the whole? Then the percent is less than 100%.",
-          "Write 42/56 and divide both numbers by 14. What fraction do you get, and what percent is it?"
+          "Is 84 more or less than the whole? What does that tell you about the percent?",
+          "Write 84 = p × 56. What undoes the times 56?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A shelter found homes for 54 animals. That is 45% of its animals. Which equation finds how many animals it had?",
+        "options": [{"text": "w = 0.45 × 54"}, {"text": "54 = 0.45 × w"}, {"text": "54 = w × 45"}, {"text": "w = 54 + 0.45"}],
+        "answer": 1,
+        "hints": [
+          "Is 54 all the animals, or some of them?",
+          "Say it as a sentence: 54 is 45% of the whole. Which word means \"equals\", and which means \"times\"?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "What is 0.4% of 750?",
+        "options": [{"text": "300"}, {"text": "30"}, {"text": "0.3"}, {"text": "3"}],
+        "answer": 3,
+        "hints": [
+          "What is 1% of 750? Is 0.4% more or less than that?",
+          "How do you write 0.4 out of 100 as a decimal? Count the places."
         ]
       },
       {
         "type": "choose",
         "say": "63 is 35% of what number?",
-        "options": [{"text": "22.05"}, {"text": "180"}, {"text": "98"}],
-        "answer": 1,
+        "options": [{"text": "22.05"}, {"text": "98"}, {"text": "180"}, {"text": "85.05"}],
+        "answer": 2,
         "hints": [
-          "Write 63 = 0.35 × w. Is 63 only part of the whole? Then the whole is bigger than 63.",
-          "Find 5% first: 35% is 7 fives, so 5% is 63 ÷ 7 = 9. How many fives make 100%?"
+          "Is 63 the whole, or a part of it? So is the whole bigger or smaller than 63?",
+          "What is 5% of the whole, if 35% is 63? How many of those make 100%?"
         ]
       },
       {
         "type": "sort",
-        "say": "What does each question ask you to find: the part, the percent or the whole?",
-        "bins": [{"text": "Find the part"}, {"text": "Find the percent"}, {"text": "Find the whole"}],
+        "say": "What is missing in each story: the part, the percent or the whole?",
+        "bins": [{"text": "The part"}, {"text": "The percent"}, {"text": "The whole"}],
         "items": [
-          {"text": "What is 40% of 85?", "bin": 0},
-          {"text": "12 is what percent of 48?", "bin": 1},
-          {"text": "30 is 60% of what number?", "bin": 2},
-          {"text": "A bill is $70. How much is a 15% tip?", "bin": 0},
-          {"text": "9 of 36 students walk to school. What percent walk?", "bin": 1},
-          {"text": "A $24 deposit is 20% of the price. What is the price?", "bin": 2}
+          {"text": "A $24 deposit is 20% of the price of a drum.", "bin": 2},
+          {"text": "A team won 18 of its 24 games.", "bin": 1},
+          {"text": "A class of 30 votes, and 70% choose the zoo.", "bin": 0},
+          {"text": "Eli has read 90 pages, which is 60% of a book.", "bin": 2},
+          {"text": "A 640-student school has 45% riding the bus.", "bin": 0},
+          {"text": "Out of 120 people, 27 chose soccer.", "bin": 1}
         ],
         "hints": [
-          "Look for the percent sign. If there is no percent given, you are finding the percent.",
-          "If the percent and the whole are given, you find the part. If the percent and the part are given, you find the whole."
+          "Which two numbers does each story give you? Label them part, percent or whole.",
+          "In each story, does the amount count everything, or only some of it?"
         ]
       },
       {
         "type": "order",
-        "say": "Put the steps in order to solve: 27 is 18% of what number?",
+        "say": "Put these amounts in order from smallest to largest.",
         "items": [
-          {"text": "Write 27 = 0.18 × w"},
-          {"text": "Divide both sides by 0.18"},
-          {"text": "Get w = 150"},
-          {"text": "Check: 0.18 × 150 = 27"}
+          {"text": "0.5% of 900"},
+          {"text": "12% of 50"},
+          {"text": "150% of 6"},
+          {"text": "35% of 40"}
         ],
         "hints": [
-          "You can't solve an equation before you write it. What comes first?",
-          "After you write it, undo the times 0.18. The check always comes last."
+          "Does a big percent always mean a big amount? What else matters?",
+          "Find 1% or 10% of each number first. How many of those do you need?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Nia says 6% of 250 is 1,500, because 6 × 250 = 1,500. Which reply shows her the mistake best?",
+        "options": [{"text": "10% of 250 is only 25, so 6% must be less than 25."}, {"text": "Percents always make a number smaller, so divide 250 by 6."}, {"text": "She should have added 6 to 250."}, {"text": "She should have used 0.6, which gives 150."}],
+        "answer": 0,
+        "hints": [
+          "What is an easy percent of 250 that you can find in your head?",
+          "Which replies are true, and which have a mistake of their own?"
         ]
       },
       {"type": "done", "say": "You wrote one equation, part = percent × whole, and used it to find the part, the percent and the whole.", "offscreen": "Look at a nutrition label. If a serving gives 15% of the daily value of a vitamin, write an equation to find the full daily value from the amount listed."}

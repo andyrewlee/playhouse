@@ -75,62 +75,69 @@
     ]
   },
   "interactive": {
-    "screenMin": 10,
+    "screenMin": 9,
     "screens": [
       {"type": "show", "say": "A markup makes the price bigger, so its multiplier is more than 1. A markdown makes it smaller, so its multiplier is less than 1. A 40% markup is times 1.40, and 25% off is times 0.75, because 75% of the price is left.", "show": [{"text": "40% markup: × 1.40"}, {"text": "25% off: × 0.75"}]},
       {
         "type": "choose",
-        "say": "A $60 game is 25% off. What is the sale price?",
-        "options": [{"text": "$15"}, {"text": "$35"}, {"text": "$45"}],
-        "answer": 2,
-        "hints": [
-          "25% of $60 is the discount. Is the sale price the discount, or what is left?",
-          "Take the discount away from $60, or multiply 60 by 0.75."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A store buys a lamp for $40 and marks it up 75%. What is the store's price?",
-        "options": [{"text": "$30"}, {"text": "$70"}, {"text": "$115"}],
+        "say": "A store pays $24 for a lamp and marks it up 75%. What is the store's price?",
+        "options": [{"text": "$18"}, {"text": "$42"}, {"text": "$99"}, {"text": "$32"}],
         "answer": 1,
         "hints": [
-          "The markup is 75% of $40, not $75. What is 75% of $40?",
-          "Add the markup to the $40 cost, or multiply 40 by 1.75."
+          "Is the markup $75, or 75% of something? Of what?",
+          "Does the price include the $24, or only the markup?"
         ]
       },
       {
         "type": "choose",
-        "say": "Which multiplier gives the price after a 35% markdown?",
-        "options": [{"text": "× 0.65"}, {"text": "× 0.35"}, {"text": "× 1.35"}],
+        "say": "Headphones cost $63 after 30% off. What was the original price?",
+        "options": [{"text": "$81.90"}, {"text": "$93"}, {"text": "$44.10"}, {"text": "$90"}],
+        "answer": 3,
+        "hints": [
+          "Was the 30% taken off the old price, or off $63?",
+          "What percent of the old price is left? Write 63 = that decimal × the old price."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A sign says 25% off, then an extra 20% off the sale price. What single percent off is that?",
+        "options": [{"text": "45%"}, {"text": "50%"}, {"text": "40%"}, {"text": "60%"}],
+        "answer": 2,
+        "hints": [
+          "Try it on a $100 item. What is the price after the first discount?",
+          "The extra 20% is taken off the new price. How much of the $100 is left at the end?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "A price goes through each change. Where does it end up?",
+        "bins": [{"text": "Higher than it started"}, {"text": "Back where it started"}, {"text": "Lower than it started"}],
+        "items": [
+          {"text": "Up 20%, then down 20%", "bin": 2},
+          {"text": "Up 25%, then down 20%", "bin": 1},
+          {"text": "Up 10%, then up 10%", "bin": 0},
+          {"text": "Down 50%, then up 100%", "bin": 1},
+          {"text": "Up 50%, then down 50%", "bin": 2},
+          {"text": "Down 10%, then up 20%", "bin": 0}
+        ],
+        "hints": [
+          "Start each one at $100 and do one step at a time.",
+          "The second percent is taken of the new price, not of $100. What is the new price?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A store pays $50 for a coat and marks it up 60%. It doesn't sell, so the store takes 40% off. What happens when it sells?",
+        "options": [{"text": "The store loses $2."}, {"text": "The store makes $10."}, {"text": "The store makes $30."}, {"text": "The store breaks even."}],
         "answer": 0,
         "hints": [
-          "A markdown makes the price smaller. If 35% comes off, what percent of the price is left?",
-          "100% take away 35% leaves 65%. Write that as a decimal."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A coat is on sale for $56 after a 30% discount. What was the original price?",
-        "options": [{"text": "$72.80"}, {"text": "$86"}, {"text": "$80"}],
-        "answer": 2,
-        "hints": [
-          "After 30% off, the sale price is 70% of the original. Write 56 = 0.70 × p.",
-          "Divide 56 by 0.70. Or 70% is $56, so 10% is $8. How much is 100%?"
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A $100 bike is marked up 20%, then the new price is marked down 20%. What is the final price?",
-        "options": [{"text": "$100"}, {"text": "$96"}, {"text": "$104"}],
-        "answer": 1,
-        "hints": [
-          "Do one step at a time. What is the price after the 20% markup?",
-          "The new price is $120. The 20% markdown is 20% of $120, not of $100."
+          "What was the price tag before the sale?",
+          "Take the 40% off the tag, then compare with what the store paid."
         ]
       },
       {
         "type": "order",
-        "say": "An item costs $80. Put these deals in order from the lowest final price to the highest.",
+        "say": "A game costs $80. Put these deals in order from the lowest final price to the highest.",
         "items": [
           {"text": "40% off"},
           {"text": "$30 off"},
@@ -138,8 +145,8 @@
           {"text": "30% off"}
         ],
         "hints": [
-          "Work out each final price. 40% off $80 leaves 60% of $80.",
-          "25% off gives $60, and 10% off $60 gives $54. 30% off gives $56. Now compare all four."
+          "For the percents, how much of the price is left each time?",
+          "In the double deal, what is the price after the first discount? What is 10% of that?"
         ]
       },
       {"type": "done", "say": "You used multipliers for markups and markdowns, worked back to an original price, and saw that two changes in a row don't simply add.", "offscreen": "Look at a sale sign at a store or online. Work out the sale price, and check whether a second discount would really save as much as it sounds."}

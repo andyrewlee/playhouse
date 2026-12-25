@@ -80,69 +80,73 @@
       {"type": "show", "say": "Tax, tips, commissions and fees are all a percent of a base amount. 8% tax on $35 is 0.08 × 35, which is $2.80. The total is the price plus the tax, or 1.08 × 35, which is $37.80.", "show": [{"text": "tax = 0.08 × $35 = $2.80"}, {"text": "total = 1.08 × $35 = $37.80"}]},
       {
         "type": "choose",
-        "say": "A meal costs $40. How much is a 15% tip?",
-        "options": [{"text": "$4"}, {"text": "$15"}, {"text": "$6"}],
-        "answer": 2,
+        "say": "A meal costs $40. Tax is 8% and the tip is 20%, both worked out on the $40. What is the total?",
+        "options": [{"text": "$11.20"}, {"text": "$68"}, {"text": "$40.28"}, {"text": "$51.20"}],
+        "answer": 3,
         "hints": [
-          "Start with 10% of $40. Then find 5%, which is half of 10%.",
-          "15% is 10% plus 5%. Add those two amounts."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "A $25 shirt has 8% sales tax. What is the total cost?",
-        "options": [{"text": "$27"}, {"text": "$25.08"}, {"text": "$33"}],
-        "answer": 0,
-        "hints": [
-          "First find the tax: 0.08 × 25. Is it dollars or cents?",
-          "Add the tax to the $25 price, or multiply 25 by 1.08."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Sam sells $3,000 of furniture and earns a 6% commission. How much commission does Sam earn?",
-        "options": [{"text": "$18"}, {"text": "$180"}, {"text": "$1,800"}],
-        "answer": 1,
-        "hints": [
-          "1% of $3,000 is $30. You need 6 of those.",
-          "Multiply 0.06 × 3,000. A commission is part of the sales, so it should be much less than $3,000."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "Which expression gives the total for a $52 meal with a 20% tip?",
-        "options": [{"text": "0.20 × 52"}, {"text": "1.20 × 52"}, {"text": "52 + 20"}],
-        "answer": 1,
-        "hints": [
-          "The total is the meal plus the tip. Which expression includes the whole $52 and the tip?",
-          "The meal is 100% and the tip is 20%, so the total is 120% of the meal. Write 120% as a decimal."
-        ]
-      },
-      {
-        "type": "choose",
-        "say": "With 5% sales tax, a bike costs $210 in all. What was the price before tax?",
-        "options": [{"text": "$199.50"}, {"text": "$220.50"}, {"text": "$200"}],
-        "answer": 2,
-        "hints": [
-          "$210 is the price plus the tax, so it is 105% of the price. Write 210 = 1.05 × p.",
-          "Divide 210 by 1.05. Check: does your price plus 5% give $210?"
+          "What percent of $40 is added on in all?",
+          "Does your answer include the meal itself, or only the extras?"
         ]
       },
       {
         "type": "sort",
-        "say": "Does each expression give only the extra amount, or the total with the extra included?",
-        "bins": [{"text": "Extra amount only"}, {"text": "Total with the extra"}],
+        "say": "A bill is $40 and the tip is 15%. What does each expression give?",
+        "bins": [{"text": "Only the tip"}, {"text": "The bill with the tip"}, {"text": "Neither one"}],
         "items": [
           {"text": "0.15 × 40", "bin": 0},
           {"text": "1.15 × 40", "bin": 1},
+          {"text": "40 + 15", "bin": 2},
           {"text": "40 + 0.15 × 40", "bin": 1},
-          {"text": "0.08 × 25", "bin": 0},
-          {"text": "25 × 1.08", "bin": 1},
-          {"text": "15% of 40", "bin": 0}
+          {"text": "15 × 40 ÷ 100", "bin": 0},
+          {"text": "15 × 40", "bin": 2}
         ],
         "hints": [
-          "Does the expression keep the whole price, the 100%, in it?",
-          "A multiplier more than 1, or the price plus a part, gives the total. A multiplier less than 1 gives just the extra."
+          "About how big is the tip? About how big is the total?",
+          "Which expressions still have all of the $40 inside them?"
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "After 6% sales tax, a skateboard costs $84.80. What was the price before tax?",
+        "options": [{"text": "$79.71"}, {"text": "$80.00"}, {"text": "$78.80"}, {"text": "$89.89"}],
+        "answer": 1,
+        "hints": [
+          "Was the 6% taken of the price, or of the $84.80?",
+          "What percent of the price is the total? Write total = multiplier × price."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "Rosa earns $250 a week plus a 4% commission on what she sells. One week she earned $430. How much did she sell?",
+        "options": [{"text": "$4,500"}, {"text": "$10,750"}, {"text": "$17.20"}, {"text": "$1,800"}],
+        "answer": 0,
+        "hints": [
+          "Which part of the $430 would she get even if she sold nothing?",
+          "The rest is 4% of her sales. Write an equation for that part."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "A $60 ticket is sold in two apps. App A adds a 12% fee. App B adds a 4% fee and $5 more. Which app costs less?",
+        "options": [{"text": "App B, by $4.80"}, {"text": "App B, by $0.20"}, {"text": "App A, by $0.20"}, {"text": "They cost the same"}],
+        "answer": 2,
+        "hints": [
+          "What is 12% of $60?",
+          "App B charges two things. What do they add up to?"
+        ]
+      },
+      {
+        "type": "order",
+        "say": "Put these totals in order from least to most.",
+        "items": [
+          {"text": "$40 with a 15% tip"},
+          {"text": "$45 with 6% sales tax"},
+          {"text": "$42 with a 20% tip"},
+          {"text": "$50 with 5% sales tax"}
+        ],
+        "hints": [
+          "What multiplier turns each price into its total?",
+          "Find 10% of each price first, then build the percent you need."
         ]
       },
       {"type": "done", "say": "You found tax, tips, commissions and fees, used a multiplier for the total, and worked backward from a total to a price.", "offscreen": "Next time you eat out or get takeout, figure the tip together before the bill is paid, and check the tax on the receipt."}

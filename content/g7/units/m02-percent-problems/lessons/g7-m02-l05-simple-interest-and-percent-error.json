@@ -82,73 +82,87 @@
     "screens": [
       {"type": "show", "say": "Simple interest is principal times rate times time. $500 at 4% a year for 3 years earns 500 × 0.04 × 3, which is $60. Percent error compares the error with the actual value.", "show": [{"text": "interest = principal × rate × time"}, {"text": "percent error = error ÷ actual value"}]},
       {
-        "type": "equation",
-        "say": "An account earns $20 of interest each year. How many dollars of interest does it earn in 3 years?",
-        "a": 20,
-        "b": 3,
-        "op": "×",
-        "options": [60, 23, 80],
-        "answer": 60,
-        "hints": [
-          "Simple interest is the same amount every year.",
-          "You need 3 groups of $20."
-        ]
-      },
-      {
         "type": "choose",
-        "say": "You borrow $800 at 6% simple interest a year for 2 years. How much interest do you pay?",
-        "options": [{"text": "$48"}, {"text": "$96"}, {"text": "$9,600"}],
-        "answer": 1,
+        "say": "You borrow $600 at 5% simple interest a year for 18 months. How much interest do you pay?",
+        "options": [{"text": "$540"}, {"text": "$30"}, {"text": "$645"}, {"text": "$45"}],
+        "answer": 3,
         "hints": [
-          "First find one year of interest: 6% of $800.",
-          "One year is $48. How much is 2 years?"
+          "The rate is for a year. How many years is 18 months?",
+          "What is one year of interest? Does your answer count the $600 itself?"
         ]
       },
       {
         "type": "choose",
         "say": "$1,200 is saved at 3% simple interest a year. What is the balance after 5 years?",
-        "options": [{"text": "$180"}, {"text": "$1,236"}, {"text": "$1,380"}],
+        "options": [{"text": "$180"}, {"text": "$1,236"}, {"text": "$1,380"}, {"text": "$1,391.13"}],
         "answer": 2,
         "hints": [
-          "One year of interest is 3% of $1,200, which is $36. How much in 5 years?",
-          "The balance is the principal plus all the interest. Add the interest to $1,200."
+          "Is simple interest ever paid on the interest, or only on the $1,200?",
+          "How much does it earn in one year? In 5 years? Does \"balance\" include the $1,200?"
         ]
       },
       {
         "type": "choose",
-        "say": "Lee guessed there were 60 beans in a jar. There were 50. What is the percent error?",
-        "options": [{"text": "20%"}, {"text": "10%"}, {"text": "16.7%"}],
+        "say": "$500 earned $60 of simple interest in 4 years. What was the yearly rate?",
+        "options": [{"text": "3%"}, {"text": "12%"}, {"text": "15%"}, {"text": "0.3%"}],
         "answer": 0,
         "hints": [
-          "The guess was off by 10 beans. Which number is the actual value?",
-          "Compare the error with the actual value: 10 out of 50. What percent is that?"
+          "How much interest is that in just one year?",
+          "One year's interest is what percent of $500?"
         ]
       },
       {
         "type": "choose",
-        "say": "A board is measured as 98 centimeters long. It is really 100 centimeters. What is the percent error?",
-        "options": [{"text": "98%"}, {"text": "0.02%"}, {"text": "2%"}],
-        "answer": 2,
+        "say": "Tomas guessed 45 beans in a jar. There were 36. What is the percent error?",
+        "options": [{"text": "20%"}, {"text": "9%"}, {"text": "125%"}, {"text": "25%"}],
+        "answer": 3,
         "hints": [
-          "How many centimeters off was the measurement?",
-          "The error is 2 out of the actual 100. Write that as a percent."
+          "How far off was the guess? Which number is the truth?",
+          "The error is what fraction of the real count?"
+        ]
+      },
+      {
+        "type": "sort",
+        "say": "Is each guess within 10% of the real value?",
+        "bins": [{"text": "Within 10%"}, {"text": "Off by more than 10%"}],
+        "items": [
+          {"text": "Guess 190, real 200", "bin": 0},
+          {"text": "Guess 12, real 15", "bin": 1},
+          {"text": "Guess 2.3, real 2.5", "bin": 0},
+          {"text": "Guess 450, real 400", "bin": 1},
+          {"text": "Guess 63, real 60", "bin": 0},
+          {"text": "Guess 5, real 4", "bin": 1}
+        ],
+        "hints": [
+          "What is 10% of each real value?",
+          "Is the error smaller or bigger than that? Watch the ones where the error looks small."
+        ]
+      },
+      {
+        "type": "choose",
+        "say": "$2,000 is saved at 5% simple interest a year. How long until it earns $450?",
+        "options": [{"text": "45 years"}, {"text": "4 1/2 years"}, {"text": "9 years"}, {"text": "22 1/2 years"}],
+        "answer": 1,
+        "hints": [
+          "How much does it earn each year?",
+          "How many of those yearly amounts make $450?"
         ]
       },
       {
         "type": "order",
-        "say": "The real number of beans is 40. Put these guesses in order from the smallest percent error to the largest.",
+        "say": "Put these guesses in order from the smallest percent error to the largest.",
         "items": [
-          {"text": "Guess 41"},
-          {"text": "Guess 38"},
-          {"text": "Guess 34"},
-          {"text": "Guess 50"}
+          {"text": "Guess 98, real 100"},
+          {"text": "Guess 9.5, real 10"},
+          {"text": "Guess 44, real 40"},
+          {"text": "Guess 4, real 5"}
         ],
         "hints": [
-          "Find how far each guess is from 40. It doesn't matter if the guess is too high or too low.",
-          "The errors are 1, 2, 6 and 10 beans. All of them are compared with 40, so the smallest error has the smallest percent error."
+          "Does being only 1 off always mean a small percent error?",
+          "For each one, divide how far off it is by the real value."
         ]
       },
-      {"type": "done", "say": "You found simple interest and balances, and measured how close estimates are with percent error.", "offscreen": "Guess the length of a room in feet, then measure it and find the percent error of your guess."}
+      {"type": "done", "say": "You found simple interest and balances, worked back to a rate and a time, and measured how close guesses are with percent error.", "offscreen": "Guess the length of a room in feet, then measure it and find the percent error of your guess."}
     ]
   }
 }
