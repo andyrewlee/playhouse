@@ -2,7 +2,7 @@
 
 ## How to run the check
 
-Do the check after lesson 6, on a day when your child is rested. It takes about 30 minutes, one-on-one, and works well split over two days (items 1 to 7, then items 8 to 14).
+Do the check after lesson 6, on a day when your child is rested. It takes about 30 to 40 minutes, one-on-one, and works well split over two days (items 1 to 7, then items 8 to 14).
 
 - Call it a game: "Let's see everything you can do with volume now."
 - Have on the table: about 30 same-size cubes, a paper unit cube, a small box, paper, a pencil and colored pencils. Before you start, draw the L-shaped solid for item 6: a box 5 by 4 by 2 units beside a box 3 by 4 by 2 units, with the 3-unit edge of the small box against the 5-unit edge of the big one so they make an L. Label every edge.
