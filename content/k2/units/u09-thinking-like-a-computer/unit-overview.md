@@ -88,7 +88,7 @@ Read this story on the first day of the unit and again at the end.
 
 Everything is household items or the cards to print on this unit's page.
 - **Printables:** position-cards, pattern-tiles, counters, numeral-cards, sort-mats, picture-cards, rhyme-cards
-- **Household:** masking tape or 16 sheets of paper for a floor grid, a toy rabbit (or any small toy), a paper carrot, a cushion for a rock, sticky notes for arrow cards, bread and a spread, two baskets or bowls, fruit and small toys, toy animals, a towel, a drum or a pot and spoon, an umbrella and a mitten, a stuffed animal to be Teddy, a box or paper bag for a robot mask (optional)
+- **Household:** masking tape, or 16 sheets of paper taped down, for a floor grid, a toy rabbit (or any small toy), a paper carrot, a cushion for a rock, sticky notes for arrow cards, bread and a spread, two baskets or bowls, fruit and small toys, toy animals, a towel, a drum or a pot and spoon, an umbrella and a mitten, a stuffed animal to be Teddy, a box or paper bag for a robot mask (optional)
 
 ## Spaced review this unit
 

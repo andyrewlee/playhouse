@@ -64,7 +64,7 @@ In Kindergarten your child connects counting to amounts (K.CC.4), counts to answ
 - **Ask, don't tell:** Ask "What do you think will happen if I fill the last empty cup?" and "How do you know it's 9 without counting?" Then point to a full top row and say "That's 10." Ask "Is that right?"
 - **If your child is stuck:** Narrow it: "Is the top row full? Full is 5. Now count on: 6, 7..." Then build one number together and let your child build the next alone.
 - **When they get it right:** Ask "Show me another way to make 8 on the frame." Then try it somewhere new: in the real egg carton in the kitchen, "There are 6 eggs. How many more to fill a row of 5 and 5?"
-- **Come back to it:** In a day or two, draw a ten frame on a paper napkin at snack time, put 8 raisins in it and ask "How many?" Later in the week, hold up 10 fingers, fold 3 and ask "How many now?"
+- **Come back to it:** In a day or two, draw a ten frame on a paper napkin at snack time, put 8 cereal rings in it and ask "How many?" Later in the week, hold up 10 fingers, fold 3 and ask "How many now?"
 
 ## Day 2: practice in a new format
 

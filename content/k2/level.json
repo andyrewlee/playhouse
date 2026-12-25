@@ -294,7 +294,7 @@
     },
     {
       "id": "k2-mix-09",
-      "prompt": "Draw 3 columns with 6 boxes in each on paper, or use the graph mat. Mix 6 crackers, 4 cereal rings and 2 raisins, or 3 other snacks in those amounts. Say: 'Sort the snacks and put them on the graph, one in each box, starting at the bottom. Which has the most?' Then: 'Which is your favorite, and why?'",
+      "prompt": "Draw 3 columns with 6 boxes in each on paper, or use the graph mat. Mix 6 crackers, 4 cereal rings and 2 banana slices, or 3 other snacks in those amounts. Say: 'Sort the snacks and put them on the graph, one in each box, starting at the bottom. Which has the most?' Then: 'Which is your favorite, and why?'",
       "lookFor": "The columns show 6, 4 and 2, so the crackers have the most. Any favorite is right if it has a reason: 'because it's crunchy'. Got it: 3 groups, one in each box from the bottom, the most named, and a favorite with a reason.",
       "ifNotYet": "Go back to Sort, Count and Graph (k2-u08-l07) and graph the laundry or some toys once this week. At meals ask 'Why?' about favorites as in I Like It Because (k2-u04-l09).",
       "standards": ["K.MD.B.3", "K.CC.C.6", "W.K.1"],

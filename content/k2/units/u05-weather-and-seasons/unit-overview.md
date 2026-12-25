@@ -47,7 +47,7 @@ Each lesson runs 3 days: Day 1 teach (the lesson script), Day 2 practice in a ne
 | 19 | 5 | k2-u05-l09 What Did We See? Weather Walk Report: Day 1 teach | (fifth day: Number Race and a favorite book) |
 | 20 | 1 | Review and play: "Puddle Hop Blending" plus letter-of-the-day with b u k j | Review and play: "Snowflake Number Race" (race board) |
 | 20 | 2 | Review and play: "Weather Report Freeze" (EF game) and the unit book | Review and play: "Snowball Shake and Spill" and a shape spy walk |
-| 20 | 3 | Unit check, literacy items c01 to c05 , played as games | Unit check, math items c06 to c08 |
+| 20 | 3 | Unit check, literacy items c01 to c05, played as games | Unit check, math items c06 to c08 |
 | 20 | 4 | Re-play any "not yet" literacy item from its activity | Unit check, math items c09 to c12; re-play any "not yet" item |
 | 20 | 5 | l09 Day 2: Weather Bear's walk and yesterday's report; then literacy item c14 | (fifth day: Number Race and a favorite book) |
 

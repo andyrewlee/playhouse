@@ -135,4 +135,4 @@ count, number, how many, the last number tells how many, one more, row, line, pi
 ## Off-screen and everyday
 
 - **Stairs and steps:** Count every step you climb, and keep going on the next flight. On a long walk, try one number per step all the way to 40.
-- **Snack piles:** Count crackers or raisins before eating. "Move and count!" Then "So how many?"
+- **Snack piles:** Count crackers or cereal rings before eating. "Move and count!" Then "So how many?"

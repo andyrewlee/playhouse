@@ -75,7 +75,7 @@ In Kindergarten, children understand that the last number said tells how many ob
 
 **The Snack Shop** (8 to 10 minutes)
 
-1. Set up a pretend shop with a few bowls of small snacks or toys (crackers, raisins, toy animals). You are the shopper and your child is the shopkeeper, then switch.
+1. Set up a pretend shop with a few bowls of small snacks or toys (crackers, cereal rings, toy animals). You are the shopper and your child is the shopkeeper, then switch.
 2. **Say:** "Hello! I'd like some crackers, please. How many are you giving me?" Your child puts some crackers on a plate and counts them. **Say:** "So how many?" Your child tells you the last number.
 3. Count them back from the other end. **Say:** "Let me check: 1, 2, 3 ... 6. Six! Same as you said."
 4. **Spread it out.** Spread the crackers far apart. **Say:** "Did I get more now that they're spread out?" Your child explains or counts to check.

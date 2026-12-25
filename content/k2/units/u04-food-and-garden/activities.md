@@ -114,11 +114,11 @@ A few reminders for every game:
 **Skill:** telling events in order (first, then, at the end); counting in the kitchen; an opinion with a reason (k2-u04-l04, k2-u04-l05, k2-u04-l09)
 **Standards:** SL.K.4, K.CC.B.5, W.K.1
 **Time:** 15 minutes (including making the snack)
-**You need:** a simple snack (an adult does any cutting): banana "pancake" circles on crackers, a fruit cup, ants on a log (celery, cream cheese or sunflower butter, raisins), or a sandwich; a phone camera (optional)
+**You need:** a simple snack (an adult does any cutting): banana "pancake" circles on crackers, a fruit cup, ants on a log (thin celery strips, cream cheese or sunflower butter, cereal rings for the ants), or a sandwich; a phone camera (optional)
 **How to play:**
 1. **Say:** "Let's make a snack, and then you'll be the cooking show host who tells everyone how we made it."
-2. Make it together in 3 clear steps, saying each step's word: "**First**, crackers on the plate. **Then** a banana slice on each. **At the end**, 3 raisins on top."
-3. Count as you cook: "Put out 12 crackers. Move and count." "3 raisins on each one."
+2. Make it together in 3 clear steps, saying each step's word: "**First**, crackers on the plate. **Then** a banana slice on each. **At the end**, 3 cereal rings on top."
+3. Count as you cook: "Put out 12 crackers. Move and count." "3 cereal rings on each one."
 4. If you like, take one photo after each step.
 5. Before anyone eats, your child hosts the show for another family member or a stuffed animal: "First... then... at the end..." Use the photos as reminders. The audience can only eat once the host has told all three steps.
 6. **Opinion turn (Day 3 of k2-u04-l09).** After the first bite, **Say:** "What was your favorite part of making it? Why?" Write your child's words on a sticky note for the recipe: "I liked ___ because ___."

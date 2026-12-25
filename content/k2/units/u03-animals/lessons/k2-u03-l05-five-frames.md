@@ -68,7 +68,7 @@ Kindergarten asks children to connect counting to "how many" (K.CC.4) and to cou
 - **Ask, don't tell:** "What do you think will happen if I take one animal out of a full barn?" and "How do you know it's 5 without counting?" Then Teddy fills the stalls from both ends and skips the middle one: "That's 4, the barn way!" Ask "Is Teddy right?"
 - **If your child is stuck:** "Is the barn full? Full is 5. How many empty stalls?" Then "So is it 5 or 4?" Build that one together, then hand your child the next number card.
 - **When they get it right:** "Show me another way to see 3: how many more animals to fill the barn?" Then try a row of 5 cups cut from an egg carton: "Put in 2 eggs. How many cups are empty?" (3.)
-- **Come back to it:** In a day or two, draw a five frame on a napkin at snack time, put 3 raisins in it and ask "How many? How many more to make 5?" without a warm-up.
+- **Come back to it:** In a day or two, draw a five frame on a napkin at snack time, put 3 cereal rings in it and ask "How many? How many more to make 5?" without a warm-up.
 
 ## Day 2: practice in a new format
 
