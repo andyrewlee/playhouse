@@ -1,5 +1,6 @@
 import { describe, expect, test } from "bun:test"
-import type { Book, Idea, Together } from "@playhouse/curriculum"
+import prek from "@playhouse/content/app/together-k1.json"
+import type { LevelId, Book, Idea, Together } from "@playhouse/curriculum"
 import { Effect, type Scope } from "effect"
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { Locator } from "effect/ui/testing"
@@ -38,23 +39,26 @@ const together: Together = {
 		units: [],
 	},
 }
-const scene = Effect.gen(function* () {
-	const s = yield* HtmlScene.make(TogetherPageNoDeps, {
-		today: "2026-10-01",
-		level: "k3",
-		english: "g1",
-		world: "k3",
-	})
-	return s
-		.shared(Attempts, [])
-		.shared(Played, {})
-		.shared(Log, [])
-		.shared(Settings, {
-			...DEFAULT_SETTINGS,
-			name: "Maya",
-			current: { ...DEFAULT_SETTINGS.current, level: "k3" },
+const sceneAt = (english: LevelId) =>
+	Effect.gen(function* () {
+		const s = yield* HtmlScene.make(TogetherPageNoDeps, {
+			today: "2026-10-01",
+			level: "k3",
+			english,
+			world: "k3",
 		})
-})
+		return s
+			.shared(Attempts, [])
+			.shared(Played, {})
+			.shared(Log, [])
+			.shared(Settings, {
+				...DEFAULT_SETTINGS,
+				name: "Maya",
+				current: { ...DEFAULT_SETTINGS.current, level: "k3" },
+			})
+	})
+
+const scene = sceneAt("g1")
 
 describe("Books, art and music", () => {
 	test("this week's ideas, another week's, and the books", () =>
@@ -86,3 +90,32 @@ describe("Books, art and music", () => {
 			}),
 		))
 })
+
+for (const level of ["k1", "k2", "k3"] as const) {
+	test("an in-app story with prompts for " + level, () =>
+		run(
+			Effect.gen(function* () {
+				const stories = prek.readAloud
+				expect(new Set(stories.map((s) => s.title)).size).toBe(36)
+				const s = (yield* sceneAt(level)).resolve(
+					LoadTogether,
+					TogetherMessage.Loaded({
+						together: {
+							...together,
+							books: { ...together.books, together: [] },
+							readAloud: stories,
+						},
+					}),
+				)
+				const words = Locator.textOf(s.root)
+				expect(words).toContain(stories[0]!.story)
+				expect(words).toContain(stories[0]!.act)
+				expect(words.includes(stories[0]!.recall)).toBe(level !== "k1")
+				expect(words.includes(stories[0]!.think)).toBe(level === "k3")
+				s.click(button("Later week"))
+				expect(Locator.textOf(s.root)).toContain(stories[1]!.story)
+				expect(Locator.textOf(s.root)).not.toContain(stories[0]!.story)
+			}),
+		),
+	)
+}

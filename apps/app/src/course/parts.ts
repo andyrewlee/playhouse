@@ -131,7 +131,7 @@ export const PARTS = new LevelParts(COURSE, FAMILY)
  * The levels a page needs: the child's current level, every level, unit or lesson named in the
  * address (`/lesson/g2-m03-l4`, `/unit/k3-m01`, `/level/k2`, `/play/k1/2/1/0`...), the levels of
  * the lessons the child has tried (`tried`: lesson ids from the attempt log and the played marks),
- * and the grade the child reads in (`reading`) for the one-minute read. In the order first met,
+ * and the grade the child reads in (`reading`) for reading pages. In the order first met,
  * without repeats.
  */
 export function levelsForPage(
@@ -146,11 +146,23 @@ export function levelsForPage(
 	const parts = pathname
 		.split("/")
 		.filter(Boolean)
-		.map((raw) => decodeURIComponent(raw))
+		.map((raw) => {
+			try {
+				return decodeURIComponent(raw)
+			} catch {
+				return raw
+			}
+		})
 	for (const part of parts) {
 		const level =
 			index.levels.get(part)?.id ?? index.units.get(part)?.level ?? index.lessons.get(part)?.level
 		if (level) out.add(level)
+	}
+	// These pages use the current outline and English passages. Past attempts can span
+	// eleven grades, none of whose other lesson files are needed here.
+	if (parts[0] === "book" || parts[0] === "together") {
+		if (reading) out.add(reading)
+		return [...out]
 	}
 	if (reading && parts[0] === "one-minute-read") out.add(reading)
 	for (const id of tried) {

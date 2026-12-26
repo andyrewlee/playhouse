@@ -20,6 +20,7 @@ import { Html } from "effect/ui/html"
 import { levelsForPage } from "../course/parts"
 import { dayOf } from "../engine/mastery"
 import { touchedSet } from "../parent/plan"
+import { setupOf } from "../state/setup"
 import { hrefOf } from "../router"
 import { minuteReadLevel, yearLessons } from "../parent/year"
 import { Cover } from "../account/Account"
@@ -165,7 +166,9 @@ export const App = Html.component({
 					undefined,
 					p[0] === "one-minute-read"
 						? minuteReadLevel({ settings, attempts, played, log }, dayOf(new Date().toISOString()))
-						: undefined,
+						: p[0] === "book" || p[0] === "together"
+							? setupOf(settings).subjects?.english
+							: undefined,
 				)
 		const page = [
 			LevelGate(h, {

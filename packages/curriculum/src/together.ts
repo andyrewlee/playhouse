@@ -147,8 +147,18 @@ export const ReadingSchema = Schema.Struct({
 	books: Schema.Array(SharedBookSchema),
 })
 
+export const ReadAloudSchema = Schema.Struct({
+	title: text,
+	story: text,
+	act: text,
+	recall: text,
+	think: text,
+})
+export type ReadAloud = typeof ReadAloudSchema.Type
+
 /** One level's own part: `together-<level>.json`. */
 export interface Together {
+	readonly readAloud?: readonly ReadAloud[] | undefined
 	readonly weeks: readonly Week[]
 	readonly books: Books
 	/** Its weeks of word work, for the grades that have it. */

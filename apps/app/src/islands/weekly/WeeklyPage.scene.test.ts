@@ -1,5 +1,7 @@
 import { describe, expect, test } from "bun:test"
-import { wordDay, type Together, type WordWeek } from "@playhouse/curriculum"
+import { courseLevel } from "../../course/data"
+import { readings } from "./ReadTogether"
+import { LEVEL_IDS, YEAR_WEEKS, wordDay, type Together, type WordWeek } from "@playhouse/curriculum"
 import { Effect, type Scope } from "effect"
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { Locator } from "effect/ui/testing"
@@ -139,3 +141,44 @@ describe("Talk about the book", () => {
 			}),
 		))
 })
+
+test("each grade offers a different complete passage every week", () => {
+	for (const level of LEVEL_IDS.filter((id) => id.startsWith("g"))) {
+		const items = readings(courseLevel(level)!.units.flatMap((u) => u.lessons))
+		expect(new Set(items.map((i) => i?.text)).size).toBe(YEAR_WEEKS)
+		for (const item of items) {
+			expect(item?.text.length).toBeGreaterThan(500)
+			expect(item!.text).not.toMatch(/\{\{|\]\(/)
+		}
+	}
+})
+test("the in-app reading follows the selected week", () =>
+	run(
+		Effect.gen(function* () {
+			const s = yield* open([], "book", "g3")
+			expect(Locator.textOf(s.root)).toContain("Read here · The Case of the Missing Library Book")
+			s.click(HtmlLocator.role("button", { name: "Later week" }))
+			expect(Locator.textOf(s.root)).toContain("Read here · Stuck in the Mud")
+			expect(Locator.textOf(s.root)).not.toContain("Missing Library Book")
+		}),
+	))
+test("a failed book download leaves the current reading available", () =>
+	run(
+		Effect.gen(function* () {
+			const scene = yield* HtmlScene.make(WeeklyPageNoDeps, {
+				today: "2026-10-09",
+				level: "g3",
+				kind: "book",
+			})
+			const s = scene
+				.shared(Log, [day(2, "book:g3")])
+				.shared(Settings, DEFAULT_SETTINGS)
+				.resolve(LoadWeekly, WeeklyMessage.Failed())
+			expect(Locator.textOf(s.root)).toContain("Read here · Stuck in the Mud")
+			s.click(HtmlLocator.role("button", { name: "Try again" })).resolve(
+				LoadWeekly,
+				WeeklyMessage.Loaded({ together }),
+			)
+			expect(Locator.textOf(s.root)).toContain("First chapters 4 to 6")
+		}),
+	))

@@ -176,6 +176,15 @@ describe("levelsForPage", () => {
 		expect(levelsForPage("/search/not-a-lesson", "k1", [], index)).toEqual(["k1"])
 	})
 
+	test("a broken escape in a shared link doesn't block loading the current level", () => {
+		expect(levelsForPage("/lesson/bad%2", "k2", [], index)).toEqual(["k2"])
+	})
+	test("weekly reading uses the English level without downloading previous school years", () => {
+		for (const path of ["/book", "/together"]) {
+			expect(levelsForPage(path, "g8", [g2.id], index, "g7")).toEqual(["g8", "g7"])
+			expect(levelsForPage(path, "g8", [g2.id], index)).toEqual(["g8"])
+		}
+	})
 	test("the levels of the lessons the child has tried, for the review and the letter seeds", () => {
 		const k1 = firstLesson(index, "k1")
 		expect(levelsForPage("/today", "k2", [k1.id, "review", k1.id, g2.id], index)).toEqual([

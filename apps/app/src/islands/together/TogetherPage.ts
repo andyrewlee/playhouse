@@ -33,6 +33,7 @@ import { addDays } from "../../engine/mastery"
 import type { Settings as SettingsValue } from "../../engine/settings"
 import { levelTracks, touchedBefore } from "../../parent/year"
 import { Attempts, Log, Played, Settings } from "../atoms"
+import { ReadTogether } from "../weekly/ReadTogether"
 import { TimerNote } from "../shared/TimerNote"
 import { sx } from "../sx"
 
@@ -53,7 +54,11 @@ const loadFrom = async ({ level, english, world }: FromLevels): Promise<Together
 		loadTogether(english),
 		loadTogether(world),
 	])
-	return { ...own, books: { ...reads.books, units: beside.books.units } }
+	return {
+		...own,
+		readAloud: reads.readAloud,
+		books: { ...reads.books, units: beside.books.units },
+	}
 }
 
 export const TogetherMessage = UiSchema.TaggedEnum({
@@ -179,9 +184,11 @@ export const TogetherPageNoDeps = Html.component({
 		const name = settings.name.trim()
 		const header = PageHeader(h, {
 			title: "Books, art and music",
-			description: `${LEVEL_NAMES[level]}. Nothing here is homework. Pick what looks fun, skip what doesn't, and borrow the books from your library.`,
+			description: `${LEVEL_NAMES[level]}. Choose a reading here or use a book you have. Pick an activity you can do with what’s at home.`,
 		})
 		const page = sx(h.div, undefined, ps.page)
+		const tracks = levelTracks(level, settings)
+		const done = doneKeys(tracks, log, touchedBefore(attempts, played, addDays(today, 1)))
 		if (model.failed)
 			return page.children(
 				header,
@@ -189,15 +196,15 @@ export const TogetherPageNoDeps = Html.component({
 				Button(h, { tone: "neutral" })
 					.on("click", TogetherMessage.ClickedRetry())
 					.children("Try again"),
+				ReadTogether(h, english, ideaWeek(tracks, done)),
 			)
 		if (!model.together)
 			return page.children(header, SkeletonList(h, { label: "Loading books and ideas", count: 4 }))
 
-		const { weeks, books } = model.together as Together
-		const tracks = levelTracks(level, settings)
-		const done = doneKeys(tracks, log, touchedBefore(attempts, played, addDays(today, 1)))
+		const { weeks, books, readAloud } = model.together as Together
 		const current = Math.min(weeks.length, ideaWeek(tracks, done))
 		const week = model.week ?? current
+		const story = ReadTogether(h, english, week, readAloud)
 		const ideas = weeks[week - 1]
 		const turn = (to: number, label: string) =>
 			Button(h, { tone: "neutral", emphasis: "soft", size: "sm" })
@@ -238,7 +245,7 @@ export const TogetherPageNoDeps = Html.component({
 							),
 						)
 				: null,
-			books.together.length > 0
+			books.together.length > 0 || story
 				? h.section
 						.key("together")
 						.children(
@@ -248,6 +255,7 @@ export const TogetherPageNoDeps = Html.component({
 								: sx(h.p, undefined, ps.small, ps.muted).children(
 										`Books for ${LEVEL_NAMES[english]}, the grade your child does English in.`,
 									),
+							story,
 							BookList(h, books.together),
 						)
 				: null,

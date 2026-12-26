@@ -706,7 +706,7 @@ function Welcome(h: H) {
 	return h.div.children(
 		h.h1("Teach your child at home, from age 3 to Grade 8"),
 		sx(h.p, undefined, styles.lead).children(
-			"Playhouse is a complete school program, and it's free. You do the teaching. Each day it tells you what to teach, what to say and what to have ready. No training needed.",
+			"You teach with Playhouse, and it's free. Each day includes a plan, words you can use and a list of supplies. Start with what you have. You can read a story here even without a library card.",
 		),
 		sx(h.p, undefined, ps.muted).children(
 			"It can't teach without you, and it can't promise how your child will do.",

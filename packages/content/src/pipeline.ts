@@ -12,6 +12,7 @@ import {
 	BooksSchema,
 	MixSchema,
 	ReadingSchema,
+	ReadAloudSchema,
 	WordsSchema,
 	bandOf,
 	splitCourse,
@@ -251,6 +252,7 @@ export const readTogether = (root: string, levels: readonly LevelId[]) =>
 			}).pipe(Effect.mapError((e) => new CourseWriteError({ path: file, message: e.message })))
 		}
 		const out = new Map<string, Together>()
+		const stories = yield* read(Schema.Array(ReadAloudSchema), "read-aloud.json")
 		for (const level of levels) {
 			const { band, year } = bandOf(level)
 			const weekly = yield* read(BandSchema, "weekly", `${band}.json`)
@@ -260,6 +262,7 @@ export const readTogether = (root: string, levels: readonly LevelId[]) =>
 			const reading = yield* read(ReadingSchema, "reading", `${level}.json`)
 			out.set(level, {
 				weeks: weekly?.years[year]?.weeks ?? [],
+				...(level.startsWith("k") && stories ? { readAloud: stories } : {}),
 				books: books ?? { level, together: [], alone: [], units: [] },
 				...(words ? { words: words.weeks } : {}),
 				...(mix

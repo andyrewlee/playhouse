@@ -6,6 +6,7 @@
 import {
 	bookKey,
 	LEVEL_IDS,
+	YEAR_WEEKS,
 	LEVEL_NAMES,
 	mixKey,
 	readingWeeks,
@@ -27,6 +28,7 @@ import { loadTogether } from "../../course/together"
 import { Log, Settings } from "../atoms"
 import { sx } from "../sx"
 import { BookPart, bookTitle } from "./book"
+import { ReadTogether } from "./ReadTogether"
 import { MixPart } from "./mix"
 import { styles } from "./styles"
 import { WordsWeek } from "./words"
@@ -109,7 +111,7 @@ const PARTS: Readonly<Record<WeeklyKind, Part>> = {
 	book: {
 		title: "Talk about the book",
 		about:
-			"A whole book, read together over some weeks, and a long piece of writing that grows beside it.",
+			"Read a whole book over several weeks or open “Read here” for a short reading and writing activity.",
 		key: bookKey,
 		at: ({ reading = [] }, days) => {
 			const all = readingWeeks(reading)
@@ -159,6 +161,10 @@ export const WeeklyPageNoDeps = Html.component({
 			description: `${LEVEL_NAMES[level]}. ${part.about}`,
 		})
 		const page = sx(h.div, undefined, ps.page)
+		const key = part.key(level)
+		const days = new Set(
+			h.reads.log.filter((e) => e.key === key && e.day < today).map((e) => e.day),
+		).size
 		if (model.failed)
 			return page.children(
 				header,
@@ -166,14 +172,11 @@ export const WeeklyPageNoDeps = Html.component({
 				Button(h, { tone: "neutral" })
 					.on("click", WeeklyMessage.ClickedRetry())
 					.children("Try again"),
+				kind === "book" ? ReadTogether(h, level, weekAfter(days, YEAR_WEEKS)) : null,
 			)
 		if (!model.together)
 			return page.children(header, SkeletonList(h, { label: "Loading this week", count: 5 }))
 
-		const key = part.key(level)
-		const days = new Set(
-			h.reads.log.filter((e) => e.key === key && e.day < today).map((e) => e.day),
-		).size
 		const { weeks, now, show } = part.at(model.together as Together, days)
 		if (weeks === 0)
 			return page.children(
@@ -199,7 +202,7 @@ export const WeeklyPageNoDeps = Html.component({
 			),
 			sx(h.div, undefined, styles.column)
 				.key(`${kind} ${week}`)
-				.children(...body),
+				.children(kind === "book" ? ReadTogether(h, level, week) : null, ...body),
 		)
 	},
 })
