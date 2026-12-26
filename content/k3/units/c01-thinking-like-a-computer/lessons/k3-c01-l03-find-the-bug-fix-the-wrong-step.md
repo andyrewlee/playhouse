@@ -21,7 +21,7 @@ Five minutes. Use the tape grid, toy bunny, carrot and arrow cards from lesson 2
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Catch it: Teddy's bunny missed the carrot (3 min)
 

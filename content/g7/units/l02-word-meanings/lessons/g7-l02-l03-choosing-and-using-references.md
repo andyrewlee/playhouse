@@ -10,9 +10,9 @@ Context and word parts give a strong guess, but some questions only a reference 
 
 ## Prep
 
-About 3 minutes if you print the cards, 12 if you write them.
+Allow 3 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-l02-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-l02-l03-cards-to-cut.pdf) or handwrite them.
 - Copy each entry onto its own index card:
 - **refuse:** 1. (ri-FYOOZ) *verb:* to say you will not do or accept something. *The cat refused to come out from under the bed.* 2. (REF-yoos) *noun:* trash or garbage. *The city collects refuse every Tuesday.*
 - **incense:** 1. (IN-sens) *noun:* a substance that gives off a sweet smell when it is burned. *The incense filled the room with the smell of cedar.* 2. (in-SENS) *verb:* to make someone extremely angry. *The unfair call incensed the crowd.*

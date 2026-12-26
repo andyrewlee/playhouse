@@ -10,9 +10,9 @@ Some chance questions have too many outcomes to list, and doing the real thing t
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them.
+Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m10-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-m10-l07-cards-to-cut.pdf) or handwrite them.
 - Cut index cards into 10 slips and write one digit, 0 to 9, on each. Put them in a paper bag. These are your random digits: draw one, write it down and put it back every time (with replacement).
 - A record sheet with 20 rows and three columns: "Trial", "5 digits drawn" and "Sword?".
 - A number cube, a coin, a calculator, paper and a pencil.

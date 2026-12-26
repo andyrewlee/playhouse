@@ -10,9 +10,9 @@ Voice decides what a sentence puts in the spotlight: the doer or the thing that 
 
 ## Prep
 
-About 4 minutes if you print the cards, 9 if you write them.
+Allow 4 minutes with printed cards. Allow 9 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l01-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-l01-l02-cards-to-cut.pdf) or handwrite them.
 - An empty cookie package or an empty plate with crumbs, for Step 1.
 - A toy car or a ball, and a tower of six or so blocks, plastic cups or paperback books, for Step 2.
 - Index cards and a marker. For Step 3, write "The puppy" "chewed" "my sneaker" on three cards, and keep blank cards handy.

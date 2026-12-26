@@ -22,7 +22,7 @@ Five minutes. Read 'Busy Honeybees' to yourself once. Put a jar or squeeze bottl
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. You will read 'Busy Honeybees' one paragraph at a time; it is in the Read-aloud section.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. You will read 'Busy Honeybees' one paragraph at a time; it is in the Read-aloud section.*
 
 ### Step 1. Wonder: the honey jar (3 min)
 

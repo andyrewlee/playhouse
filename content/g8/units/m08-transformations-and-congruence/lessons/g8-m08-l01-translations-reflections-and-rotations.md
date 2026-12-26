@@ -10,9 +10,9 @@ Last year your child made scaled copies, which change lengths but keep angles. T
 
 ## Prep
 
-About 12 minutes if you print the cards, 15 if you write them.
+Allow 12 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m08-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-m08-l01-cards-to-cut.pdf) or handwrite them.
 - On 1 cm grid paper, draw a floor plan: a rectangle 18 cm wide and 10 cm tall, split by a vertical line m into "Room A" and "Room B".
 - In Room A, draw a corner desk: right triangle PQR on grid points, right angle at P, PQ 4 cm across, PR 3 cm up.
 - On Room A's bottom wall, draw the door: a segment HD 3 cm long, with H, the hinge, at its left end.

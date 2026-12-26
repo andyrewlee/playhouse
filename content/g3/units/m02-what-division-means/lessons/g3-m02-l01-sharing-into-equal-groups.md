@@ -10,9 +10,9 @@ Division is the other half of multiplication. With multiplication your child put
 
 ## Prep
 
-About 4 minutes if you print the cards, 5 if you write them.
+Allow 4 minutes with printed cards. Allow 5 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m02-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g3/printables/lessons/g3-m02-l01-cards-to-cut.pdf) or handwrite them.
 - A bowl of something small to share: crackers, grapes, pretzels or cereal pieces, at least 30.
 - 40 counters, such as dried beans or buttons, for the game.
 - 6 small plates or napkins, and a stuffed animal to be a guest.

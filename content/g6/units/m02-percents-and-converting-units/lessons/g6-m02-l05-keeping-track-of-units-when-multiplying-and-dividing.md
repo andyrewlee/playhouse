@@ -10,9 +10,9 @@ The last lesson changed one unit into another. This lesson finishes the grade 6 
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m02-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-m02-l05-cards-to-cut.pdf) or handwrite them.
 - With painter's tape, mark a straight 10-meter path in a hallway, driveway or sidewalk (about 33 feet), measured with a tape measure.
 - Tape a square on the floor 3 feet on each side (1 square yard). Keep the roll of tape and a 12-inch ruler next to it.
 - A stopwatch or phone timer, paper, a pencil and a calculator.

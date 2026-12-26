@@ -10,9 +10,9 @@ With whole numbers, a number with more digits is always bigger, so many children
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m10-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-m10-l05-cards-to-cut.pdf) or handwrite them.
 - An index card with four decimals written in a square: 0.4, 0.40, 0.45, 0.04.
 - 11 dimes and 30 pennies, two hundredths grids and colored pencils.
 - Index cards with pairs, one pair per card: 0.6 and 0.58, 0.5 and 0.45, 0.07 and 0.7, 0.3 and 0.30, 0.82 and 0.8, 0.19 and 0.2.

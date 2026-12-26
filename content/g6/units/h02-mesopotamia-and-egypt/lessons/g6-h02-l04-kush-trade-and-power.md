@@ -18,9 +18,9 @@ We hear about most of this from people with a side. What they saw depended on wh
 
 ## Prep
 
-About 6 minutes if you print the cards, 10 if you write them.
+Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h02-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-h02-l04-cards-to-cut.pdf) or handwrite them.
 - A large sheet of paper and colored pencils for a river map.
 - Five name cards: *Egypt, Kush, Lands to the south, Lebanon, Red Sea coast*.
 - Copy the goods table from Day 1, Step 3, and the two voices from Step 4.

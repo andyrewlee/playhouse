@@ -10,9 +10,9 @@ This is the moment place value really pays off. When 8 ones and 5 ones make 13 o
 
 ## Prep
 
-About 4 minutes if you print the cards, 6 if you write them.
+Allow 4 minutes with printed cards. Allow 6 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-m04-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g1/printables/lessons/g1-m04-l05-cards-to-cut.pdf) or handwrite them.
 - The bundles of ten, about 20 loose sticks, a few rubber bands and the tens and ones mat.
 - On paper, draw a ten frame (two rows of 5 boxes) and put 8 dots in it.
 - The 120 chart and a small toy.

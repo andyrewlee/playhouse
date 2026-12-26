@@ -10,9 +10,9 @@ In grade 1 your child wrote an opinion with one reason. Grade 2 asks for several
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-w01-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-w01-l01-cards-to-cut.pdf) or handwrite them.
 - Two snacks you really might buy for next week's lunches, such as apples and crackers.
 - Why Every Family Should Have a Game Night (below), printed in large type.
 - 5 index cards labeled with a marker: Introduction, Opinion, Reason, Reason, Conclusion.

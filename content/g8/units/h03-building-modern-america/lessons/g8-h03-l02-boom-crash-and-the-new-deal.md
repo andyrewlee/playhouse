@@ -18,9 +18,9 @@ The **New Deal** was President Franklin Roosevelt's set of programs from 1933 on
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h03-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-h03-l02-cards-to-cut.pdf) or handwrite them.
 - Copy the table in Day 1, Step 2.
 - Graph paper, a ruler, two colored pencils.
 - 24 paper clips or coins for the hook.

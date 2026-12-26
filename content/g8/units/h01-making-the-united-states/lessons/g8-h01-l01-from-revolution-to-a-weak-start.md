@@ -20,9 +20,9 @@ The unit's question is what makes a government **legitimate**: when do people ac
 
 ## Prep
 
-About 4 minutes if you print the cards, 10 if you write them.
+Allow 4 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h01-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-h01-l01-cards-to-cut.pdf) or handwrite them.
 - Write the 13 states on slips of paper: New Hampshire, Massachusetts, Rhode Island, Connecticut, New York, New Jersey, Pennsylvania, Delaware, Maryland, Virginia, North Carolina, South Carolina, Georgia.
 - Copy the four clauses in Day 1, Step 3 and the five problems in Step 4, or show them on a screen.
 - Paper, a pencil and 13 coins or beans.

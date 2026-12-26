@@ -10,9 +10,9 @@ In grade 5 your child compared characters or events within one story. Grade 6 co
 
 ## Prep
 
-About 9 minutes if you print the cards, 12 if you write them.
+Allow 9 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w03-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-w03-l03-cards-to-cut.pdf) or handwrite them.
 - Print or copy The Measuring Door and Same Moon (below) in large type, each on its own page. They're on the practice page, paragraphs numbered.
 - Find a door frame or a bare wall, a strip of masking tape, a pencil and a hardback book.
 - Lay two place mats side by side on the table, overlapping a little. Put a sticky note "Story" on the left mat, "Poem" on the right and "Both" on the overlap.

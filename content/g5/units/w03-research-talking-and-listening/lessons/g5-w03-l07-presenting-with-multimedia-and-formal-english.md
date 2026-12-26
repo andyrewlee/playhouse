@@ -10,9 +10,9 @@ Grade 5 asks for judgment: choosing media because it helps a main idea, not beca
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w03-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-w03-l07-cards-to-cut.pdf) or handwrite them.
 - Copy or print Honeybees: Small Insects, Big Teamwork (below) in large type.
 - On four index cards, write four ways to say one fact (see Step 1).
 - Your child's report and source list from lesson 2.

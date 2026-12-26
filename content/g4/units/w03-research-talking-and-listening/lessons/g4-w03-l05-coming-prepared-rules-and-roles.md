@@ -10,9 +10,9 @@ Preparation is now something your child uses, bringing a marked detail or an out
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w03-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-w03-l05-cards-to-cut.pdf) or handwrite them.
 - A timer.
 - Copy or print Partners (below) in large type, one copy for each person.
 - Sticky notes in two colors, index cards and a pencil for each person.

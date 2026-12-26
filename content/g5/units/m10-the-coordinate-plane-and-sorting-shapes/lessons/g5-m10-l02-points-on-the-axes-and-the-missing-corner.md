@@ -10,9 +10,9 @@ Lesson 1 taught your child to plot one point at a time. This lesson teaches them
 
 ## Prep
 
-About 3 minutes if you print the cards, 5 if you write them.
+Allow 3 minutes with printed cards. Allow 5 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m10-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-m10-l02-cards-to-cut.pdf) or handwrite them.
 - Four sticky notes with one ordered pair each: (0, 6), (6, 0), (4, 4) and (3, 6).
 - Two sheets of graph paper, each with a coordinate plane numbered 0 to 10 on both axes.
 - On a third plane, draw a rectangle with corners at (1, 2), (6, 2), (6, 5) and (1, 5), then put a coin over the corner at (1, 5).

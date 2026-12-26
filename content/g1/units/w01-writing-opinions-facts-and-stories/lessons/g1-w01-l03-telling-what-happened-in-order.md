@@ -12,7 +12,7 @@ Telling what happened in order is how we share our lives. Told in order with tim
 
 About 8 minutes.
 
-- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-w01-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g1/printables/lessons/g1-w01-l03-cards-to-cut.pdf) or handwrite them.
 - Three things from your own morning (pajamas, a cereal bowl, your shoes), lined up in the wrong order: shoes, pajamas, bowl.
 - My Wobbly Tooth (below), printed in large type or read from the screen.
 - 4 sticky notes with First, Next, Then and Finally written on them.

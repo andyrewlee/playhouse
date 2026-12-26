@@ -29,7 +29,7 @@ Five minutes. Lay the hundred chart flat. Pick a small toy to be the elevator (a
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Story: the elevator stuck at floor 29 (2 min)
 

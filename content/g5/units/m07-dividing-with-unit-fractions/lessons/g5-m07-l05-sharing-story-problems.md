@@ -10,9 +10,9 @@ Lessons 1 and 2 gave your child the picture and the computation. A story adds tw
 
 ## Prep
 
-About 6 minutes if you print the cards, 10 if you write them.
+Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m07-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-m07-l05-cards-to-cut.pdf) or handwrite them.
 - Draw a brownie pan on paper: a rectangle 4 squares tall and 6 squares wide (3-centimeter squares), 24 squares in all. Draw 4 of them. On the first, cross out the top 2 rows, half the pan, as "already eaten".
 - 24 dried beans or pieces of cereal, and 3 small plates or cups.
 - Write these stories on index cards, one per card:

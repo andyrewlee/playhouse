@@ -12,7 +12,7 @@ In grade 4 your child found factor pairs and sorted numbers into prime and compo
 
 About 8 minutes if you print the cards. If you write them, about 10, and 10 more for the game pieces, which can wait.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m05-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-m05-l01-cards-to-cut.pdf) or handwrite them.
 - Count 60 pieces of dry pasta into a bowl.
 - Write 51, 53, 57 and 91 on four index cards for the opening bet.
 - Write the primes 2, 3, 5 and 7 on one more card. This is your child's test card for checking whether a number is prime.

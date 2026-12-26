@@ -10,9 +10,9 @@ In grade 5 your child compared two stories. Grade 6 crosses genres. A story and 
 
 ## Prep
 
-About 9 minutes if you print the cards, 12 if you write them.
+Allow 9 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-r01-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-r01-l07-cards-to-cut.pdf) or handwrite them.
 - Read The Coffee Can Garden and What the Gardener Knows yourself once. (5 min)
 - Print both in large type. They're on the practice page, paragraphs numbered. (2 min)
 - Find one dry bean or seed from the kitchen for Step 1. (1 min)

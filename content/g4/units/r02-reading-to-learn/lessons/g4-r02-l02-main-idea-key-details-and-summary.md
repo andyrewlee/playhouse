@@ -10,9 +10,9 @@ Grade 4 adds two jobs to finding the main idea: explaining how each detail suppo
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-r02-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-r02-l02-cards-to-cut.pdf) or handwrite them.
 - Read Earthworms: Small Workers Under Our Feet once, then print it in large type.
 - Four strips of paper for the hook, one headline on each: "Earthworms have no eyes." "Worm tunnels let rain soak in." "Worm castings feed plants." "Lots of worms means healthy soil."
 - Eight slips of paper, one detail on each: "Tunnels let air and rain reach roots." "Castings are full of nutrients." "Worms have no eyes." "Bristles grip the soil." "Some worms pull leaves into their tunnels at night." "Lots of worms usually means healthy soil." "A worm breathes through its skin." "Some gardeners keep worms in bins."

@@ -31,7 +31,7 @@ Ten minutes. Print, fold and staple this unit's mini-book (Jake and the Kite) an
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Review sounds: stepping stones to the lake (3 min)
 

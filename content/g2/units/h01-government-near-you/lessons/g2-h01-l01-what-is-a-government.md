@@ -18,7 +18,7 @@ Clubs, companies and families also make rules. The difference is who has to foll
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
 - **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h01-l01-cards-to-cut.pdf), or write them.
 - 10 small toys or buttons, for the townspeople.

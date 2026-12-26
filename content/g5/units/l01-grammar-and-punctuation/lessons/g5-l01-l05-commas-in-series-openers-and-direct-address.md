@@ -10,9 +10,9 @@ Commas tell a reader where to pause and which words belong together. In grade 4 
 
 ## Prep
 
-About 5 minutes if you print the cards, 7 if you write them.
+Allow 5 minutes with printed cards. Allow 7 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l01-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-l01-l05-cards-to-cut.pdf) or handwrite them.
 - A small bowl of dried beans or paper clips. Each one stands for a comma.
 - Write the shopping text from Step 1 on a sticky note, with no commas.
 - On index cards, write these with no commas, one per card: "We packed tents snacks and flashlights." "After the long hike we rested by the lake." "When the sun set the frogs started singing." "Yes I remembered the marshmallows." "Theo can you hand me a stick?" "That was a great trip wasn't it?"

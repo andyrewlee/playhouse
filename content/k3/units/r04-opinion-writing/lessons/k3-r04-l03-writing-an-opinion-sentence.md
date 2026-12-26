@@ -21,7 +21,7 @@ Five minutes. Print the three-box sound mat and a page of writing paper with a p
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. The poem 'Things I Like' is at the end of the lesson, under Read-aloud.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. The poem 'Things I Like' is at the end of the lesson, under Read-aloud.*
 
 ### Step 1. Hook: how many sounds in sock? (3 min)
 

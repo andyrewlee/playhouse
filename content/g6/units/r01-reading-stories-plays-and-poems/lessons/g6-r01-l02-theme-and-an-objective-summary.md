@@ -10,9 +10,9 @@ In grade 5 your child found a theme from how a character meets a challenge. Grad
 
 ## Prep
 
-About 9 minutes if you print the cards, 12 if you write them.
+Allow 9 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-r01-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-r01-l02-cards-to-cut.pdf) or handwrite them.
 - Read The Wall on Gaines Street yourself once and jot down the theme you see. (5 min)
 - Print the story in large type. It's on the practice page, paragraphs numbered. (2 min)
 - Write four cards for Step 1, one sentence each: "Friendship." "Real friends tell you hard truths." "A girl paints a mural on a laundromat." "The girl was selfish." (2 min)

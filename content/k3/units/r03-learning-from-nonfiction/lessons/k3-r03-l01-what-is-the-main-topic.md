@@ -22,7 +22,7 @@ Five minutes. Read 'All About Penguins' to yourself once. Fill a pillowcase with
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. 'All About Penguins' is printed near the end of this lesson, in the Read-aloud section.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. 'All About Penguins' is printed near the end of this lesson, in the Read-aloud section.*
 
 ### Step 1. Hook: the feel-it pillowcase (3 min)
 

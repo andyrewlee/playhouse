@@ -22,7 +22,7 @@ Five minutes. Hide one small toy in a sock; the lesson uses a little green frog 
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Ben's Puddle Story is printed under Read-aloud.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. Ben's Puddle Story is printed under Read-aloud.*
 
 ### Step 1. Hook: ask me, then draw it (3 min)
 

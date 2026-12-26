@@ -10,9 +10,9 @@ Spelling errors pull a reader's attention away from ideas, and more of your chil
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-l01-l06-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-l01-l06-cards-to-cut.pdf) or handwrite them.
 - On paper, type or print this note for Step 1: "Their going to the beech tomorrow, and there bringing they're towels to."
 - Write these base words on index cards, one per card, with the last letter on its own sticky note stuck on the card: stop, plan, begin, admit, forget, open, visit, happen, hope, use, carry, happy, play, enjoy. (On stop, the p is a sticky note; on hope, the e is a sticky note; on carry, the y is a sticky note with i written on the back.)
 - Write these suffixes on cards: -ing, -ed, -ful, -ness, -ment, -able.

@@ -10,9 +10,9 @@ A reader learning something new has to hold many facts at once, and transitions 
 
 ## Prep
 
-About 11 minutes if you print the cards, 15 if you write them.
+Allow 11 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w01-l06-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-w01-l06-cards-to-cut.pdf) or handwrite them.
 - An empty aluminum soda can, an empty steel soup can (rinsed) and a fridge magnet.
 - Jonah's report, Around Again: How an Aluminum Can Is Recycled (below), in large type, and highlighters in four colors (or one pencil and four marks: circle, box, underline, wavy line). It's on the practice page, paragraphs numbered.
 - Transition cards, one per index card, in four labeled piles: Sequence (first, next, then, after that, once, finally); Cause and effect (because, so, as a result, therefore); Comparison and contrast (unlike, in contrast, similarly, like); Example and restatement (for example, for instance, in other words, that is).

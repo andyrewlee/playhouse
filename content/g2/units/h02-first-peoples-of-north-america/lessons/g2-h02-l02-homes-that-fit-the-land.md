@@ -20,7 +20,7 @@ People change places, too. The Haudenosaunee cleared forest for fields of corn, 
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
 - **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-h02-l02-cards-to-cut.pdf), or write them.
 - 8 straws, chopsticks or thin sticks, and rubber bands or tape.

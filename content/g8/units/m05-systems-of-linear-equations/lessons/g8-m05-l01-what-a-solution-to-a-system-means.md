@@ -10,9 +10,9 @@ Many real questions have two unknowns tied together by two facts: when do two ph
 
 ## Prep
 
-About 5 minutes if you print the cards, 10 if you write them.
+Allow 5 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m05-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-m05-l01-cards-to-cut.pdf) or handwrite them.
 - Two clear cups or jars, labeled A and B, and a bowl of about 50 dry beans (pasta pieces or paper clips work too).
 - Put 8 beans in cup A and 2 beans in cup B.
 - One sheet of graph paper with axes drawn: "rounds" across, numbered 0 to 6, and "beans" up, numbered 0 to 24 by 2s.

@@ -21,7 +21,7 @@ Five minutes. Read 'The Best Place in the World' once. Put out the opinion writi
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. 'The Best Place in the World' is near the end of this lesson, under Read-aloud.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. 'The Best Place in the World' is near the end of this lesson, under Read-aloud.*
 
 ### Step 1. Puzzle: guess my favorite place (3 min)
 

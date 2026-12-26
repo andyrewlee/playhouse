@@ -18,7 +18,7 @@ Scientists use the word **diversity** for how many different *kinds* of living t
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
 - **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-s02-l04-cards-to-cut.pdf), or write them.
 - Two loops of string, each about as wide as your child's arms can spread.

@@ -20,9 +20,9 @@ How do we know? Diaries, guidebooks, letters, account books, graves, wagon ruts 
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-h02-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-h02-l02-cards-to-cut.pdf) or handwrite them.
 - Copy the two lists in Day 1, Steps 1 and 2 onto paper.
 - A calculator, 15 small slips and a pencil.
 - A map of the United States that shows rivers.

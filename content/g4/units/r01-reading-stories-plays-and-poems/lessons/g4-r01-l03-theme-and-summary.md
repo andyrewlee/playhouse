@@ -10,9 +10,9 @@ Grade 3 fables put the lesson in plain sight. Grade 4 stories rarely state the t
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-r01-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-r01-l03-cards-to-cut.pdf) or handwrite them.
 - Print The Corner Garden and Small Things in large type and read them once yourself.
 - Cut 8 paper strips and write one line on each (see Step 3). Have a bowl ready.
 - Draw a three-rung ladder on a sheet of paper for Step 4.

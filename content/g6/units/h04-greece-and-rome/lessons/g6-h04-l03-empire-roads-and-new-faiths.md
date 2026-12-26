@@ -18,9 +18,9 @@ Ideas used the roads, too. **Jews** believe in one God, who made a covenant, a l
 
 ## Prep
 
-About 4 minutes if you print the cards, 10 if you write them.
+Allow 4 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h04-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-h04-l03-cards-to-cut.pdf) or handwrite them.
 - A map of the Roman Empire, on paper or a screen, and some string.
 - Four *decision* cards and eight *effect* cards from Day 1, Step 3.
 - Seven event slips from Step 4.

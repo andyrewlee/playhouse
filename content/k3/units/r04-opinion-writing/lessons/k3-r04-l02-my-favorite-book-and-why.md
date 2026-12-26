@@ -21,7 +21,7 @@ Five minutes. Read 'Two Book Reviews' once. Pull 4 of your child's books and a s
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. 'Two Book Reviews' is printed under Read-aloud, near the end.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. 'Two Book Reviews' is printed under Read-aloud, near the end.*
 
 ### Step 1. Hook: only one book fits (3 min)
 

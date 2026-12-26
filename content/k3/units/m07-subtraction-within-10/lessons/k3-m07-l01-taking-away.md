@@ -29,7 +29,7 @@ Leave a carton with 6 real eggs in the fridge for the hook. Cut 2 cups off an em
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Guess: the pancake eggs (3 min)
 

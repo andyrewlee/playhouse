@@ -10,9 +10,9 @@ Grade 3 asks children not only to solve two-step problems but to "assess the rea
 
 ## Prep
 
-About 3 minutes if you print the cards, 6 if you write them.
+Allow 3 minutes with printed cards. Allow 6 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m04-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g3/printables/lessons/g3-m04-l04-cards-to-cut.pdf) or handwrite them.
 - Pull a tape measure out along the floor or a table and tape the ends down so it shows 0 to 100 inches. (No tape measure? Write 0 to 100 along a long strip of paper and circle each ten.)
 - Find a toy car or a coin to slide along it.
 - Write these on index cards: "52 + 29 - 38", "72 - 26 - 19 = 27" and "92 - 38 + 25".

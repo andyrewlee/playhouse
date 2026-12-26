@@ -10,9 +10,9 @@ Anyone can say "because it's good." What convinces a reader is proof. In grade 4
 
 ## Prep
 
-About 5 minutes if you print the cards, 10 if you write them.
+Allow 5 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w01-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-w01-l02-cards-to-cut.pdf) or handwrite them.
 - Print or copy both model pieces (below) in large type.
 - Two highlighters in different colors: one for facts, one for details.
 - A cereal box or snack bag with a claim on the front and a nutrition label.

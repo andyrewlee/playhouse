@@ -10,9 +10,9 @@ The Grade 4 standard asks your child to solve word problems where the remainder 
 
 ## Prep
 
-About 3 minutes if you print the cards, 5 if you write them.
+Allow 3 minutes with printed cards. Allow 5 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m01-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-m01-l05-cards-to-cut.pdf) or handwrite them.
 - About 50 dried beans and 8 paper cups (or an egg carton or muffin tin).
 - A stuffed animal to play Teddy.
 - Paper, a pencil and two dice.

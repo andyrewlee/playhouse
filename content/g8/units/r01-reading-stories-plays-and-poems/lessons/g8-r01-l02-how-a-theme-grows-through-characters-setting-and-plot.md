@@ -10,9 +10,9 @@ In grade 7 your child traced a theme from the beginning of a story to the end. G
 
 ## Prep
 
-About 12 minutes if you print the cards, 15 if you write them.
+Allow 12 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-r01-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-r01-l02-cards-to-cut.pdf) or handwrite them.
 - Read Dry Year yourself and write the theme you see in one full sentence.
 - Print the story from the practice page. Its paragraphs are numbered 1 to 21.
 - Write four cards for Step 1: "Courage." / "Being brave sometimes means admitting you're scared." / "The girl climbed the tree to get the cat down." / "Brave people never feel afraid."

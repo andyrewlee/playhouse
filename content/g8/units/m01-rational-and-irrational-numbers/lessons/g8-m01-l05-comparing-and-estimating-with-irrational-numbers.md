@@ -10,9 +10,9 @@ Irrational numbers are exact, but we can only ever write down part of their deci
 
 ## Prep
 
-About 11 minutes if you print the cards, 15 if you write them.
+Allow 11 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m01-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-m01-l05-cards-to-cut.pdf) or handwrite them.
 - A string or yarn about 2 meters long, tied tight between two chairs, and 8 clothespins or bits of tape.
 - Index cards folded in half to stand as tents. Write the whole numbers −4 to 4 on nine of them and set them under the string, evenly spaced.
 - On more index cards, write: √5, −√3, 2.5, −1.5, π, then 3.1, 22/7, 3.15, √10.

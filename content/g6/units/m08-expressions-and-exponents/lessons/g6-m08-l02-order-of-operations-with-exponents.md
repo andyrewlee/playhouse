@@ -10,9 +10,9 @@ In grade 5 your child evaluated expressions with parentheses, brackets and brace
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them.
+Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m08-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-m08-l02-cards-to-cut.pdf) or handwrite them.
 - About 40 pennies, or dry cereal pieces or pasta, on a plate.
 - Write on four index cards: (3 + 2)², 3² + 2², 5², 25.
 - Write on index cards: 4 + 3 × 2³, 48 ÷ 2² × 3, 2 × (1 + 3)² − 10.

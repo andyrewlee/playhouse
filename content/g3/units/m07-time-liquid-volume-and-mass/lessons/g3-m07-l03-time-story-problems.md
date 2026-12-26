@@ -10,9 +10,9 @@ Real time questions come as stories: "The movie is 50 minutes. Will it finish be
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m07-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g3/printables/lessons/g3-m07-l03-cards-to-cut.pdf) or handwrite them.
 - The paper plate clock with minute marks from lesson 1.
 - Paper strips for number lines, and two colored pencils.
 - Three paper plates or sheets of paper labeled END TIME, START TIME and MINUTES, for sorting.

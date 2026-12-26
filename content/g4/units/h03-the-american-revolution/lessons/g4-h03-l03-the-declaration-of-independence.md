@@ -23,9 +23,9 @@ One warning. If you read the whole list, the last complaint calls Native people 
 
 ## Prep
 
-About 10 minutes if you print the cards, 15 if you write them.
+Allow 10 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h03-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-h03-l03-cards-to-cut.pdf) or handwrite them.
 - Copy the belief sentence from Day 1, Step 3 in large writing, with space under each line.
 - Copy the eight grievances from Step 4 onto slips.
 - An envelope for the mystery letter in Step 1.

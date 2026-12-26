@@ -10,9 +10,9 @@ In third grade your child worked with numbers up to 1,000. Fourth grade opens th
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them, once.
+One-time prep. Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m03-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-m03-l01-cards-to-cut.pdf) or handwrite them.
 - Draw a place-value chart across a sheet of paper with six columns: Hundred thousands, Ten thousands, Thousands, Hundreds, Tens, Ones. Draw a thick line between Thousands and Hundreds, and write "thousands" over the left three columns and "ones" over the right three. Each group of three is a period.
 - Make two sets of digit cards from 0 to 9 on index cards, three extra 0 cards for the game, and one comma card.
 - On a sheet of paper, write 345208 in big digits with no comma. Keep it face down.

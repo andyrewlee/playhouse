@@ -10,9 +10,9 @@ Grade 4 science and history books explain most new words right in the text: betw
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l02-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-l02-l01-cards-to-cut.pdf) or handwrite them.
 - Seven index cards, each with one sentence, the new word underlined:
 - Card 1: A meteorologist, a scientist who studies weather, said a big storm was on its way.
 - Card 2: A herbivore is an animal that eats only plants.

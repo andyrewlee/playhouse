@@ -19,7 +19,7 @@ What research says, in plain words, and where it comes from:
 Three minutes. Fill one cup to the top with water and leave a matching cup empty. Hide both under a dish towel on the table. Cut out 6 pairs from the opposites pair cards (hot and cold, big and small, fast and slow, happy and sad, day and night, up and down). Know where a door, a drawer and a light switch are, and put a toy car on the floor. Read the poem once to yourself so you can act it out as you read.
 
 ## Day 1: Teach, step by step (about 15 minutes)
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. You'll find the poem 'Opposite Day' near the end, just before Connect to life.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. You'll find the poem 'Opposite Day' near the end, just before Connect to life.*
 
 ### Step 1. Feel it: two cups under a towel (2 min)
 

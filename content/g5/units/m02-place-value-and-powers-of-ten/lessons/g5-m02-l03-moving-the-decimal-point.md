@@ -10,9 +10,9 @@ This is the pattern that makes decimals easy to work with. Changing meters to ce
 
 ## Prep
 
-About 4 minutes if you print the cards, 5 if you write them.
+Allow 4 minutes with printed cards. Allow 5 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m02-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-m02-l03-cards-to-cut.pdf) or handwrite them.
 - A tape measure that shows centimeters.
 - The place value chart, the digit cards and three extra 0 cards.
 - A coin or button for the decimal point. Set it on the line between the ones and the tenths. It does not move all lesson.

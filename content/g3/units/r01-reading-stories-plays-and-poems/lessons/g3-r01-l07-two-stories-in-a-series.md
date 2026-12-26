@@ -10,9 +10,9 @@ Grade 3 is when many children fall in love with series books. Comparing two book
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them.
+Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-r01-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g3/printables/lessons/g3-r01-l07-cards-to-cut.pdf) or handwrite them.
 - Read both Badger and Wren stories yourself once. Both were written for this lesson by the same writer, like two books in a series.
 - Print or copy them in large type.
 - Draw a chart on a large sheet: three rows labeled Setting, Plot and Theme, and two columns labeled The Long Nap and The Deep Water.

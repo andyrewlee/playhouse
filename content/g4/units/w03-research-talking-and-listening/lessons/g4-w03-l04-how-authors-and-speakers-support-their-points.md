@@ -10,9 +10,9 @@ Ads, videos and cereal boxes all try to convince your child. Grade 4 asks them t
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w03-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-w03-l04-cards-to-cut.pdf) or handwrite them.
 - A cereal box, or any food box with claims on it ("Kids love it!", "10 grams of protein").
 - Copy or print Our Library Should Open on Sundays (below) in large type.
 - Read Trees for Our Playground to yourself once, so you can give it like a speech. No copy for your child until after they've listened.

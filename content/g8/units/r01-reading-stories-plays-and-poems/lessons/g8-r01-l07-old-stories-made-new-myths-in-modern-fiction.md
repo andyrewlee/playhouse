@@ -10,9 +10,9 @@ Grade 8 reaches back to the myths, fables and ancient stories writers have borro
 
 ## Prep
 
-About 7 minutes if you print the cards, 12 if you write them.
+Allow 7 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-r01-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-r01-l07-cards-to-cut.pdf) or handwrite them.
 - Read both texts yourself and list two things the modern story kept from the myth and two it changed.
 - Print the practice page under Printables. It has both, with the paragraphs numbered 1 to 4 in Text 1 and 1 to 19 in Text 2.
 - Find a feather (from a pillow or a craft drawer) or draw one on a card, and a baseball or any ball.

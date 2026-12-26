@@ -10,9 +10,9 @@ Grade 7 sets fiction beside fact. Many people first meet the past through a nove
 
 ## Prep
 
-About 12 minutes if you print the cards, 15 if you write them.
+Allow 12 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r01-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-r01-l07-cards-to-cut.pdf) or handwrite them.
 - Read Snow on Grand Street and The Blizzard of 1888 once.
 - Print the practice page under Printables. It has both, with the story's paragraphs numbered 1 to 15.
 - A tape measure and a sticky note for the hook.

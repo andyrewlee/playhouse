@@ -10,9 +10,9 @@ A handful of word parts unlock hundreds of words. Once your child knows that un 
 
 ## Prep
 
-About 7 minutes if you print the cards, 8 if you write them.
+Allow 7 minutes with printed cards. Allow 8 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-l02-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g1/printables/lessons/g1-l02-l03-cards-to-cut.pdf) or handwrite them.
 - Set up an "action lab" on the table: a shoe with laces (tied), a zipper bag or lunch box (zipped), an empty cup and a small jug of water.
 - On index cards, write the word parts un, re, ful, er and est, one per card, in a bright color.
 - On more cards, write root words: happy, kind, tie, zip, fill, help, care, tall.

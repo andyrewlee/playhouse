@@ -10,9 +10,9 @@ In grade 5 your child showed a character's response and sped up and slowed down.
 
 ## Prep
 
-About 4 minutes if you print the cards, 8 if you write them.
+Allow 4 minutes with printed cards. Allow 8 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-w02-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-w02-l02-cards-to-cut.pdf) or handwrite them.
 - Print The Bridge Test (below) in large type. It's on the practice page, paragraphs numbered.
 - Stand two hardcover books upright about 15 centimeters apart, each opened a little so it doesn't tip. Fold a sheet of printer paper in half the long way to lay across the gap. Fill a cup with about 40 coins.
 - Cut a strip of paper about 30 centimeters long for a pacing line.

@@ -10,9 +10,9 @@ The last three lessons gave your child the tools: variables, solving x + p = q a
 
 ## Prep
 
-About 3 minutes if you print the cards, 10 if you write them.
+Allow 3 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m09-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-m09-l05-cards-to-cut.pdf) or handwrite them.
 - Write a pretend receipt on a sheet of paper, as if from a family trip:
   - Bus fares: 4 riders at $____ each = $11.00
   - Snacks $____; Water $3.25; Snack bar total $9.60

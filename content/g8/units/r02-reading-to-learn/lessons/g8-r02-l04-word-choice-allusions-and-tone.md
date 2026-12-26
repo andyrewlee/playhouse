@@ -10,9 +10,9 @@ In Grade 7 your child worked out technical, figurative and connotative words and
 
 ## Prep
 
-About 6 minutes if you print the cards, 10 if you write them.
+Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-r02-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-r02-l04-cards-to-cut.pdf) or handwrite them.
 - Read Opening Pandora's Box yourself and print a copy your child can mark up. It's on the practice page, paragraphs numbered. (5 min)
 - Grab one old, well-loved thing from a closet: a sweater, a stuffed animal or a pair of sneakers. (1 min)
 - Cut two small sticky notes in half for word swaps. (1 min)

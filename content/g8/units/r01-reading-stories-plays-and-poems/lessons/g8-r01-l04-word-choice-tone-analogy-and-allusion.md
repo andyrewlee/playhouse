@@ -10,9 +10,9 @@ Grade 8 adds two tools writers use constantly: the analogy, which explains somet
 
 ## Prep
 
-About 10 minutes if you print the cards, 12 if you write them.
+Allow 10 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-r01-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-r01-l04-cards-to-cut.pdf) or handwrite them.
 - Read both texts yourself and decide where the tone changes in each.
 - Print the practice page under Printables. It has both, with the story's paragraphs numbered 1 to 12 and the poem's lines numbered 1 to 16.
 - Copy the two house ads from Step 1 onto two cards.

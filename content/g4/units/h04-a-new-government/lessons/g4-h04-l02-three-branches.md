@@ -22,9 +22,9 @@ There are also three *levels*. Your town, your state and the country each have a
 
 ## Prep
 
-About 12 minutes if you print the cards, 15 if you write them.
+Allow 12 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h04-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-h04-l02-cards-to-cut.pdf) or handwrite them.
 - Copy the 12 job cards from Day 1, Step 3.
 - A snack that can be cut in two, such as a banana, and a dinner knife.
 - Look up three names: your mayor (or the head of your local government), your governor and the president.

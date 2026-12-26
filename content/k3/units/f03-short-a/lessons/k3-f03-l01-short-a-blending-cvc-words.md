@@ -31,7 +31,7 @@ Five minutes. Set out the letter tiles a, m, s, t, n, f, c, p, h, r and b (your 
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Review sounds: the bags your child can't open yet (2 min)
 

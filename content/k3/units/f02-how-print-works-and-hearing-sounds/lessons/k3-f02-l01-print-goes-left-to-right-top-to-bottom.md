@@ -29,7 +29,7 @@ Five minutes. Choose a picture book with 2 or 3 lines of large print per page, a
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Review sounds: three letter cards, then a silly reader (2 min)
 

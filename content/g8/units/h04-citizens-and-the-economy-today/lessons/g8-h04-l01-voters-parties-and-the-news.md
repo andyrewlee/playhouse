@@ -20,9 +20,9 @@ You'll have political views, and your child knows it. This week, let them hear y
 
 ## Prep
 
-About 7 minutes if you print the cards, 12 if you write them.
+Allow 7 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h04-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-h04-l01-cards-to-cut.pdf) or handwrite them.
 - Copy the eight speaker cards in Day 1, Step 3.
 - Choose one claim from the internet that neither of you is sure about, on something ordinary like food, animals or health.
 - Look up the date of your next local election, and who will be on the ballot. It's fine to know nothing yet.

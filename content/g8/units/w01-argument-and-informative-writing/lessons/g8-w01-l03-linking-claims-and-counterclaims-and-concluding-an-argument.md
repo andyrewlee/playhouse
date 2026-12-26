@@ -10,9 +10,9 @@ In grade 7 your child linked reasons and evidence and began to link into the oth
 
 ## Prep
 
-About 10 minutes if you print the cards, 15 if you write them.
+Allow 10 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w01-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-w01-l03-cards-to-cut.pdf) or handwrite them.
 - Give Ashford's Teenagers a Station of Their Own (below) in large type.
 - Link cards on index cards in six piles, one link per card. Reason: because, for this reason, since. Evidence: for instance, in fact, according to. Result: consequently, as a result, which means that. Adding: in addition, furthermore, moreover. Counterclaim: admittedly, it is true that, critics contend that, although some argue. Rebuttal: even so, nevertheless, this argument overlooks, however, whereas.
 - The choppy paragraph from Step 3 written on five paper strips, one sentence each, plus a box of paper clips and tape.

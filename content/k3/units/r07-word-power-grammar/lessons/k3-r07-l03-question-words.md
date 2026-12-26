@@ -21,7 +21,7 @@ Five minutes. Put one mystery object in a paper bag where your child can't see i
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. 'Pip Asks Why' is printed near the end of this lesson.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. 'Pip Asks Why' is printed near the end of this lesson.*
 
 ### Step 1. Mystery: crack the bag in five questions (3 min)
 

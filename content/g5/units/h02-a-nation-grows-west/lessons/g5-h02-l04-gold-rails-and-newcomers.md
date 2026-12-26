@@ -22,7 +22,7 @@ And much of the hardest work was done by Chinese men, who were paid less than wh
 
 About 10 minutes.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-h02-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-h02-l04-cards-to-cut.pdf) or handwrite them.
 - A small bowl of rice or lentils, a sheet of dark paper, and a die.
 - Paper, a pencil and two colored pencils.
 - A map of the United States, the unit timeline and 5 slips.

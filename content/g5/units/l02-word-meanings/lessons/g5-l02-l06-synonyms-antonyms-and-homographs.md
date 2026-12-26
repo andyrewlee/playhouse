@@ -10,9 +10,9 @@ A writer who knows that furious is stronger than annoyed can say exactly what th
 
 ## Prep
 
-About 4 minutes if you print the cards, 12 if you write them.
+Allow 4 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l02-l06-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-l02-l06-cards-to-cut.pdf) or handwrite them.
 - Fill three cups with water: one from the fridge, one at room temperature and one warm from the tap (warm, never hot).
 - Tape a long strip of paper on the table for a word line. Write "less" at the left end and "more" at the right end.
 - Write these words on small cards: chilly, lukewarm, warm, hot, scorching, glance, look, stare, annoyed, angry, furious, slender, scrawny, curious, nosy.

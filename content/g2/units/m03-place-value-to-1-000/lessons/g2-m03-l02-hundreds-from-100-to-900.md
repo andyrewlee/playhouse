@@ -10,9 +10,9 @@ The hundreds numbers are the landmarks of the numbers to 1,000, the way 10, 20 a
 
 ## Prep
 
-About 12 minutes if you print the cards, 15 if you write them, once.
+One-time prep. Allow 12 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m03-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-m03-l02-cards-to-cut.pdf) or handwrite them.
 - Write 3, 30 and 300 large on three index cards.
 - Set out the paper place-value pieces and a place-value mat from lesson 1, and the big hundred bundle of sticks if you still have it.
 - Make 18 match cards on index cards. Nine say 100, 200, 300 and on to 900. The other nine show the same numbers as pictures: draw that many small squares and write "hundreds" under them (4 squares, "4 hundreds").

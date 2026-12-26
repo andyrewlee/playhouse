@@ -10,9 +10,9 @@ Facts are only useful if your child knows when to use them. In a word problem yo
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them, once.
+One-time prep. Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m03-l06-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g3/printables/lessons/g3-m03-l06-cards-to-cut.pdf) or handwrite them.
 - Tape sheets of paper end to end into a strip 36 inches long. Have a ruler, scissors and a pencil ready.
 - 10 balloons, or 10 paper circles to stand for them.
 - Write these on index cards, one per card:

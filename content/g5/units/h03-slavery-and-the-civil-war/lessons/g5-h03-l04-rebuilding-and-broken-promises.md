@@ -18,9 +18,9 @@ Most families had been given no land and no back pay. Many had to farm someone e
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-h03-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-h03-l04-cards-to-cut.pdf) or handwrite them.
 - Copy the lines of Jourdon Anderson's letter from Step 1.
 - Paper, a pencil and a calculator for checking.
 - The timeline and 11 slips.

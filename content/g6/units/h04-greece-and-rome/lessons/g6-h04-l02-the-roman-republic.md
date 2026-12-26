@@ -20,9 +20,9 @@ The writers of the U.S. Constitution had read about Rome. They used some of its 
 
 ## Prep
 
-About 4 minutes if you print the cards, 11 if you write them.
+Allow 4 minutes with printed cards. Allow 11 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h04-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-h04-l02-cards-to-cut.pdf) or handwrite them.
 - A large sheet of paper and four colors.
 - Power cards: *2 consuls, Senate, assemblies, 10 tribunes*, with the facts from Day 1, Step 2.
 - Six proposal slips from Step 3.

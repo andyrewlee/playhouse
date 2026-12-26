@@ -10,9 +10,9 @@ This lesson pulls the unit together: four ways to compare, and stories that ask 
 
 ## Prep
 
-About 6 minutes if you print the cards, 10 if you write them.
+Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m07-l06-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-m07-l06-cards-to-cut.pdf) or handwrite them.
 - A full sheet of paper, an index card and scissors.
 - Four paper strips of the same length for drawing stories.
 - The tool chart from lesson 5.

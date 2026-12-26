@@ -21,7 +21,7 @@ Five minutes. Choose a small stuffed animal to be Button the Kitten. Before your
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. 'Button the Kitten' is printed near the end of this lesson.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. 'Button the Kitten' is printed near the end of this lesson.*
 
 ### Step 1. Puzzle: the swallowed little word (3 min)
 

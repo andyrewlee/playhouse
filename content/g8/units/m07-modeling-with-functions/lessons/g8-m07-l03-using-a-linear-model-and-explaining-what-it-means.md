@@ -10,9 +10,9 @@ A model is only worth building if you use it. In the first two lessons your chil
 
 ## Prep
 
-About 3 minutes if you print the cards, 11 if you write them.
+Allow 3 minutes with printed cards. Allow 11 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m07-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-m07-l03-cards-to-cut.pdf) or handwrite them.
 - 6 identical paper or plastic cups that nest, a ruler or tape measure in centimeters, and a flat table by a wall.
 - Write each model on its own index card, with what the letters stand for:
   - "Savings: s = 15w + 180 (s dollars, w weeks)"

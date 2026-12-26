@@ -10,9 +10,9 @@ English is full of compound words, from bedroom and backpack to rainbow and gran
 
 ## Prep
 
-About 7 minutes if you print the cards, 8 if you write them.
+Allow 7 minutes with printed cards. Allow 8 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l02-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-l02-l04-cards-to-cut.pdf) or handwrite them.
 - A stuffed animal to play Teddy, who is very sure of himself and often wrong.
 - On index cards, write these compound words, one per card: birdhouse, lighthouse, bookshelf, notebook, raincoat, toothbrush, footprint, sunflower, snowman, backpack. Cut each card between its two words, like a two-piece puzzle, so bird and house come apart.
 - A real bookshelf or a shelf with books on it, nearby.

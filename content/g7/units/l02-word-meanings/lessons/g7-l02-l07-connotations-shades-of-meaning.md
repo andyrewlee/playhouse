@@ -10,9 +10,9 @@ Polite and condescending can describe the very same words spoken to someone, yet
 
 ## Prep
 
-About 6 minutes if you print the cards, 10 if you write them.
+Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-l02-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-l02-l07-cards-to-cut.pdf) or handwrite them.
 - An old, slightly chipped or worn mug (or any well-used household thing: a faded T-shirt, a scuffed sneaker).
 - A long line of masking tape on the floor, about 6 feet long, with a sticky note at each end and the middle: Negative, Neutral, Positive.
 - Word sets on index cards, one set per card: refined, respectful, polite, diplomatic, condescending. Self-assured, confident, bold, cocky, arrogant. Slender, thin, skinny, scrawny. Candid, frank, blunt, tactless. Unique, unusual, eccentric, bizarre.

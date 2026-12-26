@@ -10,9 +10,9 @@ The Grade 2 standard asks for adding within 20 that is quick, accurate and expla
 
 ## Prep
 
-About 4 minutes if you print the cards, 5 if you write them.
+Allow 4 minutes with printed cards. Allow 5 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m01-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-m01-l01-cards-to-cut.pdf) or handwrite them.
 - On a sheet of paper, draw two ten frames side by side: two boxes of 2 rows of 5 squares, each square big enough for a penny.
 - Gather 10 pennies and 10 dried beans. Two kinds matter: they show which number is which.
 - On a second sheet, write four facts, one in each corner: 8 + 8, 7 + 8, 9 + 6, 10 + 6.

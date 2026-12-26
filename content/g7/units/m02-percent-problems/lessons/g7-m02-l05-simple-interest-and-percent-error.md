@@ -10,9 +10,9 @@ Interest is how savings grow and how loans cost money, so understanding it is a 
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them.
+Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m02-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-m02-l05-cards-to-cut.pdf) or handwrite them.
 - Measure your kitchen or dining table's length in centimeters. Write the number on a slip of paper, fold it and put it away.
 - Set out a $5 bill (or a slip of paper marked $5), 10 dimes and a small cup or bowl for the interest.
 - Write on index cards: "Borrow $800 at 6% for 2 years", "$2,000 at 5% earns $300. How many years?", "$400 earns $48 in 2 years. What rate?" and "Measured 98 cm, really 100 cm".

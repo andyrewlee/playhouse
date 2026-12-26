@@ -22,7 +22,7 @@ Five minutes. Read Poppy and the Lost Teddy once to yourself. Print the retell f
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Poppy and the Lost Teddy is the Read-aloud story near the end of this lesson.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. Poppy and the Lost Teddy is the Read-aloud story near the end of this lesson.*
 
 ### Step 1. Hook: catch my mixed-up story (3 min)
 

@@ -21,7 +21,7 @@ Practice reading Puddle Day aloud twice so you can give it a bouncy beat. Copy t
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Puddle Day is printed near the end of this lesson.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. Puddle Day is printed near the end of this lesson.*
 
 ### Step 1. Hook: notice and wonder, two pages (3 min)
 

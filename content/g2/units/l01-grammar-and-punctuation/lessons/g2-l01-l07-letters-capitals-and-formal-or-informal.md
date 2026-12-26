@@ -10,9 +10,9 @@ A letter is real writing with a real reader, the perfect place to bring this uni
 
 ## Prep
 
-About 6 minutes if you print the cards, 8 if you write them.
+Allow 6 minutes with printed cards. Allow 8 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l01-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-l01-l07-cards-to-cut.pdf) or handwrite them.
 - Find a real card, letter or envelope from your mail, with a greeting, a closing or an address on it.
 - Put out a calendar, a map of the United States or a globe, and a cereal box or other food box.
 - Write 6 cards: a lake, Lake Erie, a holiday, Thanksgiving, cereal, Sunny Crunch.

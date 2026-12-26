@@ -10,9 +10,9 @@ Grade 6 gave dialogue a job and taught showing instead of naming feelings. Grade
 
 ## Prep
 
-About 7 minutes if you print the cards, 8 if you write them.
+Allow 7 minutes with printed cards. Allow 8 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w02-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-w02-l02-cards-to-cut.pdf) or handwrite them.
 - Print Dead Air (below) in large type. It's on the practice page, paragraphs numbered.
 - A ruler and a strip of paper about 30 centimeters long for a pacing line.
 - An index card, lined paper, a pencil, the lesson 1 plan and the writing folder.

@@ -21,9 +21,9 @@ How do we know that something else isn't doing it? The way a detective does: eac
 
 ## Prep
 
-About 5 minutes if you print the cards, 10 if you write them.
+Allow 5 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-s05-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-s05-l02-cards-to-cut.pdf) or handwrite them.
 - A clear plastic bottle with the top cut off. **Adult only:** cut the bottle, and make a hole 3 or 4 millimeters wide in its side, 2 centimeters from the bottom.
 - Waterproof tape, a marker, and a sink with a faucet that can run in a thin, steady stream.
 - Copy the five evidence cards from Step 4 onto slips of paper.

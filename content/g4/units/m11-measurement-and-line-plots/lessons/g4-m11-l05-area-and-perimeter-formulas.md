@@ -10,9 +10,9 @@ In Grade 3, your child found area by tiling and counting squares, then by multip
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m11-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-m11-l05-cards-to-cut.pdf) or handwrite them.
 - Gather 24 square sticky notes, or cut 24 paper squares all the same size.
 - Cut a piece of string about 2 meters long, enough to go all the way around the sticky notes.
 - Set out grid paper, crayons in two colors, a ruler and a pencil.

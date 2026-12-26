@@ -10,9 +10,9 @@ After a lesson on straight lines, it is tempting to see every function as one. M
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m06-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-m06-l04-cards-to-cut.pdf) or handwrite them.
 - About 30 square tiles: sticky notes, square crackers or paper squares all the same size.
 - A coordinate grid on grid paper with x from 0 to 5 and y from 0 to 30, and a ruler.
 - Write equation cards: y = 5x − 2, y = x², y = 12/x, y = (x + 4)/2, y = −7, y = x³, y = 3(x + 2) and y = 2^x.

@@ -10,9 +10,9 @@ This lesson ties odd and even to the doubles your child already knows. "Even" no
 
 ## Prep
 
-About 4 minutes if you print the cards, 5 if you write them.
+Allow 4 minutes with printed cards. Allow 5 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m02-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-m02-l03-cards-to-cut.pdf) or handwrite them.
 - Count 20 crackers, grapes or dry cereal pieces into a bowl. Buttons work if you'd rather not eat the math.
 - Set out two small plates.
 - On a sheet of paper, write four numbers large: 8, 11, 14, 20.

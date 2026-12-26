@@ -21,7 +21,7 @@ Ten minutes. Cut a piece of yarn or string about as long as your child's arm, kn
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Wonder: the long note and the short note (2 min)
 

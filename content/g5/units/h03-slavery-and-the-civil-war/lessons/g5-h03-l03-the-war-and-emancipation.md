@@ -18,9 +18,9 @@ So who ended slavery? A judge deciding a case asks each witness, "Were you there
 
 ## Prep
 
-About 12 minutes if you print the cards, 15 if you write them.
+Allow 12 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-h03-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-h03-l03-cards-to-cut.pdf) or handwrite them.
 - Copy the five sources from Step 2 onto five sheets.
 - Paper, a pencil, coins or counters.
 - The timeline and 5 slips.

@@ -10,9 +10,9 @@ This lesson connects the multiplying from lessons 3 and 4 to real amounts, with 
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them.
+Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-m09-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-m09-l05-cards-to-cut.pdf) or handwrite them.
 - On a tray: a bowl of dry rice or beans, a 1/3 cup measure, a 1 cup measure and an empty bowl.
 - A sticky note on the tray that says: "Rice for dinner: 2/3 cup for each person. 4 people."
 - Write these stories on index cards, one per card:

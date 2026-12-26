@@ -22,7 +22,7 @@ Five minutes. Put 4 spoons in your lap where your child can't see them. Find a s
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. The poem 'One and More' is printed near the end of this lesson.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. The poem 'One and More' is printed near the end of this lesson.*
 
 ### Step 1. Hook: what's behind my back? (3 min)
 

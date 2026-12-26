@@ -29,7 +29,7 @@ Seat 7 stuffed animals or dolls in a row on the couch or floor for a tea party. 
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Hook: are there enough cups? (2 min)
 

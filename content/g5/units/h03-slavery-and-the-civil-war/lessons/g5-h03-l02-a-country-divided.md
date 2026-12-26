@@ -16,9 +16,9 @@ In 1860 Abraham Lincoln won the presidency. He said he would stop slavery from s
 
 ## Prep
 
-About 12 minutes if you print the cards, 15 if you write them.
+Allow 12 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-h03-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-h03-l02-cards-to-cut.pdf) or handwrite them.
 - 31 coins or counters and a ruler with a pencil under it for a balance.
 - 10 slips of paper for the cause and effect cards in Step 3.
 - String or taped paper, 150 centimeters long, marked 1820 to 1970 at 1 centimeter to a year. This is the unit's new timeline.

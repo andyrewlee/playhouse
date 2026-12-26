@@ -10,9 +10,9 @@ An equation like x + 3 = 10 usually has one solution. Many real rules don't work
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m09-l06-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-m09-l06-cards-to-cut.pdf) or handwrite them.
 - A tape measure and masking tape. Stick a strip of tape across a doorframe exactly 48 inches from the floor and write "48 in" on it.
 - A masking tape number line on the floor from −5 to 10, about 30 cm (a foot) between whole numbers (or a long paper strip on the table).
 - A coin and a bottle cap. The bottle cap, open side up, is an open circle; the coin is a filled circle.

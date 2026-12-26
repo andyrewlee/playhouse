@@ -10,9 +10,9 @@ A reader who can say "the article says this, in these words" and "the article co
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them.
+Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r03-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-r03-l01-cards-to-cut.pdf) or handwrite them.
 - Read Where Autumn Colors Come From yourself once. (5 min)
 - Print the practice page under Printables. It has the article with the paragraphs numbered. (3 min)
 - Find one green leaf from a tree or a houseplant, and gather highlighters in two colors, six index cards and a pencil. (2 min)

@@ -10,9 +10,9 @@ A child who only knows c as /k/ reads city as "kitty", and one who only knows ea
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f02-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-f02-l05-cards-to-cut.pdf) or handwrite them.
 - Pull four packages from the kitchen with c on the front: cereal, crackers, rice and juice work well. If you don't have them, write the words on cards.
 - Write word cards: cat, cup, cake, cot, cent, city, rice, face, pencil, go, gum, gate, gem, giant, page, cage, girl, gift, get, seat, team, eat, head, bread, ready, my, fly, sky, happy, baby, funny, yes.
 - A highlighter or a light crayon, for marking letters on the cards.

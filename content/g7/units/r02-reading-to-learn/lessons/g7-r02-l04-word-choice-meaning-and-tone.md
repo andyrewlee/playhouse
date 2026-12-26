@@ -10,9 +10,9 @@ Grade 6 asked what a word means. Grade 7 adds: why did the author choose it, and
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r02-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-r02-l04-cards-to-cut.pdf) or handwrite them.
 - Read Life Without Sunlight once yourself and print it in large type with wide margins. It's on the practice page, paragraphs numbered.
 - Write on index cards: hydrothermal, chemosynthesis, symbiosis. Have scissors ready.
 - Cut five paper strips that fit over a printed word, and write a plain word on each: empty, strong, live, flowing, spot. Tape on hand.

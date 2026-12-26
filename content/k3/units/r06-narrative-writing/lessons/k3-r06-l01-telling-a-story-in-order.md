@@ -21,7 +21,7 @@ Ten minutes, the night before. Put three things from one small, true moment of y
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. The Big Snow Hill is printed under Read-aloud, near the end.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. The Big Snow Hill is printed under Read-aloud, near the end.*
 
 ### Step 1. Hook: three clues in a bag (3 min)
 

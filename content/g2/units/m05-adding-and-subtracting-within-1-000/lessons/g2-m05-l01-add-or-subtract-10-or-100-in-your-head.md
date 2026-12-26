@@ -12,7 +12,7 @@ Jumping by 10 and 100 in your head is the engine inside every strategy in this u
 
 About 10 minutes, once.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m05-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-m05-l01-cards-to-cut.pdf) or handwrite them.
 - Use coins and bills or make paper money. Label 10 slips “1 dollar = 100 cents”, 15 circles “1 dime = 10 cents” and 10 small circles “1 penny = 1 cent”.
 - Put 3 dollars, 4 dimes and 5 pennies in a bowl before your child sits down. That is 345 cents.
 - If making your own cards, write these numbers on index cards, one per card: 345, 462, 538, 650, 750, 821, 298, 395, 803, 607.

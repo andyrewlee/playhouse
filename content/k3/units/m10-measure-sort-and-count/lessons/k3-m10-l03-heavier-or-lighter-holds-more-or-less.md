@@ -29,7 +29,7 @@ Ten minutes, mostly the balance. Tie a plastic grocery bag to each end of a coat
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Guess: the balloon or the apple? (2 min)
 

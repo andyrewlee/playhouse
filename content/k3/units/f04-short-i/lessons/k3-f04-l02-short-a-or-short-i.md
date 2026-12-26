@@ -31,7 +31,7 @@ Five minutes. Put a small pan (a toy one is fine) and a closed safety pin in a p
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Review sounds: Nat's note says what's in the bag (2 min)
 

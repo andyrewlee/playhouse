@@ -21,7 +21,7 @@ Five minutes. Read Poppy and the Snowy Hill once to yourself. Gather 3 stuffed a
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Poppy and the Snowy Hill is printed under Read-aloud, near the end of this lesson.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. Poppy and the Snowy Hill is printed under Read-aloud, near the end of this lesson.*
 
 ### Step 1. Hook: who could be in a story? (3 min)
 

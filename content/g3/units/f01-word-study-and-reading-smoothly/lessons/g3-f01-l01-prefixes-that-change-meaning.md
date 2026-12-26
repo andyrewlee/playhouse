@@ -10,9 +10,9 @@ In second grade your child read words with un-, re-, dis-, mis- and pre-. Third 
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-f01-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g3/printables/lessons/g3-f01-l01-cards-to-cut.pdf) or handwrite them.
 - 12 prefix cards (half index cards): un, dis, non, in, im, re, mis, pre, over, under, sub, mid. On the back of each, write its meaning: not, not, not, not, not, again, wrongly, before, too much or above, too little or below, under, middle.
 - Make 20 base word cards: safe, fair, stop, correct, possible, patient, write, read, spell, heat, cook, way, ground, night, day, sleep, behave, agree, kind, lock.
 - 6 impostor cards that start like a prefix but have none (uncle, reach, mister, middle, dish, pretty) and 6 real prefix words (unclear, reread, misspell, midday, dislike, preview).

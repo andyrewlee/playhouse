@@ -10,9 +10,9 @@ Contractions are in every book your child reads and in the way we all talk, so w
 
 ## Prep
 
-About 5 minutes if you print the cards, 9 if you write them.
+Allow 5 minutes with printed cards. Allow 9 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l01-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-l01-l05-cards-to-cut.pdf) or handwrite them.
 - Cut about 35 small paper squares and write one letter on each, so you can spell: do not, can not, is not, I am, we are, it is, will not. Cut two or three tiny apostrophe shapes, or use a raisin or a bean as the apostrophe.
 - Line up one shoe from each person in the family by the door.
 - Find a cereal box or a page of a picture book with a few apostrophes on it.

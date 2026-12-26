@@ -23,9 +23,9 @@ At first these limits applied only to the national government. After the Civil W
 
 ## Prep
 
-About 3 minutes if you print the cards, 12 if you write them.
+Allow 3 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h01-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-h01-l04-cards-to-cut.pdf) or handwrite them.
 - Copy the facts of the three cases in Day 1, Step 3, each on its own sheet. Write the ruling from Step 4 on the back.
 - Copy the short words of the First, Fourth and Sixth Amendments from Step 2.
 - Paper, a pencil and 10 coins.

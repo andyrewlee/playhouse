@@ -10,9 +10,9 @@ English words come in families. Once your child notices that act lives inside ac
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l02-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g3/printables/lessons/g3-l02-l03-cards-to-cut.pdf) or handwrite them.
 - On index cards, one word per card, write these families:
   - act, actor, action, react, active
   - cycle, bicycle, tricycle, recycle, cyclist

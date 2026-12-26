@@ -22,7 +22,7 @@ Earlier in the day, read 'From Egg to Frog' to your child so it is familiar. Set
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Both frog texts are in the Read-alouds section; Book 1 is 'From Egg to Frog' and Book 2 is 'Hop, Croak, Gulp!'.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. Both frog texts are in the Read-alouds section; Book 1 is 'From Egg to Frog' and Book 2 is 'Hop, Croak, Gulp!'.*
 
 ### Step 1. Same and different: two shoes (3 min)
 

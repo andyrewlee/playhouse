@@ -10,9 +10,9 @@ Grade 7 asks your child to analyze each format: its main idea, its support, and 
 
 ## Prep
 
-About 12 minutes if you print the cards, 15 if you write them.
+Allow 12 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-w03-l06-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-w03-l06-cards-to-cut.pdf) or handwrite them.
 - At the sink: a cutting board or baking sheet propped on a book so it slopes into the sink, a kitchen sponge, a 1-cup measure and a phone stopwatch.
 - Read Leave It to Beavers? once to yourself so you can perform it in three voices.
 - Copy the table Mill Creek in August onto paper, and have a sticky note to cover one row.

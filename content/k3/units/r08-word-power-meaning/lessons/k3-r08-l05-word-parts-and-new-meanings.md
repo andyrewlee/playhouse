@@ -22,7 +22,7 @@ Five minutes. Set out a toy duck, a rolled-up sock, a shoe with laces, a cup, a 
 **Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-r08-l05-cards-to-cut.pdf), or write them by hand.
 
 ## Day 1: Teach, step by step (about 15 minutes)
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. The duck story for Step 2 is the Read-aloud near the end.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. The duck story for Step 2 is the Read-aloud near the end.*
 
 ### Step 1. Surprise: "Duck!" and a flying sock (2 min)
 

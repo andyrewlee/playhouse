@@ -10,9 +10,9 @@ The same story is told in many cultures, each in its own way. Comparing versions
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them.
+Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-r01-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-r01-l07-cards-to-cut.pdf) or handwrite them.
 - Read both tales yourself once.
 - Lay two hula hoops or loops of yarn on the floor so they overlap. Label the left loop Cinderella, the right loop Yeh-Shen and the middle Both.
 - Put one shoe from the closet on the table, and have sticky notes and a pencil ready.

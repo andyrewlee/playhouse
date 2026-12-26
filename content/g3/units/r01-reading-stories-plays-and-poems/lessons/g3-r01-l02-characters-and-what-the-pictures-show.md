@@ -10,9 +10,9 @@ Grade 3 readers look underneath what a character does: why do they act, and what
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-r01-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g3/printables/lessons/g3-r01-l02-cards-to-cut.pdf) or handwrite them.
 - Read Lucy and the Tangled Duckling yourself once.
 - Print the lesson's page. Its first sheet has the two story pictures: cut between them and turn both face down. No printer? Draw them as described after the story; stick figures are fine.
 - Write Trait, Wants and Feels on three index cards.

@@ -10,9 +10,9 @@ Children who write only simple sentences sound choppy ("I went outside. It was c
 
 ## Prep
 
-About 6 minutes if you print the cards, 8 if you write them.
+Allow 6 minutes with printed cards. Allow 8 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l01-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g3/printables/lessons/g3-l01-l05-cards-to-cut.pdf) or handwrite them.
 - Write each of these on its own paper strip, big: "The dog barked." "The dog barked, so the cat ran." "When the dog barked" "The dog and the cat ran."
 - Write these simple sentences on more strips: "It started to rain." "We went inside." "The bell rang." "We lined up." "I was tired." "I finished my book."
 - Write each joining word on a sticky note: and, but, or, so, yet in one color; because, when, if, after, before, while, although, unless in another.

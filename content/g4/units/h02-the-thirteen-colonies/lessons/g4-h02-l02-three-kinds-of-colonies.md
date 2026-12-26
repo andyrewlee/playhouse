@@ -20,9 +20,9 @@ That is the part a tidy chart hides. The Southern crops were grown largely by en
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them.
+Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h02-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-h02-l02-cards-to-cut.pdf) or handwrite them.
 - 24 coins or dry beans. These are weeks of work.
 - 2 plates.
 - 12 slips of paper marked FISH and 12 marked FLOUR. Small scraps are fine.

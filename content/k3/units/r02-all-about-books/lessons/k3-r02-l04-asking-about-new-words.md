@@ -21,7 +21,7 @@ Read Poppy at the Pond to yourself and spot the target words: glimmer, duck, bar
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Poppy at the Pond and Ollie's Bat Facts are near the end of this lesson.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. Poppy at the Pond and Ollie's Bat Facts are near the end of this lesson.*
 
 ### Step 1. Hook: ring or ring? (2 min)
 

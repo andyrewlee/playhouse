@@ -10,9 +10,9 @@ Adding decimals is how we add prices, distances, race times and recipe amounts. 
 
 ## Prep
 
-About 12 minutes if you print the cards, 15 if you write them.
+Allow 12 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-m04-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-m04-l01-cards-to-cut.pdf) or handwrite them.
 - Pull two things from the kitchen and stick a price on each with a sticky note: crackers $2.79 and a can of beans $1.35.
 - Gather 4 paper dollar bills (or real ones), about 20 dimes and 20 pennies. Paper coins work: write 10¢ or 1¢ on small squares.
 - Draw two hundredths grids: 10 by 10 squares of small boxes on grid paper.

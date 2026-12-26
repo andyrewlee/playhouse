@@ -20,9 +20,9 @@ Where did newcomers stop? Usually by water. Ships brought supplies in and took g
 
 ## Prep
 
-About 5 minutes if you print the cards, 10 if you write them.
+Allow 5 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h02-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-h02-l01-cards-to-cut.pdf) or handwrite them.
 - A calendar, paper or on a phone.
 - If writing by hand, copy the five people from Day 1, Step 2 onto separate slips.
 - A big sheet of paper, a pencil and a blue crayon. Draw a wide river running from the left edge into a sea on the right. Leave the spots for your child.

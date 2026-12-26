@@ -10,9 +10,9 @@ Telling stories is how a child shows they know what 5 × 7 means, not just what 
 
 ## Prep
 
-About 3 minutes if you print the cards, 6 if you write them.
+Allow 3 minutes with printed cards. Allow 6 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-m01-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g3/printables/lessons/g3-m01-l03-cards-to-cut.pdf) or handwrite them.
 - Write these four tiny stories on four index cards, one per card, for the hook:
   1. 4 bags with 5 apples in each bag.
   2. 3 rows of chairs with 6 chairs in each row.

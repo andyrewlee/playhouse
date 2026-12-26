@@ -10,9 +10,9 @@ In grade 4 your child described one character, setting or event in depth. Grade 
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-r01-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-r01-l02-cards-to-cut.pdf) or handwrite them.
 - Read Two Paddles yourself once. Print it in large type. (4 min)
 - Gather four things: a short to-do list on paper, a watch or kitchen timer, a bag of marshmallows or any snack, and binoculars or a paper towel tube to look through. (2 min)
 - On a large sheet of paper, draw three columns: Jade, Both, Marcus. (2 min)

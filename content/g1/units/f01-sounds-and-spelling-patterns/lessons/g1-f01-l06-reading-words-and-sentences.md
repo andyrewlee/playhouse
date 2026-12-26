@@ -10,9 +10,9 @@ This lesson puts the whole unit together. Hearing sounds, blending and knowing l
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them.
+Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-f01-l06-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g1/printables/lessons/g1-f01-l06-cards-to-cut.pdf) or handwrite them.
 - Copy the reading passage below onto paper in large, clear print, with space between the lines.
 - Write "The frog can jump." on a paper strip, cut it into its 4 words, and seal the pieces in an envelope. Write "a secret message" on the front.
 - Write "The dog can dig." and "Chad has a red net." on two more strips and cut each into words. Keep each sentence's words in its own pile.

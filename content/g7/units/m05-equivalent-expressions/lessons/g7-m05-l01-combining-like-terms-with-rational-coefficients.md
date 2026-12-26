@@ -10,9 +10,9 @@ In grade 6 your child combined like terms with whole numbers, like 5a + 2 + 3a =
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m05-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-m05-l01-cards-to-cut.pdf) or handwrite them.
 - Gather 6 quarters and 12 pennies. Dried beans can stand in for pennies.
 - Cut 12 small paper slips. Write "IOU 1 quarter" on 7 of them and "IOU 1 penny" on the other 5. An IOU is money you owe, so it cancels one real coin of the same kind.
 - At the kitchen counter, set out a 1-cup measure, a 1/2-cup measure, a 1/3-cup measure, a 1/4-cup measure and a bowl of dry rice.

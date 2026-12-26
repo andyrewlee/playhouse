@@ -10,9 +10,9 @@ In Grade 6 one strong quote was often enough. Grade 7 expects several, from diff
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r02-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-r02-l01-cards-to-cut.pdf) or handwrite them.
 - Read The Year Without a Summer yourself once, and print it in large type with wide margins. It's on the practice page, paragraphs numbered.
 - Before your child comes in, leave three clues on the kitchen counter: a cereal bowl with a little milk in it, a wet spoon and the cereal box with its top open.
 - A paper plate, four plastic cups, sticky notes and a marker.

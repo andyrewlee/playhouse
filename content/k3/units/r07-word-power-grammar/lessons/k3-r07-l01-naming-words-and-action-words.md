@@ -22,7 +22,7 @@ Five minutes. Put a spoon, a sock, a ball and a cup on the table. Cut out 6 nami
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. 'Saturday at the Park' is printed near the end of this lesson.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. 'Saturday at the Park' is printed near the end of this lesson.*
 
 ### Step 1. Odd one out: the thing I can't hand you (3 min)
 

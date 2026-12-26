@@ -10,9 +10,9 @@ The graph is the third way of showing one relationship, beside the equation and 
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m10-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-m10-l03-cards-to-cut.pdf) or handwrite them.
 - Find a clear patch of floor in a corner. Have painter's tape (or string held down with books), sticky notes in two colors and a marker ready. You'll build the floor graph together in Step 2.
 - On a sheet of paper, draw a mystery graph: two axes with no labels or numbers and one straight line that starts partway up the left side and rises gently to the right.
 - A ball of string or yarn, graph paper, a ruler, colored pencils in two colors and a pencil.

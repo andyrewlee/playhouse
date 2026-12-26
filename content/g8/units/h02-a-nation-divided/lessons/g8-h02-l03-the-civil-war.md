@@ -18,9 +18,9 @@ Your child will rank causes today. Ranking means asking of each one, *If I take 
 
 ## Prep
 
-About 3 minutes if you print the cards, 11 if you write them.
+Allow 3 minutes with printed cards. Allow 11 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h02-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-h02-l03-cards-to-cut.pdf) or handwrite them.
 - Copy the five pieces of evidence in Day 1, Step 2 onto separate cards.
 - 20 dried beans or coins.
 - Copy the two historians' views from Day 2, Step 3.

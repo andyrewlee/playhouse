@@ -20,9 +20,9 @@ Ideas weigh nothing, so they travel well. Buddhism reached China with monks and 
 
 ## Prep
 
-About 4 minutes if you print the cards, 10 if you write them.
+Allow 4 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h03-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-h03-l04-cards-to-cut.pdf) or handwrite them.
 - Four trader cards, as in Day 1, Step 3.
 - 20 coins or buttons.
 - A world map or globe, and a piece of yarn.

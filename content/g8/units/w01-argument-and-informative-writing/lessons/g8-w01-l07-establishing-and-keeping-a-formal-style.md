@@ -10,9 +10,9 @@ In grade 7 your child learned to write formally and respectfully. Grade 8 puts t
 
 ## Prep
 
-About 4 minutes if you print the cards, 12 if you write them.
+Allow 4 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-w01-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-w01-l07-cards-to-cut.pdf) or handwrite them.
 - Write a short email on paper as if from you to your child's coach or teacher (Step 1 gives one). It starts formal and falls apart at the end.
 - Sofia's first draft and Sofia's revised letter (below) in large type, plus a second copy of the first draft cut into its sentences.
 - An index card for each listener, and three sheets of paper labeled Cut, Fix the words and Turn into a reason.

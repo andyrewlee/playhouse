@@ -10,9 +10,9 @@ Multiplying in scientific notation was quick because the powers of 10 combine. A
 
 ## Prep
 
-About 5 minutes if you print the cards, 10 if you write them.
+Allow 5 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m02-l06-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-m02-l06-cards-to-cut.pdf) or handwrite them.
 - A handful of coins: at least 5 dimes and 10 pennies, plus 2 one-dollar bills or coins.
 - On index cards, write: (2.4 × 10⁶) + (5.1 × 10⁶), (3.2 × 10⁵) + (4.5 × 10⁴), (6.1 × 10⁷) − (8 × 10⁶), 4,500,000 + (2.5 × 10⁷), 4.8E7, 2.1E−5.
 - On one more card: "The seafloor at the Mid-Atlantic Ridge spreads about 2.5 × 10⁻⁵ kilometers a year."

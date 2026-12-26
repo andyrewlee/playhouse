@@ -10,9 +10,9 @@ Many long words are short words in disguise. A child who can spot look inside lo
 
 ## Prep
 
-About 5 minutes if you print the cards, 8 if you write them.
+Allow 5 minutes with printed cards. Allow 8 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g1/printables/lessons/g1-l02-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g1/printables/lessons/g1-l02-l02-cards-to-cut.pdf) or handwrite them.
 - On four index cards, write the root words in big, dark letters: look, jump, play, help.
 - On small sticky notes, write the endings: three of s, three of ed, three of ing.
 - On eight more cards, write family words for the sort: looks, looked, plays, played, helps, helping, jumping, and one trickster, lock.

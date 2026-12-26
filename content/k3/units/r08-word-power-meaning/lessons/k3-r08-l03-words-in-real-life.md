@@ -22,7 +22,7 @@ Five minutes. Find a jar or small box to be the word jar and let your child deco
 **Cards:** [print the cards to cut](/printables/k3/printables/lessons/k3-r08-l03-cards-to-cut.pdf), or write them by hand.
 
 ## Day 1: Teach, step by step (about 15 minutes)
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. For Step 2, 'The Noticing Walk' is printed further down, under Read-aloud.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. For Step 2, 'The Noticing Walk' is printed further down, under Read-aloud.*
 
 ### Step 1. Listen: what can we hear in one minute? (3 min)
 

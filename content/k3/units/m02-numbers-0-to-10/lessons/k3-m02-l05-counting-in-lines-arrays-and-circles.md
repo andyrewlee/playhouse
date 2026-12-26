@@ -29,7 +29,7 @@ Five minutes. Put one cracker (or piece of cereal) in each cup of a 12-cup muffi
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Hook: guess the muffin tin (2 min)
 

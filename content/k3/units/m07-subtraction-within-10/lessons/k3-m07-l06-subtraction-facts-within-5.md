@@ -31,7 +31,7 @@ Put 5 counters on the five frame and cut an index card to cover two or three box
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Number talk: what's under the card? (3 min)
 

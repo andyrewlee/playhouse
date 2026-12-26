@@ -16,9 +16,9 @@ The trouble is that the ground is a bad librarian. Stone lasts almost forever. F
 
 ## Prep
 
-About 6 minutes if you print the cards, 10 if you write them.
+Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-h01-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-h01-l01-cards-to-cut.pdf) or handwrite them.
 - 12 slips of paper and a pencil for the kitchen list.
 - Copy the six clue cards from Day 1, Step 4 onto cards and number them on the back. Read them yourself first, but don't say what the object is.
 - A ruler marked in centimeters and a sheet of paper.

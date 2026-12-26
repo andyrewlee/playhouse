@@ -10,9 +10,9 @@ Five words can all mean "sticks to a decision" and still range from an insult (b
 
 ## Prep
 
-About 4 minutes if you print the cards, 10 if you write them.
+Allow 4 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l02-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-l02-l07-cards-to-cut.pdf) or handwrite them.
 - Find an old, worn object at home: a stretched sweater, a dented pot, a scuffed sneaker.
 - Draw a long line on a strip of paper labeled negative (insult) at the left, neutral in the middle, positive (praise) at the right. Write bullheaded, willful, firm, persistent and resolute on separate sticky notes.
 - Write these sentence pairs on index cards, one pair per card:

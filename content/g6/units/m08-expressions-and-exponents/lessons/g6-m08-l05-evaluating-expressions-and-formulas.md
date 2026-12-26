@@ -12,7 +12,7 @@ An expression with a variable is a recipe waiting for a number. Evaluating it is
 
 About 10 minutes.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m08-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-m08-l05-cards-to-cut.pdf) or handwrite them.
 - 27 small cubes of the same size (sugar cubes, LEGO bricks of one size or dice). 8 is enough if that's what you have.
 - A few sticky notes torn into small scraps, for marking faces.
 - Write on index cards: 3x + 4, a² − 2b, 2(n + 3)², 4n + 1.

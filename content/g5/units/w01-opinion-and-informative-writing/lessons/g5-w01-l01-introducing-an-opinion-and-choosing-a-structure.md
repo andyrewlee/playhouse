@@ -10,9 +10,9 @@ In grade 4 your child grouped ideas under reasons. Grade 5 asks first: what shap
 
 ## Prep
 
-About 4 minutes if you print the cards, 12 if you write them.
+Allow 4 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-w01-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-w01-l01-cards-to-cut.pdf) or handwrite them.
 - Print or copy Let's Turn the Maple Street Lot into a Garden (below) in large type.
 - Four job cards, one on each index card: "Get the squeaky park swing fixed." "Hamster or fish for our first pet?" "Why the library is the best place in town." "Get a new shed lock, because ours rusted shut."
 - Three structure cards: Reasons (praise one thing), Problem and solution (fix something), Comparing two choices (pick one of two).

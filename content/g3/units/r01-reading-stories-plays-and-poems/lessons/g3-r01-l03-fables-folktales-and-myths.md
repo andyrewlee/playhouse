@@ -10,9 +10,9 @@ People everywhere have told stories to teach children how to live, and these tal
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-r01-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g3/printables/lessons/g3-r01-l03-cards-to-cut.pdf) or handwrite them.
 - Read the three tales yourself once.
 - Print or copy them in large type.
 - Find India, Nigeria and Greece on a map or globe.

@@ -10,9 +10,9 @@ Last lesson your child estimated with a single digit. Scientific notation keeps 
 
 ## Prep
 
-About 7 minutes if you print the cards, 10 if you write them.
+Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m02-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-m02-l05-cards-to-cut.pdf) or handwrite them.
 - A thick book with numbered pages (at least 300 pages) or a pack of printer paper whose sheet count is on the label, and a ruler marked in millimeters.
 - On index cards, write: 45,000, 0.00308, 7.1 × 10⁵, 23 × 10⁵, (3 × 10⁴)(5 × 10⁶), (2.4 × 10⁻³) ÷ (8 × 10⁴).
 - On one more card, write: "Earth: about 8.2 × 10⁹ people. Mount Everest: about 8.8 × 10³ meters tall. The space station: about 4 × 10⁵ meters up. The Moon: about 3.84 × 10⁸ meters away."

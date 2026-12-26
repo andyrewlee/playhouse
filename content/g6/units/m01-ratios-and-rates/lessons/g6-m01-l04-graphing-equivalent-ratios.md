@@ -12,7 +12,7 @@ A graph shows a whole ratio table at once, and more: every point on the line, ev
 
 About 15 minutes, most of it drawing the big grid.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m01-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-m01-l04-cards-to-cut.pdf) or handwrite them.
 - The big grid: on a cut-open cereal box or two sheets of paper taped together, draw 1-inch squares, 6 across and 10 up. Label the bottom "cups of rice (x)", numbered 0 to 6, and the left side "cups of water (y)", numbered 0 to 10. Number the lines, not the spaces.
 - About 30 coins of one size (pennies work), or LEGO bricks or buttons. One coin fits one square.
 - Your mistake, on grid paper: axes "bananas" (x) and "cups of milk" (y), with (2, 1), (4, 2) and (6, 3) plotted and joined. Beside it, the table: 1 banana, 2 cups; 2 bananas, 4 cups; 3 bananas, 6 cups.

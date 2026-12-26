@@ -29,7 +29,7 @@ Five minutes. Cut out the hide-zero cards: the long 10 card and the short cards 
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Trick: turn 10 into 14 with no pencil (2 min)
 

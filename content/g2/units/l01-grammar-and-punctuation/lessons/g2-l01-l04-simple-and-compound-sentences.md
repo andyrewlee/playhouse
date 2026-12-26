@@ -10,9 +10,9 @@ In grade 1, your child learned to write sentences. Now they build, grow and resh
 
 ## Prep
 
-About 5 minutes if you print the cards, 8 if you write them.
+Allow 5 minutes with printed cards. Allow 8 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-l01-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-l01-l04-cards-to-cut.pdf) or handwrite them.
 - Cut 12 strips of paper. These are train cars. On four of them write: The red ball. / Bounced down the stairs. / The red ball bounced. / The dog ran.
 - Write this sentence on one long strip and cut it into 4 cars: After school, / we / played / tag.
 - Write 4 joining cards (the couplings): and, but, or, so.

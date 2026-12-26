@@ -10,9 +10,9 @@ Verbals let writers pack an action into a sentence without a whole new clause: "
 
 ## Prep
 
-About 4 minutes if you print the cards, 10 if you write them.
+Allow 4 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l01-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-l01-l01-cards-to-cut.pdf) or handwrite them.
 - Four sticky notes for Step 1, one sentence each: "Running makes me hungry." "The running water is cold." "Kofi is running late." "I want to run faster."
 - A clean dish towel to fold for Step 2.
 - Three cereal bowls with a sticky note on each: "Noun job," "Adjective job," "Adverb job." Set a mug beside them labeled "Real verb, not a verbal."

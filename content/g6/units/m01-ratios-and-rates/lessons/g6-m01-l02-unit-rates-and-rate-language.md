@@ -12,7 +12,7 @@ The unit rate is the most useful number a ratio has. Once you know the amount fo
 
 About 6 minutes if you print the cards, 10 if you write them, at the kitchen counter with a towel down.
 
-- **Cards:** [print the cards to cut](/printables/g6/printables/lessons/g6-m01-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g6/printables/lessons/g6-m01-l02-cards-to-cut.pdf) or handwrite them.
 - A 1-cup liquid measuring cup, a pitcher of water, and 4 drinking glasses that are all the same size, with straight sides if you have them (in a glass that narrows, the levels in Step 3 look off).
 - A strip of masking tape or a marker that writes on glass.
 - A phone stopwatch.

@@ -10,9 +10,9 @@ Parentheses show up whenever the same thing happens to every member of a group: 
 
 ## Prep
 
-About 8 minutes if you print the cards, 10 if you write them.
+Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m06-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-m06-l03-cards-to-cut.pdf) or handwrite them.
 - Cut a piece of string or yarn about 70 cm long, make two pen marks exactly 60 cm apart, and tie it so the marks meet. The loop is now 60 cm around.
 - Have a ruler, a few pieces of tape for corners, and a clear patch of table.
 - Write on index cards: 4(y − 2.5) = 18; −5(k + 3) = 20; (2/3)(x + 9) = 10.

@@ -10,9 +10,9 @@ Your child will interpret verbal irony and puns in context. They will notice whe
 
 ## Prep
 
-About 4 minutes if you print the cards, 15 if you write them.
+Allow 4 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-l02-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-l02-l05-cards-to-cut.pdf) or handwrite them.
 - Fold a sheet of paper into three columns: What they say, What they mean, Clue.
 - Write these on index cards, one per card:
   - Rain poured onto the picnic tables, and the hot dogs floated in their buns. "What lovely weather for a picnic," Dev said.

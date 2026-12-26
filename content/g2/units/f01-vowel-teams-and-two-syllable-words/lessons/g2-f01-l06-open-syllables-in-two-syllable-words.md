@@ -10,9 +10,9 @@ Open syllables are in many everyday words: baby, zero, open, music, paper, robot
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them.
+Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-f01-l06-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-f01-l06-cards-to-cut.pdf) or handwrite them.
 - The sticky note door from lesson 1, or a fresh sticky note.
 - Word cards in big letters: robot, tiger, paper, music, pilot, tulip, hotel, zero, open, silent, begin, baby, camel, lemon, seven, robin, cabin, wagon, planet, visit.
 - A lemon from the kitchen, if you have one.

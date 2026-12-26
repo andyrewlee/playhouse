@@ -10,9 +10,9 @@ Reading a long word alone, on a list or a sign, proves your child decodes it and
 
 ## Prep
 
-About 6 minutes if you print the cards, 10 if you write them.
+Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-f01-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-f01-l03-cards-to-cut.pdf) or handwrite them.
 - Write the plan on a strip of paper to keep on the table: 1. Find parts you know. 2. Split the rest. 3. Read the parts. 4. Check.
 - Write the new word parts on index cards: ir, il, im (all meaning not), semi (half), inter (between), super (above or more), cian (a person who, says shun), ity (the state of being), ive (tending to).
 - Write three long words face down on index cards for the hook: unbelievable, transportation, possibility.

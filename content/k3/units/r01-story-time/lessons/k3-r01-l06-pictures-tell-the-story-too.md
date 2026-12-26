@@ -22,7 +22,7 @@ Ten minutes, the night before. Each of the story's six pages has Words (you read
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Poppy's Picnic, with its six Words and Picture notes, is under Read-aloud at the end of the lesson.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. Poppy's Picnic, with its six Words and Picture notes, is under Read-aloud at the end of the lesson.*
 
 ### Step 1. Hook: who is in the picture? (3 min)
 

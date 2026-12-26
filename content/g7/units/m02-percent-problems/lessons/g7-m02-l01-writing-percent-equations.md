@@ -10,9 +10,9 @@ In grade 6 your child found percents with double number lines, tape diagrams (ba
 
 ## Prep
 
-About 9 minutes if you print the cards, 10 if you write them.
+Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m02-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-m02-l01-cards-to-cut.pdf) or handwrite them.
 - Count exactly 80 dried beans into a bowl (pennies or dry pasta work too).
 - Set out a muffin tin, or ten small cups or saucers.
 - On a sheet of paper, write four expressions in a square: "15% of 80", "80% of 15", "30% of 40", "12% of 100".

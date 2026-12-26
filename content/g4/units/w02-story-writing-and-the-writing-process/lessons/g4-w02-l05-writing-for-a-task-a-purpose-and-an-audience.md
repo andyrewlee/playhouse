@@ -10,9 +10,9 @@ Grade 4 asks for writing whose development (how much to say) and organization (s
 
 ## Prep
 
-About 9 minutes if you print the cards, 12 if you write them.
+Allow 9 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-w02-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-w02-l05-cards-to-cut.pdf) or handwrite them.
 - Copy or print the three pumpkin pieces (below) in large type.
 - Four real pieces of writing from around the house: a grocery list, a birthday or holiday card, a recipe card or the directions on a box, and a text message on your phone.
 - 3 index cards labeled Task, Audience and Purpose.

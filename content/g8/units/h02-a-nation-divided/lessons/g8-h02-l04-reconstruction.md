@@ -20,9 +20,9 @@ The passage speaks of slavery and violence without going into detail. Nobody act
 
 ## Prep
 
-About 5 minutes if you print the cards, 10 if you write them.
+Allow 5 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-h02-l04-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g8/printables/lessons/g8-h02-l04-cards-to-cut.pdf) or handwrite them.
 - Copy the lines from the Edisto Island letter in Day 1, Step 1.
 - Write the ten event cards in Step 3.
 - Graph paper or plain paper, a ruler and two colored pencils.

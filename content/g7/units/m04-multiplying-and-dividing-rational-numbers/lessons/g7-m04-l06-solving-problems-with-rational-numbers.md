@@ -10,9 +10,9 @@ This lesson brings the whole unit together, along with the adding and subtractin
 
 ## Prep
 
-About 6 minutes if you print the cards, 10 if you write them.
+Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-m04-l06-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-m04-l06-cards-to-cut.pdf) or handwrite them.
 - Tape a strip of paper (or several sheets end to end) down the side of a door frame, from about head height to the floor. Mark 0 near the top and write "sea level". Below it, mark every meter down to −25, about 5 cm apart. Mark a few above 0 too, up to 5.
 - A sticky note with a diver drawn on it.
 - Have these five problems ready to read aloud, from this page or copied onto cards. The steps call them cards:

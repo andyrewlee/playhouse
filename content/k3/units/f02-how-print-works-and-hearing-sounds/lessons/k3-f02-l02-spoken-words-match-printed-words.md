@@ -31,7 +31,7 @@ Five minutes. On a paper strip, write "I like my dog." in big letters with wide 
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary.*
 
 ### Step 1. Review sounds: first sounds of names we know (2 min)
 

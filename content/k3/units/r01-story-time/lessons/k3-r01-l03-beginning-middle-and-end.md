@@ -21,7 +21,7 @@ Five minutes. Read Poppy Bakes a Cake once to yourself. Before your child comes 
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Poppy Bakes a Cake is in the Read-aloud section, after the hands-on games.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. Poppy Bakes a Cake is in the Read-aloud section, after the hands-on games.*
 
 ### Step 1. Hook: the mystery mess (3 min)
 

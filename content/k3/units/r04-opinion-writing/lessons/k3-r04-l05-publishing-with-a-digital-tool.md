@@ -21,7 +21,7 @@ Ten minutes. Open the voice recorder on your phone or tablet, make a test record
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. 'How Writers Share' is printed under Read-aloud, after the hands-on games.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. 'How Writers Share' is printed under Read-aloud, after the hands-on games.*
 
 ### Step 1. Hook: what did I say? (3 min)
 

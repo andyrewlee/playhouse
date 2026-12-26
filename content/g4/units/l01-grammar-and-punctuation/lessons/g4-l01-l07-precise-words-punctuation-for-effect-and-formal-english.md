@@ -10,9 +10,9 @@ This lesson moves from "Is it correct?" to "Is it the best choice?" "The dog wen
 
 ## Prep
 
-About 4 minutes if you print the cards, 8 if you write them.
+Allow 4 minutes with printed cards. Allow 8 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-l01-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g4/printables/lessons/g4-l01-l07-cards-to-cut.pdf) or handwrite them.
 - Clear a path to a door in the room.
 - On a paper strip, write: "The nice dog went across the yard and got the thing."
 - On a second strip, write: "I opened the closet door and saw a huge spider" with no end mark.

@@ -10,9 +10,9 @@ Last lesson your child explained what single conjunctions do. Pairs do the same 
 
 ## Prep
 
-About 5 minutes if you print the cards, 8 if you write them.
+Allow 5 minutes with printed cards. Allow 8 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l01-l02-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-l01-l02-cards-to-cut.pdf) or handwrite them.
 - Two snacks your child likes, such as crackers and grapes, and a small plate.
 - Three deal cards: "You may have either crackers or grapes." "You may have both crackers and grapes." "You may have neither crackers nor grapes."
 - 10 index cards for the partners: either, neither, both, not only, whether on five, and or, nor, and, but also, or on the other five.

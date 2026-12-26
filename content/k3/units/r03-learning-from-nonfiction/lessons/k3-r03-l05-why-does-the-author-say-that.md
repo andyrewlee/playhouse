@@ -21,7 +21,7 @@ Five minutes. Read the text once to yourself. Put a small snack (three crackers,
 
 ## Day 1: Teach, step by step (about 15 minutes)
 
-*Read the Say lines aloud as written, or in your own words. The Your child says or does line shows what to expect from them. Read 'Octopuses Are Amazing!' from the Read-aloud section, stopping after each reason.*
+*Read “Say” aloud or paraphrase it. Your child’s answers may vary. Read 'Octopuses Are Amazing!' from the Read-aloud section, stopping after each reason.*
 
 ### Step 1. Challenge: the no-hands jar (3 min)
 

@@ -10,9 +10,9 @@ In grade 6 your child picked the single strongest quote. Grade 7 asks for a patt
 
 ## Prep
 
-About 12 minutes if you print the cards, 15 if you write them.
+Allow 12 minutes with printed cards. Allow 15 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r01-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-r01-l01-cards-to-cut.pdf) or handwrite them.
 - Read Closing Inventory once and decide what you think the blue ink in the ledgers means.
 - Print the story: it is on the Day 2 worksheet, with the paragraphs numbered 1 to 23. If you copy it out instead, count every new line as one, even a single line of talk or the note in the clipboard.
 - Before your child comes in, leave a grocery receipt, a coffee mug and your keys together on the kitchen table.

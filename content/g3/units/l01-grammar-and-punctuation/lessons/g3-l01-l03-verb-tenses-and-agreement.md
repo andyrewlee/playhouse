@@ -10,9 +10,9 @@ Verbs carry time. In a story about last weekend, a how-to for today or a plan fo
 
 ## Prep
 
-About 6 minutes if you print the cards, 7 if you write them.
+Allow 6 minutes with printed cards. Allow 7 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g3/printables/lessons/g3-l01-l03-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g3/printables/lessons/g3-l01-l03-cards-to-cut.pdf) or handwrite them.
 - Find a photo of people doing things a while ago, on a trip, at a party or on an ordinary day. One from a book works too.
 - Label three paper plates Yesterday, Today and Tomorrow and lay them on the floor in a row, a big step apart.
 - Write these irregular verbs on index cards: swim, sing, bring, think, catch, teach, write, ride, drive, run, fly, take.

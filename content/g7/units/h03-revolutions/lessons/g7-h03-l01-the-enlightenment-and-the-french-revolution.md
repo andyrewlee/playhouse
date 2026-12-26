@@ -20,9 +20,9 @@ A revolution also doesn't stop where its first leaders want it to. This one ende
 
 ## Prep
 
-About 6 minutes if you print the cards, 10 if you write them.
+Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-h03-l01-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-h03-l01-cards-to-cut.pdf) or handwrite them.
 - 100 dried beans, or draw 100 dots.
 - Copy the six quotations in Day 1, Step 3 onto slips, without the letters or the countries.
 - Copy the eight causes in Day 1, Step 4 onto slips.

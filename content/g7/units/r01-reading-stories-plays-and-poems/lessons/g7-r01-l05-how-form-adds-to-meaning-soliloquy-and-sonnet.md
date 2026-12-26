@@ -10,9 +10,9 @@ Grade 7 asks why a writer chose a form at all. A playwright can't step on stage 
 
 ## Prep
 
-About 5 minutes if you print the cards, 12 if you write them.
+Allow 5 minutes with printed cards. Allow 12 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g7/printables/lessons/g7-r01-l05-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g7/printables/lessons/g7-r01-l05-cards-to-cut.pdf) or handwrite them.
 - Read The Understudy and Waiting in the Wings once. Practice Kenji's soliloquy aloud.
 - Print the practice page under Printables. It has both texts, with the sonnet's lines numbered 1 to 14.
 - Print or copy the sonnet a second time and cut it into its fourteen lines. Keep the strips in an envelope.

@@ -10,9 +10,9 @@ Fables and folktales have been told for hundreds of years in every culture, ofte
 
 ## Prep
 
-About 3 minutes if you print the cards, 10 if you write them.
+Allow 3 minutes with printed cards. Allow 10 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-r01-l06-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g2/printables/lessons/g2-r01-l06-cards-to-cut.pdf) or handwrite them.
 - Read all three tales yourself once (Anansi is in Day 2).
 - Put a stone, a carrot, an onion and a potato in a row on the table, with an empty pot beside them.
 - Write the five events of The Lion and the Mouse on paper strips: the mouse runs over the sleeping lion; the lion traps the mouse and lets it go; the lion is caught in a net; the mouse chews the ropes; the lion is free.

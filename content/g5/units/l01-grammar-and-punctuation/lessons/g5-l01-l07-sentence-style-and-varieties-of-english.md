@@ -10,9 +10,9 @@ With conjunctions, tenses and commas in hand, your child can now shape how a sen
 
 ## Prep
 
-About 6 minutes if you print the cards, 8 if you write them.
+Allow 6 minutes with printed cards. Allow 8 with handwritten cards.
 
-- **Cards:** [print the cards to cut](/printables/g5/printables/lessons/g5-l01-l07-cards-to-cut.pdf), or write them by hand.
+- [Print and cut cards](/printables/g5/printables/lessons/g5-l01-l07-cards-to-cut.pdf) or handwrite them.
 - Print or copy the play The Trail Map (below) in large type.
 - Two hats: a "dressed up" one (a sun hat, a scarf or a tie works) and an everyday ball cap.
 - On paper strips, one per strip: "The dog barked." "The trail was steep." "The trail was rocky." "The ranger was tall." "The ranger carried a clipboard." "In my opinion, I think that the waterfall was very, very beautiful and pretty."
