@@ -370,7 +370,7 @@ export function daysOffFor(
 
 /** Days a habit was done before today, as the app's pages count them. */
 const daysOf = (key: string, log: ReadonlyArray<LogEntry>, today: string): number =>
-	new Set(log.filter((e) => e.key === key && e.day < today).map((e) => e.day)).size
+	new Set(log.filter((e) => !e.off && e.key === key && e.day < today).map((e) => e.day)).size
 
 /** This week's art, music and moving, its word work, math mix and book talk, and the books that fit the level. */
 const besideLessons = (
@@ -525,7 +525,10 @@ export function markFor(
 ): { readonly log: LogEntry[]; readonly said: string } {
 	const day = askedDay(given.day, now, kid.zone)
 	// today somewhere on Earth: a school record has nothing in it that hasn't happened
-	if (!given.remove && day > dayIn(new Date(now.getTime() + 14 * 3_600_000), undefined))
+	const latest = kid.zone
+		? dayIn(now, kid.zone)
+		: dayIn(new Date(now.getTime() + 14 * 3_600_000), undefined)
+	if (!given.remove && day > latest)
 		throw new NotSaved(`${day} hasn't come yet. Mark it once it is done.`)
 	const { level, child, log, lessons, units } = read(course, kid)
 	const save = (entry: LogEntry): { log: LogEntry[]; said: string } => {
@@ -551,6 +554,7 @@ export function markFor(
 		if (!step && !block && !was)
 			throw new NotSaved(`"${given.key}" isn't a key on the plan. Use one from get_plan.`)
 		return save({
+			...was,
 			day,
 			key: given.key,
 			minutes: minutes ?? was?.minutes ?? step?.minutes ?? (block ? minutesOf(block) : 0),

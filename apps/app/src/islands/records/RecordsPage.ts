@@ -32,13 +32,13 @@ import { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
 import { COURSE, courseLesson, courseUnit } from "../../course/data"
 import { fillText } from "../../course/personalize"
-import { MASTERY_LABEL } from "../../engine/mastery"
+import { MASTERY_LABEL, dayOf } from "../../engine/mastery"
 import { STATUS_LABEL } from "../../engine/progress"
 import { masteryMap } from "../../parent/plan"
 import { daysOf, duration, strandOfId } from "../../parent/year"
 import { Attempts, Log, ProgressNotes, Settings, ToggleLog } from "../atoms"
 import { sx } from "../sx"
-import { checkRows } from "./checks"
+import { checkRows, checkDates } from "./checks"
 
 const Draft = Schema.Struct({
 	/** A day in the school year on show, when it isn't this one. */
@@ -142,7 +142,7 @@ export const RecordsPageNoDeps = Html.component({
 			// The same thing twice on one day is one thing.
 			if ($.reads.log.some((e) => e.day === day && e.key === key))
 				return not("That's in the record for that day already.")
-			return $.evolve({ title: "", problem: null }).run(
+			return $.evolve({ title: "", yearOf: day, problem: null }).run(
 				ToggleLog.set({ day, key, minutes, title: title.trim(), subject }),
 			)
 		},
@@ -173,10 +173,12 @@ export const RecordsPageNoDeps = Html.component({
 		// Every school year with something in it, and this one: the record of the whole journey.
 		const years = [
 			...new Map(
-				[h.props.today, ...log.map((e) => e.day)].map((day) => {
-					const y = schoolYearOf(day)
-					return [y.from, y] as const
-				}),
+				[h.props.today, year.from, ...log.map((e) => e.day), ...checkDates(progress.entries)].map(
+					(day) => {
+						const y = schoolYearOf(day)
+						return [y.from, y] as const
+					},
+				),
 			).values(),
 		].sort((a, b) => (a.from < b.from ? 1 : -1))
 		const mine = log.filter((e) => e.day >= year.from && e.day <= year.to)
@@ -187,12 +189,15 @@ export const RecordsPageNoDeps = Html.component({
 			const lesson = courseLesson(e.key.split(":")[0]!)
 			if (lesson) units.set(lesson.unitId, (units.get(lesson.unitId) ?? new Set()).add(lesson.id))
 		}
-		const marked = new Set(log.map((e) => e.key))
+		const marked = new Set(log.filter((e) => e.day <= year.to).map((e) => e.key))
+		const throughYear = attempts.filter((a) => dayOf(a.timestamp) <= year.to)
 		const taught = [...units].flatMap(([id, lessons]) => {
 			const unit = courseUnit(id)
 			if (!unit) return []
-			const mastery = masteryMap(unit.lessons, attempts)
-			const secure = unit.lessons.filter((l) => mastery.get(l.id) === "secure").length
+			const mastery = masteryMap(unit.lessons, throughYear)
+			const secure = unit.lessons.filter(
+				(l) => lessons.has(l.id) && mastery.get(l.id) === "secure",
+			).length
 			// A lesson of several days is done on its last.
 			const done = unit.lessons.filter((l) => {
 				const days = daysOf(l, marked)
@@ -201,20 +206,18 @@ export const RecordsPageNoDeps = Html.component({
 			return [{ id, unit, lessons: done, secure }]
 		})
 		// What they were taught that year, not what they are taught now.
-		const levels = new Set(
-			LEVEL_IDS.filter((id) => taught.some((t) => t.unit.level === id)).map(
-				(id) => LEVEL_NAMES[id],
-			),
-		)
 		const checks = checkRows(progress.entries, year.from, year.to)
-		const onlyPreK =
-			taught.length > 0 && taught.every((t) => t.unit.level === "k1" || t.unit.level === "k2")
+		const grades = LEVEL_IDS.filter(
+			(id) => taught.some((t) => t.unit.level === id) || checks.some((c) => c.level === id),
+		)
+		const levels = grades.map((id) => LEVEL_NAMES[id])
+		const onlyPreK = grades.length > 0 && grades.every((id) => id === "k1" || id === "k2")
 		const when = (day: string) =>
 			new Date(`${day}T12:00:00`).toLocaleDateString(undefined, { month: "short", day: "numeric" })
 		return sx(h.div, undefined, ps.page).children(
 			PageHeader(h, {
 				title: "School records",
-				description: `${name ? `${name}, ` : ""}${inWords([...levels]) || LEVEL_NAMES[settings.current.level]}. School year ${year.name}.`,
+				description: `${name ? `${name}, ` : ""}${inWords(levels) || (mine.length ? "Home study" : LEVEL_NAMES[settings.current.level])}. School year ${year.name}.`,
 				actions: Button(h, { tone: "neutral", emphasis: "soft", style: styles.noPrint })
 					.on("click", RecordsPageMessage.ClickedPrint())
 					.children("Print or save as PDF"),
@@ -253,10 +256,7 @@ export const RecordsPageNoDeps = Html.component({
 					),
 				h.div
 					.key("hours")
-					.children(
-						sx(h.b, undefined, styles.number).children(String(Math.round(hours.minutes / 60))),
-						Math.round(hours.minutes / 60) === 1 ? "hour" : "hours",
-					),
+					.children(sx(h.b, undefined, styles.number).children(duration(hours.minutes))),
 			),
 			sx(h.p, undefined, ps.small, ps.muted, styles.noPrint).children(
 				"Ticking things on Today, or on a lesson's page, fills this in. 180 days is what many public schools do. Your state's rule may be different, or it may have none: ",
@@ -361,8 +361,10 @@ export const RecordsPageNoDeps = Html.component({
 							heading: "Asked",
 							numeric: true,
 							optional: true,
-							cell: (r) =>
-								`${r.counts["got-it"] + r.counts.emerging + r.counts["not-yet"]} of ${r.of}`,
+							cell: (r) => {
+								const asked = r.counts["got-it"] + r.counts.emerging + r.counts["not-yet"]
+								return r.of === 0 ? String(asked) : `${asked} of ${r.of}`
+							},
 						},
 					],
 				}),

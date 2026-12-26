@@ -28,7 +28,10 @@ export const MOST_MINUTES = 960
 const MOST_ENTRIES = 20_000
 
 export const isDay = (day: unknown): day is string =>
-	typeof day === "string" && DAY.test(day) && !Number.isNaN(Date.parse(`${day}T12:00:00Z`))
+	typeof day === "string" &&
+	DAY.test(day) &&
+	Number.isFinite(Date.parse(`${day}T12:00:00Z`)) &&
+	new Date(`${day}T12:00:00Z`).toISOString().slice(0, 10) === day
 
 /** The entries that can be read, the latest word on each thing of a day, oldest day first. */
 export function cleanLog(raw: unknown): LogEntry[] {

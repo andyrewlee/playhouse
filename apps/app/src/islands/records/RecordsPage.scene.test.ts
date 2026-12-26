@@ -67,6 +67,61 @@ describe("School records", () => {
 			}),
 		))
 
+	test("an unfinished June lesson is not retroactively complete in last year's report", () =>
+		run(
+			Effect.gen(function* () {
+				const lesson = [...COURSE.lessons.values()].find(
+					(l) => l.level === "g6" && l.sessions === 2,
+				)!
+				const s = yield* HtmlScene.make(RecordsPageNoDeps, { today: "2027-10-01" })
+				s.shared(Settings, DEFAULT_SETTINGS)
+					.shared(Attempts, [])
+					.shared(ProgressNotes, emptyProgress())
+					.shared(Log, [
+						{ day: "2027-06-30", key: lesson.id + ":1", minutes: 18 },
+						{ day: "2027-07-01", key: lesson.id + ":2", minutes: 25 },
+					])
+				const unit = COURSE.units.get(lesson.unitId)!
+				expect(Locator.textOf(s.root)).toContain(`1 of ${unit.lessons.length}`)
+				s.change(HtmlLocator.role("combobox", { name: "School year" }), "2026-07-01")
+				const text = Locator.textOf(s.root)
+				expect(text).toContain(`0 of ${unit.lessons.length}`)
+				expect(text).toContain("18 minutes")
+				expect(text).not.toContain("0 hours")
+			}),
+		))
+
+	test("a check alone keeps a past school year available even without its downloaded lessons", () =>
+		run(
+			Effect.gen(function* () {
+				const level = COURSE.levels.get("g5")!
+				const item = level.readiness.find((i) => i.standards.some((c) => c.startsWith("5.")))!
+				const progress = recordCheck(
+					emptyProgress(),
+					{ level: "g5", unit: 0, week: 0 },
+					item,
+					"got-it",
+					"2026-04-10",
+				)
+				const full = level.readiness
+				try {
+					level.readiness = []
+					const s = yield* HtmlScene.make(RecordsPageNoDeps, { today: "2027-09-01" })
+					s.shared(Settings, DEFAULT_SETTINGS)
+						.shared(Attempts, [])
+						.shared(ProgressNotes, progress)
+						.shared(Log, [])
+					s.change(HtmlLocator.role("combobox", { name: "School year" }), "2025-07-01")
+					const text = Locator.textOf(s.root)
+					expect(text).toContain("Grade 5. School year 2025 to 2026")
+					expect(text).toContain("Grade 5, year-end check: Math")
+					expect(text).not.toContain("1 of 0")
+				} finally {
+					level.readiness = full
+				}
+			}),
+		))
+
 	test("the checks of that year are counted by subject, with the latest answer", () =>
 		run(
 			Effect.gen(function* () {

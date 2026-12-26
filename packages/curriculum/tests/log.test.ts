@@ -1,5 +1,5 @@
 import { describe, expect, test } from "bun:test"
-import { againKey, cleanLog, counting, mergeLogs, ticked, toggled } from "../src/log"
+import { againKey, cleanLog, isDay, counting, mergeLogs, ticked, toggled } from "../src/log"
 
 const a = { day: "2026-09-08", key: "g3-m01-l01:1", minutes: 30 }
 const b = { day: "2026-09-07", key: "read-aloud", minutes: 20 }
@@ -33,6 +33,13 @@ describe("the school log", () => {
 		const off = toggled(on, a, "2026-09-08T10:01:00Z")
 		expect(ticked(mergeLogs(on, off))).toEqual([b])
 		expect(ticked(mergeLogs(off, on))).toEqual([b])
+	})
+	test("a calendar date cannot roll into another month", () => {
+		expect(isDay("2028-02-29")).toBe(true)
+		for (const day of ["2027-02-29", "2028-02-30", "2026-04-31", "2026-13-01", "2026-12-00"]) {
+			expect(isDay(day)).toBe(false)
+			expect(cleanLog([{ ...a, day }])).toEqual([])
+		}
 	})
 	test("what can't be read is left out", () => {
 		expect(cleanLog("no")).toEqual([])

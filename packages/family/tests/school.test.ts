@@ -1,7 +1,8 @@
 /** What an agent reads and marks of a kid's school day, on the real course. */
 import { describe, expect, test } from "bun:test"
+import together from "@playhouse/content/app/together-g3.json"
 import built from "@playhouse/content/course.json"
-import type { Course } from "@playhouse/curriculum"
+import type { Course, Together } from "@playhouse/curriculum"
 import { lessonLetters } from "@playhouse/curriculum/seeds"
 import {
 	againFor,
@@ -79,6 +80,42 @@ describe("a kid's school day for an agent", () => {
 		expect(recordsFor(course, kid({ log: off.log }), app, now, {})).toMatchObject({ days: 0 })
 	})
 
+	test("correcting the time keeps a custom activity and its subject", () => {
+		const { log } = markFor(course, kid(), now, {
+			title: "Museum of rockets",
+			subject: "science",
+			minutes: 90,
+		})
+		const corrected = markFor(course, kid({ log }), now, { key: log[0]!.key, minutes: 60 })
+		expect(recordsFor(course, kid({ log: corrected.log }), app, now, {})).toMatchObject({
+			days: 1,
+			hoursBySubject: { Science: 1 },
+			done: [{ what: "Museum of rockets", minutes: 60 }],
+		})
+	})
+	test("dates must exist and a known family time zone sets the last day to mark", () => {
+		const mark = (zone: string, day: string) =>
+			markFor(course, { ...kid(), zone }, now, { day, title: "Trip", minutes: 10 })
+		expect(() => mark("America/New_York", "2026-02-30")).toThrow("isn't a date")
+		expect(() => mark("America/New_York", "2026-09-09")).toThrow("hasn't come yet")
+		expect(mark("Pacific/Auckland", "2026-09-09").log[0]?.day).toBe("2026-09-09")
+	})
+
+	test("removing a weekly tick restores that assignment in the agent's plan too", () => {
+		const log = ["mix", "words", "book"].map((name) => ({
+			key: name + ":g3",
+			day: "2026-09-07",
+			minutes: 20,
+			off: true,
+		}))
+		expect(
+			planFor(course, kid({ log }), app, now, undefined, together as unknown as Together),
+		).toMatchObject({
+			wordWork: { week: 1, day: 1 },
+			mathMix: { week: 1 },
+			bookTalk: { week: 1 },
+		})
+	})
 	test("a subject taken from another grade is on the plan and can be marked", () => {
 		const ahead = kid({ settings: { setup: { subjects: { math: "g4" } } } })
 		const math = plan(ahead).today.find((b) => b.key.startsWith("g4-m"))!
