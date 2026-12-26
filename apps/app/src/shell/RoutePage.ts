@@ -51,7 +51,7 @@ import { isStrand, strandsOf } from "../parent/skillmap"
 import { planOrder } from "../parent/plan"
 import {
 	childLessons,
-	markedLessons,
+	lessonProgress,
 	minuteReadLevel,
 	schoolDay,
 	taughtLessons,
@@ -122,7 +122,7 @@ function minuteRead(reads: Reads): Page {
 	const level = minuteReadLevel(reads, dayOf(new Date().toISOString()))
 	return oneMinuteReadPage(attempts, played, {
 		level,
-		marked: markedLessons(level, settings, log),
+		completed: lessonProgress({ settings, attempts, played, log }).done,
 		wordDays: wordDaysDone(reads, level),
 		start: (placedLevel === level ? strands?.phonics : undefined) ?? starts[level],
 	})

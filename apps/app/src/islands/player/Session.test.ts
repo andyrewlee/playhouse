@@ -65,6 +65,35 @@ test("answers are kept when the page goes, and each is counted once when play go
 	expect(stored()).toHaveLength(2)
 })
 
+test("a hidden tab keeps the child's place without using up the lesson or daily allowance", async () => {
+	const { run, close } = await play({ _tag: "Lesson", id: "g1-m01-l01" })
+	const original = Object.getOwnPropertyDescriptor(document, "visibilityState")
+	const show = (state: "hidden" | "visible") => {
+		Object.defineProperty(document, "visibilityState", { value: state, configurable: true })
+		document.dispatchEvent(new Event("visibilitychange"))
+	}
+	try {
+		await run((s) => s.log(right))
+		now = 15_000
+		show("hidden")
+		now += 3_600_000
+		window.dispatchEvent(new Event("pagehide"))
+		expect(Math.round((await run((s) => s.elapsed)) / 1000)).toBe(15)
+		expect(stored()).toHaveLength(1)
+		show("visible")
+		now += 10_000
+		show("hidden")
+		now += 60_000
+		await run((s) => s.finish("left"))
+		expect(Math.round(usedToday() / 1000)).toBe(25)
+		expect(stored()).toHaveLength(1)
+	} finally {
+		if (original) Object.defineProperty(document, "visibilityState", original)
+		else Reflect.deleteProperty(document, "visibilityState")
+		await close()
+	}
+})
+
 test("a warm-up is still marked whole, and only at its end", async () => {
 	const { registry, run, close } = await play({
 		_tag: "Warmup",

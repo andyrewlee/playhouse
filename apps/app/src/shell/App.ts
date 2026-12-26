@@ -21,7 +21,7 @@ import { levelsForPage } from "../course/parts"
 import { dayOf } from "../engine/mastery"
 import { touchedSet } from "../parent/plan"
 import { hrefOf } from "../router"
-import { minuteReadLevel } from "../parent/year"
+import { minuteReadLevel, yearLessons } from "../parent/year"
 import { Cover } from "../account/Account"
 import { AccountNotice } from "../islands/account/AccountNotice"
 import { Covered } from "../islands/account/Covered"
@@ -148,12 +148,20 @@ export const App = Html.component({
 		const requested = {
 			RequestedPage: (e: { readonly path: string }) => AppMessage.RequestedPage({ path: e.path }),
 		}
+		// Before the first screen attempt, a different subject grade has no history to load it by.
+		const tried = touchedSet(attempts, played)
+		if (
+			["", "today", "child", "review", "child-review", "warmup", "progress", "year"].includes(
+				p[0] ?? "",
+			)
+		)
+			for (const lesson of yearLessons(settings) ?? []) tried.add(lesson.id)
 		const levels = OUTLINE_HEADS.has(p[0] ?? "")
 			? []
 			: levelsForPage(
 					path,
 					settings.current.level as LevelId,
-					touchedSet(attempts, played),
+					tried,
 					undefined,
 					p[0] === "one-minute-read"
 						? minuteReadLevel({ settings, attempts, played, log }, dayOf(new Date().toISOString()))

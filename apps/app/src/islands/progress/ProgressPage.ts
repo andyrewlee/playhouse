@@ -28,9 +28,9 @@ import { MASTERY_LABEL, type MasteryState } from "../../engine/mastery"
 import { gradeFor } from "../../engine/compare"
 import { hasFacts } from "../../engine/facts"
 import { downloadProgress } from "../../engine/progress"
-import { glance, masteryMap, planOrder, touchedSet } from "../../parent/plan"
+import { glance, masteryMap, planOrder } from "../../parent/plan"
 import { commonCoreRows, countStates, prekRows } from "../../parent/standards"
-import { markedLessons, minuteReadLevel } from "../../parent/year"
+import { lessonProgress, minuteReadLevel } from "../../parent/year"
 import { attemptsAtom, progressAtom } from "../../state/atoms"
 import { Attempts, Log, Played, ProgressNotes, Reads, SetLevel, Settings } from "../atoms"
 import { MeaningLine } from "../shared/MeaningLine"
@@ -156,9 +156,9 @@ export const ProgressPageNoDeps = Html.component({
 		const readLevel = minuteReadLevel({ settings, attempts, played, log }, h.props.today)
 		const lv = courseLevel(level)
 		const plan = planOrder(level)
-		const g = glance(plan, attempts, played, undefined, markedLessons(level, settings, log))
+		const { done } = lessonProgress({ settings, attempts, played, log })
+		const g = glance(plan, attempts, played, undefined, done)
 		const mastery = masteryMap(plan, attempts)
-		const done = touchedSet(attempts, played)
 		const std = countStates(
 			isPrekLevel(level)
 				? prekRows(plan, mastery, level)

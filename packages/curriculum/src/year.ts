@@ -1121,6 +1121,26 @@ export function planDay(input: PlanInput): DayPlan {
 		const past = log.filter((e) => e.day < today && e.day >= start)
 		return new Set(past.map((e) => e.day)).size >= 3 && !past.some((e) => habitKind(e.key) === kind)
 	}
+	// A family may always be away on the same weekday. Count teaching days in
+	// these tracks, so a subject does not fall behind for a whole year.
+	const keys = new Set(tracks.flatMap((t) => t.steps.map((s) => s.key)))
+	const firstDay = log.reduce(
+		(start, e) => (e.day < start && keys.has(e.key) ? e.day : start),
+		today,
+	)
+	const taught = new Set<string>()
+	let latest = firstDay
+	for (const e of log) {
+		if (
+			e.day < firstDay ||
+			e.day >= today ||
+			(!keys.has(e.key) && !HABIT_SUBJECT[habitKind(e.key)])
+		)
+			continue
+		taught.add(e.day)
+		if (e.day > latest) latest = e.day
+	}
+	const days = taught.size
 	const selections = tracks.map((track) => {
 		// A track starts on whatever day a family does.
 		const begun = track.steps.some((s) => before.has(s.key))
@@ -1132,7 +1152,10 @@ export function planDay(input: PlanInput): DayPlan {
 			(track.id === "math" || track.id === "english") &&
 			doneSince(track, log, input.touched, daysBefore(today, weekday), today) <
 				[0, 1, 2, 3].slice(0, weekday).reduce((n, d) => n + stepsOn(track.perWeek, d), 0)
-		const n = Math.max(stepsOn(track.perWeek, weekday), begun && !short ? 0 : 1)
+		const rotate = days >= 5 && (track.id === "world" || track.id === "lessons" || level === "k3")
+		const n = rotate
+			? stepsOn(track.perWeek, days % 5)
+			: Math.max(stepsOn(track.perWeek, weekday), begun && !short ? 0 : 1)
 		const steps = nextSteps(track, before, n, input.starts?.[track.id])
 		// Two short Pre-K activities can share a day. Two days of one check cannot.
 		if (
@@ -1143,6 +1166,18 @@ export function planDay(input: PlanInput): DayPlan {
 			steps.length = 1
 		return { track, trackLevel, steps }
 	})
+	// A family that only ticks lessons cannot advance a day with only habits.
+	// After one such day, offer the next lesson even if the cycle hasn't moved.
+	if (
+		days >= 5 &&
+		selections.every(({ steps }) => steps.length === 0) &&
+		nextSchoolDay(latest) < today
+	) {
+		for (const { track, steps } of selections) {
+			steps.push(...nextSteps(track, before, 1, input.starts?.[track.id]))
+			if (steps.length) break
+		}
+	}
 	// The guides give each part of the year-end check its own day. Give the track
 	// with fewer days a week first pick, then the one with more sittings left.
 	const checks = selections.flatMap(({ track, steps }) =>

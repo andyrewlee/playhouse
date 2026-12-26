@@ -212,16 +212,23 @@ export const sessionLayer = (
 			let ended = false
 			/** How many rows, and how much of the time, are saved already. */
 			let kept = 0
-			let counted = start
+			// Save on hide, but charge only time the child could see the lesson.
+			let visibleSince: number | null =
+				typeof document !== "undefined" && document.visibilityState === "hidden" ? null : start
+			let spent = 0
+			const elapsed = (now: number) =>
+				spent + (visibleSince === null ? 0 : Math.max(0, now - visibleSince))
+			let counted = 0
 			const keep = (how: FinishHow) => {
-				const now = clock()
-				addUsed(now - counted)
-				counted = now
+				if (elsewhere()) return
+				const ms = elapsed(clock())
+				if (ms > counted) addUsed(ms - counted)
+				counted = Math.max(ms, counted)
 				// a warm-up is marked from all its rows at once, at its end
 				save(registry, place, warmup ? rows : rows.slice(kept), how)
 				kept = rows.length
 				// in another tab another kid may be in use by now: the places are theirs
-				if (keeper === null || elsewhere()) return
+				if (keeper === null) return
 				if (how === "done") keeper.clear()
 				else if (at !== null && at !== keptAt) keeper.keep(at, id, answers)
 				keptAt = at
@@ -237,7 +244,12 @@ export const sessionLayer = (
 			const goingAway = ({ type }: Event) => {
 				// in another tab another kid may be in use by now: storage is theirs
 				if (ended || elsewhere()) return
-				if (type === "pagehide" || document.visibilityState === "hidden") keep("left")
+				if (document.visibilityState === "hidden") {
+					spent = elapsed(clock())
+					visibleSince = null
+					keep("left")
+				} else if (type === "pagehide") keep("left")
+				else if (visibleSince === null) visibleSince = clock()
 			}
 			// the player's own tests mount it with no page around it
 			if (typeof window !== "undefined")
@@ -260,7 +272,7 @@ export const sessionLayer = (
 					}),
 				logPractice: (note) =>
 					Effect.sync(() => void rows.push(practiceRow(place, id, clock(), note))),
-				elapsed: Effect.sync(() => clock() - start),
+				elapsed: Effect.sync(() => elapsed(clock())),
 				roll: Effect.sync(() => roll()),
 				reach: (next) => Effect.sync(() => void (at = next)),
 				startOver: Effect.sync(() => {

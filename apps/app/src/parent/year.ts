@@ -3,6 +3,9 @@
  * device's course, settings and log, with the words and addresses the pages show. Pure functions.
  */
 import {
+	againNotes,
+	counting,
+	momentOf,
 	childOf,
 	childStarts,
 	childTracks,
@@ -156,14 +159,33 @@ export const childLessons = (settings: Settings): CourseLesson[] =>
 export const taughtLessons = (settings: Settings, log: readonly LogEntry[]): Taught =>
 	taughtDays(levelTracks(settings.current.level, settings), log)
 
-/** Lessons of a level the family marked done on every one of their days. */
-export const markedLessons = (
-	level: LevelId,
-	settings: Settings,
-	log: readonly LogEntry[],
-): ReadonlySet<string> => {
-	const tracks = levelTracks(level, settings)
-	return doneLessons(tracks, doneKeys(tracks, log))
+/**
+ * The same completion rule as Today, including lessons outside this year's tracks.
+ * A parent's explicit day ticks take precedence over playing the screen part, and a
+ * request to teach it again sets aside the earlier work without erasing its record.
+ */
+export function lessonProgress({ settings, attempts, played, log }: Family) {
+	const entries = ticked(log)
+	const marked = new Set(counting(entries).map((e) => e.key))
+	const touched = touchedBefore(attempts, played, "9999-12-31")
+	const done = new Set(touched.keys())
+	for (const [id, note] of againNotes(entries)) {
+		if ((touched.get(id) ?? "") <= momentOf(note)) done.delete(id)
+	}
+	const explicit = new Set([...marked].map((key) => key.split(":")[0]!))
+	for (const id of explicit) {
+		const lesson = courseLesson(id)
+		if (!lesson) continue
+		const days = daysOf(lesson, marked)
+		if (days.done === days.of) done.add(id)
+		else done.delete(id)
+	}
+	// A passed catch-up check can also settle a unit without individual ticks.
+	if (setupOf(settings).catchUp) {
+		const tracks = levelTracks(settings.current.level, settings)
+		for (const id of doneLessons(tracks, doneKeys(tracks, entries, touched))) done.add(id)
+	}
+	return { done, marked }
 }
 
 /**
@@ -319,13 +341,11 @@ export function leftOutBefore(
 			t.steps.flatMap((s) => s.lessonId ?? []),
 		),
 	)
-	const marked = new Set(ticked(log).map((e) => e.key))
+	const { done } = lessonProgress({ settings, attempts, played, log })
 	return lesson.prerequisites.flatMap((id) => {
 		const l = courseLesson(id)
 		if (!l || l.strand !== "math" || !below.has(l.level) || planned.has(id)) return []
-		const days = daysOf(l, marked)
-		const seen = id in played || attempts.some((a) => a.skill_id === id)
-		return days.done >= days.of || seen ? [] : [l]
+		return done.has(id) ? [] : [l]
 	})
 }
 
@@ -416,6 +436,7 @@ const LABELS = ["Mon", "Tue", "Wed", "Thu", "Fri"]
 /** Monday to Friday of this week (next week on a weekend): what was done, and what is planned from today on. */
 export function schoolWeek(family: Family, today: string, name = ""): PlannedDay[] {
 	const level = levelFor(family)
+	const mixed = new Set(yearLessons(family.settings)?.map((lesson) => lesson.id))
 	const link = (step: Step) => ({ title: stepTitle(step, name), path: stepPath(step) })
 	return schoolWeekOf(level, childFor(family), today).map((d, i) => {
 		const seen = new Map(d.done.map((s) => [s.lessonId ?? s.key, link(s)] as const))
@@ -423,7 +444,7 @@ export function schoolWeek(family: Family, today: string, name = ""): PlannedDay
 		for (const [id, p] of Object.entries(family.played)) {
 			const lesson =
 				p.last === d.day && !seen.has(id) && !planned.has(id) ? courseLesson(id) : undefined
-			if (lesson?.level === level.id)
+			if (lesson && (lesson.level === level.id || mixed.has(id)))
 				seen.set(id, {
 					title: fillText(lesson.title, name),
 					path: `lesson/${encodeURIComponent(id)}`,

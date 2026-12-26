@@ -23,6 +23,7 @@ import {
 	mathWays,
 	minuteReadLevel,
 	schoolDay,
+	schoolWeek,
 	wordDaysDone,
 } from "./year"
 
@@ -285,6 +286,9 @@ describe("settings saved before catching up", () => {
 			setup: { done: true, age: 11, starts: {}, subjects: { math: "g4", english: "g5" } },
 		} as Settings
 		expect(setupOf(old).catchUp).toBeUndefined()
+		const played = { "g4-m05-l01": { times: 1, last: START } }
+		const week = schoolWeek({ settings: old, attempts: [], played, log: [] }, nextSchoolDay(START))
+		expect(week[0]!.done.map((item) => item.path)).toContain("lesson/g4-m05-l01")
 		const tracks = levelTracks("g6", old)
 		expect(tracks.map((t) => [t.id, t.catchUp])).toEqual([
 			["math", undefined],

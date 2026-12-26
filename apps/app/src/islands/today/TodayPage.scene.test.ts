@@ -36,8 +36,9 @@ const scene = Effect.fnUntraced(function* (
 	settings: SettingsValue,
 	screenMs = 0,
 	account = SIGNED_OUT,
+	now = NOW,
 ) {
-	const s = yield* HtmlScene.make(TodayPageNoDeps, { now: NOW, screenMs })
+	const s = yield* HtmlScene.make(TodayPageNoDeps, { now, screenMs })
 	return s
 		.shared(Log, [])
 		.shared(Settings, settings)
@@ -140,6 +141,11 @@ describe("Today page view (HtmlScene)", () => {
 				// Kindergarten's books lesson waits too: a math lesson, a phonics lesson and a story.
 				const k3 = yield* scene(setUp("k3"))
 				k3.expect(Locator.text("0 of 3 done", { exact: false })).toExist()
+
+				const mixed = yield* scene(withSubject(setUp("k3"), "english", "g1"))
+				mixed.expect(Locator.text("0 of 3 done", { exact: false })).toExist()
+				const thursday = yield* scene(setUp("g1"), 0, SIGNED_OUT, "2026-12-17T15:00:00.000Z")
+				thursday.expect(Locator.text("Talk about the book", { exact: false })).toExist()
 
 				const later = yield* scene(setUp("g2"))
 				later

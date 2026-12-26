@@ -266,6 +266,33 @@ describe("a family", () => {
 		expect((await json(state)).attempts).toHaveLength(3)
 	})
 
+	test("eleven years of checks can still be read, merged and cleared", async () => {
+		const { json, ask } = await family()
+		const { id } = (await json("/api/kids", "POST", mia)).kids[0]
+		const state = `/api/kids/${id}/state`
+		const entries = Array.from({ length: 5000 }, (_, i) => ({
+			date: "2026-09-08",
+			source: `check:${i}`,
+			note: "測試 🌱 ".repeat(55),
+			status: "got-it",
+		}))
+		expect(JSON.stringify(entries).length).toBeGreaterThan(1_900_000)
+		const put = (list: unknown[], replace = false) =>
+			ask(`${state}/progress`, "PUT", {
+				value: { entries: list },
+				...(replace ? { replace: true } : {}),
+			})
+		expect((await put(entries)).ok).toBe(true)
+		const last = { date: "2026-09-09", note: "Next day" }
+		expect((await put([last])).ok).toBe(true)
+		const saved = (await json(state)).progress.entries
+		expect(saved).toHaveLength(entries.length + 1)
+		expect(saved[0]).toEqual(entries[0])
+		expect(saved.at(-1)).toEqual(last)
+		expect((await put([], true)).ok).toBe(true)
+		expect((await json(state)).progress.entries).toEqual([])
+	})
+
 	test("two devices that both send their own copy lose nothing, and a list cleared on purpose stays clear", async () => {
 		const { json, ask } = await family()
 		const { id } = (await json("/api/kids", "POST", mia)).kids[0]

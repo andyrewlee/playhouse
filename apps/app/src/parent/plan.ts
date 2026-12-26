@@ -61,7 +61,7 @@ function seedsFor(lessons: CourseLesson[], attempts: Attempt[]): Record<string, 
 export const REVIEW_NOTE = "review"
 
 /**
- * A lesson counts as done once its screen part was played to the end or anything was logged for
+ * A lesson has been tried once its screen part was played to the end or anything was logged for
  * it, outside the Review game: a first try in the Review game (or a review of a seeded letter
  * lesson) does not stand in for the lesson itself.
  */
@@ -309,10 +309,12 @@ export function glance(
 	attempts: Attempt[],
 	played: Played,
 	seeds?: Readonly<Record<string, Seed>>,
-	/** Lessons the family marked done. */
-	marked: ReadonlySet<string> = new Set(),
+	/** Complete lessons, including paper work when a school log is available. */
+	done: ReadonlySet<string> = touchedSet(
+		attempts.filter((a) => a.source !== "app"),
+		played,
+	),
 ): Glance {
-	const done = new Set([...touchedSet(attempts, played), ...marked])
 	const mastery: Record<MasteryState, number> = {
 		"not-started": 0,
 		emerging: 0,

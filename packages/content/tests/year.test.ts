@@ -318,6 +318,33 @@ describe("the day", () => {
 		expect(plan([]).starting).toContain("g3-m01")
 	})
 
+	test("a recurring day off and a break still leave room for every sitting, in order", () => {
+		const taught = new Set<string>()
+		for (const l of course.levels) {
+			const tracks = childTracks(l, {})
+			const lessons = new Map(l.units.flatMap((u) => u.lessons.map((m) => [m.id, m] as const)))
+			const log: LogEntry[] = []
+			const missing = new Set(tracks.flatMap((t) => t.steps.map((s) => s.key)))
+			const off = l.id === "k3" || l.id === "k2" ? 2 : 3
+			let day = "2026-09-09"
+			for (let n = 0; n < YEAR_DAYS; n++) {
+				if (n === 87) for (let i = 0; i < 7; i++) day = nextSchoolDay(day)
+				if (new Date(day).getUTCDay() === off) day = nextSchoolDay(day)
+				for (const b of planDay({ level: l.id, tracks, log, today: day }).blocks) {
+					log.push({ day, key: b.key, minutes: minutesOf(b) })
+					if (b.kind !== "step") continue
+					expect(missing.delete(b.key)).toBe(true)
+					const { lessonId, session, sessions } = b.step
+					if (!lessonId) continue
+					expect(lessons.get(lessonId)!.prerequisites.filter((id) => !taught.has(id))).toEqual([])
+					if (session === sessions) taught.add(lessonId)
+				}
+				day = nextSchoolDay(day)
+			}
+			expect([...missing]).toEqual([])
+		}
+	}, 30000)
+
 	test("the daily lists teach prerequisites first and finish every required sitting in 180 days", () => {
 		const taught = new Set<string>()
 		for (const l of course.levels) {

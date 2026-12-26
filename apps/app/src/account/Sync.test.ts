@@ -92,6 +92,32 @@ beforeEach(() => {
 })
 
 describe("a kid's work", () => {
+	test("long records reopen offline and sync again without sending compressed text", async () => {
+		const { loadProgress, saveProgress, emptyProgress } = await import("../engine/progress")
+		const { loadLog, toggleLog } = await import("../engine/log")
+		const { loadAttempts, saveAttempts } = await import("../engine/mastery")
+		const note = "本を読む 🦉".repeat(40_000)
+		const progress = { ...emptyProgress(), entries: [{ date: "2026-01-01", note }] }
+		kept.progress = progress
+		kept.log = Array.from({ length: 5000 }, (_, i) => ({
+			day: "2026-01-01",
+			key: `lesson-${i}:1`,
+			minutes: 20,
+		}))
+		const first = await run(takeUp(device))
+		expect(loadProgress().entries[0]?.note).toBe(note)
+		expect(loadLog()).toHaveLength(5000)
+		expect((await run(takeUp(first.device))).changed).toEqual([])
+		saveProgress({ ...loadProgress(), currentUnit: 2 })
+		toggleLog({ day: "2026-01-02", key: "next:1", minutes: 10 })
+		saveAttempts([{ ...row("first", 1), skill_id: "one", note }])
+		expect(loadAttempts()[0]?.note).toBe(note)
+		const sent = await run(send(first.device, () => {}))
+		expect(kept.progress).toMatchObject({ ...progress, currentUnit: 2 })
+		expect(kept.log).toHaveLength(5001)
+		expect(kept.attempts).toEqual(loadAttempts())
+		expect(unsent(sent)).toEqual([])
+	})
 	test("a part the server won't take is said, and doesn't keep the parts after it from being sent", async () => {
 		refused = "attempts"
 		localStorage.setItem(STORED.attempts, JSON.stringify([row("a", 1)]))

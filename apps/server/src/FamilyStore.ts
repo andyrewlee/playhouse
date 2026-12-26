@@ -1,3 +1,4 @@
+import { storedText, jsonText } from "@playhouse/family/storage"
 import type { CatchUp, FamilyEdits } from "@playhouse/curriculum"
 import {
 	catchUpOf,
@@ -147,7 +148,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 			kid,
 			key,
 		)[0]
-		return row === undefined ? undefined : (JSON.parse(row.value) as unknown)
+		return row === undefined ? undefined : (JSON.parse(jsonText(row.value)) as unknown)
 	}
 
 	const putState = (kid: string, key: StateKey, value: unknown, replace = false) => {
@@ -176,15 +177,19 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		}
 		// two devices and an agent all write, each from its own copy, so what is here and what comes are put together
 		const text = JSON.stringify(replace ? value : mergeWork(key, stateOf(kid, key), value))
-		// a row holds 2 MB at most, and ten full years of a school log come to less than this
-		if (new TextEncoder().encode(text).length > 1_900_000)
+		// Eleven years of checks exceed the 2 MB row limit even without any retakes.
+		const history = key === "progress" || key === "log"
+		if (history && text.length > 12_000_000)
+			throw new NotSaved("That is more than Playhouse can keep for one child.")
+		const stored = history ? storedText(text) : text
+		if (new TextEncoder().encode(stored).length > 1_900_000)
 			throw new NotSaved("That is more than Playhouse can keep for one child.")
 		sql.run(
 			`INSERT INTO state (kid, key, value) VALUES (?, ?, ?)
 			ON CONFLICT (kid, key) DO UPDATE SET value = excluded.value`,
 			kid,
 			key,
-			text,
+			stored,
 		)
 	}
 
@@ -722,7 +727,7 @@ export const makeFamilyStore = (sql: Sql, person: string, source: Source) => {
 		state: (kid: string): Record<string, unknown> => {
 			const all: Record<string, unknown> = Object.fromEntries(
 				rows<{ key: string; value: string }>("SELECT key, value FROM state WHERE kid = ?", kid).map(
-					(row) => [row.key, JSON.parse(row.value)],
+					(row) => [row.key, JSON.parse(jsonText(row.value))],
 				),
 			)
 			const attempts = rows<{ row: string }>(

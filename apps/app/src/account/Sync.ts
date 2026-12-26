@@ -6,6 +6,7 @@
  * offline is sent whenever the server is next in reach, however long that takes. Both ends join two
  * copies the same way (@playhouse/family work.ts), so devices never write over each other's.
  */
+import { jsonText, storedText } from "@playhouse/family/storage"
 import type { Refused, StateKey, Version } from "@playhouse/family/api"
 import { mergeWork } from "@playhouse/family/work"
 import { Effect, Schema } from "effect"
@@ -29,7 +30,7 @@ const isRow = (row: unknown): row is Row =>
 const parse = (raw: string | null): unknown => {
 	if (raw === null) return undefined
 	try {
-		return JSON.parse(raw)
+		return JSON.parse(jsonText(raw))
 	} catch {
 		return undefined
 	}
@@ -81,7 +82,8 @@ export const takeUp = (device: Device, still: () => boolean = () => true) =>
 			if (value === undefined || (cleared() as readonly string[]).includes(key)) continue
 			const raw = localStorage.getItem(store)
 			const theirs = JSON.stringify(value)
-			const here = parse(raw)
+			const plain = raw === null ? null : jsonText(raw)
+			const here = parse(plain)
 			const sentBefore = raw !== null && sent[key] === fingerprint(raw)
 			// before the first time, the device's settings are only the ones it came with
 			const now =
@@ -90,9 +92,10 @@ export const takeUp = (device: Device, still: () => boolean = () => true) =>
 					: here === undefined || sentBefore || (key === "settings" && sent[key] === undefined)
 						? theirs
 						: JSON.stringify(mergeWork(key, value, here))
-			if (now !== raw) {
+			if (now !== plain) {
 				if (key === "attempts") saveAttempts(mergeAttempts(here, value))
-				else localStorage.setItem(store, now)
+				else
+					localStorage.setItem(store, key === "progress" || key === "log" ? storedText(now) : now)
 				changed.push(key)
 			}
 			if (now === (key === "attempts" ? JSON.stringify(mergeAttempts([], value)) : theirs))

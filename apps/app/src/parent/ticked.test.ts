@@ -13,7 +13,7 @@ import { DEFAULT_SETTINGS } from "../engine/settings"
 import { withSetup } from "../state/setup"
 import { levelSeeds, masteryMap, planOrder } from "./plan"
 import { reviewGame } from "./review"
-import { childLessons, schoolDay, taughtLessons, touchedBefore } from "./year"
+import { lessonProgress, childLessons, schoolDay, taughtLessons, touchedBefore } from "./year"
 
 const settings = withSetup(DEFAULT_SETTINGS, { level: "g3" })
 const plan = childLessons(settings)
@@ -203,6 +203,25 @@ describe("a lesson with nothing ticked yet", () => {
 	const id = first.lessonId!
 	const screens = { ...answer(id, monday, true), note: "screen 1 (choose)" }
 
+	test("completion counts agree after a partial screen, a paper day, and a request to repeat", () => {
+		const lesson = plan.find((l) => (l.sessions ?? 1) > 1)!
+		const attempts = [answer(lesson.id, monday, true)]
+		const played = { [lesson.id]: { times: 1, last: monday } }
+		const done = (log: LogEntry[], finished = true) =>
+			lessonProgress({ settings, log, attempts, played: finished ? played : {} }).done.has(
+				lesson.id,
+			)
+		expect(done([], false)).toBe(false)
+		expect(done([])).toBe(true)
+		const days = Array.from({ length: lesson.sessions! }, (_, i) => ({
+			day: monday,
+			key: lesson.id + ":" + (i + 1),
+			minutes: 15,
+		}))
+		expect(done(days.slice(0, 1))).toBe(false)
+		expect(done(days, false)).toBe(true)
+		expect(done([...days, { day: tuesday, key: againKey(lesson.id), minutes: 0 }])).toBe(false)
+	})
 	test("screens left halfway don't take it off the next day's list", () => {
 		expect(mathOn(tuesday, [screens], {}).key).toBe(first.key)
 		// finished once before, and begun again since: still only halfway

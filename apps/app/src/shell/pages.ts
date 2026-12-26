@@ -188,14 +188,19 @@ export const oneMinuteReadPage = (
 		tickMs?: number | undefined
 		level?: LevelId | undefined
 		reads?: ReadonlyArray<FluencyRead> | undefined
-		marked?: ReadonlySet<string> | undefined
+		completed?: ReadonlySet<string> | undefined
 		start?: string | undefined
 		wordDays?: number | undefined
 	} = {},
 ): Page => {
-	const { clock, level = "k3", reads = loadReads(), marked = [], start, wordDays = 0 } = options
+	const { clock, level = "k3", reads = loadReads(), completed, start, wordDays = 0 } = options
 	const plan = planOrder(level)
-	const met = new Set([...touchedSet([...attempts], played), ...marked])
+	const met =
+		completed ??
+		touchedSet(
+			attempts.filter((a) => a.source !== "app"),
+			played,
+		)
 	const pick = () => {
 		if (level === "k3") {
 			const list = passages(plan)

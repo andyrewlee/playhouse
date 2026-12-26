@@ -43,8 +43,7 @@ import {
 } from "../../course/library"
 import { fillText } from "../../course/personalize"
 import { standardInfo } from "../../engine/standards"
-import { touchedSet } from "../../parent/plan"
-import { daysOf } from "../../parent/year"
+import { daysOf, lessonProgress } from "../../parent/year"
 import { isCodeQuery } from "../../parent/search"
 import { Attempts, Log, Played, Settings } from "../atoms"
 import { PrintNote } from "../course/parts"
@@ -286,8 +285,7 @@ export const LibraryPageNoDeps = Html.component({
 				: model.index === null
 					? SkeletonList(h, { label: "Loading the library", shape: "rows", count: 8 })
 					: Results(h, ask, model.index as LibraryIndex, model.shown, {
-							done: touchedSet(attempts, played),
-							marked: new Set(log.map((e) => e.key)),
+							...lessonProgress({ settings, attempts, played, log }),
 							name: settings.name.trim(),
 						}),
 		)

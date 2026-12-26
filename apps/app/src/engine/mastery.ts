@@ -2,6 +2,7 @@
  * Spaced review and mastery, which a family's agent works out as the app does (`@playhouse/curriculum`
  * mastery.ts), and the answers as this device keeps them.
  */
+import { storedText } from "@playhouse/family/storage"
 import type { Attempt } from "@playhouse/curriculum/mastery"
 import { hasFields, keptList } from "./kept"
 
@@ -24,7 +25,7 @@ export const loadAttempts = (): Attempt[] =>
 export function saveAttempts(list: readonly unknown[]): void {
 	for (let from = 0; ; from += Math.ceil((list.length - from) / 4)) {
 		try {
-			localStorage.setItem(KEY, JSON.stringify(list.slice(from)))
+			localStorage.setItem(KEY, storedText(JSON.stringify(list.slice(from))))
 			return
 		} catch {
 			// Storage blocked: progress stays in memory for this visit.

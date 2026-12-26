@@ -3,6 +3,7 @@
  * whose it is but the parent, so it is set aside until they do (islands/account/AccountNotice.ts).
  * A family's first kid needs no asking and simply takes it over (`addKid` in Account.ts).
  */
+import { jsonText, storedText } from "@playhouse/family/storage"
 import { STATE_KEYS, type StateKey } from "@playhouse/family/api"
 import { mergeWork } from "@playhouse/family/work"
 import { forgetKid, STORED } from "./Device"
@@ -20,7 +21,7 @@ const isRecord = (value: unknown): value is Readonly<Record<string, unknown>> =>
 
 const parse = (raw: string | null): unknown => {
 	try {
-		return raw === null ? undefined : JSON.parse(raw)
+		return raw === null ? undefined : JSON.parse(jsonText(raw))
 	} catch {
 		return undefined
 	}
@@ -64,7 +65,7 @@ export const setAside = (person: string): void => {
 				key === "attempts"
 					? [...((waiting.attempts as unknown[] | undefined) ?? []), ...(here[key] as unknown[])]
 					: mergeWork(key, waiting[key], here[key])
-	localStorage.setItem(ASIDE_KEY, JSON.stringify({ person, parts } satisfies Aside))
+	localStorage.setItem(ASIDE_KEY, storedText(JSON.stringify({ person, parts } satisfies Aside)))
 	forgetKid()
 }
 

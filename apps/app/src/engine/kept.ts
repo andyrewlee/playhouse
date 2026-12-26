@@ -1,10 +1,11 @@
+import { jsonText } from "@playhouse/family/storage"
 /**
  * Reads what this device kept, whatever is there. An old version, another program or a save cut
  * short can leave something of another kind under a key, and one such value must not stop every page.
  */
 const read = (key: string): unknown => {
 	try {
-		return JSON.parse(localStorage.getItem(key) ?? "null")
+		return JSON.parse(jsonText(localStorage.getItem(key) ?? "null"))
 	} catch {
 		return null
 	}

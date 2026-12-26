@@ -3,13 +3,14 @@
  * is here; signed in, it goes to the family's account and is merged with what other devices and the
  * family's agent marked. What was taken off is kept in storage, so it isn't brought back, and never shown.
  */
+import { jsonText, storedText } from "@playhouse/family/storage"
 import { cleanLog, ticked, toggled, type LogEntry } from "@playhouse/curriculum"
 
 export const LOG_KEY = "playhouse-log-v1"
 
 function whole(): LogEntry[] {
 	try {
-		return cleanLog(JSON.parse(localStorage.getItem(LOG_KEY) ?? "[]"))
+		return cleanLog(JSON.parse(jsonText(localStorage.getItem(LOG_KEY) ?? "[]")))
 	} catch {
 		return []
 	}
@@ -22,7 +23,7 @@ export const loadLog = (): LogEntry[] => ticked(whole())
 export function toggleLog(entry: LogEntry, at: string = new Date().toISOString()): LogEntry[] {
 	const next = toggled(whole(), entry, at)
 	try {
-		localStorage.setItem(LOG_KEY, JSON.stringify(next))
+		localStorage.setItem(LOG_KEY, storedText(JSON.stringify(next)))
 	} catch {
 		// ignore
 	}

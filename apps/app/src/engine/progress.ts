@@ -1,3 +1,4 @@
+import { jsonText, storedText } from "@playhouse/family/storage"
 import type { CheckItem, LevelId, StandardCode } from "@playhouse/curriculum"
 import { noteCleared } from "./cleared"
 import { loadAttempts, type Attempt } from "./mastery"
@@ -59,7 +60,7 @@ export function loadProgress(): Progress {
 	const raw = store()?.getItem(KEY)
 	if (!raw) return emptyProgress()
 	try {
-		const p = JSON.parse(raw) as Partial<Progress>
+		const p = JSON.parse(jsonText(raw)) as Partial<Progress>
 		return {
 			...emptyProgress(p.level ?? "k1"),
 			...p,
@@ -73,7 +74,7 @@ export function loadProgress(): Progress {
 }
 
 export function saveProgress(p: Progress): void {
-	store()?.setItem(KEY, JSON.stringify(p))
+	store()?.setItem(KEY, storedText(JSON.stringify(p)))
 }
 
 export function clearProgress(): void {

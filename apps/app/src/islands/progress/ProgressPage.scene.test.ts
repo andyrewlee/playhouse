@@ -47,6 +47,25 @@ const levelName = (id: LevelId) => courseLevel(id)?.name ?? id.toUpperCase()
 const button = (name: string) => HtmlLocator.role("button", { name })
 
 describe("Progress page view (HtmlScene)", () => {
+	test("paper lessons and partially ticked screen lessons agree with the unit count", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene("k1")
+				const unit = courseLevel("k1")!.units[0]!
+				const lesson = unit.lessons[0]!
+				const day = "2026-12-15"
+				const ticks = Array.from({ length: lesson.sessions! }, (_, i) => ({
+					day,
+					key: lesson.id + ":" + (i + 1),
+					minutes: 10,
+				}))
+				s.shared(Log, ticks)
+				const row = () => Locator.textOf(s.all(Locator.className("progress-unit"))[0]!)
+				expect(row()).toContain("1 of " + unit.lessons.length + " done")
+				s.shared(Played, { [lesson.id]: { times: 1, last: day } }).shared(Log, ticks.slice(0, 1))
+				expect(row()).toContain("0 of " + unit.lessons.length + " done")
+			}),
+		))
 	test("K1 at a glance: the level picker, the counts and every unit", () =>
 		run(
 			Effect.gen(function* () {
