@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will learn the name for every number they have worked with so far: a rational number, any number that can be written as a fraction of two integers. They will show that every rational number has a decimal expansion that either ends or eventually repeats a block of digits forever, explain why using the remainders of long division, write ending decimals as fractions, and predict from the denominator alone whether a decimal will end.
+Your child will learn that a rational number is a ratio of two integers with a nonzero denominator. They will show that every rational number has a decimal expansion that either ends or eventually repeats a block of digits forever, explain why using the remainders of long division, write ending decimals as fractions, and reduce a fraction to lowest terms and use its denominator to predict whether the decimal will end.
 
 ## Why it matters
 
@@ -13,7 +13,7 @@ Last year your child saw that a fraction's decimal ends or repeats. This year th
 About 10 minutes.
 
 - **Cards:** [print the cards to cut](/printables/g8/printables/lessons/g8-m01-l01-cards-to-cut.pdf), or write them by hand.
-- Coins: a $1 bill (or a slip of paper marked $1), 10 dimes and 20 pennies. A sticky note you can tear into 10 strips stands in for "tenths of a penny".
+- Coins: a $1 bill (or a slip of paper marked $1), 10 dimes and 20 pennies. For paper money, mark 10 squares 10¢ each and 20 squares 1¢ each. Ten pennies make a dime and ten dimes make a dollar. A sticky note you can tear into 10 strips stands in for "tenths of a penny".
 - A paper plate and a marker. Write the numbers 0 to 6 around the rim like a clock.
 - Grid paper (one digit per square), colored pencils and a pencil with an eraser.
 - On index cards, write: 11/12, 3/14, 11/40, 0.36, 1.125, −4, 9/24, 7/30.
@@ -82,7 +82,7 @@ About 10 minutes.
 
 **Say:** "Why would only 2s and 5s make a decimal end? Think about what an ending decimal is."
 
-**Your child:** "Tenths, hundredths, thousandths, and 10 = 2 × 5. With only 2s and 5s on the bottom I can multiply up to 10, 100 or 1000: 11/40 = 275/1000. A 3 or a 7 never goes into a power of 10."
+**Your child:** "Tenths, hundredths, thousandths, and 10 = 2 × 5. Once I simplify, if the only prime factors on the bottom are 2 or 5, I can multiply up to a power of ten: 11/40 = 275/1000. A 3 or a 7 never goes into a power of 10."
 
 **Say:** "Going the other way, read these by place value and write each as a fraction."
 

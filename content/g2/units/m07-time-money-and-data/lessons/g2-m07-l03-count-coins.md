@@ -13,7 +13,7 @@ Counting coins puts together skills your child already has: counting by 5s and 1
 About 5 minutes.
 
 - **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m07-l03-cards-to-cut.pdf), or write them by hand.
-- Real coins in a bowl: about 4 quarters, 10 dimes, 10 nickels and 20 pennies. Rinse them if they're grubby.
+- Real coins in a bowl: about 4 quarters, 10 dimes, 10 nickels and 20 pennies. If you don't have US coins, cut paper circles and write the coin name on one side and its value on the other. Make the nickel bigger than the dime so the size puzzle still works. Keep these for the next lesson.
 - 4 small cups, each labeled with tape or a sticky note: "1¢ penny", "5¢ nickel", "10¢ dime", "25¢ quarter".
 - Two dice for Coin Cups, and paper and a pencil.
 - Before the lesson, hide 6 pennies in one fist and 2 dimes in the other.
