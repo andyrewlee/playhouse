@@ -27,3 +27,15 @@ I started each level on a Monday in January, kept the previous years' entries, a
 The [daily plan test](../../packages/content/tests/year.test.ts) checks prerequisite order, separate sittings and completion within each level. The [weekly math test](../../packages/content/tests/weekly-parts.test.ts) follows both a five-day week and a week without Wednesday. For every review problem it checks that the source lesson has finished by that point in the list.
 
 The longest Grade 8 list still totals six hours, including movement and reading. English day four of the year-end check alone takes about 150 minutes. The [guide](../../content/g8/readiness-check.md) allows the second sitting after a long break or the following morning. Save the writing for then if needed.
+
+## Trying different calendars
+
+After `bun run build`, run `bun tools/check-years.ts`. It follows the same child through all eleven levels, then tries each level on 30 calendars. Pick a start date from Monday through Friday. Keep all five weekdays or take the same weekday off each week. If the start date is a day off, begin on the next school day. Each calendar also includes a seven-weekday break after day 87.
+
+The script checks for repeated assignments, missed sittings and prerequisites taught too late. The continuous run checks prerequisites from earlier grades too. It assumes the family ticks everything offered on each teaching day. A separate test in `packages/content/tests/year.test.ts` ticks only lessons and checks, so a day with only reading, movement or practice can't strand the plan.
+
+## Checking an interruption
+
+In Safari I chose age three, opened Book Buddies and picked the upside-down book. After trying again and moving to the front-cover question, I reloaded. The question returned with an offer to start over. Progress still showed zero lessons complete. I ticked the first day of Book Buddies on Saturday and switched to Grade 8. The school record still showed 12 minutes of Pre-K 3 on Saturday.
+
+The storage tests simulate a full device and two copies of a school record. If a save fails, the latest changes can be lost when the tab closes. Keep the tab open and use **Try saving again** after making space. The tests use synthetic records and a local server. They don't measure a real family's device capacity or verify a production account.
