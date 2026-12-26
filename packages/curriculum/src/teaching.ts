@@ -223,11 +223,11 @@ It isn't your fault, and it isn't theirs.`,
 	{
 		id: "compare",
 		title: "How we compare with public school",
-		markdown: `Every couple of years, a sample of fourth and eighth graders takes the same national test, called NAEP. Some of its questions are public. On [Compare with public school](#/compare), your child answers real ones, and you see how public school students did on the same questions.
+		markdown: `[Compare with public school](#/compare) uses released questions from the U.S. National Assessment of Educational Progress (NAEP). Choose Grade 4 or Grade 8 and a subject. If a topic is new, leave it for later.
 
-Read it fairly. They took it in a classroom with a time limit, and twenty questions is a small number. What it does tell you is which topics to go back to.
+Suppose your child gets 14 of 20 right and the public school average on those questions is 12.5. Your child answered more of this set correctly than the average. That difference cannot establish a national ranking, a grade level or how well a school program works. A familiar question can be easier the second time. Check the score on new questions separately.
 
-A bar to aim for: in 2024, only about 3 in 10 fourth graders, and about 3 in 10 eighth graders, reached the level called Proficient in reading.`,
+Pick one missed question and ask what your child tried. Teach the step they missed. Tomorrow, change the numbers or give a new example. A few days later, ask them to explain it again without help. For reading and writing, keep a dated sample and use the unit checks.`,
 	},
 	{
 		id: "agent",

@@ -7,6 +7,7 @@ import {
 	gradeFor,
 	loadRounds,
 	mergeRounds,
+	nextPractice,
 	pickRound,
 	ROUND,
 	scoreOf,
@@ -69,12 +70,17 @@ describe("a round", () => {
 		const ids = new Set(first.map((q) => q.id))
 		expect(second.filter((q) => ids.has(q.id))).toEqual([])
 	})
-	test("is read beside the average on the same questions, and says when it could be luck", () => {
+	test("is read beside the average on the same questions, and suggests another example", () => {
 		const perfect = scoreOf(
 			roundOf(first, (q) => q.answer),
 			ALL,
 		)
-		expect(perfect).toMatchObject({ right: ROUND, of: ROUND, verdict: "ahead", missed: [] })
+		expect(perfect).toMatchObject({
+			right: ROUND,
+			of: ROUND,
+			fresh: { of: ROUND, right: ROUND },
+			missed: [],
+		})
 		expect(perfect.public).toBeCloseTo(
 			first.reduce((n, q) => n + share(q) / 100, 0),
 			1,
@@ -84,15 +90,37 @@ describe("a round", () => {
 			roundOf(first, (q, i) => (i < average ? q.answer : null)),
 			ALL,
 		)
-		expect(same.verdict).toBe("about the same")
+		expect(same.right).toBe(average)
 		expect(same.missed).toHaveLength(ROUND - average)
-		expect(
-			scoreOf(
-				roundOf(first, () => null),
-				ALL,
-			).verdict,
-		).toBe("behind")
+		expect(nextPractice(same, "Maya")).toContain("missed question")
+		expect(nextPractice(perfect, "Maya")).toContain("without the choices")
 		expect(perfect.topics.reduce((n, t) => n + t.of, 0)).toBe(ROUND)
+	})
+	test("every question is offered before the bank repeats, even with small topics", () => {
+		for (const subject of COMPARE_SUBJECTS)
+			for (const grade of [4, 8] as const) {
+				const rounds: CompareRound[] = []
+				const seen = new Set<string>()
+				const count = ALL.filter((q) => q.subject === subject && q.grade === grade).length
+				for (let n = 0; n <= Math.ceil(count / ROUND); n++) {
+					const date = new Date(Date.parse(at) + n * 86400000).toISOString()
+					const list = pickRound(ALL, subject, grade, rounds, date)
+					const round = roundOf(list, (q) => (seen.has(q.id) ? q.answer : null), date)
+					rounds.push(round)
+					const fresh = Math.min(ROUND, count - seen.size)
+					const score = scoreOf(round, ALL, rounds)
+					expect(score.fresh.of).toBe(fresh)
+					expect(score.fresh.right).toBe(0)
+					expect(score.right).toBe(ROUND - fresh)
+					for (const q of list) seen.add(q.id)
+				}
+				expect(seen.size).toBe(count)
+			}
+	})
+	test("a corrupt answer cannot break other records or count the same item twice", () => {
+		const r = roundOf(first, (q) => q.answer)
+		expect(mergeRounds([{ ...r, picks: [null] }])).toEqual([])
+		expect(scoreOf({ ...r, picks: [...r.picks, ...r.picks] }, ALL).of).toBe(20)
 	})
 	test("is kept once, and two devices' rounds go together", () => {
 		const store = new Map<string, string>()

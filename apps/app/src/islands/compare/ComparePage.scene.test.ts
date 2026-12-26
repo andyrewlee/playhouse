@@ -16,7 +16,7 @@ const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
 const button = (name: string | RegExp) => HtmlLocator.role("button", { name })
 const at = "2026-10-01T15:00:00.000Z"
 
-const scene = Effect.fnUntraced(function* (level: "k1" | "g4", rounds: CompareRound[] = []) {
+const scene = Effect.fnUntraced(function* (level: "k1" | "g4" | "g6", rounds: CompareRound[] = []) {
 	const s = yield* HtmlScene.make(ComparePageNoDeps, {})
 	return s
 		.shared(Settings, {
@@ -67,10 +67,21 @@ describe("Compare with public school", () => {
 				s.click(button(/^Look at the round/))
 				const words = Locator.textOf(s.root)
 				expect(words).toContain("15 of 20")
+				expect(words).toContain("national rank")
+				expect(words).not.toContain("luck")
+				expect(words).toContain("different example tomorrow")
 				expect(words).toContain("Public school students, on average")
 				expect(words).toContain("National Assessment of Educational Progress")
 				expect(words.match(/got this right in/g)).toHaveLength(5)
 				expect(words).not.toContain("—")
+			}),
+		))
+
+	test("Grade 6 families see why Grade 8 questions may cover new material", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene("g6")
+				expect(Locator.textOf(s.root)).toContain("These questions are for Grade 8")
 			}),
 		))
 

@@ -1,8 +1,8 @@
 /**
  * "Compare with public school": real questions from the national test (NAEP), each with the share of public
  * school students who got it right. A round takes twenty, spread over the subject's topics and new ones
- * first. The score is read beside what those students averaged on the very same questions, with what luck
- * alone can do said plainly. Pure functions, and the rounds kept on this device.
+ * first. The score is read beside what those students averaged on the very same questions, with repeat questions
+ * identified separately. Pure functions, and the rounds kept on this device.
  *
  * The questions are in `packages/content/national/` (tools/national-questions says where they come from).
  */
@@ -77,17 +77,25 @@ export function pickRound(
 	const next = random(seed)
 	const seen = new Map<string, number>()
 	for (const r of rounds) for (const p of r.picks) seen.set(p.id, (seen.get(p.id) ?? 0) + 1)
-	const topics = new Map<string, Array<{ q: NationalQuestion; rank: number }>>()
-	for (const q of all)
-		if (q.subject === subject && q.grade === grade)
-			topics.set(q.area, [
-				...(topics.get(q.area) ?? []),
-				{ q, rank: (seen.get(q.id) ?? 0) + next() },
-			])
-	const queues = [...topics.values()].map((l) => l.sort((a, b) => a.rank - b.rank))
+	// Exhaust unseen questions across the whole subject before reusing a small topic.
+	const bands = new Map<number, Map<string, Array<{ q: NationalQuestion; rank: number }>>>()
+	for (const q of all) {
+		if (q.subject !== subject || q.grade !== grade) continue
+		const count = seen.get(q.id) ?? 0
+		const topics =
+			bands.get(count) ?? new Map<string, Array<{ q: NationalQuestion; rank: number }>>()
+		const topic = topics.get(q.area) ?? []
+		topic.push({ q, rank: next() })
+		topics.set(q.area, topic)
+		bands.set(count, topics)
+	}
 	const out: NationalQuestion[] = []
-	for (let i = 0; out.length < size && queues.some((l) => l[i]); i++)
-		for (const l of queues) if (l[i] && out.length < size) out.push(l[i]!.q)
+	for (const [, topics] of [...bands].sort(([a], [b]) => a - b)) {
+		const queues = [...topics.values()].map((l) => l.sort((a, b) => a.rank - b.rank))
+		for (let i = 0; out.length < size && queues.some((l) => l[i]); i++)
+			for (const l of queues) if (l[i] && out.length < size) out.push(l[i]!.q)
+		if (out.length >= size) break
+	}
 	const shuffled = out
 		.map((q) => ({ q, r: next() }))
 		.sort((a, b) => a.r - b.r)
@@ -102,14 +110,12 @@ export function pickRound(
 /** The percent of public school students who got it right. */
 export const share = (q: NationalQuestion): number => q.percent[q.answer] ?? 0
 
-export type Verdict = "ahead" | "a little ahead" | "about the same" | "a little behind" | "behind"
-
 export interface CompareScore {
 	readonly right: number
 	readonly of: number
 	/** What public school students averaged on these questions, to one decimal place. */
 	readonly public: number
-	readonly verdict: Verdict
+	readonly fresh: { readonly right: number; readonly of: number; readonly public: number }
 	readonly topics: ReadonlyArray<{
 		readonly area: string
 		readonly right: number
@@ -121,59 +127,46 @@ export interface CompareScore {
 
 const tenth = (n: number) => Math.round(n * 10) / 10
 
-/**
- * The round's score. A child who does as well as the average student still lands a couple of questions either
- * side by luck, so it takes twice that spread to say "ahead" or "behind" and one to say "a little".
- */
-export function scoreOf(round: CompareRound, all: readonly NationalQuestion[]): CompareScore {
+/** The published item percentages support a comparison on this set, not a student rank. */
+export function scoreOf(
+	round: CompareRound,
+	all: readonly NationalQuestion[],
+	history: readonly CompareRound[] = [],
+): CompareScore {
+	const prior = new Set(
+		history.filter((r) => r.at < round.at).flatMap((r) => r.picks.map((p) => p.id)),
+	)
 	const byId = new Map(all.map((q) => [q.id, q]))
 	const asked = round.picks.flatMap(({ id, pick }) => {
 		const q = byId.get(id)
-		return q ? [{ q, pick }] : []
+		if (!q || q.grade !== round.grade || q.subject !== round.subject) return []
+		byId.delete(id)
+		return [{ q, pick }]
 	})
 	const sum = (list: typeof asked) => ({
 		right: list.filter((a) => a.pick === a.q.answer).length,
 		of: list.length,
 		public: tenth(list.reduce((n, a) => n + share(a.q) / 100, 0)),
 	})
-	const total = sum(asked)
-	const spread = Math.sqrt(
-		asked.reduce((n, a) => n + (share(a.q) / 100) * (1 - share(a.q) / 100), 0),
-	)
-	const apart = spread > 0 ? (total.right - total.public) / spread : 0
 	const areas = [...new Set(asked.map((a) => a.q.area))].sort()
 	return {
-		...total,
-		verdict:
-			apart >= 2
-				? "ahead"
-				: apart >= 1
-					? "a little ahead"
-					: apart <= -2
-						? "behind"
-						: apart <= -1
-							? "a little behind"
-							: "about the same",
+		...sum(asked),
+		fresh: sum(asked.filter(({ q }) => !prior.has(q.id))),
 		topics: areas.map((area) => ({ area, ...sum(asked.filter((a) => a.q.area === area)) })),
 		missed: asked.filter((a) => a.pick !== a.q.answer),
 	}
 }
 
-/** What the score means, for the parent. */
-export function verdictWords(score: CompareScore, name: string): string {
-	const who = name || "Your child"
-	switch (score.verdict) {
-		case "ahead":
-			return `${who} is ahead of the average public school student on these questions, by more than luck would explain.`
-		case "a little ahead":
-			return `${who} did a little better than the average public school student. Some of that could be luck, so try another round in a week or two.`
-		case "about the same":
-			return `${who} did about as well as the average public school student.`
-		case "a little behind":
-			return `${who} did a little worse than the average public school student. Some of that could be luck. Look at the topics below, go back to one, and try again in a month.`
-		case "behind":
-			return `${who} is behind the average public school student on these questions for now. That's worth knowing, and it can be fixed. Look at the topics below and go back to the weakest one first.`
-	}
+/** Help a parent check understanding away from the original question and choices. */
+export function nextPractice(score: CompareScore, name: string): string {
+	const who = name || "your child"
+	if (!score.of) return "The questions for this round are no longer available."
+	const misses = score.topics
+		.filter((t) => t.right < t.of)
+		.sort((a, b) => b.of - b.right - (a.of - a.right))
+	if (!misses.length)
+		return `Ask ${who} to explain one answer without the choices. Change one detail and ask how the answer would change.`
+	return `Start with “${misses[0]!.area}”. Ask ${who} to explain one missed question. Work through it together, then try a different example tomorrow without hints.`
 }
 
 // ---------------------------------------------------------------- kept on this device
@@ -190,7 +183,15 @@ export const mergeRounds = (...lists: readonly unknown[]): CompareRound[] => {
 					typeof r.at === "string" &&
 					(COMPARE_SUBJECTS as readonly unknown[]).includes(r.subject) &&
 					(r.grade === 4 || r.grade === 8) &&
-					Array.isArray(r.picks)
+					Number.isFinite(Date.parse(r.at)) &&
+					Array.isArray(r.picks) &&
+					r.picks.length > 0 &&
+					r.picks.every(
+						(p) =>
+							p &&
+							typeof p.id === "string" &&
+							(p.pick === null || (Number.isInteger(p.pick) && p.pick >= 0 && p.pick < 5)),
+					)
 				)
 					out.set(r.at, r as CompareRound)
 	return [...out.values()].sort((a, b) => (a.at < b.at ? -1 : 1))

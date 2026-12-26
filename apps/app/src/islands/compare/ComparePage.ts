@@ -24,7 +24,7 @@ import {
 	pickRound,
 	scoreOf,
 	share,
-	verdictWords,
+	nextPractice,
 	type CompareGrade,
 	type CompareRound,
 	type NationalQuestion,
@@ -338,7 +338,7 @@ export const ComparePageNoDeps = Html.component({
 
 		const round = rounds.find((r) => r.at === model.showing)
 		if (round && all.length > 0) {
-			const score = scoreOf(round, all)
+			const score = scoreOf(round, all, rounds)
 			return page(
 				sx(h.div, undefined, ps.header).children(
 					PageHeader(h, {
@@ -363,9 +363,21 @@ export const ComparePageNoDeps = Html.component({
 							"Public school students, on average",
 						),
 				),
-				h.p(verdictWords(score, name)),
+				score.fresh.of < score.of
+					? h.p(
+							score.fresh.of === 0
+								? "All these questions appeared in earlier rounds. Use this round for practice."
+								: `On the ${score.fresh.of} questions new to this child, ${name || "your child"} got ${score.fresh.right} right. The public school average on those questions was ${score.fresh.public}. The other questions appeared in earlier rounds.`,
+						)
+					: undefined,
+				score.of < round.picks.length
+					? h.p(
+							"Some questions are no longer available. The scores include only the questions shown here.",
+						)
+					: undefined,
+				h.p(nextPractice(score, name)),
 				sx(h.p, undefined, ps.small, ps.muted).children(
-					"They took these in a classroom with a time limit, and each question's result is from the year it was used. Twenty questions is a small number, so read this as a rough guide.",
+					"The average adds up the share of U.S. public school students who got each question right in its test year. This short round cannot tell you a child's national rank or overall grade level.",
 				),
 				sx(h.h2, undefined, ps.sectionTitle).children("By topic"),
 				Table(h, {
@@ -397,6 +409,7 @@ export const ComparePageNoDeps = Html.component({
 					sx(h.article, undefined, styles.missed)
 						.key(q.id)
 						.children(
+							sx(h.p, undefined, ps.small, ps.muted).children(q.area),
 							drawAsk(h, q),
 							h.p.children(
 								h.b("Answer: "),
@@ -419,7 +432,7 @@ export const ComparePageNoDeps = Html.component({
 				PageHeader(h, {
 					title: "Compare with public school",
 					description:
-						"Twenty real questions from the national test that public school students take. See how your child does on the very same ones.",
+						"Try 20 released U.S. national assessment questions and compare answers with public school results from the years they were asked.",
 				}),
 			),
 			nearest === null
@@ -466,7 +479,7 @@ export const ComparePageNoDeps = Html.component({
 								"It takes about 25 minutes. Give your child paper and a quiet table, and let them work alone. You can read a question aloud if reading is the hard part. Nothing is marked until the end.",
 							),
 							sx(h.p, undefined, ps.next).children(
-								"Students take the Grade 4 test in the winter or spring of Grade 4, so a child in Grade 3, or one just starting Grade 4, hasn't met all of it yet. There is no reading round, because the national test's reading passages belong to their authors. For reading, use the ",
+								`These questions are for Grade ${grade}. If your child hasn't finished Grade ${grade}, some topics may still be new. For reading, use the `,
 								h.a.attr("href", "#/one-minute-read").children("one-minute read"),
 								" and the unit checks.",
 							),
