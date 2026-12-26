@@ -13,11 +13,13 @@ import { Account, accountLayer, giveAside, leaveAside } from "../../account/Acco
 import { asideFor, thingsIn } from "../../account/Aside"
 import { wordsFor } from "../../account/Client"
 import { courseLesson } from "../../course/data"
+import { LogFailed, ProgressFailed, RetryRecords } from "../atoms"
 import { sx } from "../sx"
 
 export const AccountNoticeMessage = UiSchema.TaggedEnum({
 	PickedKid: { kid: Schema.String },
 	ClickedLeave: {},
+	ClickedRetry: {},
 	ClickedKeep: {},
 	ClickedRemove: {},
 	Settled: {},
@@ -73,7 +75,7 @@ export const AccountNoticeNoDeps = Html.component({
 		failed: Schema.NullOr(Schema.String),
 	}),
 	message: AccountNoticeMessage,
-	reads: { account: Account },
+	reads: { account: Account, logFailed: LogFailed, progressFailed: ProgressFailed },
 }).make({
 	init: () => ({ busy: false, leaving: false, failed: null }),
 	update: {
@@ -81,6 +83,7 @@ export const AccountNoticeNoDeps = Html.component({
 			$.model.busy
 				? $.model
 				: $.set({ ...$.model, busy: true, failed: null }).run(GiveWork.make({ kid })),
+		ClickedRetry: ($) => $.run(RetryRecords.set(undefined)),
 		ClickedLeave: ($) => ({ ...$.model, leaving: true }),
 		ClickedKeep: ($) => ({ ...$.model, leaving: false }),
 		ClickedRemove: ($) => $.set({ ...$.model, busy: true }).run(RemoveWork.make()),
@@ -88,7 +91,27 @@ export const AccountNoticeNoDeps = Html.component({
 		Failed: ($, { words }) => ({ ...$.model, busy: false, failed: words }),
 	},
 	view: (h, model) => {
-		const { account } = h.reads
+		const { account, logFailed, progressFailed } = h.reads
+		if (logFailed || progressFailed) {
+			return h.div.attr("role", "alert").children(
+				Callout(
+					h,
+					{ tone: "warning", title: "This device couldn't save your work", style: styles.notice },
+					[
+						logFailed ? "The latest changes to your school log are only in this tab. " : "",
+						progressFailed ? "Your latest check notes are only in this tab. " : "",
+						"Keep this tab open. Check that your browser allows storage and has space, then try again.",
+						sx(h.div, undefined, styles.actions)
+							.key("retry")
+							.children(
+								Button(h, { size: "sm" })
+									.on("click", AccountNoticeMessage.ClickedRetry())
+									.children("Try saving again"),
+							),
+					],
+				),
+			)
+		}
 		if (account._tag === "SignedOut")
 			return h.div.children(
 				account.away === true &&

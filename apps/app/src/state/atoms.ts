@@ -16,7 +16,7 @@ import { Atom } from "effect/reactivity"
 import { loadAttempts, saveAttempts, stampBoxes, type Attempt } from "../engine/mastery"
 import { loadFacts, saveFacts, type FactsKept } from "../engine/facts"
 import { addRound, loadRounds, type CompareRound } from "../engine/compare"
-import { loadLog, toggleLog } from "../engine/log"
+import { loadLog, writeLog } from "../engine/log"
 import { loadPlayed, markPlayed, type Played } from "../engine/played"
 import {
 	clearProgress,
@@ -102,8 +102,17 @@ export const markPlayedAtom = action<{ id: string; day: string }>((ctx, { id, da
 
 export const logAtom = persisted<LogEntry[]>(loadLog, () => {})
 
-/** Marks a thing done on its day, or takes the mark off. */
-export const toggleLogAtom = action<LogEntry>((ctx, entry) => ctx.set(logAtom, toggleLog(entry)))
+const pendingLog = Atom.keepAlive(Atom.make<LogEntry[] | null>(null))
+export const logFailedAtom = Atom.make((get) => get(pendingLog) !== null)
+
+function writeSchoolLog(ctx: Atom.WriteContext<void>, entry?: LogEntry) {
+	const next = writeLog(ctx.get(pendingLog), ctx.get(logAtom), entry)
+	ctx.set(pendingLog, next.pending)
+	ctx.set(logAtom, next.visible)
+}
+
+export const toggleLogAtom = action<LogEntry>(writeSchoolLog)
+export const progressFailedAtom = Atom.keepAlive(Atom.make(false))
 
 // ---- rounds of "Compare with public school" (engine/compare.ts)
 
@@ -151,7 +160,19 @@ export const addSelfCheckAtom = action<SelfCheck>((ctx, entry) =>
 
 // ---- progress notes (progress.local.json)
 
-export const progressAtom = persisted<Progress>(loadProgress, saveProgress)
+export const progressAtom = Atom.keepAlive(
+	Atom.writable(loadProgress, (ctx, value: Progress) => {
+		const saved = saveProgress(value)
+		ctx.set(progressFailedAtom, !saved)
+		// Keep the score for this visit, including for export and a retry.
+		ctx.setSelf(value)
+	}),
+)
+
+export const retryRecordsAtom = action<void>((ctx) => {
+	if (ctx.get(pendingLog)) writeSchoolLog(ctx)
+	if (ctx.get(progressFailedAtom)) ctx.set(progressAtom, ctx.get(progressAtom))
+})
 
 export const recordCheckAtom = action<{ place: CheckPlace; item: CheckItem; status: Status }>(
 	(ctx, { place, item, status }) =>

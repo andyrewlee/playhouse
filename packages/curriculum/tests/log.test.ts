@@ -5,6 +5,17 @@ const a = { day: "2026-09-08", key: "g3-m01-l01:1", minutes: 30 }
 const b = { day: "2026-09-07", key: "read-aloud", minutes: 20 }
 
 describe("the school log", () => {
+	test("an eleven-year record with extra activities keeps its earliest days when two devices merge", () => {
+		const history = Array.from({ length: 1980 * 11 }, (_, i) => ({
+			day: new Date(Date.UTC(2026, 8, 1 + Math.floor(i / 11) * 2)).toISOString().slice(0, 10),
+			key: `other:${i % 11}`,
+			minutes: 15,
+		}))
+		const joined = mergeLogs(history.slice(0, 12000), history.slice(11000))
+		expect(joined).toHaveLength(history.length)
+		expect(joined[0]).toEqual(history[0])
+		expect(joined.at(-1)).toEqual(history.at(-1))
+	})
 	test("a tick goes on, comes off and goes on again", () => {
 		const on = toggled([], a, "2026-09-08T10:00:00Z")
 		expect(ticked(on)).toEqual([{ ...a, at: "2026-09-08T10:00:00Z" }])

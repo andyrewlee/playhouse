@@ -17,10 +17,13 @@ import {
 	fluencyAtom,
 	keepRunAtom,
 	logAtom,
+	logFailedAtom,
+	progressFailedAtom,
 	playedAtom,
 	progressAtom,
 	recordCheckAtom,
 	recordLessonCheckAtom,
+	retryRecordsAtom,
 	roundsAtom,
 	saveFactsAtom,
 	selfChecksAtom,
@@ -33,6 +36,9 @@ import {
 export const Settings = UiAtom.share(settingsAtom, { name: "Settings" })
 export const Attempts = UiAtom.share(attemptsAtom, { name: "Attempts" })
 export const Played = UiAtom.share(playedAtom, { name: "Played" })
+export const LogFailed = UiAtom.share(logFailedAtom, { name: "LogFailed" })
+export const RetryRecords = UiAtom.share(retryRecordsAtom, { name: "RetryRecords" })
+export const ProgressFailed = UiAtom.share(progressFailedAtom, { name: "ProgressFailed" })
 /** What was marked done each day (engine/log.ts). */
 export const Log = UiAtom.share(logAtom, { name: "Log" })
 /** Write-only: `ToggleLog.set({ day, key, minutes })` ticks a thing on its day, or takes the tick off. */

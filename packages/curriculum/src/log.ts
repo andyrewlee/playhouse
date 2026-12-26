@@ -23,9 +23,8 @@ export interface LogEntry {
 }
 
 const DAY = /^\d{4}-\d{2}-\d{2}$/u
-/** Most minutes one thing can take, and most entries kept: about ten years of full days. */
+/** Most minutes one thing can take. */
 export const MOST_MINUTES = 960
-const MOST_ENTRIES = 20_000
 
 export const isDay = (day: unknown): day is string =>
 	typeof day === "string" &&
@@ -46,9 +45,8 @@ export function cleanLog(raw: unknown): LogEntry[] {
 		if (before && (before.at ?? "") > (e.at ?? "")) continue
 		out.set(id, { ...e, day: e.day, key: e.key, minutes })
 	}
-	return [...out.values()]
-		.sort((a, b) => (a.day < b.day ? -1 : a.day > b.day ? 1 : 0))
-		.slice(-MOST_ENTRIES)
+	// Storage rejects an oversize write. Never silently discard the earliest school years.
+	return [...out.values()].sort((a, b) => (a.day < b.day ? -1 : a.day > b.day ? 1 : 0))
 }
 
 /** Copies of a log as one: the latest word on each thing. */

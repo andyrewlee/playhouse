@@ -58,3 +58,34 @@ test("the good parts of a record are kept beside a broken one", () => {
 	store.set("playhouse-attempts-v1", JSON.stringify([row, null, { attempt_id: "b" }]))
 	expect(loadAttempts() as unknown).toEqual([row])
 })
+
+test("a full device does not mark a lesson or check saved, and a retry works", async () => {
+	store.clear()
+	const { AtomRegistry } = await import("effect/reactivity")
+	const atoms = await import("../state/atoms")
+	const r = AtomRegistry.make()
+	const entry = { day: "2026-12-26", key: "k1-u01-l1:1", minutes: 12 }
+	const notes = { ...r.get(atoms.progressAtom), currentUnit: 3 }
+	const write = localStorage.setItem
+	try {
+		localStorage.setItem = () => {
+			throw new DOMException("full", "QuotaExceededError")
+		}
+		r.set(atoms.toggleLogAtom, entry)
+		r.set(atoms.progressAtom, notes)
+		expect(r.get(atoms.logAtom)[0]?.key).toBe(entry.key)
+		expect(AtomRegistry.make().get(atoms.logAtom)).toEqual([])
+		expect(r.get(atoms.progressAtom).currentUnit).toBe(3)
+		expect(AtomRegistry.make().get(atoms.progressAtom).currentUnit).toBe(1)
+		expect(r.get(atoms.logFailedAtom)).toBe(true)
+		expect(r.get(atoms.progressFailedAtom)).toBe(true)
+	} finally {
+		localStorage.setItem = write
+	}
+	r.set(atoms.retryRecordsAtom, undefined)
+	expect(r.get(atoms.logFailedAtom)).toBe(false)
+	expect(r.get(atoms.progressFailedAtom)).toBe(false)
+	const reload = AtomRegistry.make()
+	expect(reload.get(atoms.logAtom)[0]?.key).toBe(entry.key)
+	expect(reload.get(atoms.progressAtom).currentUnit).toBe(3)
+})

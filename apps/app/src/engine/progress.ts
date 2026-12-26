@@ -4,7 +4,7 @@ import { noteCleared } from "./cleared"
 import { loadAttempts, type Attempt } from "./mastery"
 
 /**
- * Progress notes, kept ONLY in this browser's localStorage. Same shape as the repo's
+ * Progress notes on this device, synced with the family account when signed in. Same shape as the repo's
  * progress.local.json (see .claude/skills/log-progress/SKILL.md), so the exported file can be
  * dropped into the repo root and read by the log-progress and plan-week skills.
  */
@@ -57,14 +57,16 @@ export function emptyProgress(level: LevelId = "k1"): Progress {
 }
 
 export function loadProgress(): Progress {
-	const raw = store()?.getItem(KEY)
-	if (!raw) return emptyProgress()
 	try {
+		const raw = store()?.getItem(KEY)
+		if (!raw) return emptyProgress()
 		const p = JSON.parse(jsonText(raw)) as Partial<Progress>
 		return {
 			...emptyProgress(p.level ?? "k1"),
 			...p,
-			entries: p.entries ?? [],
+			entries: Array.isArray(p.entries)
+				? p.entries.filter((e) => e && typeof e.date === "string")
+				: [],
 			milestones: p.milestones ?? {},
 			checks: p.checks ?? {},
 		}
@@ -73,8 +75,15 @@ export function loadProgress(): Progress {
 	}
 }
 
-export function saveProgress(p: Progress): void {
-	store()?.setItem(KEY, storedText(JSON.stringify(p)))
+export function saveProgress(p: Progress): boolean {
+	try {
+		const storage = store()
+		if (!storage) return false
+		storage.setItem(KEY, storedText(JSON.stringify(p)))
+		return true
+	} catch {
+		return false
+	}
 }
 
 export function clearProgress(): void {

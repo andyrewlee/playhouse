@@ -4,28 +4,47 @@
  * family's agent marked. What was taken off is kept in storage, so it isn't brought back, and never shown.
  */
 import { jsonText, storedText } from "@playhouse/family/storage"
-import { cleanLog, ticked, toggled, type LogEntry } from "@playhouse/curriculum"
+import { cleanLog, mergeLogs, ticked, toggled, type LogEntry } from "@playhouse/curriculum"
 
 export const LOG_KEY = "playhouse-log-v1"
 
-function whole(): LogEntry[] {
+const whole = (): LogEntry[] =>
+	cleanLog(JSON.parse(jsonText(localStorage.getItem(LOG_KEY) ?? "[]")))
+
+/** What is ticked. A failed read must not lead to overwriting the log on the next tick. */
+export function loadLog(): LogEntry[] {
 	try {
-		return cleanLog(JSON.parse(jsonText(localStorage.getItem(LOG_KEY) ?? "[]")))
+		return ticked(whole())
 	} catch {
 		return []
 	}
 }
 
-/** What is ticked. */
-export const loadLog = (): LogEntry[] => ticked(whole())
-
-/** Ticks a thing on its day, or takes the tick off, and gives back what is ticked now. */
-export function toggleLog(entry: LogEntry, at: string = new Date().toISOString()): LogEntry[] {
-	const next = toggled(whole(), entry, at)
+/** The visible log, plus any unsaved copy (including removals) to retry with this tab's next write. */
+export function writeLog(
+	pending: LogEntry[] | null,
+	visible: LogEntry[],
+	entry?: LogEntry,
+	at = new Date().toISOString(),
+) {
+	let before: LogEntry[]
+	let readable = true
 	try {
-		localStorage.setItem(LOG_KEY, storedText(JSON.stringify(next)))
+		before = pending ? mergeLogs(whole(), pending) : whole()
 	} catch {
-		// ignore
+		before = pending ?? visible
+		readable = false
 	}
-	return ticked(next)
+	const next = entry ? toggled(before, entry, at) : before
+	if (readable) {
+		try {
+			localStorage.setItem(LOG_KEY, storedText(JSON.stringify(next)))
+			return { visible: ticked(next), pending: null }
+		} catch {
+			// Keep the whole log for a retry, including any ticks just taken off.
+		}
+	}
+	return { visible: ticked(next), pending: next }
 }
+
+export const toggleLog = (entry: LogEntry, at?: string) => writeLog(null, [], entry, at).visible
