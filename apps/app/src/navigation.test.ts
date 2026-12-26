@@ -212,7 +212,8 @@ describe("Today", () => {
 		const t = document.body.textContent!
 		expect(t).toMatch(/Have ready:|Nothing special to get ready/)
 		expect(t).toContain("Read aloud together")
-		expect(t).toContain("This week")
+		const weekday = new Date().getDay()
+		expect(t).toContain(weekday === 0 || weekday === 6 ? "Next week" : "This week")
 		expect(t).toContain("Progress at a glance")
 		expect(document.querySelectorAll(".week-strip > li").length).toBe(5)
 		// Progress counts the scheduled lessons; the optional computing extras sit apart.

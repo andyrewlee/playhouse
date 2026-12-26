@@ -10,9 +10,9 @@
   "durationMin": 20,
   "sessions": 2,
   "materials": [
-    "About 10 one-dollar bills, or paper slips marked $1",
+    "About 10 one-dollar bills, or paper slips marked 100 cents each",
     "15 dimes, or paper circles marked 10¢",
-    "10 pennies",
+    "10 pennies, or paper circles marked 1¢",
     "A bowl",
     "A towel",
     "Index cards with three-digit numbers",
@@ -85,7 +85,7 @@
     "screens": [
       {
         "type": "show",
-        "say": "Add 10 and only the tens digit goes up by 1. 345 plus 10 is 355.",
+        "say": "345 plus 10 is 355. We added one ten. The 5 ones stayed the same.",
         "show": {"text": "345 + 10 = 355"}
       },
       {
@@ -172,7 +172,7 @@
       {
         "type": "done",
         "say": "You added and took away tens and hundreds in your head.",
-        "offscreen": "Pick a house number or a page number and say 10 more, 10 less, 100 more and 100 less."
+        "offscreen": "Pick a number from 100 to 900 and say 10 more, 10 less, 100 more and 100 less."
       }
     ]
   }

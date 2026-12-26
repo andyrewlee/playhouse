@@ -2,6 +2,9 @@
 import { describe, expect, test } from "bun:test"
 import {
 	MixSchema,
+	nextSchoolDay,
+	planDay,
+	type LogEntry,
 	ReadingSchema,
 	tracksOf,
 	type Course,
@@ -42,6 +45,31 @@ describe.each(LEVELS)("%s", (level) => {
 			u.lessons.flatMap((l) => (l.strand === "math" ? l.id : [])),
 		),
 	)
+
+	test("on four or five school days a week, the mix follows every lesson it asks about", () => {
+		const mix = read(MixSchema, "mix", level)!
+		for (const days of [4, 5]) {
+			const log: LogEntry[] = []
+			const finished = new Set(lastYear)
+			let today = "2026-09-07"
+			let week = 0
+			for (let i = 0; i < 180 && week < mix.weeks.length; i++, today = nextSchoolDay(today)) {
+				if (days === 4 && i % 5 === 2) continue
+				const plan = planDay({ level, tracks: [math], today, log })
+				for (const b of plan.blocks) {
+					if (b.kind === "step") {
+						if (b.step.lessonId && b.step.session === b.step.sessions) finished.add(b.step.lessonId)
+					} else if (b.key === "mix:" + level) {
+						const early = mix.weeks[week++]!.problems.filter((p) => !finished.has(p.from))
+						expect(early).toEqual([])
+					} else continue
+					log.push({ day: today, key: b.key, minutes: 10 })
+				}
+			}
+			if (days === 5) expect(week).toBe(36)
+			else expect(week).toBeGreaterThanOrEqual(28)
+		}
+	}, 15000)
 
 	test("36 weeks of mixed math, each from lessons already taught, two from the year before, and every sum is right", () => {
 		const mix = read(MixSchema, "mix", level)

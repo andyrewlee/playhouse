@@ -25,7 +25,7 @@
     { "word": "indentured servant", "meaning": "A person who signed a contract to work for a number of years in return for the voyage." },
     { "word": "natural resource", "meaning": "Something from nature that people use, such as water, wood or soil." }
   ],
-  "prerequisites": ["g4-r02-l01"],
+  "prerequisites": ["g4-h01-l02", "g3-r02-l01"],
   "checks": [
     {
       "id": "g4-h02-l01-c1",

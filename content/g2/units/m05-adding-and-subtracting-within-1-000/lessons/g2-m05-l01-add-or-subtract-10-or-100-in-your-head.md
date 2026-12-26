@@ -6,17 +6,17 @@ Your child will add or subtract 10 or 100 to any number from 100 to 900 in their
 
 ## Why it matters
 
-Jumping by 10 and 100 in your head is the engine inside every strategy in this unit. To add 356 + 230, your child can jump 456, 556, then 566, 576, 586. To check that 703 - 298 is about 400, they jump by hundreds. A child who still counts by ones at this size gets lost; a child who knows that one dime changes one digit sees the whole number at once.
+Jumping by 10 and 100 in your head is the engine inside every strategy in this unit. To add 356 + 230, your child can jump 456, 556, then 566, 576, 586. To check that 703 - 298 is about 400, they jump by hundreds. One dime always adds ten cents. With 345 cents, adding a dime changes just the tens digit. With 395 cents, ten dimes trade for a dollar. The tens and hundreds digits both change, and the ones stay the same.
 
 ## Prep
 
 About 10 minutes, once.
 
 - **Cards:** [print the cards to cut](/printables/g2/printables/lessons/g2-m05-l01-cards-to-cut.pdf), or write them by hand.
-- Raid the coin jar: about 10 one-dollar bills (or paper slips marked $1), 15 dimes and 10 pennies. If you are short on dimes, cut paper circles and write 10¢ on them.
+- Use coins and bills or make paper money. Label 10 slips “1 dollar = 100 cents”, 15 circles “1 dime = 10 cents” and 10 small circles “1 penny = 1 cent”.
 - Put 3 dollars, 4 dimes and 5 pennies in a bowl before your child sits down. That is 345 cents.
-- Write these numbers on index cards, one per card: 345, 462, 538, 650, 750, 821, 298, 395, 803, 607.
-- Make eight action cards: two each of +10, -10, +100 and -100.
+- If making your own cards, write these numbers on index cards, one per card: 345, 462, 538, 650, 750, 821, 298, 395, 803, 607.
+- If making your own, add eight action cards: two each of +10, -10, +100 and -100.
 - Keep the paper place-value pieces nearby for checking, plus paper and a pencil.
 
 ## Questions to ask
@@ -90,7 +90,7 @@ Your child works the printed page and writes each answer without counting by one
 
 **Answer key:** 1. 350. 2. 440. 3. 605. 4. 515. 5. 288. 6. 802. 7. 500. 8. 693. 9. 756. 10. No. 39 tens and 1 more ten make 40 tens, which is 4 hundreds, so 395 + 10 = 405.
 
-The app game asks the same kind of question one at a time. Before each tap, ask your child which digit will change, the way they did with the coins.
+The app game asks the same kind of question one at a time. Before each tap, ask your child which digits will change and whether they need a trade, the way they did with the coins.
 
 ## If your child needs more support
 
@@ -120,7 +120,7 @@ Write a program for you, the robot: "Start at 247. Repeat 3 times: add a dollar.
 
 ## Common mistakes and fixes
 
-- **Counting by ones (462, 463, 464...) to add 10.** The child doesn't yet see 10 as one thing. Hand them a single dime: "This is one coin. How many digits can one coin change?"
+- **Counting by ones (462, 463, 464...) to add 10.** The child doesn't yet see 10 as one thing. Hand them a single dime: "How many cents is this worth? If we add a dime to 462 cents, what happens to the 6 tens?"
 - **Changing the wrong digit (538 + 100 written as 548).** Lay a dollar, a dime and a penny above the three digits, like labels. Ask "Which coin did we add? Which digit sits under it?"
 - **Writing 3105 for 395 + 10.** The child writes 39 tens and the new ten as two separate chunks. Make it with coins and trade the 10 dimes for a dollar. Ask "Did one dime really take us from 395 past three thousand?"
 - **Freezing at a 0 (803 - 10).** There are no dimes to take. Break one dollar into 10 dimes on the table, take one, and count: 7 dollars, 9 dimes, 3 pennies, 793.
@@ -147,7 +147,7 @@ Each player flips a number card from the pile and lays it face up. Then each pla
 
 **You need:** 9 sheets of paper labeled 100 to 900, laid in a line on the floor
 
-Call out a number, such as "You're on 350," and your child stands on the 300 sheet. Call "plus 100" or "minus 100" and your child hops to the right sheet, saying the full number as they land: "450." Every third call, say "plus 10" or "minus 10" instead. Your child stays put if the hundred doesn't change, or hops if it does (390 plus 10 is a hop to 400). Then swap: your child calls and you hop, and they catch you when you land on the wrong sheet.
+Keep the answers between 100 and 999 so every answer has a sheet. Your child can also slide a toy between the sheets on a table. Call out a number, such as "You're on 350," and your child stands on the 300 sheet. Call "plus 100" or "minus 100" and your child hops to the right sheet, saying the full number as they land: "450." Every third call, say "plus 10" or "minus 10" instead. Your child stays put if the hundred doesn't change, or hops if it does (390 plus 10 is a hop to 400). Then swap: your child calls and you hop, and they catch you when you land on the wrong sheet.
 
 ## Connect to life
 

@@ -1047,6 +1047,36 @@ function doneSince(
 	return new Set(ticks).size + played.length
 }
 
+/**
+ * A mix can draw on any lesson through the end of its week. Wait for those lessons even on a
+ * short school week. If the last one is today's math, put the mix after it. A placement counts
+ * earlier work as known. A catch-up track has extra steps and a different pace, so count only
+ * the target grade at its ordinary pace.
+ */
+function mixTiming(
+	math: Track,
+	planned: readonly Step[],
+	level: LevelId,
+	done: ReadonlySet<string>,
+	log: readonly LogEntry[],
+	today: string,
+	from?: string,
+): "before" | "after" | "wait" {
+	const key = mixKey(level)
+	const weeks = new Set(log.filter((e) => e.day < today && e.key === key).map((e) => e.day)).size
+	const steps = math.steps.filter((s) => levelOfId(s.unitId) === level)
+	const pace = Math.ceil(steps.length / YEAR_WEEKS)
+	const start = from
+		? Math.max(
+				0,
+				steps.findIndex((s) => s.lessonId === from),
+			)
+		: 0
+	const due = steps.slice(start, (weeks + 1) * pace).filter((s) => s.lessonId && !done.has(s.key))
+	if (!due.length) return "before"
+	return due.every((s) => planned.some((p) => p.key === s.key)) ? "after" : "wait"
+}
+
 /** 0 Monday to 6 Sunday. */
 export const weekdayOf = (day: string): number => (new Date(`${day}T12:00:00Z`).getUTCDay() + 6) % 7
 
@@ -1087,20 +1117,11 @@ export function planDay(input: PlanInput): DayPlan {
 	// Families who school four days a week miss the same weekday every week. What is for that day comes on the
 	// next one, once. A week with less than three days in it is never made up.
 	const missed = (days: number, kind: string) => {
-		const past = log.filter((e) => e.day < today && e.day >= daysBefore(today, days))
+		const start = daysBefore(today, days)
+		const past = log.filter((e) => e.day < today && e.day >= start)
 		return new Set(past.map((e) => e.day)).size >= 3 && !past.some((e) => habitKind(e.key) === kind)
 	}
-	// Catching up in math, the mix waits for the child's own grade: a lower grade's asks for units left out.
-	// Catching up in reading, the word lesson is the word work.
-	const catching = math?.catchUp !== undefined
-	const mathNow = math && nextSteps(math, before, 1, input.starts?.math)[0]
-	const inGrade = !catching || !mathNow || levelOfId(mathNow.unitId) === level
-	const weekly = habitsOf(level, weekday, input.english, catching ? level : input.math, facts, {
-		mix: inGrade && (weekday === 4 || (weekday === 0 && missed(6, "mix"))),
-		book: weekday === 3 || (weekday === 4 && missed(4, "book")),
-		words: !tracks.some((t) => t.id === "phonics" && t.catchUp),
-	})
-	const lessons = tracks.flatMap((track): Block[] => {
+	const selections = tracks.map((track) => {
 		// A track starts on whatever day a family does.
 		const begun = track.steps.some((s) => before.has(s.key))
 		const trackLevel = (track.id === "math" ? input.math : input.english) ?? level
@@ -1113,14 +1134,54 @@ export function planDay(input: PlanInput): DayPlan {
 				[0, 1, 2, 3].slice(0, weekday).reduce((n, d) => n + stepsOn(track.perWeek, d), 0)
 		const n = Math.max(stepsOn(track.perWeek, weekday), begun && !short ? 0 : 1)
 		const steps = nextSteps(track, before, n, input.starts?.[track.id])
+		// Two short Pre-K activities can share a day. Two days of one check cannot.
+		if (
+			track.id === "lessons" &&
+			steps.length > 1 &&
+			(steps.some((s) => !s.lessonId) || steps[0]!.lessonId === steps[1]!.lessonId)
+		)
+			steps.length = 1
+		return { track, trackLevel, steps }
+	})
+	// The guides give each part of the year-end check its own day. Give the track
+	// with fewer days a week first pick, then the one with more sittings left.
+	const checks = selections.flatMap(({ track, steps }) =>
+		steps.filter((s) => s.ready).map((step) => ({ track, step })),
+	)
+	const firstCheck = checks.sort(
+		(a, b) =>
+			a.track.perWeek - b.track.perWeek ||
+			b.step.sessions - b.step.session - (a.step.sessions - a.step.session),
+	)[0]?.step
+	// Catching up in math, the mix waits for the child's own grade: a lower grade's asks for units left out.
+	// Catching up in reading, the word lesson is the word work.
+	const catching = math?.catchUp !== undefined
+	const mathNow = math && nextSteps(math, before, 1, input.starts?.math)[0]
+	const inGrade = !catching || !mathNow || levelOfId(mathNow.unitId) === level
+	const mixLevel = catching ? level : (input.math ?? level)
+	const mixDay =
+		inGrade && hasMix(mixLevel) && (weekday === 4 || (weekday === 0 && missed(6, "mix")))
+	const mathPlan = selections.find((s) => s.track === math)
+	const mix =
+		mixDay && mathPlan
+			? mixTiming(mathPlan.track, mathPlan.steps, mixLevel, before, log, today, input.starts?.math)
+			: "wait"
+	const weekly = habitsOf(level, weekday, input.english, mixLevel, facts, {
+		mix: mix !== "wait",
+		book: weekday === 3 || (weekday === 4 && missed(4, "book")),
+		words: !tracks.some((t) => t.id === "phonics" && t.catchUp),
+	})
+	const lessons = selections.flatMap(({ track, trackLevel, steps }): Block[] => {
 		if (steps.length > 0)
-			return steps.map((step) => ({
-				kind: "step",
-				key: step.key,
-				track,
-				step,
-				done: now.has(step.key),
-			}))
+			return steps
+				.filter((s) => !s.ready || s === firstCheck)
+				.map((step) => ({
+					kind: "step",
+					key: step.key,
+					track,
+					step,
+					done: now.has(step.key),
+				}))
 		// On a Friday with no lesson, the weekly mix is the practice.
 		const practice =
 			// before Kindergarten the letters' lesson is enough for a day with no math
@@ -1142,7 +1203,8 @@ export function planDay(input: PlanInput): DayPlan {
 		done: now.has(habit.id),
 	}))
 	// A quick review warms up the day, and the rest of the habits follow the lessons.
-	const warmsUp = (b: Block) => b.key === "practice" || habitKind(b.key) === "mix"
+	const warmsUp = (b: Block) =>
+		b.key === "practice" || (mix === "before" && habitKind(b.key) === "mix")
 	const blocks = [...habits.filter(warmsUp), ...lessons, ...habits.filter((b) => !warmsUp(b))]
 	const first = new Map<string, string>()
 	for (const t of tracks)

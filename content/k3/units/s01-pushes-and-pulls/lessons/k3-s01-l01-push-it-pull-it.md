@@ -40,6 +40,8 @@ Many jobs can be done either way. You can move a box by pushing it from behind o
 
 **Do:** Sit with your child at the near end of the towel, with the stuffed animal at the far end, out of reach.
 
+**Say:** "Where is Teddy? Show me the end near you. Now point to the far end." Let your child point even if the words are new.
+
 **Say:** "Teddy wants to come to you. The rule is, you can't get up and you can't crawl onto the towel. How could you get Teddy here?"
 
 **Your child:** May stretch, call Teddy, or ask for a stick. Let them try things for a minute. If nothing works, ask, "What *can* you reach?" When the towel comes sliding in, ask, "You never touched Teddy! So what did you do?"

@@ -127,11 +127,13 @@ News of such a king travels. About 1375, on the island of Majorca, a mapmaker dr
 
 ### Step 3. Connect: work the numbers (10 min)
 
-**Do:** Your child works out two things. How many times more did salt bring in the king's city than in Walata, taking 9 and 25 mithqals as middle values? By what percent did gold fall, from 25 dirhams to 22?
+**Do:** Your child works out two things. Use 9 mithqals in Walata and 25 in the king's city. How many times as much did a load of salt fetch in the city as in Walata? By what percent did gold fall, from 25 dirhams to 22?
+
+**If percent change is new:** Draw a strip of 25 boxes for the starting value. Cross out 3 to leave 22. Ask, "What fraction did we lose?" Each box is one twenty-fifth. Split each box into four equal parts. Now the strip has 100 little parts. How many are crossed out? Let your child use the drawing to explain why the starting value goes on the bottom.
 
 **Say:** "Which change is about something being scarcer? Which is about something being more common?"
 
-**Your child:** Salt: 25 ÷ 9 is about 2.8 times. Gold: 3 ÷ 25 is 12 percent, and al-Umari says "or less than 22", so at least that. If they compute 3 ÷ 22, ask, "What did it start at?"
+**Your child:** Salt brought about 2.8 times as much (25 ÷ 9). Gold lost 3 out of 25, or 12 out of 100. That is 12 percent, and al-Umari says "or less than 22", so at least that. If they compute 3 ÷ 22, ask, "What did it start at?"
 
 ### Step 4. Write: letter to a merchant (14 min)
 

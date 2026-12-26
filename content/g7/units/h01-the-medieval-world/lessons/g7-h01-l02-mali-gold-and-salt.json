@@ -25,7 +25,7 @@
     { "word": "mansa", "meaning": "The title of the ruler of Mali." },
     { "word": "caravan", "meaning": "A group of people and animals traveling together across dry land to trade." }
   ],
-  "prerequisites": ["g7-h01-l01", "g7-m02-l04"],
+  "prerequisites": ["g7-h01-l01", "g6-m02-l01"],
   "checks": [
     {
       "id": "g7-h01-l02-c1",

@@ -16,7 +16,7 @@ import {
 	type LevelId,
 	schoolYearOf,
 	stepName,
-	stepsOn,
+	minutesOf,
 	tracksOf,
 	unitWeeks,
 	YEAR_DAYS,
@@ -318,26 +318,42 @@ describe("the day", () => {
 		expect(plan([]).starting).toContain("g3-m01")
 	})
 
-	test("a family who does every list for 180 days finishes the level", () => {
+	test("the daily lists teach prerequisites first and finish every required sitting in 180 days", () => {
+		const taught = new Set<string>()
 		for (const l of course.levels) {
-			const all = tracksOf(l)
+			const tracks = childTracks(l, {})
+			const lessons = new Map(l.units.flatMap((u) => u.lessons.map((m) => [m.id, m] as const)))
 			const log: LogEntry[] = []
-			const done = new Set<string>()
+			const early: string[] = []
 			let day = MONDAY
 			for (let i = 0; i < YEAR_DAYS; i++) {
-				const weekday = i % 5
-				for (const t of all)
-					for (const s of nextSteps(t, done, stepsOn(t.perWeek, weekday))) {
-						log.push({ day, key: s.key, minutes: s.minutes })
-						done.add(s.key)
-					}
+				const { blocks } = planDay({ level: l.id, tracks, log, today: day })
+				expect(blocks.filter((b) => b.kind === "step" && b.step.ready).length).toBeLessThanOrEqual(
+					1,
+				)
+				const today = new Set<string>()
+				for (const b of blocks) {
+					if (b.kind !== "step") continue
+					log.push({ day, key: b.key, minutes: minutesOf(b) })
+					const { lessonId, unitId, session, sessions } = b.step
+					const id = lessonId ?? unitId
+					expect(today.has(id)).toBe(false)
+					today.add(id)
+					if (!lessonId) continue
+					if (session === 1)
+						for (const pre of lessons.get(lessonId)!.prerequisites)
+							if (!taught.has(pre)) early.push(lessonId + " before " + pre)
+					if (session === sessions) taught.add(lessonId)
+				}
 				day = nextSchoolDay(day)
 			}
-			const left = all.flatMap((t) => t.steps.filter((s) => !done.has(s.key)))
-			expect(left.map((s) => s.key)).toEqual([])
-			expect(doneKeys(all, log).size).toBe(log.length)
+			expect(early).toEqual([])
+			const done = doneKeys(tracks, log)
+			expect(
+				tracks.flatMap((t) => t.steps.filter((s) => !done.has(s.key)).map((s) => s.key)),
+			).toEqual([])
 		}
-	})
+	}, 30000)
 })
 
 describe("where to go next in a track", () => {
@@ -392,7 +408,10 @@ describe("the record", () => {
 describe("the once-a-week parts", () => {
 	const on = (level: LevelId, today: string) => {
 		const found = course.levels.find((l) => l.id === level)!
-		return planDay({ level, tracks: tracksOf(found), log: [], today }).blocks.map((b) => b.key)
+		const tracks = tracksOf(found)
+		const math = tracks.find((t) => t.id === "math")!
+		const log = upTo(math, 4)
+		return planDay({ level, tracks, log, today }).blocks.map((b) => b.key)
 	}
 	const THURSDAY = "2026-09-10"
 	const FRIDAY = "2026-09-11"

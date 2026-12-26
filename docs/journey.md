@@ -6,6 +6,8 @@ Each year says how many lessons were played right through (every line said aloud
 
 The next day [22 other pretend families](journey/families.md) went through every lesson.
 
+[One school record from age three to Grade 8](journey/one-record.md) follows the daily planner across all eleven years and tries a four-day week.
+
 ## The family
 
 **Dana** stocks shelves at a pharmacy warehouse on evening shifts. Dana left school at 18, is quick with money and bad at fractions, had never heard of Common Core, and does exactly what a page says. **Sam**, the other parent, works days and has bedtime. **Milo** has just turned 3. Milo loves diggers, talks all day, and does not sit.

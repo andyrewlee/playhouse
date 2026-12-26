@@ -23,7 +23,7 @@
     { "word": "pull", "meaning": "To make something move toward you." },
     { "word": "force", "meaning": "A push or a pull." }
   ],
-  "prerequisites": ["k3-r01-l01"],
+  "prerequisites": ["k2-u03-l08"],
   "checks": [
     {
       "id": "k3-s01-l01-c1",

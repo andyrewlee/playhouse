@@ -20,11 +20,13 @@ export const TEACHING: readonly TeachingChapter[] = [
 
 1. Open [Today](#/today). The first lessons are at the top. Open each one, and read what comes first and Day 1.
 2. Put its things on the table.
-3. Find your state's rules. [The law, and keeping records](#/help?at=help-law) says how. Some states want a letter before you begin.
+3. Check with your local education authority before starting. Ask whether you can teach at home, what to teach and what records to keep. [The law, and keeping records](#/help?at=help-law) gives US examples.
 
 **In the morning,** open the first thing on the list and follow the steps. Every lesson tells you what to do and what to say. Tick each thing when it's done. Tomorrow's list takes care of itself.
 
-**In the first week,** a math lesson, an English lesson and a story are enough. Add the rest one at a time.
+**In the first week of Pre-K,** try one short game and a story. If your child turns a book around for you without saying a word, you have already seen something they can do. Stop when they lose interest and pick up there next time.
+
+**From Kindergarten on,** start with math, English and a story. Add the rest one at a time.
 
 **Every evening after that,** look at **Tonight, for you** on Today. It says what to read and what to have ready.
 
@@ -70,6 +72,16 @@ A lesson takes one to three days. On day 1 you teach it together. On the later d
 **When the writing is the trouble and not the thinking,** let them say the answer while you write it down. Keep the pencil for the writing lessons.
 
 **When you don't know the answer,** say so. "I'm not sure. How could we find out?" is one of the best things a child can hear.`,
+	},
+	{
+		id: "home-language",
+		title: "Using Playhouse in your language and community",
+		markdown: `Playhouse teaches reading and writing in English and uses US grade names and standards. Use the starting check to find a comfortable lesson. Compare the subjects with your local curriculum, especially history, geography and civics.
+
+- **Two languages.** Ask a science question in the language your child knows best. Let them show or explain their answer in that language. Then say the English words together. For an English sound or spelling lesson, keep the English example. You can explain the directions in either language.
+- **Books.** For story time, tell a family story or use a book you have. Ask who wanted something, what got in the way and how it ended. If a question asks for evidence from a particular book, find a passage in yours and write a new question about it. Keep the original words for practice sounding out English.
+- **Money and measures.** For a US coin problem, draw circles and write 1, 5, 10 and 25 cents inside. Then make a shop with local prices and play again. For measuring, use a ruler marked in the units the problem asks for. Try measuring the same object in centimetres and inches and ask why the numbers differ.
+- **Place and season.** If a lesson asks about a state, locate your own region on a map. Who makes decisions there? Compare that with the US example. For a weather journal, record what you actually see. If you need falling leaves or a rainy day, save that observation for the right time where you live.`,
 	},
 	{
 		id: "more",

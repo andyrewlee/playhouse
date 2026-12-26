@@ -3,9 +3,9 @@
 ## At a glance
 
 - Kid words: "Books have a front door. Let's open it and turn one page at a time."
-- **The one thing:** the front is the side with the book's name on it. Hand over the book and let your child turn it around. Don't fix it for them.
+- **The one thing:** the front is where the story starts. Hand over the book and let your child turn it around. Don't fix it for them.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
-- Gather: 3 board books (one is this week's book, *From Head to Toe*), a teddy, the Book Buddies page, crayons.
+- Gather: a favorite book, a toy and a crayon. Two more books and the printed page are optional.
 
 ## Why this matters
 
@@ -15,14 +15,16 @@ The evidence: print concepts are easy to teach during shared reading. Shared rea
 
 ## Materials
 
-- 3 board books your child likes, including *From Head to Toe* by Eric Carle, this week's book. No copy yet? Use any 3 books, and for the movement break stomp like an elephant and clap like a seal without it.
+- Use a familiar book in any language. If you have *From Head to Toe* by Eric Carle, use it this week. Otherwise pick a picture your child knows for the upside-down joke and act out two pictures for the movement break.
 - A teddy or doll as your child's book buddy (any stuffed animal works).
-- Book Buddies page (to print), crayons, music for freeze dance.
+- Book Buddies page and crayons if you have them. For freeze dance, play music or clap.
 - For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
 
 ## Before you start
 
-- Pile the books on the floor: one upside down, one back cover up, one fine. Sit Teddy on top of the pile. Tablet ready, face down.
+- **One book:** Start with it upside down. Close it and turn it over between games. Let Teddy hold it.
+- **Three books:** Pile the books on the floor with one upside down, one back cover up and one ready to read. Sit Teddy on top.
+- Open your book the way you usually read it. Some books open from the right, others from the left. Set the tablet face down until you need it.
 
 ## Teach it
 
@@ -44,13 +46,13 @@ Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: Ho
 
 **Session A.** Show once with a real book, then let your child try. Hold it closed. **Say: Every book has a front door. Where do you think it is? Show me.** Wait for a point.
 
-*Often your child points to the back cover, because it has a picture too.* **Say: That's the back door. The front door has the big words, the name of the book.** Run your finger under the title. Open it and pinch one page corner. **Say: I turn one page. Just one. Pinch, turn.**
+*Often your child points to the back cover, because it has a picture too.* **Say: That's the back door. Let's open it. Did we find the start of the story?** Show where the story starts, then close the book and point to the front. If it has a title, run your finger under it. Open it and pinch one page corner. **Say: I turn one page. Just one. Pinch, turn.**
 
 Then do the screens together. Your child taps the book that is right way up, the front cover and a page corner, then tells you about a picture in your real book. Ask each parent card question.
 
 ### 4. Play it (5-8 min, off screen)
 
-**Session A, first round (3 min).** Right after the screen, hand your child the back-cover-up book from the pile. **Say: Open the front door for us.** One try, one page turned, then a slow look at the picture together. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, hand your child a book with its back cover up. **Say: Open the front door for us.** One try, one page turned, then a slow look at the picture together. **Session B** plays the whole game.
 
 **Session B.** **Teddy's turn.** Teddy wants to read, and he is very sure of himself. In a big goofy voice, hold the book upside down for him. **Say (as Teddy): I'm a great reader! Once upon a... uh oh.** **Say: Teddy is holding it upside down. Can you help Teddy?** Next, Teddy opens it from the back. **Say (as Teddy): The end! Wait, I just started.** **Say: Where is the front door of this book?** Last, Teddy flips a big chunk of pages at once and shouts "Done!" Your child shows him how to pinch one page.
 
@@ -60,7 +62,7 @@ Then do the screens together. Your child taps the book that is right way up, the
 
 Then your child "reads" to Teddy, one page at a time, while you name things. If two pages flip: **Say: Oops, two pages are stuck together. Let's peel one off.**
 
-**Book Buddies page.** Each box shows a picture two ways. Your child points to the one that is right way up and puts a crayon mark by it.
+**Book Buddies page.** Each box shows a picture two ways. Your child points to the one that is right way up and puts a crayon mark by it. No printer? Hold Teddy upside down, then upright. Ask your child to clap when Teddy is ready to read.
 
 End by shelving the books front side out, naming each cover as it goes up: "Elephant book! Bear book!"
 
@@ -115,7 +117,7 @@ You are the robot reader. Hold the book upside down with the back cover up, and 
 
 ## Common mistakes
 
-- **Your child calls the back cover the front.** The back often has a picture too. Put your finger on the big title letters: "The front door has the book's name."
+- **Your child calls the back cover the front.** The back often has a picture too. Look inside together. "Where does our story start?" Show how the front opens to those pages.
 - **Your child turns a fistful of pages at once.** Little fingers grab chunks. Show the corner pinch, and peel the extra pages back one by one together: "One page."
 - **Your child starts in the middle at their favorite page.** That's love of the book, not a mistake. Read that page, then close it: "Let's go in the front door and find it again."
 - **You quiz.** Asking "Where is the front?" again and again turns a cozy book into a test. Ask once, then show.

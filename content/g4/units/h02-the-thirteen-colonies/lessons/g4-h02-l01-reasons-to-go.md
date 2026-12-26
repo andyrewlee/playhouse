@@ -24,7 +24,7 @@ About 5 minutes if you print the cards, 10 if you write them.
 
 - **Cards:** [print the cards to cut](/printables/g4/printables/lessons/g4-h02-l01-cards-to-cut.pdf), or write them by hand.
 - A calendar, paper or on a phone.
-- 5 index cards. Copy the five people cards from Day 1, Step 2, one on each.
+- If writing by hand, copy the five people from Day 1, Step 2 onto separate slips.
 - A big sheet of paper, a pencil and a blue crayon. Draw a wide river running from the left edge into a sea on the right. Leave the spots for your child.
 - 12 more cards or slips if you'll play the game.
 
@@ -46,9 +46,9 @@ About 5 minutes if you print the cards, 10 if you write them.
 
 **Your child:** Often "Nothing! I'd never go." Say, "Then why did they?" Leave it open.
 
-### Step 2. Sort: push, pull or neither (11 min)
+### Step 2. Sort: who decided to go? (11 min)
 
-**Do:** Write PUSH, PULL and BOTH on three slips. Read the five people cards one at a time. Your child places each one and says why.
+**Do:** Write PUSH, PULL and BOTH on three slips. Read the five people cards one at a time. Your child points to the words that give a clue, then places the card and says why. Leave a card aside if none of the labels fit.
 
 - **Virginia Company men, 1607.** Sent by investors in London to find gold and a water route to the Pacific.
 - **The Pilgrims, 1620.** Fined or jailed in England for worshipping in their own church.
