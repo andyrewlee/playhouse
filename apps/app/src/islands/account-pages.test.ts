@@ -168,6 +168,14 @@ describe("signed in", () => {
 		expect(said.map((id) => document.getElementById(id)?.textContent).join(" ")).toContain(KEEP_OUT)
 	})
 
+	test("same-name siblings have distinct edit and removal controls, including the confirmation", async () => {
+		signIn([KID, { ...KID, id: "kid2" }])
+		await open("kids")
+		expect(main().querySelector('[aria-label="Edit Mia · Pre-K 4 · 1 of 2"]')).not.toBeNull()
+		await press("Remove Mia · Pre-K 4 · 2 of 2", main())
+		expect(document.body.textContent).toContain("Remove Mia · Pre-K 4 · 2 of 2?")
+		expect(asked.some((a) => a.line.startsWith("DELETE"))).toBe(false)
+	})
 	test("removing a kid asks first", async () => {
 		signIn([KID])
 		await open("kids")

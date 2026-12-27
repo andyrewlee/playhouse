@@ -2,6 +2,7 @@
  * What a grown-up has to know about the account, above any of their pages: work done here before
  * signing in that needs a name on it, or an account that can't be reached just now. Mostly nothing.
  */
+import { kidLabel } from "../../account/kidLabel"
 import { Button } from "@playhouse/uicontext/Button"
 import { Callout } from "@playhouse/uicontext/Callout"
 import { space } from "@playhouse/uicontext/tokens.stylex"
@@ -143,7 +144,7 @@ export const AccountNoticeNoDeps = Html.component({
 				[
 					pending
 						? chosen
-							? `You chose ${chosen.name}. Some work may already be saved. Retry for the same child, or remove only the copy waiting on this device.`
+							? `You chose ${kidLabel(chosen, kids)}. Some work may already be saved. Retry for the same child, or remove only the copy waiting on this device.`
 							: "The child you chose is no longer on this account. This work cannot be assigned to another child."
 						: `${namesOf(thingsIn(aside))}: done on this device before you signed in. Pick a child to put it in their records.`,
 					sx(h.span, undefined, styles.actions)
@@ -161,7 +162,10 @@ export const AccountNoticeNoDeps = Html.component({
 										...kids
 											.filter((k) => !pending || k.id === aside.destination)
 											.map((kid) =>
-												button(kid.name, AccountNoticeMessage.PickedKid({ kid: kid.id })),
+												button(
+													kidLabel(kid, kids),
+													AccountNoticeMessage.PickedKid({ kid: kid.id }),
+												),
 											),
 										button(
 											pending ? "Discard waiting copy" : "Leave it out",

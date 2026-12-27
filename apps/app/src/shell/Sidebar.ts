@@ -6,6 +6,7 @@
  * The search box's text is the sidebar's Model, started from the address's search text; the app
  * keys the sidebar by that text, so a new search starts it afresh.
  */
+import { kidLabel } from "../account/kidLabel"
 import { LEVEL_NAMES, LEVELS, type Level } from "@playhouse/family/api"
 import { Button, ButtonLink } from "@playhouse/uicontext/Button"
 import { only } from "@playhouse/uicontext/Emit"
@@ -249,7 +250,7 @@ export const Sidebar = Html.component({
 										h.option
 											.key(kid.id)
 											.attrs({ value: kid.id })
-											.children(`${kid.name} · ${LEVEL_NAMES[kid.level]}`),
+											.children(kidLabel(kid, family.kids, true)),
 									),
 								)
 						: Select(h)

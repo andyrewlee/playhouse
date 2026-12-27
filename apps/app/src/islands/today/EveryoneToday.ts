@@ -6,6 +6,7 @@
  *
  * With one child, or signed out, it is nothing.
  */
+import { kidLabel } from "../../account/kidLabel"
 import { daysOffOf, LEVEL_NAMES, type LogEntry } from "@playhouse/curriculum"
 import type { Kid } from "@playhouse/family/api"
 import { Button } from "@playhouse/uicontext/Button"
@@ -252,7 +253,12 @@ export const EveryoneTodayNoDeps = Html.component({
 			)
 		const mine = dayInUse(family, h.reads, today)
 		const found = new Map([...model.days, mine].map((d) => [d.id, d]))
-		const all = everyone(family.kids.flatMap((k) => found.get(k.id) ?? []))
+		const all = everyone(
+			family.kids.flatMap((k) => {
+				const day = found.get(k.id)
+				return day ? [{ ...day, name: kidLabel(k, family.kids) }] : []
+			}),
+		)
 		const names = new Map(all.kids.map((k) => [k.id, k.name]))
 		const steps = orderOf(all)
 		return card.children(
@@ -276,7 +282,8 @@ export const EveryoneTodayNoDeps = Html.component({
 					h.div.key(kid.id).children(
 						sx(h.h3, undefined, styles.name).children(
 							kid.name,
-							sx(h.span, undefined, ps.small, ps.muted).children(` ${LEVEL_NAMES[kid.level]}`),
+							family.kids.find((k) => k.id === kid.id)?.name === kid.name &&
+								sx(h.span, undefined, ps.small, ps.muted).children(` ${LEVEL_NAMES[kid.level]}`),
 						),
 						kid.off !== undefined &&
 							sx(h.p, undefined, ps.muted).key("off").children(`A day off: ${kid.off}`),

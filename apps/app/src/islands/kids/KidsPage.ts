@@ -2,6 +2,7 @@
  * Kids: who the family is teaching. Each has a level, what they like and notes, which their agent
  * reads before it changes a lesson. A first name or nickname is all the app asks.
  */
+import { kidLabel } from "../../account/kidLabel"
 import { emailOf, KEEP_OUT, LEVEL_NAMES, LEVELS, type Kid, type Level } from "@playhouse/family/api"
 import { Badge } from "@playhouse/uicontext/Badge"
 import { Button, ButtonLabel, ButtonLink } from "@playhouse/uicontext/Button"
@@ -261,6 +262,7 @@ export const KidsPageNoDeps = Html.component({
 		const draft = draftOn(model.draft, account)
 		const adding = draft !== null && draft.kid === null
 		const removing = kids.find((k) => k.id === model.removing)
+		const label = removing ? kidLabel(removing, kids) : ""
 		return sx(h.div, undefined, ps.page).children(
 			PageHeader(h, {
 				title: "Kids",
@@ -286,16 +288,16 @@ export const KidsPageNoDeps = Html.component({
 								.children(
 									model.draft?.kid === kid.id
 										? Form(h, model.draft, model.busy, true)
-										: KidCard(h, kid, account.device.kid === kid.id),
+										: KidCard(h, kid, account.device.kid === kid.id, kidLabel(kid, kids)),
 								),
 						),
 					),
 			ConfirmDialog(h, {
 				open: removing !== undefined,
-				title: `Remove ${removing?.name ?? ""}?`,
+				title: `Remove ${label}?`,
 				description:
 					"Their progress, their school records and every change made for them go too, on all your devices. Print their school records first if you may need them. This can't be undone.",
-				confirmLabel: `Remove ${removing?.name ?? ""}`,
+				confirmLabel: `Remove ${label}`,
 				onCancel: KidsMessage.CancelledRemove(),
 				onConfirm: KidsMessage.ConfirmedRemove(),
 			}),
@@ -346,22 +348,22 @@ export const KidsPageNoDeps = Html.component({
 	},
 })
 
-function KidCard(h: H, kid: Kid, inUse: boolean) {
+function KidCard(h: H, kid: Kid, inUse: boolean, label: string) {
 	return sx(h.article, undefined, ps.card, styles.kid).children(
 		sx(h.div, undefined, styles.head).children(
-			sx(h.h2, undefined, styles.name).children(kid.name),
+			sx(h.h2, undefined, styles.name).children(label),
 			inUse && Badge(h, { tone: "accent" }).children("In use"),
 			Button(h, { size: "sm" })
-				.attr("aria-label", `Edit ${kid.name}`)
+				.attr("aria-label", `Edit ${label}`)
 				.on("click", KidsMessage.ClickedEdit({ kid: kid.id }))
 				.children("Edit"),
 			Button(h, { size: "sm", emphasis: "ghost" })
-				.attr("aria-label", `Remove ${kid.name}`)
+				.attr("aria-label", `Remove ${label}`)
 				.on("click", KidsMessage.ClickedRemove({ kid: kid.id }))
 				.children("Remove"),
 		),
 		sx(h.p, undefined, styles.about).children(
-			LEVEL_NAMES[kid.level],
+			label === kid.name ? LEVEL_NAMES[kid.level] : "",
 			kid.changes > 0 ? ` · ${kid.changes} personalized` : "",
 		),
 		kid.interests.length > 0 &&
@@ -369,10 +371,10 @@ function KidCard(h: H, kid: Kid, inUse: boolean) {
 		kid.notes !== "" && sx(h.p, undefined, styles.about).children(kid.notes),
 		sx(h.p, undefined, styles.about).children(
 			inUse
-				? ButtonLink(h, "#/today", { tone: "primary" }).children(`Go to ${kid.name}'s day`)
+				? ButtonLink(h, "#/today", { tone: "primary" }).children(`Go to ${label}'s day`)
 				: Button(h)
 						.on("click", KidsMessage.ClickedTeach({ kid: kid.id }))
-						.children(`Teach ${kid.name} now`),
+						.children(`Teach ${label} now`),
 		),
 	)
 }

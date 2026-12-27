@@ -7,6 +7,7 @@
  * (`Drew`) and what happened (`Happened`); this page draws the one and says the other aloud. It never
  * asks which game it is: a new mix of blocks needs nothing here.
  */
+import { kidLabel } from "../../account/kidLabel"
 import {
 	gradeOfLevel,
 	type CourseLesson,
@@ -580,7 +581,17 @@ export const PlayPageNoDeps = Html.component({
 		const { seated, reduceMotion } = h.reads.settings
 		const run = hasRun(props, model.partner) ? runOf(h.reads.done) : null
 		if (model.at === "ready")
-			return Ready(h, props, model, { seated, run, kids: otherKids(h.reads.account) })
+			return Ready(h, props, model, {
+				seated,
+				run,
+				kids: otherKids(h.reads.account).map((kid) => ({
+					...kid,
+					name: kidLabel(
+						kid,
+						h.reads.account._tag === "SignedIn" ? h.reads.account.device.family.kids : [],
+					),
+				})),
+			})
 		if (model.at === "over") return Over(h, props, model, run)
 		const pair =
 			model.partner === null
