@@ -19,7 +19,8 @@
  * order) and today's date, and it returns the items. Logging each item's result against its own
  * skill_id is the caller's job.
  */
-import type { LevelId, Screen } from "@playhouse/curriculum"
+import { standsAlone } from "../course/alone"
+import type { CourseLesson, LevelId, Screen } from "@playhouse/curriculum"
 import {
 	creditedDue,
 	dueWithCredit,
@@ -160,9 +161,29 @@ export interface ReviewOptions {
 	seed?: number
 }
 
+/** A listening choice needs its sound each time, including after the lesson is over.
+ * Keep one scored screen and its original index so the result maps back to the right skill. */
+export function reviewPrompt(
+	lesson: Pick<CourseLesson, "interactive"> & Partial<Pick<CourseLesson, "strand">>,
+	index: number,
+): Screen | undefined {
+	const screens = lesson.interactive?.screens
+	const screen = screens?.[index]
+	if (!screen || !reviewScreen(screen)) return undefined
+	if (screen.type !== "choose") return screen
+	if (/you heard\.$/i.test(screen.say)) {
+		const cue = screens?.[index - 1]
+		return cue?.type === "listen" && cue.say
+			? { ...screen, say: cue.say + " " + screen.say }
+			: undefined
+	}
+	return standsAlone({ strand: lesson.strand ?? "literacy" }, screen.say, !!screen.look)
+		? screen
+		: undefined
+}
 function playable(lesson: ReviewLesson): number[] {
 	const screens = lesson.interactive?.screens ?? []
-	const ok = screens.map((s, i) => (reviewScreen(s) ? i : -1)).filter((i) => i >= 0)
+	const ok = screens.map((_, i) => (reviewPrompt(lesson, i) ? i : -1)).filter((i) => i >= 0)
 	const quick = ok.filter((i) => QUICK.has(screens[i]!.type))
 	return quick.length ? quick : ok
 }
@@ -242,8 +263,11 @@ export function reviewGame(
 		const index = why === "new" ? Math.min(...pool) : pool[n]
 		if (!lesson || index === undefined || !Number.isFinite(index)) return undefined
 		used.set(id, n + 1)
-		const screen = lesson.interactive!.screens[index]!
-		const intro = why === "new" ? introFor(lesson, index) : undefined
+		const screen = reviewPrompt(lesson, index)!
+		const intro =
+			why === "new" && screen === lesson.interactive!.screens[index]
+				? introFor(lesson, index)
+				: undefined
 		return {
 			skill_id: id,
 			title: lesson.title,

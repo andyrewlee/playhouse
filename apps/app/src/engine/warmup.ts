@@ -11,7 +11,7 @@
 import type { CourseLesson, Screen } from "@playhouse/curriculum"
 import type { Attempt } from "./mastery"
 import { hasFields, keptRecord } from "./kept"
-import { reviewScreen } from "./review"
+import { reviewPrompt } from "./review"
 
 /** Items in a warm-up: 3 to 5. */
 export const WARMUP_MIN = 3
@@ -41,7 +41,7 @@ export interface WarmupItem {
 
 function candidates(lesson: WarmupLesson): number[] {
 	const screens = lesson.interactive?.screens ?? []
-	const ok = screens.map((s, i) => (reviewScreen(s) ? i : -1)).filter((i) => i >= 0)
+	const ok = screens.map((_, i) => (reviewPrompt(lesson, i) ? i : -1)).filter((i) => i >= 0)
 	const quick = ok.filter((i) => QUICK.has(screens[i]!.type))
 	return quick.length ? quick : ok
 }
@@ -68,7 +68,7 @@ export function warmupGame(lessons: readonly WarmupLesson[]): WarmupItem[] {
 		lessonId: l.id,
 		title: l.title,
 		screenIndex,
-		screen: l.interactive!.screens[screenIndex]!,
+		screen: reviewPrompt(l, screenIndex)!,
 	})
 	const items = chosen.map(({ lesson, pool }) => item(lesson, pool.at(-1)!))
 	for (const { lesson, pool } of chosen) {

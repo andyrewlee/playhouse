@@ -65,6 +65,14 @@ export function standsAlone(
 	say: string,
 	withPicture = false,
 ): boolean {
+	// An opening statement may set up a problem without supplying the passage or data.
+	if (
+		!withPicture &&
+		/^(?:read (?:the|this) (?:page|passage|excerpt)\b)|\bhow did (?:he|she|they) (?:respond|react) to (?:that|the|this) (?:challenge|problem|event)\?|\b(?:in|using|from) the same (?:table|graph|chart|experiment|diagram)\b/i.test(
+			say,
+		)
+	)
+		return false
 	if ((!withPicture && ANOTHER_SCREEN.test(say)) || ABOUT_THE_TEXT.test(say)) return false
 	const { tells, asks } = parts(say)
 	if (tells || withPicture) return true

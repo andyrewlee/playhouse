@@ -509,7 +509,7 @@
       },
       {
         "type": "choose",
-        "say": "At 120 minutes in the same kitchen, what is the open mug most likely to read?",
+        "say": "An open mug of cocoa cools from 70°C to 29°C in 60 minutes in a 21°C kitchen. At 120 minutes, which reading is most likely?",
         "options": [{"text": "21°C"}, {"text": "0°C"}, {"text": "12°C"}, {"text": "29°C"}],
         "answer": 0,
         "hints": [

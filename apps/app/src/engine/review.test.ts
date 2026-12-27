@@ -1,6 +1,7 @@
 import { describe, expect, test } from "bun:test"
 import type { Course, Screen } from "@playhouse/curriculum"
 import raw from "@playhouse/content/course.json"
+import { warmupGame } from "./warmup"
 import { practiceAttempt, type Attempt, type Seed } from "./mastery"
 import { REVIEW_GAME_SIZE, reviewGame, reviewScreen, type ReviewLesson } from "./review"
 import { letterSeeds } from "./seeds"
@@ -201,4 +202,32 @@ describe("the review game", () => {
 		for (const id of g.review) expect(seeds[id]).toBeDefined()
 		expect(g.fresh.length).toBe(2)
 	})
+})
+
+test("a listening question keeps the sounds in both warm-up and spaced review", () => {
+	const listening = lesson("listen", [
+		{ type: "listen", say: "Quack! Quack!" },
+		choose("Tap the picture you heard."),
+	])
+	const due = reviewGame([row("listen", "2026-12-01")], [listening], { level: "k1", day: TODAY })
+	expect(due.items.length).toBeGreaterThan(0)
+	for (const item of [...warmupGame([listening]), ...due.items]) {
+		expect(item.screen.say).toBe("Quack! Quack! Tap the picture you heard.")
+		expect(item.screenIndex).toBe(1)
+	}
+	expect(listening.interactive!.screens[1]!.say).toBe("Tap the picture you heard.")
+})
+test("isolated questions cannot require a missing cue, passage or graph", () => {
+	const dependent = lesson("story", [
+		choose("Tap the picture you heard."),
+		choose(
+			"Read the page from The Hound of the Baskervilles. Which of Holmes's claims has the strongest evidence?",
+		),
+		choose(
+			"Theo wanted to say hi to Rosa, but his words felt stuck. How did he respond to that challenge?",
+		),
+		choose("Using the same graph, what is the temperature at 120 minutes?"),
+	])
+	expect(warmupGame([dependent])).toEqual([])
+	expect(reviewGame([], [dependent], { level: "g8", day: TODAY }).items).toEqual([])
 })
