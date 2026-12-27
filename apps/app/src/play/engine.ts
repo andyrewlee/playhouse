@@ -203,6 +203,7 @@ export type PlayEvent =
 
 /** A question that was got wrong before it was got right. */
 export interface Missed {
+	readonly borrowed?: Question["borrowed"]
 	readonly asked: string
 	/** The wrong answers, each once, the first time's among them when it was asked again. */
 	readonly chose: readonly string[]
@@ -2160,6 +2161,7 @@ export class Play {
 			? null
 			: {
 					asked: q.say,
+					...(q.borrowed && { borrowed: q.borrowed }),
 					chose: [...new Set([...chose, ...this.wrongs])].slice(0, MOST_CHOSEN),
 					again,
 					shown: this.misses >= 3,

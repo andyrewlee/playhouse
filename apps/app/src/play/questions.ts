@@ -43,7 +43,12 @@ export interface Item {
 	readonly label: string
 }
 
-export type Question =
+export type Question = Prompt & {
+	/** The earlier lesson that supplied this question when the current one ran short. */
+	readonly borrowed?: { readonly skill: string; readonly standard: string | null } | undefined
+}
+
+type Prompt =
 	| {
 			readonly aim: "pick"
 			readonly say: string
@@ -877,6 +882,12 @@ export const wholeOf = (q: Question): string => {
 			return q.say
 	}
 }
+const borrowedFrom = (lesson: CourseLesson, questions: readonly Question[]): Question[] =>
+	questions.map((q) => ({
+		...q,
+		borrowed: { skill: lesson.id, standard: lesson.standards[0] ?? null },
+	}))
+
 const askedIn = (q: Question, asked: ReadonlySet<string>): boolean =>
 	asked.has(wholeOf(q)) || (q.aim === "pick" && q.show?.t === "text" && asked.has(answersOf(q)))
 
@@ -931,7 +942,8 @@ function fromLesson(
 	// a lesson that asks only about its story is played with what its subject taught before it
 	const asks = lesson.interactive?.screens.some(({ type }) => type === "choose" || type === "sort")
 	if ((out.length > 0 || worded.length > 0 || asks) && room())
-		for (const each of context.before(lesson)) add(shuffle(rng, fromScreens(each)))
+		for (const each of context.before(lesson))
+			add(borrowedFrom(each, shuffle(rng, fromScreens(each))))
 	add(made)
 	return [...out, ...worded]
 }
@@ -987,7 +999,7 @@ function formed(
 	const before = context
 		.before(lesson)
 		.slice(0, LOOKS_AT)
-		.flatMap((each) => picksOf(each, context.seed))
+		.flatMap((each) => borrowedFrom(each, picksOf(each, context.seed)))
 	return inForm(form, [...closest(), ...before], lesson.level, spec, rng, want)
 }
 const LOOKS_AT = 4
@@ -1009,7 +1021,7 @@ function put(
 		])
 	const own = all(lesson)
 	if (own.length === 0) return []
-	const more = before.flatMap(all)
+	const more = before.flatMap((each) => borrowedFrom(each, all(each)))
 	return differs([...own, ...more, ...own.flatMap(placeByPlace)], wholeOf)
 		.slice(0, want)
 		.map((q) => fewAtOnce(q, rng))

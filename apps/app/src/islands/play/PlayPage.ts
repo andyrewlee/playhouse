@@ -187,13 +187,12 @@ const skillOf = ({ spec, lesson }: PlayProps): string | null =>
 export const isKept = (missed: Missed, camera: boolean): boolean => missed.again === camera
 
 /** A missed question as a practice row. */
-const missedRow = (
+export const missedRow = (
 	lesson: CourseLesson,
 	{ game, seed, missed }: { readonly game: string; readonly seed: number; readonly missed: Missed },
 ): Attempt => ({
 	...practiceAttempt({
-		skill: lesson.id,
-		standard: lesson.standards[0] ?? null,
+		...(missed.borrowed ?? { skill: lesson.id, standard: lesson.standards[0] ?? null }),
 		session: `game-${seed}`,
 		note: `${REVIEW_NOTE}: missed in the game ${game}`,
 	}),
@@ -225,7 +224,7 @@ export class KeepMiss extends Command.Service<KeepMiss>()("play/KeepMiss", {
 					if (!lesson) return
 					registry.set(addAttemptsAtom, {
 						rows: [missedRow(lesson, { game, seed, missed })],
-						skill,
+						skill: missed.borrowed?.skill ?? skill,
 						level: lesson.level,
 					})
 				})

@@ -228,6 +228,7 @@ export function onLine(q: Question, level: LevelId, steps: boolean, rng: Rng): Q
 	const unit = behind(after)
 	return {
 		aim: "place",
+		...(q.borrowed && { borrowed: q.borrowed }),
 		on: "line",
 		say: said(q.say),
 		...(found.q.aloud !== undefined && { aloud: found.q.aloud }),
@@ -299,6 +300,7 @@ export function weighed(q: Question, level: LevelId): Question | null {
 	const scale = isDecimal(d) ? d : 1
 	return {
 		aim: "weigh",
+		...(q.borrowed && { borrowed: q.borrowed }),
 		say: said(q.say),
 		...(found.q.aloud !== undefined && { aloud: found.q.aloud }),
 		...(found.q.show && { show: found.q.show }),

@@ -6,7 +6,9 @@ import { reviewGame, type ReviewLesson } from "../engine/review"
 import { reviewedOn } from "../parent/review"
 import { touchedSet } from "../parent/plan"
 import { Play, type PlayEvent } from "./engine"
-import { fromRound } from "./questions"
+import { fromRound, questionsFor } from "./questions"
+import { askFrom } from "../course/movinggames"
+import { missedRow } from "../islands/play/PlayPage"
 
 const pick = (say: string): PlayRound => ({
 	aim: "pick",
@@ -50,6 +52,30 @@ function press(game: Play, wrongs: (say: string, again: boolean) => number) {
 }
 
 describe("a missed question", () => {
+	test("a borrowed prompt and its retry both send practice to the earlier lesson", () => {
+		const context = askFrom(5, "steady")
+		const host = context.lesson("g2-r01-l03")!
+		const source = context.lesson("g2-r01-l01")!
+		const spec = {
+			kind: "play",
+			title: "Reading",
+			you: "hands",
+			ask: { from: "lesson", lesson: host.id },
+		} as const
+		const question = questionsFor(spec, context).find(
+			(q) => q.say === "Which question asks for a reason?",
+		)!
+		const game = new Play({ spec, questions: [question], seed: 5 })
+		const { rounds } = press(game, () => 1)
+		expect(rounds).toHaveLength(2)
+		for (const round of rounds) {
+			const row = missedRow(host, { game: spec.title, seed: 5, missed: round.missed! })
+			expect(row.skill_id).toBe(source.id)
+			expect(row.standard).toBe(source.standards[0] ?? null)
+			expect(row.asked).toBe(question.say)
+		}
+	})
+
 	test("comes back once, after two others, and doesn't change the count", () => {
 		const game = start("hands", ["A?", "B?", "C?", "D?"].map(pick))
 		const { asked, rounds, done } = press(game, (say, again) => (say === "A?" && !again ? 1 : 0))
