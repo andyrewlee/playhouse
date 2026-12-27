@@ -73,8 +73,8 @@
         "type": "choose",
         "say": "Tap the book that is right way up.",
         "hints": [
-          "Hmm, let's look again.",
-          "Look at the pictures. Which book looks right?",
+          "Find the little house in each book.",
+          "Which house has its red roof on top?",
           "This one is right way up. Tap it!"
         ],
         "praise": "You found the book that is right way up.",
@@ -86,8 +86,8 @@
         "type": "choose",
         "say": "Tap the front of the book.",
         "hints": [
-          "Hmm, let's look again.",
-          "The front has the book's name on it.",
+          "Look for the picture on the cover.",
+          "This book has a smiling sun on the front.",
           "This is the front door. Tap the front!"
         ],
         "praise": "You found the front cover, the front door of the book.",
@@ -97,13 +97,13 @@
       },
       {
         "type": "choose",
-        "say": "Tap the corner to turn one page.",
+        "say": "Tap the picture with a folded corner.",
         "hints": [
-          "Hmm, let's look again.",
+          "Look where the page curls up.",
           "One corner is yellow. Can you find it?",
           "This is the corner. Now you tap it!"
         ],
-        "praise": "You turned one page. A new picture!",
+        "praise": "You found the corner! Turn one page in your book.",
         "parentCard": "Ask: What do you see on this new page?",
         "options": [{"picture": "page-words"}, {"picture": "page-corner"}],
         "answer": 1
