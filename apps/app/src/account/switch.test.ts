@@ -24,6 +24,7 @@ const {
 	showVersion,
 	signOut,
 	switchKid,
+	watchPendingRecords,
 	updateKid,
 } = await import("./Account")
 const { PLACES_KEY, keepDevice, newDevice, readDevice, STORED } = await import("./Device")
@@ -32,10 +33,11 @@ const { addUsed, usedToday } = await import("../engine/screentime")
 const { saveAttempts } = await import("../engine/mastery")
 const { loadClips, memoryClipStore, recordedIds, setClipStore } = await import("../engine/clips")
 
+const { loadSettings, saveSettings } = await import("../engine/settings")
 const kid = (id: string, name: string) => ({
 	id,
 	name,
-	level: "g1" as const,
+	level: "g1" as "g1" | "g4",
 	interests: [],
 	notes: "",
 	changes: 0,
@@ -73,6 +75,11 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 		return Response.json({ _tag: "AccountDeleted", message: "Deleted." }, { status: 410 })
 	if (ended && pathname !== "/api/me")
 		return Response.json({ _tag: "SignInEnded", message: "Signed out." }, { status: 401 })
+	if (request.method === "PATCH" && pathname === "/api/kids/wren") {
+		const patch = (await request.json()) as { level?: "g1" | "g4" }
+		if (patch.level) family.kids[0]!.level = patch.level
+		return Response.json(family)
+	}
 	if (request.method === "PUT") {
 		puts.push({ path: pathname, body: await request.text() })
 		return new Response(null, { status: 204 })
@@ -112,6 +119,7 @@ const holds = () => ({
 })
 
 beforeEach(async () => {
+	family.kids[0]!.level = "g1"
 	localStorage.clear()
 	pretendAccount({ _tag: "SignedOut", reachable: false, was: null })
 	down = null
@@ -124,6 +132,33 @@ beforeEach(async () => {
 })
 
 describe("changing which kid is taught", () => {
+	test("a failed local save keeps the child's tab open through a switch or sign-out", async () => {
+		watchPendingRecords(() => true)
+		try {
+			expect((await run(switchKid("ivy").pipe(Effect.provide(accountLayer))))._tag).toBe("Failure")
+			expect((await run(signOut.pipe(Effect.provide(accountLayer))))._tag).toBe("Failure")
+			expect(inUse()).toBe("wren")
+			expect(signedOut).toBe(0)
+		} finally {
+			watchPendingRecords(() => false)
+		}
+	})
+
+	test("a grade picked just before switching survives a failed save and a round trip", async () => {
+		const settings = loadSettings()
+		saveSettings({ ...settings, current: { ...settings.current, level: "g4" } })
+		const change = (id: string) => run(switchKid(id).pipe(Effect.provide(accountLayer)))
+		down = /^\/api\/kids\/wren$/
+		expect((await change("ivy"))._tag).toBe("Failure")
+		expect(inUse()).toBe("wren")
+		expect(loadSettings().current.level).toBe("g4")
+		down = null
+		expect((await change("ivy"))._tag).toBe("Success")
+		expect(loadSettings().current.level).toBe("g1")
+		expect((await change("wren"))._tag).toBe("Success")
+		expect(loadSettings().current.level).toBe("g4")
+	})
+
 	test("two first additions on different devices select the child this device added", async () => {
 		localStorage.clear()
 		pretendAccount({

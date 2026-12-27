@@ -11,6 +11,7 @@ import {
 	type LevelId,
 	type LogEntry,
 } from "@playhouse/curriculum"
+import { mergeWork } from "@playhouse/family/work"
 import type { StateKey } from "@playhouse/family/api"
 import { Atom } from "effect/reactivity"
 import { loadAttempts, saveAttempts, stampBoxes, type Attempt } from "../engine/mastery"
@@ -100,9 +101,13 @@ export const markPlayedAtom = action<{ id: string; day: string }>((ctx, { id, da
 
 // ---- the school log: what was marked done each day (engine/log.ts)
 
-export const logAtom = persisted<LogEntry[]>(loadLog, () => {})
-
 const pendingLog = Atom.keepAlive(Atom.make<LogEntry[] | null>(null))
+export const logAtom = Atom.keepAlive(
+	Atom.writable(
+		(get) => loadLog(get(pendingLog)),
+		(ctx, value: LogEntry[]) => ctx.setSelf(value),
+	),
+)
 export const logFailedAtom = Atom.make((get) => get(pendingLog) !== null)
 
 function writeSchoolLog(ctx: Atom.WriteContext<void>, entry?: LogEntry) {
@@ -112,7 +117,8 @@ function writeSchoolLog(ctx: Atom.WriteContext<void>, entry?: LogEntry) {
 }
 
 export const toggleLogAtom = action<LogEntry>(writeSchoolLog)
-export const progressFailedAtom = Atom.keepAlive(Atom.make(false))
+const pendingProgress = Atom.keepAlive(Atom.make<Progress | null>(null))
+export const progressFailedAtom = Atom.make((get) => get(pendingProgress) !== null)
 
 // ---- rounds of "Compare with public school" (engine/compare.ts)
 
@@ -161,17 +167,25 @@ export const addSelfCheckAtom = action<SelfCheck>((ctx, entry) =>
 // ---- progress notes (progress.local.json)
 
 export const progressAtom = Atom.keepAlive(
-	Atom.writable(loadProgress, (ctx, value: Progress) => {
-		const saved = saveProgress(value)
-		ctx.set(progressFailedAtom, !saved)
-		// Keep the score for this visit, including for export and a retry.
-		ctx.setSelf(value)
-	}),
+	Atom.writable(
+		(get) => {
+			const pending = get(pendingProgress)
+			const saved = loadProgress()
+			return pending ? (mergeWork("progress", saved, pending) as Progress) : saved
+		},
+		(ctx, value: Progress) => {
+			const saved = saveProgress(value)
+			ctx.set(pendingProgress, saved ? null : value)
+			// Keep the score for this visit, including for export and a retry.
+			ctx.setSelf(value)
+		},
+	),
 )
 
 export const retryRecordsAtom = action<void>((ctx) => {
 	if (ctx.get(pendingLog)) writeSchoolLog(ctx)
-	if (ctx.get(progressFailedAtom)) ctx.set(progressAtom, ctx.get(progressAtom))
+	const pending = ctx.get(pendingProgress)
+	if (pending) ctx.set(progressAtom, mergeWork("progress", loadProgress(), pending) as Progress)
 })
 
 export const recordCheckAtom = action<{ place: CheckPlace; item: CheckItem; status: Status }>(

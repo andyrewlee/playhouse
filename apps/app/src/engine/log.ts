@@ -12,11 +12,11 @@ const whole = (): LogEntry[] =>
 	cleanLog(JSON.parse(jsonText(localStorage.getItem(LOG_KEY) ?? "[]")))
 
 /** What is ticked. A failed read must not lead to overwriting the log on the next tick. */
-export function loadLog(): LogEntry[] {
+export function loadLog(pending?: LogEntry[] | null): LogEntry[] {
 	try {
-		return ticked(whole())
+		return ticked(pending ? mergeLogs(whole(), pending) : whole())
 	} catch {
-		return []
+		return pending ? ticked(pending) : []
 	}
 }
 

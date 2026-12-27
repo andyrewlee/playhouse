@@ -139,10 +139,27 @@ const isHere = (device: Device): boolean => {
 const settleHere = (device: Device): void => {
 	if (isHere(device)) settle(device)
 }
+/** An unsent choice of grade must reach the profile before a switch or sign-out clears settings. */
+const newLevel = (device: Device) => {
+	const kid = device.family.kids.find((k) => k.id === device.kid)
+	const raw = localStorage.getItem(STORED.settings)
+	if (!kid || raw === null || device.sent.settings === fingerprint(raw)) return
+	const settings = loadSettings()
+	if (setupOf(settings).done && settings.current.level !== kid.level) return settings.current.level
+}
+
 const sendHere = (device: Device) =>
-	Effect.suspend(() =>
-		isHere(device) ? send(device, settleHere, () => isHere(device)) : Effect.succeed(device),
-	)
+	Effect.gen(function* () {
+		if (!isHere(device)) return device
+		const level = newLevel(device)
+		if (level && device.kid !== null) {
+			const client = yield* FamilyClient
+			const family = yield* client.updateKid({ params: { kid: device.kid }, payload: { level } })
+			if (!isHere(device)) return device
+			settle({ ...(deviceNow() ?? device), family })
+		}
+		return yield* send(deviceNow() ?? device, settleHere, () => isHere(device))
+	})
 
 /**
  * Makes a kid the one in use, with their work and their version of the course on this device. `clean`
@@ -342,24 +359,12 @@ export const busy = (): boolean =>
 	document.querySelector(".app-child, dialog[open]") !== null ||
 	/^(?:input|textarea|select)$/iu.test(document.activeElement?.tagName ?? "")
 
-/** The level picked in the app is the kid's level, so their agent works at it too. */
-const sendLevel = Effect.gen(function* () {
-	const device = deviceNow()
-	const kid = device?.family.kids.find((k) => k.id === device.kid)
-	const level = loadSettings().current.level
-	if (!device || !kid || kid.level === level) return
-	const client = yield* FamilyClient
-	const family = yield* client.updateKid({ params: { kid: kid.id }, payload: { level } })
-	settleHere({ ...device, family })
-})
-
 /** Sends what the kid in use did here that the server doesn't have. */
 export const sendWork = Effect.gen(function* () {
 	const device = deviceNow()
 	if (!device || device.kid === null || !isHere(device)) return
 	if (unsent(device).length === 0 && cleared().length === 0) return
-	yield* sendLevel
-	yield* sendHere(deviceNow() ?? device)
+	yield* sendHere(device)
 })
 
 /** Another device may have added to the kid's work since this page last looked. */
@@ -369,7 +374,7 @@ let mayBeOld = true
 const bringWork = Effect.gen(function* () {
 	const device = deviceNow()
 	if (!mayBeOld || busy() || !device || device.kid === null || !isHere(device)) return
-	const still = () => !busy() && isHere(device)
+	const still = () => !busy() && isHere(device) && !newLevel(deviceNow() ?? device)
 	const taken = yield* takeUp(device, still)
 	const now = deviceNow()
 	if (!still() || !now) return
@@ -416,8 +421,24 @@ export const askAgain = Effect.suspend(() =>
 		: Effect.void,
 )
 
+// The registry is mounted after the account opens. A forced sign-out still clears this device.
+let pendingRecords = () => false
+export const watchPendingRecords = (read: () => boolean) => {
+	pendingRecords = read
+}
+const requireSaved = Effect.suspend(() =>
+	pendingRecords()
+		? Effect.fail(
+				new Refused({
+					message:
+						"Save the school log and check notes in this tab before leaving. Free some storage and try again.",
+				}),
+			)
+		: Effect.void,
+)
+
 const showLatest = Effect.suspend(() =>
-	!moving && (elsewhere() || (behind && !busy())) ? reload : Effect.void,
+	!moving && (elsewhere() || (behind && !busy() && !pendingRecords())) ? reload : Effect.void,
 )
 
 const whenSeen = <E>(step: Effect.Effect<void, E, FamilyClient>) =>
@@ -497,6 +518,7 @@ export const addKid = (kid: typeof NewKid.Type) =>
 export const updateKid = (id: string, change: typeof KidChange.Type) =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
+		if (id === deviceNow()?.kid) yield* requireSaved
 		const family = yield* client.updateKid({ params: { kid: id }, payload: change })
 		yield* stillOurs
 		const device = yield* signedIn
@@ -568,8 +590,10 @@ export const switchKid = (id: string) =>
 		const name = (yield* signedIn).family.kids.find((k) => k.id === id)?.name
 		coverWith(name ? `Getting ${name}'s day ready...` : "Getting ready...")
 		yield* stillOurs
+		yield* requireSaved
 		yield* sendHere(yield* signedIn)
 		yield* stillOurs
+		yield* requireSaved
 		yield* activate(yield* signedIn, id, true)
 		yield* Effect.sync(() => {
 			// "Hand to child" may have been pressed meanwhile: a child who has the device gets their own page
@@ -611,7 +635,9 @@ const leave = (which: "signOut" | "signOutEverywhere") =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
 		yield* stillOurs
+		yield* requireSaved
 		yield* sendHere(yield* signedIn)
+		yield* requireSaved
 		yield* client[which]
 		yield* Effect.sync(() => forgetKid())
 		yield* Effect.sync(() => localStorage.removeItem(DEVICE_KEY))

@@ -230,6 +230,7 @@ export const SettingsPageNoDeps = Html.component({
 	},
 	view: (h, model) => {
 		const settings = h.reads.settings
+		const named = h.reads.account._tag === "SignedIn" && h.reads.account.device.kid !== null
 		return sx(h.div, undefined, ps.page).children(
 			h.h1("Settings"),
 			LinkCard(
@@ -249,16 +250,25 @@ export const SettingsPageNoDeps = Html.component({
 				"Record sounds",
 				"sounds",
 			),
-			sx(h.div, "settings-form", ps.card, ps.form).children(
-				FormField(
+			named &&
+				LinkCard(
 					h,
-					{ id: "set-name", label: "Child's first name (optional, said in lessons)" },
-					(attrs) =>
-						Input(h)
-							.attrs({ ...attrs, maxlength: "30", autocomplete: "off" })
-							.value(settings.name)
-							.on("input", ({ value }) => SettingsPageMessage.ChangedName({ name: value })),
+					"Name used in lessons",
+					"Change the first name or nickname on your child's profile. It updates on every device.",
+					"Edit child profiles",
+					"kids",
 				),
+			sx(h.div, "settings-form", ps.card, ps.form).children(
+				!named &&
+					FormField(
+						h,
+						{ id: "set-name", label: "Child's first name (optional, said in lessons)" },
+						(attrs) =>
+							Input(h)
+								.attrs({ ...attrs, maxlength: "30", autocomplete: "off" })
+								.value(settings.name)
+								.on("input", ({ value }) => SettingsPageMessage.ChangedName({ name: value })),
+					),
 				RadioGroup(h, {
 					id: "set-pace",
 					key: "pace",

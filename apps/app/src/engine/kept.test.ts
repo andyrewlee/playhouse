@@ -82,10 +82,24 @@ test("a full device does not mark a lesson or check saved, and a retry works", a
 	} finally {
 		localStorage.setItem = write
 	}
+	const other = AtomRegistry.make()
+	other.set(atoms.progressAtom, { ...other.get(atoms.progressAtom), checks: { reading: "got-it" } })
+	other.set(atoms.toggleLogAtom, { ...entry, key: "second" })
+	r.refresh(atoms.progressAtom)
+	r.refresh(atoms.logAtom)
+	expect(r.get(atoms.progressAtom).currentUnit).toBe(3)
+	expect(r.get(atoms.progressAtom).checks.reading).toBe("got-it")
+	expect(r.get(atoms.logAtom)).toHaveLength(2)
 	r.set(atoms.retryRecordsAtom, undefined)
 	expect(r.get(atoms.logFailedAtom)).toBe(false)
 	expect(r.get(atoms.progressFailedAtom)).toBe(false)
 	const reload = AtomRegistry.make()
-	expect(reload.get(atoms.logAtom)[0]?.key).toBe(entry.key)
+	expect(
+		reload
+			.get(atoms.logAtom)
+			.map((row) => row.key)
+			.sort(),
+	).toEqual([entry.key, "second"])
+	expect(reload.get(atoms.progressAtom).checks.reading).toBe("got-it")
 	expect(reload.get(atoms.progressAtom).currentUnit).toBe(3)
 })
