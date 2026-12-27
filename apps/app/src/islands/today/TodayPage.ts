@@ -17,6 +17,7 @@
  * event the app shell turns into a navigation, shell/App.ts).
  */
 import * as stylex from "@stylexjs/stylex"
+import { preparation } from "../../parent/preparation"
 import { mathNow } from "../../parent/mathpast"
 import {
 	againKey,
@@ -473,6 +474,8 @@ export const TodayPageNoDeps = Html.component({
 			EveryoneToday(h, { key: "everyone", props: { today, firstWeek } }),
 			DayList(
 				h,
+				log,
+				today,
 				day,
 				level,
 				name,
@@ -869,6 +872,8 @@ function line(b: Block, name: string): { title: string; about: string; path?: st
 /** The day's list: a box to tick for each thing, the next one open and the rest one line each. */
 function DayList(
 	h: H,
+	log: readonly LogEntry[],
+	today: string,
 	day: SchoolDay,
 	level: LevelId,
 	name: string,
@@ -892,6 +897,7 @@ function DayList(
 	const row = (b: Block) => {
 		const { title, about, path } = line(b, name)
 		const open = b === now
+		const prep = b.kind === "step" && !b.done ? preparation(b.step, log, today) : null
 		const minutes = minutesOf(b)
 		return sx(h.li, undefined, styles.block, open && styles.blockOpen)
 			.key(b.key)
@@ -920,6 +926,7 @@ function DayList(
 								.key("second-math")
 								.children("Best at another time of day, not straight after the first.")
 						: null,
+					prep ? sx(h.p, undefined, ps.small).key("preparation").children(prep) : null,
 					open ? NowPart(h, b, name, review, playedIds) : null,
 				),
 			)
@@ -1057,7 +1064,7 @@ function NowPart(h: H, b: Block, name: string, review: ReviewNow, playedIds: Rea
 				.key("text")
 				.children(
 					step.ready && step.sessions > 1
-						? `See what stuck from the whole year. Ask only the ${READY_ASKS[step.track] ?? "reading, writing and language"} questions, split over ${step.sessions} days, with one small hint at most. The page shows them a day at a time. Your answers are kept as you go.${step.track === "english" && step.session === 3 && step.sessions === 4 ? " This day looks at writing done ahead of time. If it isn't written yet, use your English time for that first and leave this open. It waits for you." : ""}`
+						? `See what stuck from the whole year. Ask only the ${READY_ASKS[step.track] ?? "reading, writing and language"} questions, split over ${step.sessions} days, with one small hint at most. The page shows them a day at a time. Your answers are kept as you go.`
 						: step.sessions > 1
 							? `See what stuck: sitting ${step.session} of ${step.sessions}. "How to run it" says which questions to ask in each sitting, and what you can count from work already done. One small hint at most. What your child misses tells you what to go back to.`
 							: "See what stuck. Ask the questions as they are written, with one small hint at most. What your child misses tells you what to go back to.",
