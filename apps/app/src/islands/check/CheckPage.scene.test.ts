@@ -51,6 +51,33 @@ describe("Check page view (HtmlScene)", () => {
 			}),
 		))
 
+	test("a scheduled English or history sitting opens ahead of unfinished math", () =>
+		run(
+			Effect.gen(function* () {
+				for (const [track, session, title] of [
+					["english", 2, "English day 2"],
+					["world", 2, "History day"],
+				] as const) {
+					const step = levelTracks("g3")
+						.find((t) => t.id === track)!
+						.steps.find((s) => s.ready && s.session === session)!
+					const path = stepPath(step)
+					expect(path).toBe(`check/g3/ready/${track}/2`)
+					const s = yield* HtmlScene.make(CheckPage, {
+						level: "g3",
+						unit: null,
+						week: null,
+						sitting: path.split("/").slice(3).join("/"),
+					})
+					s.shared(Settings, DEFAULT_SETTINGS).shared(ProgressNotes, emptyProgress("g3"))
+					const opened = Locator.all(s.root, Locator.tag("details")).filter(
+						(d) => d.attrs?.open === "",
+					)
+					expect(opened).toHaveLength(1)
+					expect(Locator.textOf(opened[0]!)).toContain(title)
+				}
+			}),
+		))
 	test("marking the last item of a day keeps the day open, with what to do next", () =>
 		run(
 			Effect.gen(function* () {

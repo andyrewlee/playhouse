@@ -406,7 +406,10 @@ export function unitCheckPath(unitId: string): string {
 }
 
 export function stepPath(step: Step): string {
-	if (step.ready) return `check/${step.ready}`
+	if (step.ready)
+		return step.sessions > 1
+			? `check/${step.ready}/ready/${step.track}/${step.session}`
+			: `check/${step.ready}`
 	if (!step.lessonId) return unitCheckPath(step.unitId)
 	const lesson = `lesson/${encodeURIComponent(step.lessonId)}`
 	return step.sessions > 1 ? `${lesson}?at=day-${step.session}` : lesson

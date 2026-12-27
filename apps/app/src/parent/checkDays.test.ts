@@ -1,6 +1,6 @@
 import { describe, expect, test } from "bun:test"
 import { type CheckItem, type CourseLevel, type LevelId } from "@playhouse/curriculum"
-import { checkDays, itemNumber } from "./checkDays"
+import { checkDays, itemNumber, scheduledDay } from "./checkDays"
 
 const item = (id: string) => ({ id }) as CheckItem
 const parts = await Promise.all(
@@ -38,7 +38,16 @@ describe("the days of a year-end check", () => {
 		({ level, guide, readiness }) => {
 			const id = level as LevelId
 			const days = id === "k3" ? 6 : 9
-			expect(checkDays(guide, readiness)).toHaveLength(days)
+			const guideDays = checkDays(guide, readiness)
+			expect(guideDays).toHaveLength(days)
+			const scheduled = ["math", "english", "world"].flatMap((part) =>
+				Array.from(
+					{ length: part === "world" || id === "k3" ? 2 : part === "math" ? 3 : 4 },
+					(_, i) => scheduledDay(guideDays, part + "/" + (i + 1)),
+				),
+			)
+			expect(scheduled).toEqual([...guideDays])
+			expect(scheduledDay(guideDays, "world/3")).toBeUndefined()
 		},
 	)
 })

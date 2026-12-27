@@ -25,7 +25,7 @@ import {
 	type CheckPlace,
 	type Status,
 } from "../../engine/progress"
-import { checkDays, itemNumber } from "../../parent/checkDays"
+import { checkDays, itemNumber, scheduledDay } from "../../parent/checkDays"
 import { ProgressNotes, RecordCheck, Settings } from "../atoms"
 import { NotFoundView } from "../course/NotFoundPage"
 import { Crumbs } from "../shared/Crumbs"
@@ -40,6 +40,7 @@ export const CheckPageProps = Schema.Struct({
 	unit: Schema.NullOr(Schema.Finite),
 	/** The week in the unit, or null for the unit's own check. */
 	week: Schema.NullOr(Schema.Finite),
+	sitting: Schema.optionalKey(Schema.String),
 })
 
 type CheckPageProps = typeof CheckPageProps.Type
@@ -159,10 +160,10 @@ export const CheckPage = Html.component({
 		crumbs.push(["Check", ""])
 		const course = courseLevel(level.id)
 		const days = daysOf(check)
-		/** The first day with something still to ask. */
-		const next = days.find((d) =>
-			d.items.some((i) => progress.checks[checkKey(place, i.id)] === undefined),
-		)
+		/** Scheduled links open their sitting even when earlier subjects are unfinished. */
+		const next =
+			scheduledDay(days, h.props.sitting) ??
+			days.find((d) => d.items.some((i) => progress.checks[checkKey(place, i.id)] === undefined))
 		const unitId = course?.units.find((u) => u.number === unit?.number)?.id
 		const about = place.week
 			? null

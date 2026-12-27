@@ -307,6 +307,8 @@ function check(rest: string): Opened {
 	const r = parts(rest)
 	const level = r[0]
 	if (!isLevelId(level)) return plain(notFoundPage())
+	if (r[1] === "ready")
+		return plain(page(CheckPage, { level, unit: null, week: null, sitting: r.slice(2).join("/") }))
 	const unit = r[1] ? num(r[1]) : undefined
 	const week = unit && r[2] ? num(r[2]) : undefined
 	return plain(page(CheckPage, { level, unit: unit ?? null, week: week ?? null }))

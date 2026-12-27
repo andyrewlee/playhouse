@@ -45,3 +45,16 @@ export function checkDays(
 	const whole = placed.length === items.length && new Set(placed).size === items.length
 	return whole ? days : []
 }
+
+/** The plan groups science and history as successive sittings of the world track.
+ * Use the guide's own order so skipped item numbers never shift a sitting. */
+export function scheduledDay(days: readonly CheckDay[], sitting?: string) {
+	const match = /^(math|english|world)\/([1-9])$/.exec(sitting ?? "")
+	if (!match) return undefined
+	const part = match[1]
+	return days.filter((day) =>
+		part === "world"
+			? /^(Science|History) day/.test(day.name)
+			: day.name.toLowerCase().startsWith(part + " day"),
+	)[Number(match[2]) - 1]
+}
