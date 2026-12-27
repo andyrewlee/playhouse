@@ -6,11 +6,17 @@
  * storage at once, so lessons open offline; `keepUp` then follows the server while the page is open.
  * A new kid, or a version an agent has changed, starts the page again.
  */
-import type { Family, KidChange, NewKid, StateKey } from "@playhouse/family/api"
+import {
+	Refused,
+	type Family,
+	type KidChange,
+	type NewKid,
+	type StateKey,
+} from "@playhouse/family/api"
 import { Effect, Layer, Schedule, type Schema } from "effect"
 import { Atom } from "effect/reactivity"
 import { UiAtom } from "effect/ui"
-import { asideFor, dropAside, hasWorkHere, setAside } from "./Aside"
+import { reserveAside, asideFor, dropAside, hasWorkHere, setAside } from "./Aside"
 import { FamilyClient } from "./Client"
 import {
 	bringTime,
@@ -29,7 +35,7 @@ import { cleared, clearedIsSent } from "../engine/cleared"
 import { clearClips } from "../engine/clips"
 import { loadSettings } from "../engine/settings"
 import { setupOf } from "../state/setup"
-import { askVersion, layVersion, nameKid, send, takeUp, version } from "./Sync"
+import { askVersion, layVersion, nameKid, send, takeUp, uploads, version } from "./Sync"
 
 export type AccountState =
 	/** `reachable` is false in a copy with no server behind it, where there is nothing to sign in to. */
@@ -134,7 +140,9 @@ const settleHere = (device: Device): void => {
 	if (isHere(device)) settle(device)
 }
 const sendHere = (device: Device) =>
-	Effect.suspend(() => (isHere(device) ? send(device, settleHere) : Effect.succeed(device)))
+	Effect.suspend(() =>
+		isHere(device) ? send(device, settleHere, () => isHere(device)) : Effect.succeed(device),
+	)
 
 /**
  * Makes a kid the one in use, with their work and their version of the course on this device. `clean`
@@ -474,12 +482,11 @@ export const addKid = (kid: typeof NewKid.Type) =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
 		const device = yield* signedIn
-		const known = new Set(device.family.kids.map((k) => k.id))
-		const family = yield* client.addKid({ payload: kid })
+		// Another device may have added a sibling since this roster was loaded.
+		const { addedKid, ...family } = yield* client.addKid({ payload: kid })
 		yield* stillOurs
-		const added = family.kids.find((k) => !known.has(k.id))?.id ?? null
 		if (device.kid !== null) return settle({ ...device, family })
-		yield* activate({ ...device, family }, added, false)
+		yield* activate({ ...device, family }, addedKid, false)
 		// The first child is added to start teaching them: their day comes next.
 		yield* Effect.sync(() => {
 			location.hash = "#/"
@@ -518,16 +525,29 @@ export const giveAside = (id: string) =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
 		const device = yield* signedIn
-		const aside = asideFor(device.person)
-		if (aside === null) return
+		yield* stillOurs
+		if (!device.family.kids.some((k) => k.id === id))
+			return yield* new Refused({ message: "That child is no longer on this account." })
+		const aside = yield* Effect.try({
+			try: () => reserveAside(device.person, id),
+			catch: () =>
+				new Refused({
+					message: "This device could not save your choice. Free some storage and try again.",
+				}),
+		})
+		if (aside === null)
+			return yield* new Refused({
+				message: "The saved work changed in another tab. Reload this page.",
+			})
 		// The server joins each part with what it has, so trying again after a failure adds nothing twice.
 		for (const [key, value] of Object.entries(aside.parts))
-			yield* client.putState({
-				params: { kid: id, key: key as StateKey },
-				payload: { value: value as Schema.Json },
-			})
-		dropAside()
+			for (const chunk of uploads(key as StateKey, value))
+				yield* client.putState({
+					params: { kid: id, key: key as StateKey },
+					payload: { value: chunk as Schema.Json },
+				})
 		yield* stillOurs
+		if (asideFor(device.person)?.destination === id) dropAside()
 		settle(yield* signedIn)
 		if (id !== device.kid) return
 		const taken = yield* takeUp(yield* signedIn, () => !elsewhere())

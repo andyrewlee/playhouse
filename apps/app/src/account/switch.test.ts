@@ -12,6 +12,7 @@ afterAll(() => GlobalRegistrator.unregister())
 
 const {
 	accountLayer,
+	addKid,
 	accountNow,
 	catchUp,
 	checkFamily,
@@ -77,6 +78,8 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 		return new Response(null, { status: 204 })
 	}
 	if (pathname === "/api/me") return Response.json({ person: family.person, mcp: "/mcp" })
+	if (pathname === "/api/kids" && request.method === "POST")
+		return Response.json({ ...family, addedKid: "ivy" })
 	if (pathname === "/api/family") return Response.json(family)
 	if (request.method === "DELETE" && pathname.startsWith("/api/kids/")) {
 		const id = pathname.split("/")[3]
@@ -121,6 +124,19 @@ beforeEach(async () => {
 })
 
 describe("changing which kid is taught", () => {
+	test("two first additions on different devices select the child this device added", async () => {
+		localStorage.clear()
+		pretendAccount({
+			_tag: "SignedIn",
+			device: newDevice(family.person, "/mcp", { ...family, kids: [] }),
+		})
+		const result = await run(
+			addKid({ name: "Ivy", level: "g1" }).pipe(Effect.provide(accountLayer)),
+		)
+		expect(result._tag).toBe("Success")
+		expect(holds()).toEqual({ work: "ivy", named: "ivy" })
+		expect(inUse()).toBe("ivy")
+	})
 	test("brings the other kid's work, under their name", async () => {
 		await run(switchKid("ivy").pipe(Effect.provide(accountLayer)))
 		expect(holds()).toEqual({ work: "ivy", named: "ivy" })

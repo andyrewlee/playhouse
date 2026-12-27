@@ -60,6 +60,7 @@ describe("a family", () => {
 			{ name: "Mia", level: "k2", interests: ["dinosaurs"], changes: 0 },
 		])
 		const { id } = added.kids[0]
+		expect(added.addedKid).toBe(id)
 		const changed = await json(`/api/kids/${id}`, "PATCH", { level: "k3", notes: "Shy at first." })
 		expect(changed.kids).toMatchObject([{ name: "Mia", level: "k3", notes: "Shy at first." }])
 		await ask(`/api/kids/${id}/state/settings`, "PUT", { value: { rate: 1 } })
@@ -432,7 +433,9 @@ describe("an agent", () => {
 	test("changes one kid's version and not the other's, and the parent can undo it", async () => {
 		const { json, tool } = await withAgent()
 		await json("/api/kids", "POST", mia)
-		const [first, second] = (await json("/api/kids", "POST", leo)).kids
+		const created = await json("/api/kids", "POST", leo)
+		const [first, second] = created.kids
+		expect(created.addedKid).toBe(second.id)
 		expect((await tool("edit_lesson", { id: LESSON.id, title: "Dino Rhymes" })).text).toContain(
 			"Say which kid",
 		)

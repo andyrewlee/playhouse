@@ -138,9 +138,10 @@ export const familyFetch = (
 						}),
 					),
 				addKid: ({ payload }) =>
-					Effect.andThen(
+					Effect.zipWith(
 						asking(() => store.addKid(payload)),
 						family,
+						(addedKid, roster) => ({ ...roster, addedKid }),
 					),
 				updateKid: ({ params, payload }) =>
 					Effect.andThen(

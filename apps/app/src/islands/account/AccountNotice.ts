@@ -128,28 +128,50 @@ export const AccountNoticeNoDeps = Html.component({
 		const aside = asideFor(account.device.person)
 		const { kids } = account.device.family
 		if (aside === null || kids.length === 0) return h.div.children()
+		const chosen = kids.find((k) => k.id === aside.destination)
+		const pending = aside.destination !== undefined
 		const button = (words: string, message: AccountNoticeMessage) =>
 			Button(h, { size: "sm" }).disabled(model.busy).on("click", message).children(words)
 		return h.div.children(
-			Callout(h, { tone: "info", title: "Whose work is this?", style: styles.notice }, [
-				`${namesOf(thingsIn(aside))}: done on this device before you signed in. Pick a child to put it in their records.`,
-				sx(h.span, undefined, styles.actions)
-					.key("actions")
-					.children(
-						...(model.leaving
-							? [
-									button("Remove it for good", AccountNoticeMessage.ClickedRemove()),
-									button("Keep it", AccountNoticeMessage.ClickedKeep()),
-								]
-							: [
-									...kids.map((kid) =>
-										button(kid.name, AccountNoticeMessage.PickedKid({ kid: kid.id })),
-									),
-									button("Leave it out", AccountNoticeMessage.ClickedLeave()),
-								]),
-					),
-				model.failed !== null && h.span.attr("role", "alert").children(model.failed),
-			]),
+			Callout(
+				h,
+				{
+					tone: "info",
+					title: pending ? "Finish saving work" : "Whose work is this?",
+					style: styles.notice,
+				},
+				[
+					pending
+						? chosen
+							? `You chose ${chosen.name}. Some work may already be saved. Retry for the same child, or remove only the copy waiting on this device.`
+							: "The child you chose is no longer on this account. This work cannot be assigned to another child."
+						: `${namesOf(thingsIn(aside))}: done on this device before you signed in. Pick a child to put it in their records.`,
+					sx(h.span, undefined, styles.actions)
+						.key("actions")
+						.children(
+							...(model.leaving
+								? [
+										button(
+											pending ? "Remove waiting copy" : "Remove it for good",
+											AccountNoticeMessage.ClickedRemove(),
+										),
+										button("Keep it", AccountNoticeMessage.ClickedKeep()),
+									]
+								: [
+										...kids
+											.filter((k) => !pending || k.id === aside.destination)
+											.map((kid) =>
+												button(kid.name, AccountNoticeMessage.PickedKid({ kid: kid.id })),
+											),
+										button(
+											pending ? "Discard waiting copy" : "Leave it out",
+											AccountNoticeMessage.ClickedLeave(),
+										),
+									]),
+						),
+					model.failed !== null && h.span.attr("role", "alert").children(model.failed),
+				],
+			),
 		)
 	},
 })

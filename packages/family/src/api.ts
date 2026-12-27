@@ -234,7 +234,7 @@ export class FamilyGroup extends HttpApiGroup.make("family", { topLevel: true })
 	}),
 	HttpApiEndpoint.post("addKid", "/api/kids", {
 		payload: NewKid,
-		success: Family,
+		success: Schema.Struct({ ...Family.fields, addedKid: Schema.String }),
 		error: Refused,
 	}),
 	HttpApiEndpoint.patch("updateKid", "/api/kids/:kid", {

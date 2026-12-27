@@ -13,6 +13,8 @@ export const ASIDE_KEY = "playhouse-aside-v1"
 export interface Aside {
 	/** Who signed in: nobody else is asked about it. */
 	readonly person: string
+	/** A request may have reached the server even when its reply did not. */
+	readonly destination?: string
 	readonly parts: Readonly<Partial<Record<StateKey, unknown>>>
 }
 
@@ -48,8 +50,22 @@ export const hasWorkHere = (): boolean => Object.keys(workHere()).length > 0
 export const asideFor = (person: string): Aside | null => {
 	const kept = parse(localStorage.getItem(ASIDE_KEY))
 	return isRecord(kept) && kept.person === person && isRecord(kept.parts)
-		? { person, parts: kept.parts }
+		? {
+				person,
+				parts: kept.parts,
+				...(typeof kept.destination === "string" ? { destination: kept.destination } : {}),
+			}
 		: null
+}
+
+/** Remember the parent’s choice before uploading any part, including across reloads. */
+export const reserveAside = (person: string, destination: string): Aside | null => {
+	const aside = asideFor(person)
+	if (!aside || aside.destination === destination) return aside
+	if (aside.destination !== undefined) return null
+	const reserved = { ...aside, destination }
+	localStorage.setItem(ASIDE_KEY, storedText(JSON.stringify(reserved)))
+	return reserved
 }
 
 export const dropAside = (): void => localStorage.removeItem(ASIDE_KEY)

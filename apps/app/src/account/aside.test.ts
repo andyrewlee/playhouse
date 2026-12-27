@@ -29,6 +29,7 @@ const LOG = [
 let kids: ReturnType<typeof kid>[] = []
 let puts: Array<{ path: string; value: unknown }> = []
 let up = true
+let refuseLog = false
 /** How long the server takes over a kid's work. */
 let slow = 0
 
@@ -40,6 +41,7 @@ globalThis.fetch = (async (input: RequestInfo | URL, init?: RequestInit) => {
 	const { pathname } = new URL(request.url)
 	if (!up) return new Response("no", { status: 503 })
 	if (request.method === "PUT") {
+		if (refuseLog && pathname.endsWith("/log")) return new Response(null, { status: 503 })
 		puts.push({ path: pathname, value: ((await request.json()) as { value: unknown }).value })
 		return new Response(null, { status: 204 })
 	}
@@ -84,6 +86,7 @@ beforeEach(() => {
 	kids = [kid("wren", "Wren", "g1"), kid("ivy", "Ivy", "g6")]
 	puts = []
 	up = true
+	refuseLog = false
 	slow = 0
 	localStorage.setItem(STORED.log, JSON.stringify(LOG))
 })
@@ -110,6 +113,29 @@ describe("work done before signing in", () => {
 		await app.unmount()
 	})
 
+	test("a partial import can only be retried for the child the parent chose", async () => {
+		localStorage.setItem(
+			STORED.attempts,
+			JSON.stringify([
+				{ attempt_id: "first", timestamp: "2026-12-24T12:00:00.000Z", skill_id: "g6-m01-l01" },
+			]),
+		)
+		await openAccount()
+		const app = await open()
+		refuseLog = true
+		await press("Ivy")
+		expect(puts.some((p) => p.path.endsWith("/ivy/state/attempts"))).toBe(true)
+		expect(asideFor(ADA)?.destination).toBe("ivy")
+		expect(
+			[...document.querySelectorAll("#main button")].some((b) => b.textContent?.trim() === "Wren"),
+		).toBe(false)
+		expect(document.querySelector("#main")?.textContent).toContain("Some work may already be saved")
+		refuseLog = false
+		await press("Ivy")
+		expect(puts.every((p) => p.path.includes("/ivy/"))).toBe(true)
+		expect(asideFor(ADA)).toBeNull()
+		await app.unmount()
+	})
 	test("can be left out, once it is meant", async () => {
 		await openAccount()
 		const app = await open()

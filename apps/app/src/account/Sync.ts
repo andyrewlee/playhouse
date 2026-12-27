@@ -108,44 +108,80 @@ export const takeUp = (device: Device, still: () => boolean = () => true) =>
 		return { device: { ...device, sent }, changed }
 	})
 
+/** The door accepts 10 MB per request. Attempts are joined by id on the server, so
+ * their expanded history can travel in pieces. Other keys need their complete value. */
+export function uploads(key: StateKey, value: unknown): unknown[] {
+	if (key !== "attempts" || !Array.isArray(value)) return [value]
+	const parts: unknown[][] = []
+	let part: unknown[] = [],
+		bytes = 0
+	const encoder = new TextEncoder()
+	for (const row of value) {
+		const size = encoder.encode(JSON.stringify(row)).length + 1
+		if (part.length && bytes + size > 8_000_000) {
+			parts.push(part)
+			part = []
+			bytes = 0
+		}
+		part.push(row)
+		bytes += size
+	}
+	return [...parts, part]
+}
+
 /**
  * Sends what changed here. Fails with the parts already sent kept, so nothing is sent twice. A part the
  * server won't take fails it too, but only once the parts after it have been sent.
  */
-export const send = (device: Device, keep: (device: Device) => void) =>
+export const send = (
+	device: Device,
+	keep: (device: Device) => void,
+	stillHere: () => boolean = () => true,
+) =>
 	Effect.gen(function* () {
 		const client = yield* FamilyClient
-		if (device.kid === null) return device
+		if (device.kid === null || !stillHere()) return device
 		const { kid } = device
 		let now = device
 		const refused: Refused[] = []
 		/** Whether the server has the part now. */
 		const put = (key: StateKey, raw: string, replace: boolean) =>
 			Effect.gen(function* () {
+				if (!stillHere()) return false
 				const value = parse(raw)
 				if (value === undefined) return true
-				const no = yield* client
-					.putState({
-						params: { kid, key },
-						payload: {
-							value: value as Schema.Json,
-							...(replace ? { replace: true as const } : {}),
-						},
-					})
-					.pipe(
-						Effect.as(undefined),
-						Effect.catchTag("Refused", (error) => Effect.succeed(error)),
-					)
-				if (no !== undefined) {
-					refused.push(no)
-					return false
+				// Mark the whole snapshot sent only after the final batch succeeds.
+				for (const chunk of uploads(key, value)) {
+					if (!stillHere()) return false
+					const no = yield* client
+						.putState({
+							params: { kid, key },
+							payload: {
+								value: chunk as Schema.Json,
+								...(replace ? { replace: true as const } : {}),
+							},
+						})
+						.pipe(
+							Effect.as(undefined),
+							Effect.catchTag("Refused", (error) => Effect.succeed(error)),
+						)
+					// The device may have switched children while the request was pending.
+					if (!stillHere()) return false
+					if (no !== undefined) {
+						refused.push(no)
+						return false
+					}
 				}
 				now = { ...now, sent: { ...now.sent, [key]: fingerprint(raw) } }
 				keep(now)
 				return true
 			})
-		for (const key of cleared())
-			if (yield* put(key, localStorage.getItem(STORED[key]) ?? "{}", true)) clearedIsSent(key)
+		for (const key of cleared()) {
+			if (!stillHere()) return now
+			const sent = yield* put(key, localStorage.getItem(STORED[key]) ?? "{}", true)
+			if (!stillHere()) return now
+			if (sent) clearedIsSent(key)
+		}
 		// what was cleared here and not taken there yet must not be joined with what is there
 		const waiting = cleared() as readonly string[]
 		for (const [key, raw] of unsent(now)) if (!waiting.includes(key)) yield* put(key, raw, false)

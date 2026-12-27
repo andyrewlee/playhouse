@@ -25,8 +25,9 @@ const {
 	STORED,
 	unsent,
 } = await import("./Device")
+const { cleared } = await import("../engine/cleared")
 const { clearDone } = await import("../engine/settings")
-const { mergeAttempts, send, takeUp, version } = await import("./Sync")
+const { mergeAttempts, send, takeUp, uploads, version } = await import("./Sync")
 
 const MIA: Kid = { id: "kid1", name: "Mia", level: "k2", interests: [], notes: "", changes: 0 }
 const device = {
@@ -92,6 +93,19 @@ beforeEach(() => {
 })
 
 describe("a kid's work", () => {
+	test("large histories stay below the door limit including multi-byte notes", () => {
+		const rows = Array.from({ length: 11000 }, (_, i) => ({
+			...row(String(i), 1),
+			note: "語".repeat(300),
+		}))
+		const batches = uploads("attempts", rows)
+		expect(batches.length).toBeGreaterThan(1)
+		for (const value of batches)
+			expect(new TextEncoder().encode(JSON.stringify({ value })).length).toBeLessThan(10_000_000)
+		expect(batches.flat().every((r, i) => r === rows[i])).toBe(true)
+		expect(batches.flat()).toHaveLength(rows.length)
+		expect(uploads("log", rows)).toHaveLength(1)
+	})
 	test("long records reopen offline and sync again without sending compressed text", async () => {
 		const { loadProgress, saveProgress, emptyProgress } = await import("../engine/progress")
 		const { loadLog, toggleLog } = await import("../engine/log")
@@ -225,6 +239,28 @@ describe("a kid's work", () => {
 		expect(unsent(laptopNow).filter(([key]) => key !== "settings")).toEqual([])
 	})
 
+	test("a delayed clear cannot acknowledge or send another child's work", async () => {
+		clearDone()
+		let here = true
+		await run(
+			send(
+				device,
+				() => {
+					here = false
+					localStorage.clear()
+					clearDone()
+					localStorage.setItem(
+						STORED.played,
+						JSON.stringify({ other: { times: 2, last: "2026-12-08" } }),
+					)
+				},
+				() => here,
+			),
+		)
+		expect(cleared()).toContain("done")
+		expect(puts).toEqual(["done"])
+		expect(kept.played).toBeUndefined()
+	})
 	test("a list cleared here is cleared everywhere, and stays so", async () => {
 		kept = { done: { "k2/1/1/0": 3 } }
 		let { device: now } = await run(takeUp(device))
