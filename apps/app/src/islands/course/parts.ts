@@ -30,7 +30,7 @@ import { LOOKS_HEADING } from "../../parent/quickLooks"
 import { SLOW_MATH_HEADING, SLOW_READING_HEADING } from "../../parent/slowReading"
 import { sx } from "../sx"
 import { Markdown } from "../shared/Markdown"
-import { answerRuns } from "../../parent/steps"
+import { answerRuns, practiceKey } from "../../parent/steps"
 import { CheckGuide, CodeChip } from "../shared/TeachersEdition"
 
 export const enc = encodeURIComponent
@@ -290,6 +290,21 @@ export const sectionId = (heading: string): string | undefined => {
 	return heading === "Learn it yourself first" ? "learn" : undefined
 }
 
+function SectionBody<M>(h: Html.H<M>, text: string, level: number) {
+	const key = practiceKey(text)
+	if (!key) return Markdown(h, answerRuns(text), level)
+	return h.div.children(
+		Markdown(h, answerRuns(key.questions), level),
+		sx(h.details, undefined, styles.section)
+			.key("answers")
+			.children(
+				sx(h.summary, undefined, styles.summary).children("Check answers"),
+				Markdown(h, answerRuns(key.answers), level),
+			),
+		key.after ? Markdown(h, answerRuns(key.after), level) : null,
+	)
+}
+
 export const Sections = <M>(
 	h: Html.H<M>,
 	sections: ReadonlyArray<{ heading: string; markdown: string }>,
@@ -305,7 +320,7 @@ export const Sections = <M>(
 						.attrs({ id: sectionId(s.heading), open: open || i === 0 ? "" : undefined })
 						.children(
 							sx(h.summary, undefined, styles.summary).children(s.heading),
-							Markdown(h, answerRuns(fillText(s.markdown, name)), level),
+							SectionBody(h, fillText(s.markdown, name), level),
 						),
 				),
 			)

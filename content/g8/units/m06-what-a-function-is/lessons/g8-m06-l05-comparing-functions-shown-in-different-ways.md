@@ -2,33 +2,33 @@
 
 ## Purpose
 
-Your child will compare two functions shown in different ways, such as an equation against a table or a graph against a sentence. Your child will find each one's rate of change and initial value, decide which grows or shrinks faster and which starts higher, and work out which is greater for a given input.
+Compare functions shown in words, equations, tables and graphs. Find each line’s starting value and rate of change. Decide which output is greater at a given input.
 
 ## Why it matters
 
-Real choices rarely come in matching forms: one phone company prints a price list, another shows a graph, a third writes a sentence. Choosing well means pulling out the two numbers that matter, where each starts and how fast it changes, and putting them side by side. This lesson pulls the whole unit together, and the next unit builds such functions from scratch.
+One phone company lists prices. Another shows a graph. Can the plan that starts cheaper end up costing more?
 
 ## Prep
 
 Allow 4 minutes with printed cards. Allow 12 with handwritten cards.
 
 - [Print and cut cards](/printables/g8/printables/lessons/g8-m06-l05-cards-to-cut.pdf) or handwrite them.
-- In a hallway or along a wall, stick 21 sticky notes on the floor in a line, a short step apart (about 30 cm), numbered 0 to 20. The line is about 6 meters long. The race uses only 0 to 16, so stop there if you run out of room. Or put them along a table and race two coins.
+- Label 17 paper squares from 0 to 16. Set them a step apart on the floor or race two coins across them on a table.
 - Write Plan A on a card: "$25 a month plus $5 for each gigabyte of data". On grid paper, draw Plan B as a straight line through (0, 40) and (4, 52), with gigabytes across (0 to 12) and dollars up (0 to 90).
 - On cards: Function A, y = 4x + 3; Function B, the table x 0, 2, 5 and y 1, 11, 26; "Tank A starts with 300 liters and loses 12 liters each minute"; "Tank B: y = 260 − 8x, liters after x minutes".
-- Colored pencils in two colors, a ruler, paper, a pencil and a calculator.
+- Two colored pencils, ruler, paper, pencil and calculator.
 
 ## Questions to ask
 
-- **Warm-up:** "Here are two phone plans, one in words and one as a graph. What do you notice? What do you wonder?"
-- **Ask, don't tell:** "In the race, who had the head start and who was faster? Who wins in the end?" "Where is the start in a table that doesn't begin at x = 0?" "Which is greater, a rate of −8 or a rate of −12? Which tank empties faster? Why aren't those the same answer?" Then play the skeptic: "Plan A has the lower monthly fee, so it's always the cheaper plan. Is that right?"
-- **If your child is stuck:** Fill in a "start" and "rate" chart, one column per function, before answering anything. For a catch-up question, go back to the sticky notes: "How far behind? How much do you gain each clap?"
-- **When they get it right:** "At what input are the two plans equal? Show me two ways." "Make up two functions, shown differently, where the lower one catches up at exactly x = 4."
-- **Come back to it:** Two days later, ask "Which grows faster: y = 7x + 1, or a line through (0, 0) and (3, 24)?" (The line: 8 per step against 7.) Next week, with two real prices, ask "Which is cheaper for a small amount? For a large amount? Where do they switch?"
+- **Warm-up:** "One phone plan is in words, one in a graph. What do you notice? What do you wonder?"
+- **Ask, don't tell:** "Who starts ahead? Who moves faster?" "How can you find the start if the table leaves out x = 0?" "Which rate is greater, −8 or −12? Which tank drains faster? Why?" "Plan A starts cheaper. Will it stay cheaper? How do you know?"
+- **If your child is stuck:** Make two columns. Write each start and rate. Ask, "How far behind? How much do you gain each clap?"
+- **When they get it right:** "Where are the plans equal? Show me two ways. Can you invent two lines that meet at x = 4?"
+- **Come back to it:** In two days ask, "Which grows faster, y = 7x + 1 or a line through (0, 0) and (3, 24)?" (The line, 8 per step.) Next week compare two prices.
 
 ## Day 1: Teach
 
-**Only half an hour?** Run the race in Step 2 when everybody is about. Anybody can be the one with the head start. Then do Steps 1, 3, 4 and 5 in the quiet.
+**Only half an hour?** Use coins for the race. Stop after Step 4 and start tomorrow with the tanks.
 
 ### Step 1. Hook: notice and wonder about two plans (4 min)
 
@@ -46,7 +46,7 @@ Allow 4 minutes with printed cards. Allow 12 with handwritten cards.
 
 **Your child:** "After 3 claps you were on 9 and I was on 6. I caught you at clap 6, on note 12." For the last question, many say "no". Ask "How far behind did you start? How much did you gain each clap?" Then: "6 behind, gaining 1 each clap, so 6 claps."
 
-**Tip:** That's the whole lesson in one hallway: a head start (bigger b) against more speed (bigger m). The bigger rate always catches up.
+**Tip:** With constant speeds, the faster racer catches up if the race lasts long enough. End at clap 5 instead. Who wins? (You, 11 to 10.)
 
 ### Step 3. Chart: start and rate from any form (8 min)
 
@@ -70,7 +70,7 @@ Allow 4 minutes with printed cards. Allow 12 with handwritten cards.
 
 **Say:** "Where do they cost the same? Use the race idea."
 
-**Your child:** "A starts $15 cheaper, but B gains $2 every gigabyte. 15 ÷ 2 = 7.5 gigabytes. Both cost $62.50 there." Have your child draw Plan A on the same grid in the second color: the lines cross at (7.5, 62.5).
+**Your child:** "A starts $15 cheaper. Each gigabyte adds $2 more to A than to B. They tie after 15 ÷ 2 = 7.5 gigabytes, at $62.50." Draw A in the second color. Check the crossing at (7.5, 62.5).
 
 ### Step 5. Flip: when both go down (8 min)
 
@@ -86,7 +86,7 @@ Allow 4 minutes with printed cards. Allow 12 with handwritten cards.
 
 ## Day 2: Practice
 
-Your child works the printed page, writing the start and the rate of both functions in the work space before answering each pair.
+Use the worksheet or write your answers on scrap paper. Assume constant rates except in item 10. There, compare outputs directly.
 
 1. A: y = 2x + 9. B: a line through (0, 1) and (2, 9). Which has the greater rate of change? The greater initial value?
 2. A: the table x 0, 1, 2, 3 and y 5, 8, 11, 14. B: y = 3x + 2. Compare the rates and the initial values.
@@ -105,9 +105,9 @@ In the app game (about 9 minutes), a start and rate chart on scrap paper turns e
 
 ## If your child needs more support
 
-- Before every comparison, fill in the "start" and "rate" chart with one column for each function.
-- Turn every function into an equation y = mx + b first, then compare the equations.
-- Replay the hallway race with new numbers (a 4-note head start at 1 a clap against 3 a clap) until "behind by, gaining by" feels natural.
+- For each line, mark the output at x = 0. Find the rate by dividing the change in y by the change in x.
+- Write each line as y = mx + b. For item 10, y = x² has no constant rate. Square each input instead.
+- Race again. Start 4 ahead and move 1 per clap against 3. (Tie after 2 claps.)
 
 ## If your child is ready for more
 
@@ -150,21 +150,21 @@ Write the program on a card: "input gb. set costA to 25 + 5 × gb. set costB to 
 
 **You need:** 16 index cards and a marker
 
-Write these 16 functions, four in each form. The numbers in brackets are the rate and the start; they are for checking, not for the cards.
+Write four cards per form. Keep the final pair (rate, start) off each card as your key.
 
 - Equations: y = 3x + 7 (3, 7), y = −2x + 20 (−2, 20), y = x + 15 (1, 15), y = 5x − 4 (5, −4)
 - Tables: x 0, 2, 4 and y 1, 9, 17 (4, 1); x 0, 1, 2 and y 18, 17, 16 (−1, 18); x 0, 3, 6 and y 2, 20, 38 (6, 2); x 0, 2, 4 and y 9, 14, 19 (2.5, 9)
 - Two points on a line: (1, 6) and (3, 10) (2, 4); (1, 10) and (3, 7) (−1.5, 11.5); (2, 7) and (4, 18) (5.5, −4); (2, 9) and (6, 11) (0.5, 8)
 - Words: "starts at 12 and drops 4 each step" (−4, 12), "starts at 0 and goes up 7 each step" (7, 0), "starts at 25 and drops 3 each step" (−3, 25), "starts at 6 and goes up 1.5 each step" (1.5, 6)
 
-Shuffle and deal them out evenly. Each round, both players flip a card, and the caller names a category: "greater rate", "greater start" or "greater at x = 5". The player whose function wins the category takes both cards, but only if they say both numbers out loud. If the two are equal, the caller names another category. Take turns being the caller. The caller's choice is the category: look at your own card first and pick the one it is most likely to win. Most cards at the end wins.
+Deal eight each. Take turns calling. Look at your own top card and choose greater rate, greater start or greater value at x = 5. Reveal both cards. Compare aloud and check together. On a tie choose a different category. Set the pair aside for the winner. After eight rounds, the player with more pairs wins. Four each is a draw.
 
 ### Price Plan Hunt (10 min)
 
-**You need:** paper, a pencil and two real price plans
+**You need:** paper and a pencil
 
-Your child finds two ways your family could pay for the same thing: a bus pass against paying per ride, a pool's season pass against a day fee, a delivery membership against a fee each time. They write one plan as an equation and show the other as a table or graph, find each one's start and rate, and work out where the two cost the same. Then they write a one-line recommendation for the family: "If we go more than ___ times, choose ___."
+Compare a $24 pool pass with $3 per swim, or use local prices. Write one equation and draw the other graph. When do costs match? Which would you buy? (Eight swims cost $24 either way. For nine or more, buy the pass.)
 
 ## Connect to life
 
-Every family weighs functions against each other: two gyms, two phone plans, an hourly wage against a signing bonus. When two choices come up, ask your child "Which one has the head start? Which one is faster? Where do they switch?"
+At the next sale, ask whether buying a membership would save enough to cover its fee.

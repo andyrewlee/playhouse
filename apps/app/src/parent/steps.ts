@@ -39,3 +39,18 @@ export function answerRuns(markdown: string): string {
 		})
 		.join("\n")
 }
+
+/** A practice key is one paragraph, sometimes a numbered list below its label.
+ * Leave follow-up activities and teaching notes outside the disclosure. */
+export function practiceKey(text: string) {
+	const label = /^\*\*Answer key:\*\*/m.exec(text)
+	if (!label) return null
+	const tail = text.slice(label.index + label[0].length).trimStart()
+	if (!tail || tail.startsWith("**")) return null
+	const end = tail.search(/\n[ \t]*\n/)
+	return {
+		questions: text.slice(0, label.index).trimEnd(),
+		answers: end < 0 ? tail : tail.slice(0, end),
+		after: end < 0 ? "" : tail.slice(end).trimStart(),
+	}
+}

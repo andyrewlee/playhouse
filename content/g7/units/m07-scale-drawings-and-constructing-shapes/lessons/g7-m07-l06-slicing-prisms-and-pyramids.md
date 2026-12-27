@@ -2,20 +2,20 @@
 
 ## Purpose
 
-Your child will predict, then check by slicing clay, the flat shapes made when a box (a right rectangular prism) or a pyramid with a rectangle base (a right rectangular pyramid) is cut straight through. A slice parallel to a face of a box matches that face; slanted slices can be triangles, rectangles, pentagons or hexagons; a pyramid sliced parallel to its base gives a smaller scaled copy of the base; and straight-down slices of a pyramid give triangles or trapezoids (four sides, with one pair parallel). Your child will explain why a slice can never have more sides than the solid has faces.
+Predict the shape and size of a flat slice through a box or pyramid. Cut clay to check.
 
 ## Why it matters
 
-A CT scan shows a body as a stack of slices, a 3D printer builds an object one slice at a time, and a geologist reads rock layers in a road cut. Holding a solid in your mind and turning it leads to the volume and surface area work of the next unit and to high school geometry. It also ties back to the start of this unit: a pyramid sliced parallel to its base gives a scaled copy of the base.
+A slice of a box can be a triangle. Sketching the cut before making it helps your child see how a flat picture can show the inside of a solid.
 
 ## Prep
 
 About 15 minutes.
 
 - [Print and cut cards](/printables/g7/printables/lessons/g7-m07-l06-cards-to-cut.pdf) or handwrite them.
-- Have a block of cheese, a stick of butter or a kitchen sponge, and a knife for you to use in Step 1.
-- Shape modeling clay into a block about 8 cm long, 5 cm wide and 3 cm tall. Make two more, or plan to squish and reshape between cuts.
-- Shape a pyramid with a square base about 6 cm on each side and a top point about 6 cm above the middle of the base: roll a thick lump, set it down and press four sides flat toward a point. Make a second one if you have enough clay.
+- Use clay and floss for the demonstration. Save any food for the optional kitchen activity.
+- Make an 8 cm by 5 cm by 3 cm clay block. Rebuild each solid between cuts.
+- Press four sides of a clay lump toward a point 6 cm above the center of a 6 cm square base.
 - Roll a lump of clay into a can shape (a cylinder) about 4 cm across and 6 cm tall, and make a cone about 4 cm across and 6 cm tall.
 - Cut a piece of dental floss about 30 cm long, or have a plastic knife.
 - Write on index cards: "Triangle", "Square", "Rectangle", "Trapezoid", "Parallelogram", "Pentagon", "Hexagon", "Circle", "Octagon".
@@ -23,17 +23,17 @@ About 15 minutes.
 
 ## Questions to ask
 
-- **Warm-up:** "I'm going to cut a corner off this block of cheese. What do you notice about the cut face? What do you wonder?"
-- **Ask, don't tell:** "If I slice this clay block flat, parallel to the table, what shape will the cut face be? How big?" "How many faces does your cut pass through? What does that tell you about the slice?" "What will happen if I slice the pyramid parallel to the base halfway up? Bigger or smaller than the base? How much smaller?" "What is the most sides a slice of a box could have? Why?" Then play the skeptic: "What would you say to someone who thinks a slice of a box can be a circle if you cut it just right?"
-- **If your child is stuck:** Before each cut, have your child trace the cut path on the clay with a toothpick or a fingernail and count the faces the line crosses. Ask "How many faces does the knife go through? That's how many sides the slice has."
+- **Warm-up:** "What will happen if I slice off just one corner of this block? Sketch your prediction."
+- **Ask, don't tell:** "How many faces does the cut cross? What does that tell you?" "How wide is a horizontal slice halfway up the pyramid? How do you know?" "Could a cut through a box ever make a circle? Why?"
+- **If your child is stuck:** Trace a cut on the clay with a fingernail. Count the straight segments around the slice.
 - **When they get it right:** "Convince me with a sketch before we cut." "Describe a cut that would make a trapezoid from the box." "Can a slice of a pyramid be a pentagon? A hexagon? Why or why not?"
-- **Come back to it:** Two days later, ask "A loaf of bread is a box shape. When you slice it for toast, what shape is each slice? Why?" (A rectangle the same as the end of the loaf, because the cuts are parallel to the end.) Next week, ask "A square pyramid is sliced parallel to its base one quarter of the way down from the top. How does the slice compare with the base?" (A square with sides 1/4 as long as the base's sides.)
+- **Come back to it:** Tomorrow predict a cut parallel to the end of a loaf. (Same rectangle for a box-shaped loaf.) Next week slice the pyramid parallel to its base a quarter of the way down from the tip. (Square, sides a quarter as long.)
 
 ## Day 1: Teach
 
-### Step 1. Notice: the cheese with a corner cut off (4 min)
+### Step 1. Notice: a missing corner (4 min)
 
-**Do:** Hold up the block of cheese (or butter, or sponge). With the knife, slice off one corner, cutting through the three faces that meet there. Lay the cut piece face down so your child sees the cut face.
+**Do:** Show the clay block. After a prediction, pull taut floss across one corner through the three adjacent faces. Turn the new face toward your child.
 
 **Say:** "What do you notice? What do you wonder?"
 
@@ -47,21 +47,21 @@ About 15 minutes.
 
 **Your child:** "A rectangle, the same size as the bottom: 8 cm by 5 cm." Some children sketch a smaller rectangle, thinking a slice must be smaller than the solid. Cut and let them measure.
 
-**Do:** Pull the floss tight and cut. Then have your child predict and cut a slice parallel to the 5 cm by 3 cm end, and one parallel to the long side.
+**Do:** Cut with taut floss. Reshape before each new cut. Predict and cut a slice parallel to the 5 cm by 3 cm end, and one parallel to the long side.
 
 **Your child:** "5 by 3, and 8 by 3. A slice parallel to a face is the same shape and size as that face." Write it down.
 
 ### Step 3. Count faces: slanted slices of a box (9 min)
 
-**Do:** Reshape a block. Your child cuts off one corner, as you did with the cheese.
+**Do:** Reshape the block. Let your child choose a corner and slice it off.
 
 **Say:** "Why three sides?"
 
 **Your child:** "The cut went through three faces, and each face made one side of the slice."
 
-**Say:** "Now slice from the top edge on one side down to the bottom edge on the other side. Predict first."
+**Say:** "Rebuild the block. Slice from a long top edge to the opposite long bottom edge. Predict first."
 
-**Your child:** "It goes through four faces, so four sides. A rectangle, longer than the end because it's slanted." They cut to check.
+**Your child:** "A rectangle." Measure the two 8 cm edges and the sloping sides, each a little longer than 5 cm.
 
 **Say:** "What is the most sides a slice of a box could have?"
 
@@ -75,11 +75,11 @@ About 15 minutes.
 
 **Your child:** "A square, smaller than the base." Cut halfway up and measure: "About 3 cm on each side, half of the base. It's a scaled copy with a scale factor of 1/2."
 
-**Say:** "Now slice the other pyramid straight down through the top point, parallel to one edge of the base."
+**Say:** "Rebuild the pyramid. Slice straight down through the tip, parallel to a base edge."
 
 **Your child:** "A triangle, with its bottom on the base and its top at the point."
 
-**Say:** "What if a straight-down cut misses the top point?"
+**Say:** "What if we shift that vertical cut sideways, still parallel to the same base edge, so it misses the tip?"
 
 **Your child:** Predicts, then cuts. "Wide at the bottom, flat at the top: a trapezoid."
 
@@ -87,9 +87,9 @@ About 15 minutes.
 
 **Do:** Spread out the shape cards. Make three columns on paper: "Box", "Square pyramid" and "Neither".
 
-**Say:** "Put each card in every column where it could go."
+**Say:** "Write each shape under every solid that can make it. Count a square as a rectangle and a parallelogram too."
 
-**Your child:** "A box: triangle, square, rectangle, trapezoid, parallelogram, pentagon, hexagon. A square pyramid: triangle, square, trapezoid, and even a pentagon. Neither: circle and octagon." If they put "Rectangle" under the pyramid too, because a square is a rectangle, they're right. If they ask how a box with no square face can give a square, tilt a cut that keeps the 5 cm edge until the slanted side is 5 cm too.
+**Your child:** Both can make a triangle, square, rectangle, parallelogram, trapezoid or pentagon. Only the box can make a hexagon. Neither can make a circle or octagon. For a square in the box, span the 5 cm width, rising 3 cm over a 4 cm run.
 
 **Say:** "Why can't a careful cut make a circle?"
 
@@ -103,7 +103,7 @@ About 15 minutes.
 
 ## Day 2: Practice
 
-Your child works the printed page: draw each cut as a dashed line on the picture or a quick sketch, then name the slice and give its size when the problem asks. Keep a lump of clay nearby to test any slice they aren't sure about.
+Use the worksheet or sketch each solid. Draw a dashed cut, name the slice and give any requested sizes. Check with clay.
 
 1. A kitchen sponge 10 cm by 6 cm by 4 cm is sliced parallel to its 10 cm by 6 cm bottom. What is the slice?
 2. The same sponge is sliced parallel to its 6 cm by 4 cm end. What is the slice?
@@ -177,4 +177,4 @@ Your child picks a food and a cut, sketches the predicted cut face with its roug
 
 ## Connect to life
 
-Before cutting bread, cheese or a layer cake, ask your child "What shape will the cut face be?" When you see a CT scan, tree rings or a halved fruit, talk about how a slice shows what's inside.
+Before slicing a loaf, ask "Which way would you cut to get a larger slice?"

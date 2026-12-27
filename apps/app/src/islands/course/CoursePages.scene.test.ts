@@ -12,6 +12,7 @@ import { Locator } from "effect/ui/testing"
 import { COURSE, courseLesson, courseLevel, courseUnit } from "../../course/data"
 import { parentAttempt, type Attempt } from "../../engine/mastery"
 import type { Played as PlayedLog } from "../../engine/played"
+import { practiceKey } from "../../parent/steps"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
 import { Attempts, Log, Played, Settings, Warmups } from "../atoms"
 import { LessonPageNoDeps, LogOffScreen } from "./LessonPage"
@@ -222,6 +223,32 @@ describe("Lesson page view (HtmlScene)", () => {
 			}),
 		)
 	})
+
+	test("practice keys keep the questions and follow-up activities outside the answers", () => {
+		let count = 0
+		for (const lesson of COURSE.lessons.values()) {
+			for (const { markdown } of lesson.teacherEdition) {
+				if (!markdown.includes("**Answer key:**")) continue
+				const key = practiceKey(markdown)!
+				expect(key.questions.length).toBeGreaterThan(0)
+				expect(key.answers.length).toBeGreaterThan(0)
+				expect(key.after).not.toMatch(/^\d+\. /)
+				expect(
+					[key.questions, key.answers, key.after].join(" ").replace(/\s+/g, " ").trim(),
+				).toEqual(markdown.replace("**Answer key:**", "").replace(/\s+/g, " ").trim())
+				count++
+			}
+		}
+		expect(count).toBeGreaterThan(1200)
+	})
+	test("practice has a separate answer key on the lesson page", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* scene("g8-r01-l02")
+				s.expect(Locator.text("Check answers")).toExist()
+				expect(Locator.textOf(s.root)).toContain("The real thing, last")
+			}),
+		))
 
 	test("the header, the questions, the screen part and the teacher's edition", () =>
 		run(
