@@ -17,6 +17,7 @@
  * event the app shell turns into a navigation, shell/App.ts).
  */
 import * as stylex from "@stylexjs/stylex"
+import { mathNow } from "../../parent/mathpast"
 import {
 	againKey,
 	againNotes,
@@ -79,6 +80,7 @@ import {
 	touchedBefore,
 	type Family,
 	type SchoolDay,
+	minuteReadLevel,
 } from "../../parent/year"
 import { levelForAge, setupAges } from "../../parent/placement"
 import {
@@ -394,7 +396,10 @@ export const TodayPageNoDeps = Html.component({
 		const slow = SlowNotes(
 			h,
 			h.reads.progress,
-			{ reading: setup.subjects?.english ?? level, math: setup.subjects?.math ?? level },
+			{
+				reading: minuteReadLevel(family, today),
+				math: setup.catchUp?.math ? mathNow(family, today).level : (setup.subjects?.math ?? level),
+			},
 			(look) => TodayPageMessage.MarkedLook({ look: look.id, status: "emerging" }),
 		).filter((n) => n !== null)
 		const looks =

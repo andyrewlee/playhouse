@@ -6,6 +6,7 @@
 import {
 	doneKeys,
 	LEVEL_NAMES,
+	nextSteps,
 	unitWeeks,
 	weekReached,
 	weeksLeft,
@@ -134,7 +135,7 @@ export const YearPage = Html.component({
 		const reached = gradeReached({ settings, attempts, played, log }, track.id, h.props.today)
 		const far = weeksToReach({ settings, attempts, played, log }, track.id, h.props.today) > 52
 		const units = unitWeeks(track, done)
-		const here = units.find((u) => u.done < u.steps)?.unitId
+		const here = nextSteps(track, done, 1, from)[0]?.unitId
 		return sx(h.div, undefined, ps.page).children(
 			PageHeader(h, {
 				title: "The year",

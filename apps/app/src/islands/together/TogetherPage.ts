@@ -9,6 +9,7 @@ import {
 	ideaWeek,
 	LEVEL_IDS,
 	LEVEL_NAMES,
+	nextSteps,
 	unitWeeks,
 	type Book,
 	type Idea,
@@ -31,7 +32,7 @@ import { fillText } from "../../course/personalize"
 import { loadTogether } from "../../course/together"
 import { addDays } from "../../engine/mastery"
 import type { Settings as SettingsValue } from "../../engine/settings"
-import { levelTracks, touchedBefore } from "../../parent/year"
+import { levelTracks, startsOf, touchedBefore } from "../../parent/year"
 import { Attempts, Log, Played, Settings } from "../atoms"
 import { ReadTogether } from "../weekly/ReadTogether"
 import { TimerNote } from "../shared/TimerNote"
@@ -214,10 +215,16 @@ export const TogetherPageNoDeps = Html.component({
 				.children(label)
 
 		// The units the child is in now come first, then the rest in the year's order.
+		const starts = startsOf({ settings, attempts, played, log }, tracks)
+		const currentUnits = new Set(tracks.map((t) => nextSteps(t, done, 1, starts[t.id])[0]?.unitId))
 		const order = new Map(
 			tracks.flatMap((t) =>
 				unitWeeks(t, done).map(
-					(u, i) => [u.unitId, u.done >= u.steps ? 1000 + i : u.from] as const,
+					(u, i) =>
+						[
+							u.unitId,
+							currentUnits.has(u.unitId) ? 0 : u.done >= u.steps ? 1000 + i : u.from,
+						] as const,
 				),
 			),
 		)

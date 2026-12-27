@@ -23,6 +23,7 @@ import {
 } from "../../account/Account"
 import { wordsFor } from "../../account/Client"
 import { ps } from "../../components/parentStyles"
+import { FAMILY } from "../../course/family"
 import { COURSE } from "../../course/data"
 import { everyone, linesOf, orderOf, type KidDay, type Line } from "../../parent/everyone"
 import { duration, schoolDay } from "../../parent/year"
@@ -338,7 +339,7 @@ function dayInUse(
 		name,
 		level,
 		off: daysOffOf(settings)[today],
-		lines: linesOf(level, plan.blocks, titleIn(COURSE, name)),
+		lines: linesOf(level, plan.blocks, titleIn(COURSE, name), log, today, FAMILY),
 	}
 }
 

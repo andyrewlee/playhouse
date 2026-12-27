@@ -1114,12 +1114,15 @@ export function planDay(input: PlanInput): DayPlan {
 	const now = new Set(log.filter((e) => e.day === today).map((e) => e.key))
 	const math = tracks.find((t) => t.id === "math")
 	const facts = pastLesson(math, before, FACTS_BEGIN, input.starts?.math)
-	// Families who school four days a week miss the same weekday every week. What is for that day comes on the
-	// next one, once. A week with less than three days in it is never made up.
-	const missed = (days: number, kind: string) => {
+	// Count a full seven days for attendance, but let a weekly habit recur on the same weekday.
+	const missed = (days: number, kind: string, minimum = 3) => {
 		const start = daysBefore(today, days)
 		const past = log.filter((e) => e.day < today && e.day >= start)
-		return new Set(past.map((e) => e.day)).size >= 3 && !past.some((e) => habitKind(e.key) === kind)
+		const since = daysBefore(today, 6)
+		return (
+			new Set(past.map((e) => e.day)).size >= minimum &&
+			!past.some((e) => e.day >= since && habitKind(e.key) === kind)
+		)
 	}
 	// A family may always be away on the same weekday. Count teaching days in
 	// these tracks, so a subject does not fall behind for a whole year.
@@ -1195,7 +1198,7 @@ export function planDay(input: PlanInput): DayPlan {
 	const inGrade = !catching || !mathNow || levelOfId(mathNow.unitId) === level
 	const mixLevel = catching ? level : (input.math ?? level)
 	const mixDay =
-		inGrade && hasMix(mixLevel) && (weekday === 4 || (weekday === 0 && missed(6, "mix")))
+		inGrade && hasMix(mixLevel) && (weekday === 4 || (weekday <= 2 && missed(7, "mix")))
 	const mathPlan = selections.find((s) => s.track === math)
 	const mix =
 		mixDay && mathPlan
@@ -1203,8 +1206,16 @@ export function planDay(input: PlanInput): DayPlan {
 			: "wait"
 	const weekly = habitsOf(level, weekday, input.english, mixLevel, facts, {
 		mix: mix !== "wait",
-		book: weekday === 3 || (weekday === 4 && missed(4, "book")),
-		words: !tracks.some((t) => t.id === "phonics" && t.catchUp),
+		book:
+			weekday === 3 ||
+			(weekday === 4 && missed(4, "book", 2)) ||
+			(weekday === 2 && missed(7, "book")),
+		words: !tracks.some(
+			(t) =>
+				t.id === "phonics" &&
+				t.catchUp &&
+				nextSteps(t, before, 1, input.starts?.phonics).length > 0,
+		),
 	})
 	const lessons = selections.flatMap(({ track, trackLevel, steps }): Block[] => {
 		if (steps.length > 0)

@@ -57,9 +57,11 @@ export function kidDay(
 		const other = course.levels.get(chosen[s] ?? "")
 		if (other) apart[s] = other
 	}
+	const log = cleanLog(state.log)
 	const child = {
-		...childOf(kid.level, { ...state, log: cleanLog(state.log) }, dayOf),
+		...childOf(kid.level, { ...state, log }, dayOf),
 		apart,
+		levels: course.course.levels,
 	}
 	const { plan } = schoolDayOf(level, child, today)
 	return {
@@ -67,7 +69,14 @@ export function kidDay(
 		name,
 		level: kid.level,
 		off: child.off?.[today],
-		lines: linesOf(kid.level, plan.blocks, titleIn(course, name)),
+		lines: linesOf(
+			kid.level,
+			plan.blocks,
+			titleIn(course, name),
+			log,
+			today,
+			read.ok ? read.edits : null,
+		),
 	}
 }
 

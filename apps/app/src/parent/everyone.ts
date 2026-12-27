@@ -10,6 +10,8 @@ import {
 	levelOfId,
 	minutesOf,
 	type Block,
+	type FamilyEdits,
+	type LogEntry,
 	type LevelId,
 } from "@playhouse/curriculum"
 import { duration } from "./year"
@@ -22,6 +24,9 @@ export interface Line {
 	readonly done: boolean
 	/** The child can do it without the grown-up, who starts them off and looks at it afterward. */
 	readonly alone: boolean
+	/** Separate a customized lesson or mismatched weekly assignments, without changing log keys. */
+	readonly individual?: boolean
+	readonly priorDays?: number
 }
 
 export interface KidDay {
@@ -72,6 +77,9 @@ export const linesOf = (
 	level: LevelId,
 	blocks: readonly Block[],
 	titleOf: (b: Block) => string,
+	log: readonly LogEntry[],
+	today: string,
+	edits: FamilyEdits | null,
 ): Line[] =>
 	blocks.map((b) => ({
 		key: b.key,
@@ -79,6 +87,17 @@ export const linesOf = (
 		minutes: minutesOf(b),
 		done: b.done,
 		alone: onTheirOwn(level, b),
+		...(b.kind === "step" &&
+		edits &&
+		(edits.units[b.step.unitId] || (b.step.lessonId && edits.lessons[b.step.lessonId]))
+			? { individual: true }
+			: {}),
+		...(/^(words|book):/.test(b.key)
+			? {
+					priorDays: new Set(log.filter((e) => e.key === b.key && e.day < today).map((e) => e.day))
+						.size,
+				}
+			: {}),
 	}))
 
 /** Everybody's own, even when two children have the same line: practice, writing and their own reading. */
@@ -111,10 +130,13 @@ export function everyone(days: readonly KidDay[]): Everyone {
 	const byKey = new Map<string, { kid: KidDay; line: Line }[]>()
 	for (const kid of here)
 		for (const line of kid.lines)
-			if (!EACH_THEIR_OWN.test(line.key))
+			if (!line.individual && !EACH_THEIR_OWN.test(line.key))
 				byKey.set(line.key, [...(byKey.get(line.key) ?? []), { kid, line }])
 	const together = [...byKey]
-		.filter(([, has]) => has.length > 1)
+		.filter(
+			([, has]) =>
+				has.length > 1 && has.every(({ line }) => line.priorDays === has[0]!.line.priorDays),
+		)
 		.map(([key, has]): Shared => {
 			// the oldest child's name for it: "Move", not "Play outside"
 			const oldest = has.reduce((a, b) =>
@@ -130,7 +152,8 @@ export function everyone(days: readonly KidDay[]): Everyone {
 		})
 	const shared = new Set(together.map((t) => t.key))
 	const kids = days.map((kid) => {
-		const mine = kid.off === undefined ? kid.lines.filter((l) => !shared.has(l.key)) : []
+		const mine =
+			kid.off === undefined ? kid.lines.filter((l) => l.individual || !shared.has(l.key)) : []
 		return { ...kid, withYou: mine.filter((l) => !l.alone), own: mine.filter((l) => l.alone) }
 	})
 	return {

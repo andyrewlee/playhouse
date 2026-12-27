@@ -6,7 +6,7 @@ import { NORMS } from "../engine/fluency"
 import { emptyProgress, recordCheck, type Progress, type Status } from "../engine/progress"
 import { DEFAULT_SETTINGS } from "../engine/settings"
 import { sectionId } from "../islands/course/parts"
-import { withSetup, withSubject } from "../state/setup"
+import { withCatchUp, withSetup, withSubject } from "../state/setup"
 import {
 	lookCheck,
 	lookOf,
@@ -79,6 +79,24 @@ describe("when a look comes up", () => {
 			if (after < track.steps.length) expect(at(after)).not.toContain(look.id)
 		})
 
+	test("a combined track introduces each grade's fall checks as the child reaches it", () => {
+		const settings = withCatchUp(
+			withSubject(withSetup(DEFAULT_SETTINGS, { level: "g6" }), "math", "k3"),
+			{ math: "every", reading: "k3" },
+		)
+		const tracks = levelTracks("g6", settings).filter((t) => t.catchUp)
+		expect(tracks).toHaveLength(2)
+		for (const level of LEVELS) {
+			const reached = tracks.map((track) => ({
+				track,
+				begun: true,
+				position: track.steps.findIndex((s) => s.unitId.startsWith(level + "-")) + 1,
+			}))
+			expect(
+				looksUp(reached, { settings, progress: emptyProgress("g6") }, TODAY).map((l) => l.id),
+			).toEqual([`${level}-look-fall-reading`, `${level}-look-fall-math`])
+		}
+	})
 	test("a missed look never waits behind the next one", () => {
 		for (const level of LEVELS)
 			for (const track of levelTracks(level))

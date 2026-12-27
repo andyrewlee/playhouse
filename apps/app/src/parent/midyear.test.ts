@@ -224,6 +224,19 @@ describe("four days a week", () => {
 		}
 	})
 
+	test("all ten three-day calendars keep book talks and math mixes as lessons permit", () => {
+		for (let a = 0; a < 3; a++)
+			for (let b = a + 1; b < 4; b++)
+				for (let c = b + 1; c < 5; c++) {
+					const on = [a, b, c]
+					const { days } = live(settings, "2026-09-07", "2026-11-13", (d) =>
+						on.includes(weekdayOf(d)),
+					)
+					expect(weekly(days, "mix:"), String(on)).toBeGreaterThanOrEqual(6)
+					expect(weekly(days, "book:"), String(on)).toBeGreaterThanOrEqual(9)
+					expect(weekly(days, "book:"), String(on)).toBeLessThanOrEqual(10)
+				}
+	})
 	test("a five-day week is as it was: one mix, one book talk, a practice day on Friday", () => {
 		const { days } = live(settings, "2026-09-07", "2026-10-30")
 		expect([weekly(days, "mix:"), weekly(days, "book:")]).toEqual([8, 8])

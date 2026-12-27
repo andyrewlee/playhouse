@@ -31,7 +31,7 @@ import {
 	type FactSet,
 	type FactsKept,
 } from "../../engine/facts"
-import { mathLevel, pastInMath } from "../../parent/mathpast"
+import { mathNow } from "../../parent/mathpast"
 import type { Family } from "../../parent/year"
 import { Attempts, Facts, Log, Played, SaveFacts, Settings } from "../atoms"
 import { sx } from "../sx"
@@ -174,8 +174,10 @@ const onward = (round: Round, level: LevelId, today: string, open: readonly Fact
 })
 
 /** The grade's sets whose lessons the child's math is past, or that they have begun. */
-const openFor = (reads: Family & { readonly facts: FactsKept }, today: string) =>
-	openSets(mathLevel(reads.settings), reads.facts, pastInMath(reads, today))
+const mathFor = (reads: Family & { readonly facts: FactsKept }, today: string) => {
+	const { level, past } = mathNow(reads, today)
+	return { level, open: openSets(level, reads.facts, past) }
+}
 
 export const FactsPageNoDeps = Html.component({
 	name: "FactsPage",
@@ -188,8 +190,8 @@ export const FactsPageNoDeps = Html.component({
 	update: {
 		ClickedStart: ($) => {
 			const kept = $.reads.facts
-			const level = mathLevel($.reads.settings)
-			const fact = nextFact(level, kept, [], $.props.today, openFor($.reads, $.props.today))
+			const { level, open } = mathFor($.reads, $.props.today)
+			const fact = nextFact(level, kept, [], $.props.today, open)
 			return $.evolve({
 				round: {
 					before: kept,
@@ -236,7 +238,7 @@ export const FactsPageNoDeps = Html.component({
 			const { round } = $.model
 			const found = round?.fact ? factOf(round.fact) : undefined
 			if (!round || !found || round.step !== "checking") return $.model
-			const level = mathLevel($.reads.settings)
+			const { level, open } = mathFor($.reads, $.props.today)
 			const answer = {
 				right: numberOf(round.typed) === found.fact.answer,
 				ms: Math.max(0, now - (round.since ?? now)),
@@ -259,7 +261,7 @@ export const FactsPageNoDeps = Html.component({
 					save,
 					HtmlCommand.focus(NextRef, () => Component.noop),
 				)
-			const on = onward(next, level, $.props.today, openFor($.reads, $.props.today))
+			const on = onward(next, level, $.props.today, open)
 			return on.fact
 				? $.evolve({ round: on }).run(
 						save,
@@ -274,8 +276,8 @@ export const FactsPageNoDeps = Html.component({
 		ClickedNext: ($) => {
 			const { round } = $.model
 			if (!round) return $.model
-			const level = mathLevel($.reads.settings)
-			const on = onward(round, level, $.props.today, openFor($.reads, $.props.today))
+			const { level, open } = mathFor($.reads, $.props.today)
+			const on = onward(round, level, $.props.today, open)
 			return on.fact
 				? $.evolve({ round: on }).run(
 						ReadTime.make({ at: "Shown" }),
@@ -287,7 +289,7 @@ export const FactsPageNoDeps = Html.component({
 	},
 	view: (h, model) => {
 		const { settings, facts } = h.reads
-		const level = mathLevel(settings)
+		const { level, open } = mathFor(h.reads, h.props.today)
 		const name = settings.name.trim()
 		const child = name || "your child"
 		const page = sx(h.div, undefined, ps.page)
@@ -427,7 +429,6 @@ export const FactsPageNoDeps = Html.component({
 			)
 		}
 
-		const open = openFor(h.reads, h.props.today)
 		const now = learningNow(open, facts)
 		return page.children(
 			sx(h.div, undefined, ps.header).children(

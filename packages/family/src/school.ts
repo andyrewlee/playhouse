@@ -286,7 +286,10 @@ export function planFor(
 		})),
 		...(together
 			? besideLessons(
-					child.catchUp?.reading ? { ...together, words: undefined } : together,
+					child.catchUp?.reading &&
+						!school.plan.blocks.some((b) => b.key === wordKey(weekly.english))
+						? { ...together, words: undefined }
+						: together,
 					day === undefined,
 					ideaWeek(school.tracks, done),
 					{

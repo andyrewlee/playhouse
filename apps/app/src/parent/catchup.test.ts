@@ -13,6 +13,7 @@ import {
 } from "@playhouse/curriculum"
 import { courseLesson, courseLevel } from "../course/data"
 import { DEFAULT_SETTINGS, type Settings } from "../engine/settings"
+import { mathNow } from "./mathpast"
 import { onTheirOwn } from "./everyone"
 import { catchUpFor, setupOf, withCatchUp, withSetup, withSubject } from "../state/setup"
 import {
@@ -56,6 +57,23 @@ function live(settings: Settings, stop: (day: SchoolDay) => boolean): string {
 }
 
 describe("math, two grades behind", () => {
+	test("fact practice moves up from the starting grade and finishes at the child's grade", () => {
+		const settings = behindInMath()
+		const steps = levelTracks("g6", settings).find((t) => t.id === "math")!.steps
+		const atStep = (n: number) =>
+			mathNow(
+				{
+					settings,
+					attempts: [],
+					played: {},
+					log: steps.slice(0, n).map((s) => ({ key: s.key, day: START, minutes: 5 })),
+				},
+				START,
+			).level
+		expect(atStep(0)).toBe("g4")
+		expect(atStep(steps.findIndex((s) => s.unitId.startsWith("g5-")))).toBe("g5")
+		expect(atStep(steps.length)).toBe("g6")
+	})
 	test("takes the units later grades stand on, in order, then all of the child's own grade", () => {
 		const units = [
 			...new Set(
@@ -197,6 +215,18 @@ describe("reading words, in Grade 4", () => {
 		expect(day.plan.minutes).toBeLessThan(dayOn(at("g4"), [], START).plan.minutes + 20)
 	})
 
+	test("normal word work resumes the day after the last catch-up session", () => {
+		const s = withCatchUp(at("g6"), { reading: "g5" })
+		const steps = levelTracks("g6", s).find((t) => t.id === "phonics")!.steps
+		const log = steps.map((step, i) => ({
+			day: i === steps.length - 1 ? START : "2027-01-01",
+			key: step.key,
+			minutes: 10,
+		}))
+		const words = (day: string) => dayOn(s, log, day).plan.blocks.some((b) => b.key === "words:g6")
+		expect(words(START)).toBe(false)
+		expect(words(nextSchoolDay(START))).toBe(true)
+	})
 	test("the one-minute read follows the word lessons up, then goes back to their English", () => {
 		const words = levelTracks("g4", settings).find((t) => t.id === "phonics")!.steps
 		const read = (until: string) =>

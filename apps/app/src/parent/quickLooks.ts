@@ -138,8 +138,13 @@ const isUp = (look: Look, reached: readonly Reached[]): boolean => {
 	const at = reached.find(({ track }) => track.steps.some((s) => s.unitId === look.unitId))
 	if (!at) return false
 	const { track, position } = at
+	// A catch-up track can span several school years. Its first week belongs only to the first grade.
+	const gradeStart = track.steps.findIndex((s) => s.unitId.startsWith(look.level + "-"))
+	if (track.catchUp && !track.steps[position]?.unitId.startsWith(look.level + "-")) return false
 	const from =
-		look.season === "fall" ? 0 : track.steps.findIndex((s) => s.key === `${look.unitId}:check`) + 1
+		look.season === "fall"
+			? gradeStart
+			: track.steps.findIndex((s) => s.key === `${look.unitId}:check`) + 1
 	return (
 		(look.season === "fall" || from > 0) &&
 		position >= from &&

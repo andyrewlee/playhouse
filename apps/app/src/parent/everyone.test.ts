@@ -102,6 +102,46 @@ const day = (id: string, lines: KidDay["lines"], more: Partial<KidDay> = {}): Ki
 })
 
 describe("everyone's day", () => {
+	test("a sibling has both lower-grade reading and math in catch-up", () => {
+		const settings = { setup: { subjects: { math: "g4" }, catchUp: { math: true, reading: "k3" } } }
+		const keys = kidDay(kid("Bea", "g6"), { settings }, null, "2027-01-04").lines.map((l) => l.key)
+		expect(keys).toContain("g4-m01-l01:1")
+		expect(keys).toContain("k3-f01-l01:1")
+		expect(keys).not.toContain("g6-m01-l01:1")
+	})
+	test("one tick only covers matching word days and book weeks", () => {
+		const sibling = (name: string, log: LogEntry[]) =>
+			kidDay(kid(name, "g3"), { log }, null, "2027-01-14")
+		const days = [sibling("Ada", []), sibling("Ben", [])]
+		const weekly = (kids: KidDay[]) =>
+			everyone(kids)
+				.together.map((t) => t.key)
+				.filter((k) => /^(words|book):/.test(k))
+				.sort()
+		expect(weekly(days)).toEqual(["book:g3", "words:g3"])
+		const ahead = sibling(
+			"Cai",
+			["book:g3", "words:g3"].map((key) => ({ day: "2027-01-08", key, minutes: 10 })),
+		)
+		expect(weekly([...days, ahead])).toEqual([])
+		for (const each of everyone([...days, ahead]).kids)
+			expect(each.withYou.map((l) => l.key)).toContain("words:g3")
+	})
+	test("an edited lesson stays on that child's list when two others share it", () => {
+		const siblings = ["Ada", "Bo", "Cai"].map((name, i) =>
+			kidDay(
+				kid(name, "g3"),
+				{},
+				i === 0
+					? { version: 1, lessons: { "g3-m01-l01": { title: "Different rows" } }, units: {} }
+					: null,
+				"2027-01-04",
+			),
+		)
+		const all = everyone(siblings)
+		expect(all.together.find((t) => t.key === "g3-m01-l01:1")?.kids).toEqual(["bo", "cai"])
+		expect(all.kids[0]!.withYou.some((l) => l.title.includes("Different rows"))).toBe(true)
+	})
 	test("a kid's list has their own changes to the course, by name", () => {
 		const first = kidDay(kid("Ivy", "g3"), {}, null, "2026-09-07").lines.find((l) =>
 			l.key.startsWith("g3-m"),
