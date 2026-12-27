@@ -5,6 +5,7 @@ export type Takes =
 	| {
 			readonly as: "number"
 			readonly value: Q
+			readonly percent?: true
 			/** What the question asked for, when another way to write the number would not answer it. */
 			readonly form?: "lowest" | "fraction" | "mixed" | "decimal" | "pi"
 	  }
@@ -103,7 +104,9 @@ function readLinear(typed: string, letter: string): { a: Q; b: Q } | undefined {
 		if (size === undefined && name === undefined) return undefined
 		const read = size === undefined ? q(1) : readNumber(size)
 		if (!read) return undefined
-		const value = q(sign === "-" ? -read.n : read.n, read.d * Number(under ?? 1))
+		const denominator = read.d * Number(under ?? 1)
+		if (!Number.isSafeInteger(denominator) || denominator === 0) return undefined
+		const value = q(sign === "-" ? -read.n : read.n, denominator)
 		if (name !== undefined) {
 			if (a) return undefined
 			a = value
@@ -147,7 +150,10 @@ const readFactors = (typed: string): number[] | undefined => {
 /** The right number, not yet in lowest terms (or not written the way it was asked for). */
 export function nearly(want: Takes, typed: string): boolean {
 	if (want.as !== "number" || want.form === undefined || takes(want, typed)) return false
-	return takes({ as: "number", value: want.value }, typed)
+	return takes(
+		{ as: "number", value: want.value, ...(want.percent ? { percent: true } : {}) },
+		typed,
+	)
 }
 
 export function takes(want: Takes, typed: string): boolean {
@@ -155,6 +161,8 @@ export function takes(want: Takes, typed: string): boolean {
 	if (text === "") return false
 	switch (want.as) {
 		case "number": {
+			// Percent changes the quantity. A variable after a number changes the expression.
+			if ((text.includes("%") && !want.percent) || /\d ?[xyz]$/i.test(text)) return false
 			let words = text
 			if (want.form === "pi") {
 				if (!/(π|pi)/.test(words)) return false
@@ -163,9 +171,13 @@ export function takes(want: Takes, typed: string): boolean {
 					.replace(/^\(([\d.,/ ]+?) ?×? ?(?:π|pi)\)(?=\/)/, "$1π")
 					.replace(/^(?:π|pi) ?[×x]? ?(\d[\d.,/]*)/, "$1π")
 				// 4π/3 and (4/3)π are the same
-				const m = /^\(?([^()πp]*?)\)? ?(?:×|x)? ?(?:π|pi)(?: ?\/ ?(\d+))?/.exec(words)
+				const m =
+					/^(?:\(([+\-\d.,/ ]+)\)|([+\-\d.,/ ]*?)) ?(?:×|x)? ?(?:π|pi)(?: ?\/ ?(\d+))?(?: ?(?:cubic |square )?(?:mm|cm|km|m|in|ft|yd|inches|feet|yards|meters|centimeters|units)(?:\^[23])?)?$/.exec(
+						words,
+					)
 				if (!m) return false
-				words = `${m[1] === "" ? "1" : m[1]}${m[2] ? `/${m[2]}` : ""}`
+				const coefficient = (m[1] ?? m[2] ?? "").trim() || "1"
+				words = m[3] ? `${coefficient}/${m[3]}` : coefficient
 			}
 			const written = bare(words)
 			const got = readNumber(written)
@@ -173,7 +185,10 @@ export function takes(want: Takes, typed: string): boolean {
 			if (want.form === "decimal") return !written.includes("/")
 			if (want.form === "fraction") return written.includes("/")
 			// 2 2/4, not 10/4 or 2.5
-			if (want.form === "mixed") return /^-?\d+ (?:and )?\d+\/\d+$/.test(written)
+			if (want.form === "mixed") {
+				const mixed = /^-?([1-9]\d*) (\d+)\/(\d+)$/.exec(written)
+				return !!mixed && Number(mixed[2]) > 0 && Number(mixed[2]) < Number(mixed[3])
+			}
 			if (want.form === "lowest") return !written.includes(".") && lowest(written)
 			return true
 		}

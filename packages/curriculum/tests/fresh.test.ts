@@ -152,6 +152,8 @@ describe("fresh practice", () => {
 			["2 and 1/2", true],
 			["2½", true],
 			["10/4", false],
+			["0 5/2", false],
+			["1 3/2", false],
 			["2.5", false],
 		] as const)
 			expect([text, wholeAndPart(text)]).toEqual([text, right])
@@ -215,7 +217,7 @@ describe("fresh practice", () => {
 				["60.", "60 mi/h", "60 miles/hour", "60 miles per hour", "60 mi / h"],
 				["60/2", "60 pi", "6"],
 			],
-			[num(5), ["5 cm", "5 r"], ["5 r2", "5 R 2"]],
+			[num(5), ["5 cm", "5 r"], ["5 r2", "5 R 2", "5%", "5x", "5 y"]],
 			[num(3), ["$3/lb", "$3 / lb", "3 dollars", "$3.00"], ["$3/2"]],
 			[
 				both,
@@ -230,9 +232,13 @@ describe("fresh practice", () => {
 			[text("6⁵"), ["6^(5)", "6^5"], ["5^6", "6 x 5", "6 x 6 x 6 x 6 x 6"]],
 			[line(-1, -13, "n"), ["-n + -13", "-n - 13", "(-n-13)", "-13 - n"], ["-n + 13", "n - 13"]],
 			[line(3, 4, "y"), ["(3y+4)", "y*3 + 4", "3 x y + 4"], ["3(y+4)", "3y-4"]],
-			[line(5, 0, "x"), ["x*5", "5*x", "5x"], ["x+5", "5"]],
+			[line(5, 0, "x"), ["x*5", "5*x", "5x"], ["x+5", "5", "x/0", "x/9999999999999999999999"]],
 			[num(200, 3, "pi"), ["(200 pi)/3", "200π/3", "(200/3) x pi"], ["200/3", "200 pi"]],
-			[num(20, 1, "pi"), ["pi*20", "20 pi", "20 x π", "pi x 20 cm"], ["20", "pi/20", "2 pi"]],
+			[
+				num(20, 1, "pi"),
+				["pi*20", "20 pi", "20 x π", "pi x 20 cm"],
+				["20", "pi/20", "2 pi", "20π²", "20π + 1", "20ππ", "20π/0", "20π×3", "(20π"],
+			],
 		]
 		const wrong = cases.flatMap(([takes, yes, no]) => {
 			const marked = (typed: string) => isRight({ ask: "", answer: "", takes }, typed)
@@ -278,6 +284,22 @@ describe("fresh practice", () => {
 		expect(freshFor({ id: "g3-r01-l01-anything", standards: ["3.NBT.A.1"] })).toBeUndefined()
 	})
 
+	test("a percent sign needs a percent question and pi needs specific feedback", () => {
+		const p: FreshProblem = {
+			ask: "Write 1/5 as a percent",
+			answer: "20%",
+			takes: { as: "number", value: { n: 20, d: 1 }, percent: true },
+		}
+		expect(isRight(p, "20%")).toBe(true)
+		expect(isRight(p, "20")).toBe(true)
+		const volume: FreshProblem = {
+			ask: "Find the volume in terms of π",
+			answer: "160π",
+			takes: { as: "number", value: { n: 160, d: 1 }, form: "pi" },
+		}
+		expect(isRight(volume, "160π cm³")).toBe(true)
+		expect(nearlyRight(volume, "160")).toContain("π")
+	})
 	test("a right value not written as asked says what is left to do", () => {
 		const ask = (form: "lowest" | "decimal" | "mixed"): FreshProblem => ({
 			ask: "",

@@ -81,6 +81,8 @@ export function freshSet(
 /** What to say about an answer whose value is right but that isn't written the way the problem asked. */
 export const nearlyRight = (p: FreshProblem, given: string): string | undefined => {
 	if (p.takes?.as !== "number" || !nearly(p.takes, given)) return undefined
+	if (p.takes.form === "pi")
+		return "You have the coefficient. Multiply it by π to give the exact answer."
 	if (p.takes.form === "decimal") return "Right value. Now write it as a decimal."
 	if (p.takes.form === "mixed") return "Right value. Now write it as a mixed number."
 	if (p.takes.form === "lowest" && given.includes("/")) return "Right value. Now simplify it."

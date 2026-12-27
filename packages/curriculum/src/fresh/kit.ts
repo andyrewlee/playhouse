@@ -152,7 +152,12 @@ export function num(ask: string, answer: Q | number, options: NumberOptions = {}
 	return {
 		ask,
 		answer: options.form === "pi" ? `${times}π${behind}` : said + behind,
-		takes: { as: "number", value: v, ...(options.form ? { form: options.form } : {}) },
+		takes: {
+			as: "number",
+			value: v,
+			...(unit === "%" ? { percent: true as const } : {}),
+			...(options.form ? { form: options.form } : {}),
+		},
 		...(options.show ? { show: options.show } : {}),
 	}
 }
