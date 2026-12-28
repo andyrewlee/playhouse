@@ -58,7 +58,9 @@ About 10 minutes.
 
 **Say:** "In the equation, try −14."
 
-**Your child:** "(−14)(−14) is also 196. So x = 14 or x = −14. For the garden only 14 makes sense." Write x = ±√196 and say that √196 by itself always means the positive root.
+**Your child:** "(−14)(−14) is also 196. So x = 14 or x = −14. For the garden only 14 makes sense." Write x = ±√196. The symbol √196 alone means 14.
+
+**Ask:** "What changes if we try x² = 0? What about x² = −1?" Only 0 squares to 0. No real number squares to −1. A positive and its opposite give the same positive square.
 
 **Do:** Show x³ = 343. Your child tries 7 and then −7.
 
@@ -119,7 +121,7 @@ The app game for this lesson mixes square and cube equations (about 9 minutes). 
 
 ## If your child is ready for more
 
-- Ask "What is ∛(−64)? Why is a negative cube root fine but a negative square root not?" (−4, because (−4)³ = −64; no number squares to a negative.)
+- Ask "What is ∛(−64)? Why does −64 have a real cube root but no real square root?" (−4, because (−4)³ = −64; no real number squares to a negative.)
 - Ask "Without a calculator, find √0.0049 and ∛0.000027." (0.07 and 0.03.)
 - Ask "Use the same argument to show that √3 is irrational. Where does it stop working for √4?" (For √4, the whole number 2 squares to 4.)
 

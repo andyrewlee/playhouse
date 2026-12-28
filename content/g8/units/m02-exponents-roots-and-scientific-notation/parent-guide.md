@@ -14,7 +14,7 @@ People memorize rules for these and then mix them up. You don't need to memorize
 
 Now for the odd ones. What could 2⁰ mean? Look at the pattern 8, 4, 2, which is 2³, 2², 2¹. Each step divides by 2. The next step gives 1, so 2⁰ = 1. Keep going: 2⁻¹ = 1/2 and 2⁻² = 1/4. A **negative exponent** doesn't make a negative number. It makes a small one, a fraction.
 
-A **root** goes the other way. If x² = 49, then x is 7 or −7. If x³ = 64, then x is 4. Only one answer this time, because a negative cubed stays negative.
+A **root** goes the other way. If x² = 49, then x is 7 or −7. The symbol √49 means just 7. Try x² = 0 next. Only 0 works. No real number solves x² = −1 because a real number squared is never negative. If x³ = 64, then x is 4. Only one answer this time, because a negative cubed stays negative.
 
 Last comes **scientific notation**, which is made for enormous and tiny numbers. You write a number from 1 up to 10, times a power of 10. So 45,000 is 4.5 × 10⁴, and 0.003 is 3 × 10⁻³. The exponent tells you the size at a glance. That's why scientists read it first.
 

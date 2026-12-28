@@ -36,7 +36,7 @@ Since you can't write an irrational number out, you trap it between two numbers 
 - **decimal expansion**: a number written out as a decimal
 - **repeating block**: the digits that come around again and again
 - **perfect square**: a whole number times itself, such as 9, 16 or 25
-- **square root (√)**: the positive number that gives this one when multiplied by itself
+- **square root (√)**: a number that gives the original number when multiplied by itself. Both 3 and −3 square to 9. The symbol √ picks the nonnegative root, so √9 = 3 and √0 = 0.
 - **bounds**: two numbers with the value trapped between them
 
 ## What children get wrong, and why

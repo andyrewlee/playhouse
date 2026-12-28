@@ -56,7 +56,7 @@
     "worksheets": [
       {
         "title": "Square roots and cube roots",
-        "instructions_parent": "Your child solves or finds each one and checks at least three by multiplying in the work spaces. Remember that x² = a number has two solutions.",
+        "instructions_parent": "Check three by multiplying. The equation x² = a has two real solutions if a is positive, one if a is zero and none if a is negative.",
         "items": [
           {"type": "info", "text": "Solve or find each one."},
           {"type": "problem", "text": "Solve x² = 81.", "answer": "box", "box_width": 2.0},
