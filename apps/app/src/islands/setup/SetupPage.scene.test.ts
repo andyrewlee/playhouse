@@ -94,7 +94,14 @@ describe("Setup page view (HtmlScene)", () => {
 				}
 				const missing = Locator.text("First choose one of these two for math", { exact: false })
 				const save = button("Use this and go to Today")
-				s.expect(Locator.text("Math starts in Grade 4.", { exact: false }))
+				s.expect(
+					Locator.text(
+						"multiplies and divides whole numbers and compares fractions with the same numerator",
+						{ exact: false },
+					),
+				)
+					.toExist()
+					.expect(Locator.text("Math starts in Grade 4.", { exact: false }))
 					.toExist()
 					.expect(Locator.text("the units Grade 6 is built on, about 52 weeks", { exact: false }))
 					.toExist()

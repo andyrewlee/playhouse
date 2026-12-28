@@ -178,7 +178,7 @@ const MATH: PlacementItem[] = [
 		wholeLevel: true,
 		ask: "Write 7 × 8 and 54 ÷ 6 for your child to work out. Then ask: Which is more, 3/4 of a pizza or 3/8 of the same pizza? How do you know?",
 		lookFor: "56 and 9. Then 3/4, because fourths are bigger pieces than eighths.",
-		can: "multiplies, divides and compares fractions",
+		can: "multiplies and divides whole numbers and compares fractions with the same numerator",
 	},
 	{
 		id: "grade-4-math",
@@ -187,7 +187,7 @@ const MATH: PlacementItem[] = [
 		wholeLevel: true,
 		ask: "Write 36 × 24, 745 ÷ 5 and 3/8 + 2/8. Ask your child to work them out on paper.",
 		lookFor: "864, 149 and 5/8.",
-		can: "multiplies and divides big numbers and adds fractions",
+		can: "multiplies and divides whole numbers and adds fractions with the same denominator",
 	},
 	{
 		id: "grade-5-math",
@@ -291,7 +291,7 @@ const PHONICS: PlacementItem[] = [
 		lessonId: "k3-f08-l01",
 		ask: 'Write "hug", "bed" and "fox". Ask your child to read them.',
 		lookFor: "Reads all 3 without help.",
-		can: "reads words with every short vowel",
+		can: "reads words with short u, e and o",
 	},
 	{
 		id: "silent-e",
@@ -430,7 +430,7 @@ const LANGUAGE: PlacementItem[] = [
 		lessonId: "k3-r06-l03",
 		ask: 'Write "the cat is fat" with no capital and no period. Ask: What does this sentence need?',
 		lookFor: "A capital at the start and a period at the end.",
-		can: "knows a sentence needs a capital and a period",
+		can: "spots the missing capital and period in a statement",
 	},
 	{
 		id: "opposites",
