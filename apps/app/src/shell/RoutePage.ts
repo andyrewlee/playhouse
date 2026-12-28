@@ -391,7 +391,9 @@ export function openRoute(route: AppRoute, reads: Reads, once: Once): Opened {
 		case "Connect":
 			return plain(page(ConnectPage, {}))
 		case "Standards":
-			return plain(page(StandardsPage, {}))
+			return plain(
+				page(StandardsPage, isLevelId(route.search.level) ? { level: route.search.level } : {}),
+			)
 		case "Help":
 			return plain(page(HelpPage, {}))
 		case "SkillMap":
@@ -402,7 +404,11 @@ export function openRoute(route: AppRoute, reads: Reads, once: Once): Opened {
 			return plain(page(SkillMapPage, { level: lv, strand: st }))
 		}
 		case "Progress":
-			return plain(once("page", () => progressPage()))
+			return plain(
+				once("page", () =>
+					progressPage(undefined, isLevelId(route.search.level) ? route.search.level : undefined),
+				),
+			)
 		case "OneMinuteRead":
 			return plain(once("page", () => minuteRead(reads)))
 		case "Review":

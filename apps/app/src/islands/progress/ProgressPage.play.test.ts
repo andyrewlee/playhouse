@@ -1,8 +1,4 @@
-/**
- * The Progress page run for real on Effect UI's TestHost (a plain-object host, no DOM): its reads
- * come from a real AtomRegistry over the app's atoms, so a click writes the atom and the page
- * re-renders from it, as it does in the browser. The registry is the one the test reads too.
- */
+/** Browsing another level leaves the child’s settings alone. */
 import { describe, expect, test } from "bun:test"
 import type { LevelId } from "@playhouse/curriculum"
 import { Effect, Layer } from "effect"
@@ -16,7 +12,7 @@ import { ProgressPage, ProgressPageEvents } from "./ProgressPage"
 const name = (id: LevelId) => courseLevel(id)?.name ?? id
 
 describe("Progress page on TestHost (HtmlPlay)", () => {
-	test("a level click writes the shared atom and the page follows it", async () => {
+	test("a level click changes the report alone", async () => {
 		const registry = AtomRegistry.make()
 		const level = () => registry.get(settingsAtom).current.level
 		const start = level()
@@ -30,7 +26,7 @@ describe("Progress page on TestHost (HtmlPlay)", () => {
 					.expect(HtmlLocator.role("button", { name: name(start) }))
 					.toHaveAttribute("aria-pressed", "true")
 				yield* play.click(HtmlLocator.role("button", { name: name(other) }))
-				expect(level()).toBe(other)
+				expect(level()).toBe(start)
 				yield* play
 					.expect(HtmlLocator.role("button", { name: name(other) }))
 					.toHaveAttribute("aria-pressed", "true")
@@ -38,7 +34,9 @@ describe("Progress page on TestHost (HtmlPlay)", () => {
 					.expect(HtmlLocator.role("button", { name: name(start) }))
 					.toHaveAttribute("aria-pressed", "false")
 				yield* play.click(HtmlLocator.role("button", { name: "Standards progress" }))
-				expect(play.root.emitted).toEqual([ProgressPageEvents.RequestedPage({ path: "standards" })])
+				expect(play.root.emitted).toEqual([
+					ProgressPageEvents.RequestedPage({ path: "standards?level=" + other }),
+				])
 			}).pipe(
 				Effect.provide(
 					Layer.succeed(AtomRegistry.AtomRegistry, registry).pipe(

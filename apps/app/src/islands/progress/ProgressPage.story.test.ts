@@ -8,7 +8,7 @@ import { Component } from "effect/ui"
 import { Story } from "effect/ui/testing"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
 import { emptyProgress } from "../../engine/progress"
-import { Attempts, Played, ProgressNotes, Reads, SetLevel, Settings } from "../atoms"
+import { Attempts, Played, ProgressNotes, Reads, Settings } from "../atoms"
 import {
 	ExportProgress,
 	ProgressPageEvents,
@@ -30,14 +30,12 @@ const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
 	Effect.runPromise(Effect.scoped(effect))
 
 describe("Progress page update (Story)", () => {
-	test("a level button writes the level through the shared settings", () =>
+	test("a level button only changes the report", () =>
 		run(
 			Effect.gen(function* () {
 				const s = yield* story()
-				s.send(ProgressPageMessage.ClickedLevel({ level: "k3" })).expectExact(SetLevel.set("k3"))
-				expect(s.pending[0]?.command.args).toEqual({ value: "k3" })
-				s.resolve(SetLevel.set("k3"), Component.noop)
-				expect(s.model).toBeNull()
+				s.send(ProgressPageMessage.ClickedLevel({ level: "k3" })).expectNone()
+				expect(s.model.level).toBe("k3")
 			}),
 		))
 

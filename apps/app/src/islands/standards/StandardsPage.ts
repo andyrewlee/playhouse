@@ -5,10 +5,7 @@
  * its status from the progress kept on this device, the lessons that teach it and a "Practise this"
  * button, then the program's own "Thinking like a computer" lessons.
  *
- * The level, the child's name, the attempts and the check notes are the app's atoms, read through
- * UiAtom (../atoms.ts). The Model is only which domain cards the grown-up opened. Messages are what
- * they did: a level change (an atom write), a folding card opened or closed, or a request to open
- * another page (an event the app shell turns into a navigation, shell/App.ts).
+ * The report level is local to this view. Only the child's actual teaching level belongs in settings.
  */
 import { LEVEL_NAMES, isPrekLevel, LEVEL_IDS, type CourseLesson } from "@playhouse/curriculum"
 import { Badge } from "@playhouse/uicontext/Badge"
@@ -44,7 +41,7 @@ import {
 	type StandardRow,
 	type StandardState,
 } from "../../parent/standards"
-import { Attempts, ProgressNotes, SetLevel, Settings } from "../atoms"
+import { Attempts, ProgressNotes, Settings } from "../atoms"
 import { Crumbs } from "../shared/Crumbs"
 import { ExtraBadge, Fold, isOpen, LessonLink, lessonPath, StatusBadge } from "../shared/Records"
 import { sx } from "../sx"
@@ -86,21 +83,25 @@ const isLevel = (value: string | undefined): value is (typeof LEVEL_IDS)[number]
 
 export const StandardsPage = Html.component({
 	name: "StandardsPage",
-	props: Schema.Struct({}),
-	model: Schema.Struct({ folds: Schema.Record(Schema.String, Schema.Boolean) }),
+	props: Schema.Struct({ level: Schema.optionalKey(Schema.Literals(LEVEL_IDS)) }),
+	model: Schema.Struct({
+		level: Schema.optionalKey(Schema.Literals(LEVEL_IDS)),
+		folds: Schema.Record(Schema.String, Schema.Boolean),
+	}),
 	message: StandardsPageMessage,
 	events: StandardsPageEvents,
 	reads: { settings: Settings, attempts: Attempts, progress: ProgressNotes },
 }).make({
 	init: () => ({ folds: {} }),
 	update: {
-		ClickedLevel: ($, { level }) => $.run(SetLevel.set(level)),
+		ClickedLevel: ($, { level }) => $.evolve({ level }),
 		ClickedPage: ($, { path }) => $.emit(StandardsPageEvents.RequestedPage({ path })),
 		ToggledFold: ($, { key, open }) => $.evolve({ folds: { ...$.model.folds, [key]: open } }),
 	},
 	view: (h, model) => {
 		const { settings, attempts, progress } = h.reads
-		const level = settings.current.level
+		const current = settings.current.level
+		const level = model.level ?? h.props.level ?? current
 		const name = settings.name.trim()
 		const plan = planOrder(level)
 		const mastery = masteryMap(plan, attempts)
@@ -111,8 +112,21 @@ export const StandardsPage = Html.component({
 			onToggle: (open: boolean) => StandardsPageMessage.ToggledFold({ key, open }),
 		})
 		return sx(h.div, undefined, ps.page).children(
-			Crumbs(h, [["Progress", "#/progress"], ["Standards"]]),
+			Crumbs(h, [
+				["Progress", level === current ? "#/progress" : "#/progress?level=" + level],
+				["Standards"],
+			]),
 			h.h1("Standards"),
+			level !== current &&
+				sx(h.p, undefined, ps.muted)
+					.attr("role", "status")
+					.children(
+						"Viewing " +
+							LEVEL_NAMES[level] +
+							". Today’s lessons stay in " +
+							LEVEL_NAMES[current] +
+							".",
+					),
 			sx(h.p, undefined, ps.muted).children(
 				"What each standard asks, how far your child has got with it and which lessons teach it. A standard is secure when every lesson for it is secure: right on their own, on different days, in more than one way.",
 			),

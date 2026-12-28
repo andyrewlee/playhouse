@@ -3,10 +3,7 @@
  * lessons done, how secure the skills are, the one-minute read and its growth chart, the unit by
  * unit picture, and links to the standards page, the check notes and the export.
  *
- * Elm style: the page's state is the app's own atoms, read through UiAtom (../atoms.ts), so the
- * Model is empty and the view derives everything from them. Messages are what the grown-up did;
- * `update` turns them into a level change (an atom write), the export (a Command) or a request
- * to open another page (an event the app shell turns into a navigation, shell/App.ts).
+ * The report level is local to this view. Only the child's actual teaching level belongs in settings.
  */
 import * as stylex from "@stylexjs/stylex"
 import { LEVEL_NAMES, isPrekLevel, LEVEL_IDS, type LevelId } from "@playhouse/curriculum"
@@ -32,7 +29,7 @@ import { glance, masteryMap, planOrder } from "../../parent/plan"
 import { commonCoreRows, countStates, prekRows } from "../../parent/standards"
 import { lessonProgress, minuteReadLevel } from "../../parent/year"
 import { attemptsAtom, progressAtom } from "../../state/atoms"
-import { Attempts, Log, Played, ProgressNotes, Reads, SetLevel, Settings } from "../atoms"
+import { Attempts, Log, Played, ProgressNotes, Reads, Settings } from "../atoms"
 import { MeaningLine } from "../shared/MeaningLine"
 import { sx } from "../sx"
 import { Badge } from "@playhouse/uicontext/Badge"
@@ -131,8 +128,11 @@ const isLevel = (value: string | undefined): value is (typeof LEVEL_IDS)[number]
 
 export const ProgressPageNoDeps = Html.component({
 	name: "ProgressPage",
-	props: Schema.Struct({ today: Schema.String }),
-	model: Schema.Null,
+	props: Schema.Struct({
+		today: Schema.String,
+		level: Schema.optionalKey(Schema.Literals(LEVEL_IDS)),
+	}),
+	model: Schema.Struct({ level: Schema.optionalKey(Schema.Literals(LEVEL_IDS)) }),
 	message: ProgressPageMessage,
 	events: ProgressPageEvents,
 	reads: {
@@ -144,15 +144,16 @@ export const ProgressPageNoDeps = Html.component({
 		log: Log,
 	},
 }).make({
-	init: () => null,
+	init: () => ({}),
 	update: {
-		ClickedLevel: ($, { level }) => $.run(SetLevel.set(level)),
+		ClickedLevel: ($, { level }) => $.evolve({ level }),
 		ClickedPage: ($, { path }) => $.emit(ProgressPageEvents.RequestedPage({ path })),
 		ClickedExport: ($) => $.run(ExportProgress.make()),
 	},
-	view: (h) => {
+	view: (h, model) => {
 		const { settings, attempts, played, progress, reads, log } = h.reads
-		const level = settings.current.level
+		const current = settings.current.level
+		const level = model.level ?? h.props.level ?? current
 		const readLevel = minuteReadLevel({ settings, attempts, played, log }, h.props.today)
 		const lv = courseLevel(level)
 		const plan = planOrder(level)
@@ -179,6 +180,16 @@ export const ProgressPageNoDeps = Html.component({
 			sx(h.p, undefined, styles.muted).children(
 				"Children grow unevenly; this helps you plan, it isn't a grade.",
 			),
+			level !== current &&
+				sx(h.p, undefined, styles.muted)
+					.attr("role", "status")
+					.children(
+						"Viewing " +
+							LEVEL_NAMES[level] +
+							". Today’s lessons stay in " +
+							LEVEL_NAMES[current] +
+							".",
+					),
 			h.div.class("progress-levels").children(
 				ToggleGroup(h, {
 					label: "Level",
@@ -214,7 +225,7 @@ export const ProgressPageNoDeps = Html.component({
 				),
 			),
 			sx(h.div, undefined, styles.actions).children(
-				...(gradeFor(level) === null
+				...(level !== current || gradeFor(level) === null
 					? []
 					: [
 							button(
@@ -222,12 +233,20 @@ export const ProgressPageNoDeps = Html.component({
 								ProgressPageMessage.ClickedPage({ path: "compare" }),
 							),
 						]),
-				hasFacts(level) && button("Math facts", ProgressPageMessage.ClickedPage({ path: "facts" })),
-				button("Standards progress", ProgressPageMessage.ClickedPage({ path: "standards" })),
+				level === current &&
+					hasFacts(level) &&
+					button("Math facts", ProgressPageMessage.ClickedPage({ path: "facts" })),
+				button(
+					"Standards progress",
+					ProgressPageMessage.ClickedPage({
+						path: level === current ? "standards" : "standards?level=" + level,
+					}),
+				),
 				button("Check notes", ProgressPageMessage.ClickedPage({ path: `progress/${level}` }), true),
 				button("Export progress (JSON)", ProgressPageMessage.ClickedExport(), true),
 			),
-			(!isPrekLevel(level) || reads.length > 0) &&
+			level === current &&
+				(!isPrekLevel(level) || reads.length > 0) &&
 				ReadSection(h, readsOf(reads, readLevel), readLevel, h.props.today),
 			sx(h.h2, undefined, styles.sectionTitle).children(`${lv?.name ?? ""} by unit`),
 			sx(h.ul, "progress-units", styles.units).children(

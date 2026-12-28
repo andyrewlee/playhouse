@@ -12,7 +12,7 @@ import { courseLevel } from "../../course/data"
 import { weekOf, type FluencyRead } from "../../engine/fluency"
 import { DEFAULT_SETTINGS } from "../../engine/settings"
 import { emptyProgress } from "../../engine/progress"
-import { Attempts, Log, Played, ProgressNotes, Reads, SetLevel, Settings } from "../atoms"
+import { Attempts, Log, Played, ProgressNotes, Reads, Settings } from "../atoms"
 import { ExportProgress, ProgressPageEvents, ProgressPageNoDeps } from "./ProgressPage"
 import { ToggleGroup as KitToggleGroup, ToggleGroupEvents } from "effect/ui/kit"
 
@@ -94,21 +94,16 @@ describe("Progress page view (HtmlScene)", () => {
 			}),
 		))
 
-	test("a level button asks to change the level", () =>
+	test("the selected report stays on without changing the teaching level", () =>
 		run(
 			Effect.gen(function* () {
 				const s = yield* scene("k1")
 				// The level buttons are uicontext's ToggleGroup, a headless kit child: a scene stands in
 				// for its press with the event it emits (the press itself is in the Play test).
-				s.childEmit(KitToggleGroup, ToggleGroupEvents.Toggled({ value: ["k3"] })).expectExact(
-					SetLevel.set("k3"),
-				)
-				s.resolve(SetLevel.set("k3"), Component.noop)
-				// Pressing the level that is already on keeps it.
-				s.childEmit(KitToggleGroup, ToggleGroupEvents.Toggled({ value: [] })).expectExact(
-					SetLevel.set("k1"),
-				)
-				s.resolve(SetLevel.set("k1"), Component.noop)
+				s.childEmit(KitToggleGroup, ToggleGroupEvents.Toggled({ value: ["k3"] })).expectNone()
+				s.expect(Locator.text("Viewing Kindergarten. Today’s lessons stay in Pre-K 3.")).toExist()
+				s.childEmit(KitToggleGroup, ToggleGroupEvents.Toggled({ value: [] })).expectNone()
+				s.expect(Locator.text("Viewing Kindergarten. Today’s lessons stay in Pre-K 3.")).toExist()
 			}),
 		))
 

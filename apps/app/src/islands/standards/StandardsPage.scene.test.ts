@@ -5,7 +5,6 @@
 import { describe, expect, test } from "bun:test"
 import type { LevelId } from "@playhouse/curriculum"
 import { Effect, type Scope } from "effect"
-import { Component } from "effect/ui"
 import { ToggleGroup as KitToggleGroup, ToggleGroupEvents } from "effect/ui/kit"
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { Locator } from "effect/ui/testing"
@@ -18,7 +17,7 @@ import { isExtra } from "../../parent/extras"
 import { masteryMap, planOrder } from "../../parent/plan"
 import { byDomain, commonCoreRows, prekRows } from "../../parent/standards"
 import { skillMapPath } from "../../parent/skillmap"
-import { Attempts, ProgressNotes, SetLevel, Settings } from "../atoms"
+import { Attempts, ProgressNotes, Settings } from "../atoms"
 import { lessonPath } from "../shared/Records"
 import { StandardsPage, StandardsPageEvents } from "./StandardsPage"
 
@@ -180,21 +179,16 @@ describe("Standards page view (HtmlScene)", () => {
 			}),
 		))
 
-	test("a level button asks to change the level", () =>
+	test("the selected report stays on without changing the teaching level", () =>
 		run(
 			Effect.gen(function* () {
 				const s = yield* scene("k1")
 				// The level buttons are uicontext's ToggleGroup, a headless kit child: a scene stands in
 				// for its press with the event it emits (the press itself is in the Play test).
-				s.childEmit(KitToggleGroup, ToggleGroupEvents.Toggled({ value: ["k3"] })).expectExact(
-					SetLevel.set("k3"),
-				)
-				s.resolve(SetLevel.set("k3"), Component.noop)
-				// Pressing the level that is already on keeps it.
-				s.childEmit(KitToggleGroup, ToggleGroupEvents.Toggled({ value: [] })).expectExact(
-					SetLevel.set("k1"),
-				)
-				s.resolve(SetLevel.set("k1"), Component.noop)
+				s.childEmit(KitToggleGroup, ToggleGroupEvents.Toggled({ value: ["k3"] })).expectNone()
+				s.expect(Locator.text("Viewing Kindergarten. Today’s lessons stay in Pre-K 3.")).toExist()
+				s.childEmit(KitToggleGroup, ToggleGroupEvents.Toggled({ value: [] })).expectNone()
+				s.expect(Locator.text("Viewing Kindergarten. Today’s lessons stay in Pre-K 3.")).toExist()
 			}),
 		))
 })

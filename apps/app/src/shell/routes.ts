@@ -21,6 +21,7 @@ const library = {
 	},
 }
 /** A part of the page to start at: `#/unit/g3-m01?at=activities`. */
+const report = { search: { level: Schema.optional(Schema.String) } }
 const at = { search: { at: Schema.optional(Schema.String) } }
 
 export const AppRoute = Route.union({
@@ -43,13 +44,13 @@ export const AppRoute = Route.union({
 	Kids: Route.make("/kids"),
 	Changes: Route.make("/changes"),
 	Connect: Route.make("/connect"),
-	Standards: Route.make("/standards"),
+	Standards: Route.make("/standards", report),
 	Help: Route.make("/help", at),
 	SkillMap: Route.make("/skill-map"),
 	SkillMapAt: Route.make("/skill-map/:level/:strand", {
 		params: { level: Schema.String, strand: Schema.String },
 	}),
-	Progress: Route.make("/progress"),
+	Progress: Route.make("/progress", report),
 	OneMinuteRead: Route.make("/one-minute-read"),
 	Review: Route.make("/review"),
 	ChildReview: Route.make("/child-review"),

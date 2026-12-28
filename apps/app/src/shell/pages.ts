@@ -117,7 +117,8 @@ export const recordsPage = (today: string = todayOf()): Page => page(RecordsPage
 export const kidHomePage = (now: Date = new Date()): Page =>
 	page(KidHomePage, { now: now.toISOString(), screenMs: usedToday(now) })
 
-export const progressPage = (today: string = todayOf()): Page => page(ProgressPage, { today })
+export const progressPage = (today: string = todayOf(), level?: LevelId): Page =>
+	page(ProgressPage, { today, ...(level && { level }) })
 
 /** A lesson's page (the teacher's edition), as of `today`. */
 export const lessonPage = (id: string, today: string = todayOf()): Page =>

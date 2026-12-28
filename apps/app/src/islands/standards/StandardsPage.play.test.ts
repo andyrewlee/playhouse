@@ -1,8 +1,4 @@
-/**
- * The Standards page run for real on Effect UI's TestHost (a plain-object host, no DOM): its reads
- * come from a real AtomRegistry over the app's atoms, so a level press writes the atom and the
- * page re-renders from it, as it does in the browser.
- */
+/** Browsing another level leaves the child’s settings alone. */
 import { describe, expect, test } from "bun:test"
 import { isPrekLevel, type LevelId } from "@playhouse/curriculum"
 import { Effect, Layer } from "effect"
@@ -16,7 +12,7 @@ import { StandardsPage } from "./StandardsPage"
 const name = (id: LevelId) => courseLevel(id)?.name ?? id
 
 describe("Standards page on TestHost (HtmlPlay)", () => {
-	test("a level press writes the shared atom and the page follows it", async () => {
+	test("a level press changes the report alone", async () => {
 		const registry = AtomRegistry.make()
 		const level = () => registry.get(settingsAtom).current.level
 		const start = level()
@@ -28,7 +24,7 @@ describe("Standards page on TestHost (HtmlPlay)", () => {
 					.expect(HtmlLocator.role("button", { name: name(start) }))
 					.toHaveAttribute("aria-pressed", "true")
 				yield* play.click(HtmlLocator.role("button", { name: name(other) }))
-				expect(level()).toBe(other)
+				expect(level()).toBe(start)
 				yield* play
 					.expect(HtmlLocator.role("button", { name: name(other) }))
 					.toHaveAttribute("aria-pressed", "true")

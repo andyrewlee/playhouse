@@ -97,7 +97,7 @@ async function click(el: HTMLElement) {
 }
 
 describe("the Progress page in the Effect UI shell", () => {
-	test("one registry: the shell and the page see each other's changes", async () => {
+	test("a report follows the teaching level until the parent browses another level", async () => {
 		const { settingsAtom, setLevelAtom } = await import("../state/atoms")
 		const { courseLevel } = await import("../course/data")
 		const name = (id: "k1" | "k2" | "k3") => courseLevel(id)?.name ?? id
@@ -116,11 +116,11 @@ describe("the Progress page in the Effect UI shell", () => {
 		})
 		expect(pressed()).toEqual([name("k2")])
 
-		// The page writes, the shell's registry follows, and the change is saved on the device.
+		// Browsing another report leaves the child’s teaching level untouched.
 		await click(button(name("k3")))
-		expect(registry.get(settingsAtom).current.level).toBe("k3")
+		expect(registry.get(settingsAtom).current.level).toBe("k2")
 		expect(pressed()).toEqual([name("k3")])
-		expect(JSON.parse(localStorage.getItem(SETTINGS) ?? "{}").current.level).toBe("k3")
+		expect(JSON.parse(localStorage.getItem(SETTINGS) ?? "{}").current.level).toBe("k2")
 		await unmount()
 	})
 
@@ -233,7 +233,8 @@ describe("the Progress page in the Effect UI shell", () => {
 		expect(host.querySelectorAll(".progress-page").length).toBe(1)
 		expect(host.querySelectorAll("h1").length).toBe(1)
 		await click(button(courseLevel("k2")?.name ?? "k2"))
-		expect(JSON.parse(localStorage.getItem(SETTINGS) ?? "{}").current.level).toBe("k2")
+		expect(host.textContent).toContain("Viewing Pre-K 4")
+		expect(JSON.parse(localStorage.getItem(SETTINGS) ?? "{}").current.level).toBe("k1")
 		await unmount()
 	})
 
