@@ -77,7 +77,7 @@ describe("Check notes page update (Story)", () => {
 			}),
 		))
 
-	test("confirming clears this level's notes through the shared atom", () =>
+	test("confirming clears all levels’ notes through the shared atom", () =>
 		run(
 			Effect.gen(function* () {
 				const s = yield* story()

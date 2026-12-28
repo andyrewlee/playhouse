@@ -51,6 +51,29 @@ describe("Check page view (HtmlScene)", () => {
 			}),
 		))
 
+	test("a link from progress opens the right question even when all sittings are marked", () =>
+		run(
+			Effect.gen(function* () {
+				const level = findLevel("g8")!
+				const progress = emptyProgress(level.id)
+				for (const item of level.readiness) progress.checks["g8/0/0/" + item.id] = "got-it"
+				progress.checks["g8/0/0/g8-ready-177"] = "emerging"
+				const s = yield* HtmlScene.make(CheckPage, {
+					level: "g8",
+					unit: null,
+					week: null,
+					at: "question-g8-ready-177",
+				})
+				s.shared(Settings, DEFAULT_SETTINGS).shared(ProgressNotes, progress)
+				const opened = Locator.all(s.root, Locator.tag("details")).filter(
+					(d) => d.attrs?.open === "",
+				)
+				expect(opened).toHaveLength(1)
+				expect(Locator.textOf(opened[0]!)).toContain("English day 4")
+				expect(Locator.textOf(opened[0]!)).toContain("Independent work")
+				s.expect(Locator.text("Practice together: ")).toHaveCount(1)
+			}),
+		))
 	test("a scheduled English or history sitting opens ahead of unfinished math", () =>
 		run(
 			Effect.gen(function* () {

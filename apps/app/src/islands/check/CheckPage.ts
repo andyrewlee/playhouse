@@ -15,7 +15,7 @@ import { Schema } from "effect"
 import { UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
-import { courseLevel } from "../../course/data"
+import { courseLevel, SINGLE_FILE } from "../../course/data"
 import { personalize } from "../../course/personalize"
 import { findLevel, findUnit } from "../../data"
 import {
@@ -25,6 +25,7 @@ import {
 	type CheckPlace,
 	type Status,
 } from "../../engine/progress"
+import { checkAnchor } from "../../parent/checkPractice"
 import { checkDays, itemNumber, scheduledDay } from "../../parent/checkDays"
 import { ProgressNotes, RecordCheck, Settings } from "../atoms"
 import { NotFoundView } from "../course/NotFoundPage"
@@ -41,6 +42,7 @@ export const CheckPageProps = Schema.Struct({
 	/** The week in the unit, or null for the unit's own check. */
 	week: Schema.NullOr(Schema.Finite),
 	sitting: Schema.optionalKey(Schema.String),
+	at: Schema.optionalKey(Schema.String),
 })
 
 type CheckPageProps = typeof CheckPageProps.Type
@@ -162,6 +164,7 @@ export const CheckPage = Html.component({
 		const days = daysOf(check)
 		/** Scheduled links open their sitting even when earlier subjects are unfinished. */
 		const next =
+			days.find((day) => day.items.some((item) => checkAnchor(item) === h.props.at)) ??
 			scheduledDay(days, h.props.sitting) ??
 			days.find((d) => d.items.some((i) => progress.checks[checkKey(place, i.id)] === undefined))
 		const unitId = course?.units.find((u) => u.number === unit?.number)?.id
@@ -180,9 +183,10 @@ export const CheckPage = Html.component({
 			const status = progress.checks[checkKey(place, item.id)]
 			return sx(h.article, undefined, ps.card, styles.item, status !== undefined && styles[status])
 				.key(item.id)
+				.id(checkAnchor(item))
 				.children(
 					number ? sx(h.p, undefined, ps.muted, ps.m0).children(`Item ${number}`) : null,
-					CheckGuide(h, shown),
+					CheckGuide(h, shown, true),
 					ToggleGroup<CheckPageMessage>(h, {
 						key: item.id,
 						label: `Result for: ${inWords(shown.prompt)}`,
@@ -196,9 +200,9 @@ export const CheckPage = Html.component({
 							}),
 						style: styles.answers,
 					}),
-					status === "not-yet" &&
+					(status === "not-yet" || status === "emerging") &&
 						sx(h.p, undefined, styles.nextStep).children(
-							h.strong.children("Next: "),
+							h.strong.children(status === "emerging" ? "Practice together: " : "Next: "),
 							...Inline(h, shown.ifNotYet),
 						),
 					status === "got-it" &&
@@ -251,6 +255,28 @@ export const CheckPage = Html.component({
 											left === 0 ? "Done" : `${left} of ${day.items.length} still to ask`,
 										),
 									),
+									day.pacing && h.p.children(day.pacing),
+									/\balone\b/.test(day.about) &&
+										h.p.children(
+											h.strong.children("Independent work. "),
+											"Keep this answer guide with you. Give your child the student pages and no hints. Score the work afterward using the guide.",
+										),
+									day.materials.length > 0 &&
+										h.details.children(
+											h.summary.children("What to have ready"),
+											...day.materials.map((text, i) =>
+												h.p
+													.key(String(i))
+													.children(
+														...Inline(
+															h,
+															SINGLE_FILE
+																? text.replace(/\[([^\]]+)\]\(\/printables\/[^)]+\)/g, "$1")
+																: text,
+														),
+													),
+											),
+										),
 									sx(h.div, undefined, styles.list).children(day.items.map(row)),
 								)
 						}),

@@ -69,7 +69,7 @@ export const AppRoute = Route.union({
 	Play: Route.make("/play/*"),
 	ChildPlay: Route.make("/child-play/*"),
 	CheckPlay: Route.make("/check-play/*"),
-	Check: Route.make("/check/*"),
+	Check: Route.make("/check/*", at),
 	ProgressLevel: Route.make("/progress/:level", { params: { level: Schema.String } }),
 	ChildHome: Route.make("/child"),
 	Child: Route.make("/child/*"),

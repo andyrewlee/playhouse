@@ -56,14 +56,16 @@ export const StatusChip = <M>(h: Html.H<M>, status: Status | undefined) =>
 	)
 
 /** The guidance for one check item: what to do, what to look for, and what next. */
-export const CheckGuide = <M>(h: Html.H<M>, item: CheckItem) =>
+export const CheckGuide = <M>(h: Html.H<M>, item: CheckItem, scoring = false) =>
 	DescriptionList(h, {
 		style: styles.guide,
 		items: [
 			{ term: "Try this", value: h.span.children(...Inline(h, stepLines(item.prompt))) },
 			{ term: "Look for", value: h.span.children(...Inline(h, item.lookFor)) },
-			{ term: "If not yet", value: h.span.children(...Inline(h, item.ifNotYet)) },
-			...(item.ifEasy
+			...(!scoring
+				? [{ term: "If not yet", value: h.span.children(...Inline(h, item.ifNotYet)) }]
+				: []),
+			...(!scoring && item.ifEasy
 				? [{ term: "If it's easy", value: h.span.children(...Inline(h, item.ifEasy)) }]
 				: []),
 		],

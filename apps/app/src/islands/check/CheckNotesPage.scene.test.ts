@@ -8,9 +8,10 @@ import { Component } from "effect/ui"
 import { HtmlLocator, HtmlScene } from "effect/ui/html/testing"
 import { Locator } from "effect/ui/testing"
 import { findLevel } from "../../data"
+import { DEFAULT_SETTINGS } from "../../engine/settings"
 import { emptyProgress, recordCheck } from "../../engine/progress"
 import { ExportProgress } from "../progress/ProgressPage"
-import { ClearProgress, ProgressNotes } from "../atoms"
+import { ClearProgress, ProgressNotes, Settings } from "../atoms"
 import { CheckNotesPageNoDeps, skillMilestones } from "./CheckNotesPage"
 
 const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
@@ -21,13 +22,12 @@ describe("Check notes page view (HtmlScene)", () => {
 	test("nothing checked yet: the empty note and the save card", () =>
 		run(
 			Effect.gen(function* () {
-				const s = (yield* HtmlScene.make(CheckNotesPageNoDeps, { level: "k1" })).shared(
-					ProgressNotes,
-					emptyProgress("k1"),
-				)
+				const s = (yield* HtmlScene.make(CheckNotesPageNoDeps, { level: "k1" }))
+					.shared(Settings, DEFAULT_SETTINGS)
+					.shared(ProgressNotes, emptyProgress("k1"))
 				s.expect(HtmlLocator.role("heading", { name: "Pre-K 3 progress", level: 1 }))
 					.toExist()
-					.expect(HtmlLocator.role("heading", { name: "Common Core standards seen" }))
+					.expect(HtmlLocator.role("heading", { name: "Standards seen" }))
 					.toExist()
 					.expect(Locator.text("Nothing checked yet."))
 					.toExist()
@@ -50,24 +50,23 @@ describe("Check notes page view (HtmlScene)", () => {
 					item,
 					"got-it",
 				)
-				const s = (yield* HtmlScene.make(CheckNotesPageNoDeps, { level: "k2" })).shared(
-					ProgressNotes,
-					progress,
-				)
+				const s = (yield* HtmlScene.make(CheckNotesPageNoDeps, { level: "k2" }))
+					.shared(Settings, DEFAULT_SETTINGS)
+					.shared(ProgressNotes, progress)
 				s.expect(HtmlLocator.role("heading", { name: "Milestones" }))
 					.toExist()
 					.expect(Locator.text(item.standards[0]!))
 					.toExist()
 					.expect(Locator.text("Got it"))
 					.toExist()
-					.click(button("Clear progress"))
-					.expect(button("Clear progress"))
+					.click(button("Clear check notes"))
+					.expect(button("Clear check notes"))
 					.toBeAbsent()
 					.click(button("Keep it"))
-					.expect(button("Yes, clear everything"))
+					.expect(button("Yes, clear notes for all levels"))
 					.toBeAbsent()
-					.click(button("Clear progress"))
-					.click(button("Yes, clear everything"))
+					.click(button("Clear check notes"))
+					.click(button("Yes, clear notes for all levels"))
 					.expectExact(ClearProgress.set("k2"))
 					.resolve(ClearProgress.set("k2"), Component.noop)
 			}),
@@ -86,11 +85,19 @@ describe("Check notes page view (HtmlScene)", () => {
 					second!,
 					"not-yet",
 				)
-				const s = (yield* HtmlScene.make(CheckNotesPageNoDeps, { level: "g3" })).shared(
-					ProgressNotes,
-					progress,
-				)
-				s.expect(HtmlLocator.role("heading", { name: "Milestones" }))
+				const s = (yield* HtmlScene.make(CheckNotesPageNoDeps, { level: "g3" }))
+					.shared(Settings, DEFAULT_SETTINGS)
+					.shared(ProgressNotes, progress)
+				s.expect(HtmlLocator.role("heading", { name: "What to practice next" }))
+					.toExist()
+					.expect(
+						HtmlLocator.role("link", {
+							name:
+								"Unit " + unit.number + " check · item " + (unit.assessment.indexOf(second!) + 1),
+						}),
+					)
+					.toHaveAttribute("href", "#/check/g3/" + unit.number + "?at=question-" + second!.id)
+					.expect(HtmlLocator.role("heading", { name: "Milestones" }))
 					.toBeAbsent()
 					.expect(Locator.text("1 of 2 checks you marked say Got it."))
 					.toExist()

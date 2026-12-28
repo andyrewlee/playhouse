@@ -8,6 +8,8 @@ export interface CheckDay {
 	readonly name: string
 	/** What it is about, in the guide's words. */
 	readonly about: string
+	readonly pacing: string
+	readonly materials: readonly string[]
 	readonly items: readonly CheckItem[]
 }
 
@@ -18,7 +20,35 @@ export const itemNumber = (id: string): string | undefined => {
 	return tail.includes("-") ? tail.replace("-", ".").toUpperCase() : String(Number(tail))
 }
 
-const LINE = /^- \*\*((?:Math|English|Science|History) day \d):\*\* items ([^(]+)\(([^)]*)\)/gm
+const LINE =
+	/^- \*\*((?:Math|English|Science|History) day \d):\*\* items ([^(]+)\(([^)]*)\)\.?([^\n]*)/gm
+
+/** Keep the guide's material lists and student pages beside the sitting that needs them. */
+function supplies(markdown: string, day: string) {
+	const section = markdown.split(/^#{2,3} What you need\s*$/m)[1]?.split(/^#{2,3} /m)[0] ?? ""
+	return [...section.matchAll(/^- \*\*([^:]+):\*\* (.+)$/gm)].flatMap(
+		([, label = "", text = ""]) => {
+			if (label === day) return [text]
+			if (
+				day.startsWith("Math") &&
+				(label === "Math days" || (label === "Math days 1 and 2" && day !== "Math day 3"))
+			)
+				return [text]
+			if (day.startsWith("English") && label.startsWith("English, ")) {
+				if (label === "English, reading") return day === "English day 4" ? [] : [text]
+				if (label.includes("any day") || day === "English day 3" || day === "English day 4")
+					return [text]
+			}
+			if (
+				/^(Science|History)/.test(day) &&
+				label.startsWith("Science") &&
+				label.includes("history")
+			)
+				return [text]
+			return []
+		},
+	)
+}
 
 /** The check split into the guide's days, or nothing when the guide's list doesn't cover every item once. */
 export function checkDays(
@@ -27,7 +57,9 @@ export function checkDays(
 ): readonly CheckDay[] {
 	const at = new Map(items.map((item, i) => [itemNumber(item.id), i]))
 	const days = guide.flatMap(({ markdown }) =>
-		[...markdown.matchAll(LINE)].map(([, name = "", ranges = "", about = ""]) => ({
+		[...markdown.matchAll(LINE)].map(([, name = "", ranges = "", about = "", pacing = ""]) => ({
+			pacing: pacing.trim(),
+			materials: supplies(markdown, name),
 			// Science and history have one day each, so "day 1" would promise another.
 			name: name.replace(/^(Science|History) day 1$/, "$1 day"),
 			about,

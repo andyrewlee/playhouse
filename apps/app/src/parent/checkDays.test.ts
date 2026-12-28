@@ -40,6 +40,17 @@ describe("the days of a year-end check", () => {
 			const days = id === "k3" ? 6 : 9
 			const guideDays = checkDays(guide, readiness)
 			expect(guideDays).toHaveLength(days)
+			if (id === "g2") expect(guideDays[1]?.pacing).toContain("Stop after item 18")
+			if (id !== "k3") expect(guideDays.every((d) => d.materials.length > 0)).toBe(true)
+			if (/^g[3-8]$/.test(id)) {
+				expect(scheduledDay(guideDays, "math/3")?.materials.join(" ")).toContain(
+					id + "-year-end-math-alone.pdf",
+				)
+				const english = scheduledDay(guideDays, "english/4")?.materials.join(" ")
+				expect(english).toContain(id + "-year-end-reading-alone.pdf")
+				expect(english).toContain(id + "-year-end-writing-alone.pdf")
+				expect(scheduledDay(guideDays, "english/1")?.materials.join(" ")).not.toContain("alone.pdf")
+			}
 			const scheduled = ["math", "english", "world"].flatMap((part) =>
 				Array.from(
 					{ length: part === "world" || id === "k3" ? 2 : part === "math" ? 3 : 4 },

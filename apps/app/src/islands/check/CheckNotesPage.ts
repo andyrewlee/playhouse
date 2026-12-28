@@ -1,7 +1,7 @@
 /**
  * A level's check notes in Effect UI (`#/progress/<level>`): the milestones marked on its checks,
- * the Common Core standards seen and how far each got, the latest notes, the JSON export and a way
- * to clear the level's notes (asked twice).
+ * the standards seen and how far each got, the latest notes, the JSON export and a way
+ * to clear the child's notes for all levels (asked twice).
  *
  * Elm style: the Model holds only whether the clear is being confirmed; the notes come through the
  * shared atom. The export is a Command, and the clear writes through the shared atom.
@@ -14,10 +14,14 @@ import { Component, UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
 import type { PracticeLevel } from "../../course/practice"
+import { fillText } from "../../course/personalize"
+import { checkPractice } from "../../parent/checkPractice"
+import { clip } from "../../parent/plan"
+import { Inline, inWords } from "../shared/Markdown"
 import { findLevel } from "../../data"
 import { standardsStatus } from "../../engine/progress"
 import { sortCodes, standardInfo } from "../../engine/standards"
-import { ClearProgress, ProgressNotes } from "../atoms"
+import { ClearProgress, ProgressNotes, Settings } from "../atoms"
 import { NotFoundView } from "../course/NotFoundPage"
 import { ExportProgress } from "../progress/ProgressPage"
 import { Crumbs } from "../shared/Crumbs"
@@ -90,7 +94,7 @@ export const CheckNotesPageNoDeps = Html.component({
 	model: Schema.Struct({ confirming: Schema.Boolean }),
 	message: CheckNotesMessage,
 	events: CheckNotesEvents,
-	reads: { progress: ProgressNotes },
+	reads: { progress: ProgressNotes, settings: Settings },
 }).make({
 	init: () => ({ confirming: false }),
 	update: {
@@ -104,6 +108,22 @@ export const CheckNotesPageNoDeps = Html.component({
 		const level = findLevel(h.props.level)
 		if (!level) return NotFoundView(h, CheckNotesMessage.ClickedPage({ path: "" }))
 		const progress = h.reads.progress
+		const practice = checkPractice(level, progress)
+		const name = h.reads.settings.name.trim()
+		const practiceRow = ({ key, item, status, title, href }: (typeof practice)[number]) =>
+			sx(h.li, undefined, styles.entry)
+				.key(key)
+				.children(
+					sx(h.div, undefined, ps.actions).children(
+						h.a.attr("href", href).children(title),
+						StatusChip(h, status),
+					),
+					h.p.children(clip(inWords(fillText(item.prompt, name, "parent")), 150)),
+					h.p.children(
+						h.strong.children("Try next: "),
+						...Inline(h, fillText(item.ifNotYet, name, "parent")),
+					),
+				)
 		const std = standardsStatus(progress, level.id)
 		const codes = sortCodes(Object.keys(std))
 		const named = skillMilestones(level)
@@ -127,6 +147,19 @@ export const CheckNotesPageNoDeps = Html.component({
 					`${got} of ${checks.length} checks you marked say Got it. Children grow unevenly; these notes help you plan, they aren't grades.`,
 				),
 			),
+			practice.length > 0 &&
+				card("practice").children(
+					h.h2.children("What to practice next"),
+					h.p.children(
+						"Pick one question. Try the suggested activity, then open the question to check again on another day. Mark Got it when your child can do it independently.",
+					),
+					sx(h.ul, undefined, styles.entries).children(practice.slice(0, 3).map(practiceRow)),
+					practice.length > 3 &&
+						h.details.children(
+							h.summary.children("Show " + (practice.length - 3) + " more to practice"),
+							sx(h.ul, undefined, styles.entries).children(practice.slice(3).map(practiceRow)),
+						),
+				),
 			marked.length > 0 &&
 				card("milestones").children(
 					h.h2.children("Milestones"),
@@ -139,7 +172,11 @@ export const CheckNotesPageNoDeps = Html.component({
 					),
 				),
 			card("standards").children(
-				h.h2.children("Common Core standards seen"),
+				h.h2.children("Standards seen"),
+				codes.length > 0 &&
+					h.p.children(
+						"Each standard shows the best result recorded at this level. A later check may still need practice.",
+					),
 				codes.length === 0
 					? sx(h.p, undefined, ps.muted).children(
 							"Nothing checked yet. Use a week's check or a lesson's Quick check.",
@@ -164,9 +201,17 @@ export const CheckNotesPageNoDeps = Html.component({
 								.key(String(i))
 								.children(
 									sx(h.span, undefined, ps.small, ps.muted).children(
-										`${e.date} · Unit ${e.unit || "-"} · Week ${e.week || "-"}`,
+										[
+											e.date,
+											e.unit ? "Unit " + e.unit : "Level check",
+											e.week ? "Week " + e.week : "",
+										]
+											.filter(Boolean)
+											.join(" · "),
 									),
-									sx(h.span, undefined, ps.block).children(e.note),
+									sx(h.span, undefined, ps.block).children(
+										inWords(fillText(e.note, name, "parent")),
+									),
 								),
 						),
 					),
@@ -174,7 +219,7 @@ export const CheckNotesPageNoDeps = Html.component({
 			card("save").children(
 				h.h2.children("Save a copy"),
 				sx(h.p, undefined, ps.small, ps.muted).children(
-					"Downloads your notes and results as one file, progress.local.json.",
+					"Downloads notes and results for this child across all levels in progress.local.json.",
 				),
 				sx(h.div, undefined, ps.actions).children(
 					Button(h, { tone: "primary" })
@@ -183,10 +228,16 @@ export const CheckNotesPageNoDeps = Html.component({
 						.children("Export progress (JSON)"),
 					...(model.confirming
 						? [
+								h.p
+									.key("warning")
+									.attr("role", "alert")
+									.children(
+										"This clears this child’s check notes and milestones across all levels. The school log and game attempts stay. Export a copy first if you want to keep these notes.",
+									),
 								Button(h, { tone: "danger" })
 									.key("yes")
 									.on("click", CheckNotesMessage.ConfirmedClear())
-									.children("Yes, clear everything"),
+									.children("Yes, clear notes for all levels"),
 								Button(h)
 									.key("keep")
 									.on("click", CheckNotesMessage.ClickedKeep())
@@ -196,7 +247,7 @@ export const CheckNotesPageNoDeps = Html.component({
 								Button(h)
 									.key("clear")
 									.on("click", CheckNotesMessage.ClickedClear())
-									.children("Clear progress"),
+									.children("Clear check notes"),
 							]),
 				),
 			),

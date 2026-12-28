@@ -303,7 +303,7 @@ function moving(style: string, id: string, child: boolean, reads: Reads, once: O
 	return plain(movingPage(spec, reads.settings, { lesson: id, seed, back }))
 }
 
-function check(rest: string): Opened {
+function check(rest: string, at?: string): Opened {
 	const r = parts(rest)
 	const level = r[0]
 	if (!isLevelId(level)) return plain(notFoundPage())
@@ -311,7 +311,9 @@ function check(rest: string): Opened {
 		return plain(page(CheckPage, { level, unit: null, week: null, sitting: r.slice(2).join("/") }))
 	const unit = r[1] ? num(r[1]) : undefined
 	const week = unit && r[2] ? num(r[2]) : undefined
-	return plain(page(CheckPage, { level, unit: unit ?? null, week: week ?? null }))
+	return plain(
+		page(CheckPage, { level, unit: unit ?? null, week: week ?? null, ...(at && { at }) }),
+	)
 }
 
 function child(rest: string, once: Once): Opened {
@@ -464,7 +466,7 @@ export function openRoute(route: AppRoute, reads: Reads, once: Once): Opened {
 		case "CheckPlay":
 			return game("check-play", route.params["*"], reads, once)
 		case "Check":
-			return check(route.params["*"])
+			return check(route.params["*"], route.search.at)
 		case "ProgressLevel": {
 			const { level } = route.params
 			if (!isLevelId(level)) return plain(notFoundPage())
