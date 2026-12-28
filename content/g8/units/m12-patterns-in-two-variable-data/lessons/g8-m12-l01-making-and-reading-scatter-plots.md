@@ -2,33 +2,33 @@
 
 ## Purpose
 
-Your child will make a scatter plot from a table of paired measurements, choosing which variable goes on each axis and a sensible scale, and explain what any one point means in the situation. They will describe the overall pattern as a positive association, a negative association or no association, and say it with "tend to", because a pattern in data is a trend, not a rule that every point obeys.
+Turn ten ball drops into ten pairs of measurements. Plot each pair, explain one dot and decide whether the cloud rises, falls or has no clear direction.
 
 ## Why it matters
 
-Until now, most of your child's data work has been about one measurement at a time: the heights in a class, the lengths of songs. Many of the most interesting questions are about two measurements together. Do hotter days sell more ice pops? Does the air get colder as you climb a mountain? A scatter plot puts both measurements on one picture, one dot per pair, so the pattern jumps out. Doctors, coaches and scientists use them to spot relationships worth looking into. This lesson starts the unit: next your child describes clusters, outliers and curves, then fits a line and uses its equation to predict.
+A list of bounce heights cannot tell you which drop made each bounce. A scatter plot keeps the measurements together so you can look for a pattern without losing the individual trials.
 
 ## Prep
 
 Allow 4 minutes with printed cards. Allow 10 with handwritten cards.
 
 - [Print and cut cards](/printables/g8/printables/lessons/g8-m12-l01-cards-to-cut.pdf) or handwrite them.
-- Tape the tape measure up a door frame with masking tape, 0 cm at the floor, over a clear patch of hard floor. Have a bouncy ball (a tennis ball works).
+- Tape a measuring tape vertically beside a clear hard floor. Set zero at floor level. Use a bouncy ball or the sample below.
 - Write three index cards. "Ice pops: Temperature (°F) 70, 74, 78, 80, 84, 86, 90, 94, 96, 100. Ice pops sold 22, 25, 31, 30, 38, 36, 45, 48, 52, 55." "Mountain morning: Elevation (feet) 1,000, 2,000, 3,000, 4,000, 5,000, 6,000, 7,000, 8,000. Temperature (°F) 68, 66, 62, 59, 55, 52, 49, 45." "Birthdays: Day of the month born 3, 7, 10, 12, 15, 19, 22, 25, 28, 30. Height (cm) 162, 151, 170, 158, 165, 149, 168, 155, 160, 152."
 - Graph paper, a ruler, colored pencils, paper and a pencil.
-- For the game: 12 more index cards and a pile of coins or buttons.
+- For the game, keep three scraps of paper handy.
 
 ## Questions to ask
 
 - **Warm-up:** "If I drop this ball from your knee and then from your shoulder, how much higher will the second bounce be? Write a guess."
-- **Ask, don't tell:** "Which measurement did we choose, and which one did the ball decide? So which goes across?" "Put your finger on one dot. What happened on that drop?" "Two drops from 80 cm bounced differently. Does that break the pattern? Why or why not?" "What if we dropped it from the ceiling? Where would that dot land?"
+- **Ask, don't tell:** "Which measurement did we choose? Where does it go?" "What does that point tell you about one drop?" "How do you know which way the whole cloud goes?"
 - **If your child is stuck:** Put your finger on a dot. "Slide straight down. What number do you land on? Now slide straight left. So which drop was this?" For the trend, cover the right half of the plot, then the left half: "Where do the dots sit on this side? On that side?"
 - **When they get it right:** "Convince me the pattern is positive, not just a lucky few dots." "Show me a dot that doesn't follow the trend. Why does 'tend to' still fit?" "Sketch what the plot would look like for a ball that hardly bounces at all."
 - **Come back to it:** Two days later, ask "What association would you expect between the age of a car and what it's worth? Sketch the cloud." (Negative.) Next week, ask "How do you know a scatter plot needs the words 'tend to'?"
 
 ## Day 1: Teach
 
-**Only half an hour?** Guess and drop the ball in Steps 1 and 2 with everybody. One can catch, one can read the tape. Steps 3, 4 and 5 are the quiet part. If plotting is slow, do the birthday card tomorrow.
+**Short session.** Gather the measurements beforehand or use the sample. Steps 3 to 5 take 27 minutes.
 
 ### Step 1. Guess: how high will it bounce? (3 min)
 
@@ -40,11 +40,11 @@ Allow 4 minutes with printed cards. Allow 10 with handwritten cards.
 
 ### Step 2. Measure: drop and record (10 min)
 
-**Do:** Your child holds the bottom of the ball at 40 cm on the tape and lets go (no throwing). You crouch and read where the bottom of the ball tops out on the first bounce, to the nearest 5 cm. Drop twice from each of 40, 60, 80, 100 and 120 cm. Your child writes a two-row table: drop height, bounce height.
+**Do:** Drop the ball twice from each height. Read the bottom of the ball at release and at the top of the first bounce, to the nearest 5 cm. Record each pair in one column.
 
 **Say:** "Every drop gives us two numbers that belong together. Keep them in the same column."
 
-**Your child:** Numbers like 40 gives 25 and 25, 60 gives 35 and 40, 80 gives 50 and 45. Two drops from one height rarely match. Say "Good. Write down both. Real data wobbles."
+**Sample (drop, bounce in cm):** (40, 25), (40, 25), (60, 35), (60, 40), (80, 50), (80, 45), (100, 65), (100, 60), (120, 70), (120, 75).
 
 ### Step 3. Plot: one dot per drop (10 min)
 
@@ -54,9 +54,9 @@ Allow 4 minutes with printed cards. Allow 10 with handwritten cards.
 
 **Your child:** "The drop height. So it goes across." If they put bounce across, ask "Which number did you choose before you let go?"
 
-**Say:** "Now the scales. Drops run 40 to 120 and bounces stay under 100. Count by 10s on both, and every square has to stand for the same amount."
+**Say:** "Choose evenly spaced labels that cover your numbers. Try tens on both axes. What if a bounce goes past 100?"
 
-**Do:** Your child labels both axes with names and units, then plots all 10 drops, saying "right to 60, up to 35" for each one.
+**Do:** Label both axes in centimeters. Plot all ten pairs. For (60, 35), go right to 60 and up to 35. If two drops land on the same dot, write a small 2 beside it.
 
 **Tip:** Watch for scales like 0, 10, 50, 100. Uneven steps make the picture lie about the pattern.
 
@@ -119,7 +119,7 @@ The app game has your child place dots and name trends, like Step 5. Play it (ab
 
 ## Computer science twist
 
-*An optional harder version for a day your child finds scatter plots easy. No screen needed. Graphing programs follow a short algorithm to plot points, and one swapped word draws a different picture. Your child follows pseudocode by hand, then finds the bug. It builds toward CSTA grades 6 to 8 standard 2-AP-10: use flowcharts or pseudocode to address complex problems as algorithms.*
+*Optional. Trace a plotting algorithm on paper and fix its axes (CSTA 2-AP-10).*
 
 ### Run the Plotter (7 min)
 
@@ -148,22 +148,30 @@ Your child is the computer. They run the pseudocode exactly as written on the mo
 4. "Why do we say 'tend to' when we describe an association?" **Answer:** Some points don't follow the pattern; it's a trend, not a rule for every point
 5. Bonus: "Make up two variables, not from this lesson, with a negative association." **Answer:** For example, hours of screen time at night and hours of sleep
 
-**Mastery:** 3 of 4 correct. If not yet, slide a finger from a dot down to one axis and then across to the other, and say both numbers with their units. Play Bet the Cloud and ask items 1 and 2 again.
+**Mastery:** 3 of 4 correct. If not yet, slide a finger from a dot down to one axis and then across to the other, and say both numbers with their units. Play Predict the Cloud and ask items 1 and 2 again.
 
 ## Hands-on activities
 
-### Bet the Cloud (12 min)
+### Predict the Cloud (12 min)
 
-**You need:** 12 index cards, a marker, graph paper, 15 coins or buttons for each player and a bank pile
+**You need:** three scraps of paper, graph paper and pencils
 
-Before you play, write a pair of variables on the front of each card and 5 made-up but believable pairs on the back, such as "a puppy's age in months and its weight in pounds" with (2, 4), (3, 7), (4, 9), (5, 12), (6, 13). Make a few with no association, like "a person's height and the last digit of their phone number". Some pairs to start from: hours of reading and pages read; the temperature outside and ice cream cones sold; a child's age and shoe size; minutes a candle has burned and its height; miles driven and gas left; a bike's speed and the minutes the ride takes; letters in a person's name and their age; hair length and math score. On your turn, read a card's front aloud. Both players hide 1, 2 or 3 coins in a fist and call "positive", "negative" or "none" at the same time. Then the turn player plots the back's 5 dots on a quick grid. A right call wins your bet's worth from the bank; a wrong call loses your bet to the bank. Plot a dot in the wrong place and your opponent takes 1 coin from you. Most coins after 12 cards wins. Bet big only when you're sure.
+Use three starred cards or write these pairs on separate slips. Both players predict the direction before seeing the numbers. For each plot, use 1 to 5 across. Read the five vertical values below.
+
+- Hours of reading and pages read: 9, 22, 28, 43, 50.
+- Miles driven and gas left: 9, 8, 7, 5, 4 (liters).
+- Letters in a person’s name and their age: 2, 5, 1, 4, 2.
+
+Take turns plotting. Score one point for a correct prediction and one for explaining it from the dots. Look for positive, negative and no clear association, respectively. Compare scores.
+
+For another round, make up five points for each pair you choose. Write them on the back. Try a puppy's age in months and its weight in pounds, the temperature outside and ice cream cones sold, a child's age and shoe size, minutes a candle has burned and its height, or a bike's speed and the minutes the ride takes over a fixed distance. Try unrelated pairs too, such as hair length and math score or a person's height and the last digit of their phone number. Use imaginary data throughout.
 
 ### Pantry Pairs (15 min)
 
-**You need:** 8 or more cans and jars from the kitchen, a ruler, graph paper, a pencil
+**You need:** graph paper and either the sample or eight containers and a ruler
 
-Your child is the data collector. For each can or jar, they measure its height in cm and copy its net weight from the label. They plot height across and weight up, tell one dot's story and describe the association with "tend to". Ask "Which container breaks the pattern? Why might a tall one weigh less?" (A tall, thin jar, or something light like puffed rice.)
+Plot height in centimeters against net mass in grams. Use the same units throughout. Sample pairs are (6, 100), (8, 180), (9, 200), (10, 250), (11, 280), (12, 310), (14, 150), (15, 400). Why might a tall jar weigh less? Consider its width or contents.
 
 ## Connect to life
 
-Pairs of measurements turn up all week: the miles on a used car and its price in the listing, minutes on a phone call and the battery left, the afternoon temperature and how crowded the pool is. When one comes up at dinner or in the car, ask "What would the scatter plot look like? Would every dot follow the pattern?"
+Compare distance traveled with a used car’s price. Which other factors, such as age, might affect the pattern?

@@ -2,18 +2,18 @@
 
 ## Purpose
 
-Your child will tell categorical data (yes or no, a type, a group) from numerical data, and organize two categorical variables for the same people into a two-way table: one tally per person in the cell that matches both answers, then row and column totals that both add to the grand total. They will read any cell or total in words and fill in missing cells from the totals.
+Sort pairs of shoes by two features. Then use the same four spaces to tally survey answers and check the totals both ways.
 
 ## Why it matters
 
-Scatter plots work for measurements, like temperatures and heights. Many questions are about groups instead: Do people with dogs walk more? Do students who live close to school walk or bike more often? Answers like "yes" or "bus" can't go on a number line, so we count them in a two-way table. Doctors and pollsters use these tables to look for links between groups. Next lesson your child turns the counts into percents to decide whether two variables are associated.
+One person can own a dog and take a daily walk. Counting those answers separately loses the link. A two-way table keeps both answers together.
 
 ## Prep
 
 Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 
 - [Print and cut cards](/printables/g8/printables/lessons/g8-m12-l05-cards-to-cut.pdf) or handwrite them.
-- Make a 2 by 2 grid with masking tape on the floor near the front door, or on a table covered with newspaper, each square big enough for a few pairs of shoes. Label the rows "Laces" and "No laces" and the columns "Grown-up's" and "Kid's" on sticky notes.
+- Tape four spaces on the floor or draw a grid on paper. Label rows Laces and No laces, columns Grown-up's and Kid's. Use shoes or sketches of pairs.
 - Write 20 survey cards, one per adult on a street, each with two answers: "Has a dog?" and "Walks at least 30 minutes most days?". Use these 20 pairs (dog, walks): yes yes, yes yes, no no, yes no, yes yes, no no, no yes, yes yes, no no, yes yes, no no, yes no, yes yes, no no, no yes, yes yes, no no, yes yes, no no, yes yes.
 - On paper, draw an empty two-way table with rows "Has a dog", "No dog", "Total" and columns "Walks most days", "Doesn't", "Total".
 - Write a card with this table, blanks included. Rows: Lives within 1 mile, Lives over 1 mile, Total. Columns: Walks or bikes, Car or bus, Total. Within 1 mile: 24, blank, 30. Over 1 mile: blank, 42, blank. Total: 32, blank, 80.
@@ -22,14 +22,14 @@ Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 ## Questions to ask
 
 - **Warm-up:** "Which of these four questions doesn't belong: How tall are you? Do you have a dog? How do you get to school? How many minutes did you walk today?"
-- **Ask, don't tell:** "Which square does this shoe go in? How do you know?" "What does this number count, in words?" "What should the row totals add up to? The column totals? Why must they match?" "Which blank can you fill first, and why that one?"
+- **Ask, don't tell:** "Which two labels fit this pair?" "How do you know the total is right?" "If I change one tally, which totals must change?"
 - **If your child is stuck:** Cover all but one cell with a sticky note. "Read the row label and the column label out loud. Who goes here?" For a blank, circle every row and column that has only one blank and start there.
 - **When they get it right:** "How could you check your table without going through the cards again?" "What if someone left one question blank on their card? Where does it go?"
 - **Come back to it:** Two days later, draw a 2 by 2 table with one cell and three totals filled in and ask your child to fill the rest. Next week, ask "What's the difference between a cell and a total? Show me one of each."
 
 ## Day 1: Teach
 
-**Only half an hour?** Sort the shoes in Steps 1 and 2 with everybody. They all have shoes. Steps 3, 4 and 5 are the quiet part.
+**Short session.** Sort the shoes first (12 minutes). Steps 3 to 5 take 28 minutes for tallying and solving missing entries.
 
 ### Step 1. Odd one out: which question doesn't belong? (4 min)
 
@@ -41,13 +41,13 @@ Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 
 ### Step 2. Sort: the shoes by the door (8 min)
 
-**Do:** Your child takes every pair of shoes by the door and sets each pair in the one taped square that fits both labels.
+**Do:** Sort one pair at a time. For a paper version, sketch two pairs of adult lace-ups, one pair of adult sandals and three pairs of children’s slip-ons.
 
 **Say:** "Each pair answers two questions: laces or not, and whose. Can a pair fit two squares?"
 
 **Your child:** "No. A grown-up's boots with laces can only go in Laces and Grown-up's." Some want to put a pair with laces and a buckle in both. Say "Pick the answer to 'laces?' first. One pair, one square."
 
-**Do:** Count each square and write the four counts on paper in the same layout. Then count each whole row and each whole column of shoes.
+**Do:** Record the number of pairs in each space, then total each row and column. With the sketches, row totals are 2 and 4. Column totals are 3 and 3.
 
 **Your child:** "That's a two-way table, made of shoes."
 
@@ -118,11 +118,11 @@ The app game has your child drop answers into cells and fill blanks, like Steps 
 ## If your child is ready for more
 
 - Ask "Make a 2 by 2 table with a grand total of 50 where you give only three numbers and the rest can still be found. Which three are enough?" (One cell, its row total and its column total. The four margin totals alone are not enough: they leave the cells undecided.)
-- Survey 20 people with two yes or no questions of your child's choosing, build the table, and save it for next lesson.
+- Try the Family Survey Table below. Save it for the next lesson.
 
 ## Computer science twist
 
-*An optional harder version for a day your child finds two-way tables easy. No screen needed. A program that builds a two-way table checks two conditions at once for every answer, using AND, and one wrong word can put people in the wrong cells. Your child runs the program by hand, then debugs a broken version. It builds toward CSTA grades 6 to 8 standard 2-AP-12: design and develop programs step by step that combine control structures, including nested loops and compound conditionals.*
+*Optional. Combine two conditions inside a loop to sort a stack of survey cards (CSTA 2-AP-12). No screen needed.*
 
 ### Two Conditions at Once (7 min)
 
@@ -158,14 +158,16 @@ Write this pseudocode: "FOR EACH card: IF dog = yes AND walks = yes THEN add 1 t
 
 **You need:** paper and a pencil for each player
 
-Each player secretly fills in a whole 2 by 2 table with totals, about any story ("cats or dogs, likes rain or not"). Then they copy it onto a new sheet, keeping only 4 of its 9 numbers: their choice, but the rest must be findable. Swap sheets and race. The first to fill every blank, with both checks done, scores 2 points. If a puzzle can't be solved because the numbers left don't pin it down, its maker loses 1 point instead. Play to 6. The choice is how hard a puzzle you dare to set.
+Make a 2 by 2 table with totals. Give your partner one inside cell, its row total, its column total and the grand total. Race to fill each other’s blanks. Check both sets of totals. Fastest correct table earns a point. Switch the starting cell each round. Play three times.
 
 ### Family Survey Table (15 min)
 
-**You need:** index cards, a marker, paper and a pencil
+**You need:** paper and a pencil
 
-Your child picks two yes or no questions, such as "Do you drink coffee?" and "Do you wake up before 7?" They ask as many family members, neighbors or friends as they can (by phone is fine), write each person's two answers on a card without their name, and build a two-way table with totals. Ask "What do you notice?" Save the table for next lesson.
+Use two yes or no questions. Did you borrow a library book this week? Did you read yesterday? Try this fictional sample of ten replies (borrowed, read): YY, NN, YY, NY, YN, YY, NN, YY, NY, YY.
+
+Tally by borrowing status, then reading status. Check the two rows (5 yes, 1 no and 2 yes, 2 no). Save the table. You can also try anonymous answers from willing family members.
 
 ## Connect to life
 
-Two-way tables hide in the week: laundry sorted by whose it is and lights or darks, a team roster by grade and position. When you meet one, ask your child to read one cell and one total out loud in words, then ask "Are the groups the same size?"
+Sort laundry by owner and color. Can you find the total number of dark items without emptying every pile?

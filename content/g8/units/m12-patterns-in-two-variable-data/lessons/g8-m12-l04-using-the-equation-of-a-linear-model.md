@@ -2,18 +2,18 @@
 
 ## Purpose
 
-Your child will write the equation y = mx + b of a line of fit from two points on the line and explain its slope and intercept with units: a slope of 0.25 °F per chirp per minute means each extra chirp per minute goes with about a quarter of a degree warmer. They will judge whether the intercept makes sense, predict y from x and work backward from y to x, and explain why predictions far outside the data can't be trusted.
+Write a model as y = mx + b. Explain the slope and intercept in context and check whether a prediction lies within the range of the observations.
 
 ## Why it matters
 
-A line on graph paper can only be read roughly. An equation turns it into a tool: put in one measurement and get a prediction, or put in a goal and find what it takes. The slope and intercept also tell the data's story in real units. Your child wrote equations like y = mx + b for exact relationships earlier this year. Here they come from messy data, so every prediction is "about", and part of the skill is knowing when to stop trusting the model.
+A stack of cups has a fixed starting height and a smaller increase per cup. A formula lets you estimate new heights. It also gives a value at zero cups. Does that value describe a real stack?
 
 ## Prep
 
 Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
 - [Print and cut cards](/printables/g8/printables/lessons/g8-m12-l04-cards-to-cut.pdf) or handwrite them.
-- 8 or more identical plastic or paper cups that nest, a ruler marked in cm, and a clear spot on the table. If you stacked cups in an earlier unit, use a different kind, or bowls, so the numbers are new.
+- Use nesting cups and a ruler marked in centimeters, or the six sample heights in Step 2.
 - On graph paper, draw axes for the cups: number of cups across from 0 to 8, height in cm up from 0 to 20.
 - Write a card. "Crickets: Chirps per minute 80, 100, 120, 140, 160, 180, 200. Temperature (°F) 61, 64, 71, 74, 81, 84, 89." On graph paper, draw its axes: chirps across from 0 to 220 by 20, temperature up from 0 to 100 by 10.
 - Write three model cards. "Femur: height = 2.5 × femur + 70 (cm), from adults with femurs of 36 to 50 cm." "Used bikes: price = −15 × age + 240 (dollars, years), from bikes 0 to 8 years old." "Summer camp water: gallons a day = 12 × campers + 150, from days with 20 to 80 campers."
@@ -22,7 +22,7 @@ Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 ## Questions to ask
 
 - **Warm-up:** "How tall would a stack of 20 of these cups be? Write a guess before we touch them."
-- **Ask, don't tell:** "How much taller does the stack get for each cup you add? What part of the cup is that?" "Where would the line cross the vertical axis? What would that point mean for a stack?" "How do you know the slope is in degrees per chirp, and not chirps per degree?" "Is this prediction inside the data or outside it?" Then: "Teddy used the cricket model at 400 chirps per minute and got 140 °F. Is Teddy right?"
+- **Ask, don't tell:** "How much height does one cup add?" "What would the formula predict for zero cups?" "Why trust six cups more than six hundred?"
 - **If your child is stuck:** Make a table for c = 0, 100 and 200. "What happens to T each time c goes up by 100? So by 1?"
 - **When they get it right:** "Convince me the intercept does or doesn't make sense here." "How far off might your prediction be? How do you know?"
 - **Come back to it:** Two days later, ask "In price = −15 × age + 240, what does the −15 mean?" (Each extra year goes with about $15 less.) Next week, ask "Why shouldn't we use a model far outside its data?"
@@ -33,7 +33,7 @@ Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
 ### Step 1. Estimate: a tower of 20 cups (3 min)
 
-**Do:** Hold up one cup.
+**Do:** Hold up one cup or sketch a 12 cm cup with a rim that adds 1 cm when stacked.
 
 **Say:** "If I stacked 20 of these, one inside the other, how tall would the tower be? Write your guess."
 
@@ -41,7 +41,7 @@ Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
 ### Step 2. Stack: measure 1 to 6 cups (8 min)
 
-**Do:** Your child stacks the cups one at a time, measures the height after each to the nearest millimeter, and plots the 6 points.
+**Do:** Use the sample heights below or measure stacks of one through six cups to the nearest millimeter. Record heights in centimeters. Plot each pair. Extend the scale if needed.
 
 **Say:** "Where does the extra height come from when you add a cup?"
 
@@ -125,7 +125,7 @@ The app game gives your child models to read and predictions to make, like Step 
 
 ## Computer science twist
 
-*An optional harder version for a day your child finds linear models easy. No screen needed. A program that predicts from many different models doesn't need new steps for each one: it uses one procedure with parameters, the slope, the intercept and the input. It builds toward CSTA grades 6 to 8 standard 2-AP-14: create procedures with parameters to organize code and make it easier to reuse.*
+*Optional. Reuse one prediction procedure by changing the slope, intercept and input (CSTA 2-AP-14). No screen needed.*
 
 ### One Procedure, Many Models (7 min)
 
@@ -159,10 +159,10 @@ Your child writes on the index card: "PROCEDURE predict(slope, intercept, x): RE
 
 ### Predict or Pass (10 min)
 
-**You need:** the three model cards, 6 index cards, a marker, a calculator, paper and pencils
+**You need:** the three model cards, a calculator, paper and pencils
 
-Each player first writes two model cards with the data's range, such as "pizza slices eaten = 2 × guests + 3, from parties of 4 to 15 guests". Shuffle all the cards face down. On your turn, flip one, and the other player names any x value: inside the range, just outside it, or wildly outside. You choose: predict, or call "outside". A correct prediction from inside the range scores 2 points. A correct "outside" call scores 1. Predicting outside the range, or calling "outside" when the x was inside, loses 1 point. Score a bonus point for saying what the slope means in the card's words. First to 10 wins. The trick is picking x values that tempt.
+Each player gets a turn with each model. Your partner names an input. Predict if it is in range, or explain why you would pass. For example, with slices = 2 × guests + 3 for 4 to 15 guests, predict 19 slices for 8 guests and pass on 80. Earn one point for a correct decision and result, plus one for explaining the slope in context. Compare totals after six turns.
 
 ## Connect to life
 
-Linear models hide in everyday bills: a taxi's starting fee plus a cost per mile, a phone plan's cost per gigabyte. When the family orders pizza for a party, ask "How many slices per guest, plus how many extra? Write the model." Then ask the question most people forget: "Would it still work for 200 guests?"
+Write a taxi fare as a starting fee plus a cost per kilometer. Would your model still work if the driver charged for waiting?

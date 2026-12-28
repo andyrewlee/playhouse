@@ -2,17 +2,17 @@
 
 ## Purpose
 
-Your child will turn the counts in a two-way table into relative frequencies (percents of a row, a column or the whole table) and choose the ones that answer the question asked. They will compare row percents to decide whether two categorical variables are associated (very different percents) or not (about equal), and write a careful conclusion with "tend to" that claims no cause.
+Compare groups of different sizes using percentages. Decide which total belongs in the denominator and explain what the results can and cannot tell you.
 
 ## Why it matters
 
-Raw counts can fool anyone. More right-handed people than left-handed people play sports, but only because there are far more right-handed people. To compare groups of different sizes fairly, we compare what percent of each group falls in a category. That is how researchers decide whether a vaccine group got sick less often than a placebo group. This lesson finishes the unit's two ways of finding patterns: scatter plots for measurements, two-way tables for categories.
+Eight pennies beat six by count. What if those eight came from a much bigger handful? Comparing shares gives a different answer.
 
 ## Prep
 
 About 10 minutes.
 
-- Two cups and coins. In Cup A put 10 coins, 6 of them pennies. In Cup B put 20 coins, 8 of them pennies.
+- Cup A gets 10 coins including 6 pennies. Cup B gets 20 including 8 pennies. You can draw circles instead. Shade the pennies.
 - Have the dog table and the distance table from last lesson. Dog: has a dog 9 walk, 2 don't (11); no dog 2 walk, 7 don't (9); grand total 20. Distance: within 1 mile 24 walk or bike, 6 car or bus (30); over 1 mile 8 walk or bike, 42 car or bus (50); totals 32 and 48; grand total 80.
 - Write two more tables on cards. "Handedness and sports (100 students): Left-handed 6 play a sport, 4 don't (10). Right-handed 54 play, 36 don't (90)." "Bedtime and rest (120 students): Set bedtime 42 feel rested, 18 don't (60). No set bedtime 21 feel rested, 39 don't (60)."
 - A calculator, colored pencils, index cards, a marker, paper and a pencil.
@@ -20,7 +20,7 @@ About 10 minutes.
 ## Questions to ask
 
 - **Warm-up:** "Cup B has 8 pennies and Cup A has only 6. Is Cup B more of a penny cup? How do you know?"
-- **Ask, don't tell:** "Which group is this question about? Which total counts that group?" "What percent of this row is in this cell?" "Are the two rows' percents close or far apart?" "Does the table show that one thing causes the other, or only that they go together?" Then: "Teddy says the phone table proves phones in the bedroom cause bad sleep. Is Teddy right?"
+- **Ask, don't tell:** "Which people are we comparing?" "Which total counts just that group?" "Would doubling every count change the percentages? Why?"
 - **If your child is stuck:** Cover every row but one. "How many people are in just this row? How many of them are in this column? So what fraction is that?"
 - **When they get it right:** "Convince me you divided by the right total." "How different do two percents have to be before you'd call it an association?"
 - **Come back to it:** Two days later, ask "In one group 45% said yes, in the other 44%. Association?" (No: about the same.) Next week, ask "Why do we divide by the row total when we compare rows?"
@@ -41,7 +41,7 @@ About 10 minutes.
 
 **Do:** Your child pours out Cup A, sorts pennies from the rest and counts. Then Cup B.
 
-**Say:** "Cup B has more pennies. Which cup is more pennies?"
+**Say:** "Cup B has more pennies. Which cup has the higher percentage of pennies?"
 
 **Your child:** "Cup B has 8, but out of 20. Cup A has 6 out of 10. That's more than half; 8 out of 20 is less than half." Write 6/10 = 60% and 8/20 = 40%.
 
@@ -128,7 +128,7 @@ The app game asks your child to pick the right total before dividing, like Step 
 
 ## Computer science twist
 
-*An optional harder version for a day your child finds relative frequencies easy. No screen needed. When a club or a website publishes a two-way table, a small cell can give away private information: if only one person is in it, anyone who knows the others can tell who it is. Data teams choose what to publish to balance usefulness and privacy. It builds toward CSTA grades 6 to 8 standard 2-IC-23: describe the tradeoffs between making information public and keeping it private and secure.*
+*Optional. Weigh the usefulness of a public table against the chance that someone could identify a person in it (CSTA 2-IC-23). No screen needed.*
 
 ### Publish or Protect (7 min)
 
@@ -164,14 +164,16 @@ Your child plays the club's data officer. The club wants to post the table so th
 
 **You need:** 8 index cards, a marker, a calculator, a pencil for each player
 
-Each player secretly writes 4 claim cards. The front gives a claim with two counts, such as "Older kids at the pool wear goggles more: 24 of them do, and only 12 younger kids." The back gives the full table: "Under 10: 12 goggles, 3 none. 10 and up: 24 goggles, 36 none." (That one is sneaky: 80% against 40%.) Make some claims honest and some sneaky. On your turn, read one of your opponent's cards and call "fair" (the percents back the claim up) or "fooled" (they don't). Flip it and work the percents together. A right call scores you 1 point; a wrong call scores the writer 1 point. Most points after all 8 cards wins. The best sneaky cards use groups of very different sizes.
+Write four claims each. Put the counts on the front and group sizes on the back. For example, "More older swimmers wore goggles, 24 versus 12. Older swimmers were more likely to wear them." Ask what information is missing. Reveal the totals (60 older, 15 younger). Each player computes both shares and judges the claim. The counts are right, but 40% is less than 80%. Award one point per correct comparison. Most after eight wins.
 
 ### Is It Linked? (15 min)
 
-**You need:** the family survey table from last lesson (or a new survey of 15 or more people), a calculator, paper and a pencil
+**You need:** paper, a calculator and your survey table or the sample below
 
-Your child finds the row relative frequencies for their own table and decides whether the two questions are associated. They write one careful sentence and one explanation that isn't "one causes the other". Ask "Would the percents hold with 100 people?"
+Compare the share who read yesterday in each group. In the sample, 5 of 6 library borrowers read (83% rounded), compared with 2 of 4 others (50%). If your own row total is zero, its percentage is undefined. Use the sample for the comparison.
+
+Ask whether borrowing caused the difference. People who like reading might also visit the library more. Ten replies cannot establish cause or tell us what everyone does.
 
 ## Connect to life
 
-Headlines often compare counts when they should compare percents: "Most car crashes happen close to home" (most driving happens close to home). When one comes up on the radio or at dinner, ask your child "Out of how many? What percent of each group?" Try it on the grocery sale bins: "More of the big bin's apples are bruised. Is it really worse?"
+When a headline compares two counts, ask for each group’s size. What would you need to know to compare percentages?

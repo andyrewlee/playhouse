@@ -2,11 +2,11 @@
 
 ## Purpose
 
-Your child will describe a scatter plot fully: its direction (positive, negative or none), its form (linear, like a straight band, or nonlinear, like a curve), its strength (dots close to the pattern or spread far from it), and any clusters or outliers. They will explain what a cluster or an outlier might mean in the situation, and check whether a pattern is linear by looking at how much the second variable changes for equal steps in the first.
+Describe a scatter plot using direction, form, strength, clusters and outliers. A strong pattern can curve. A surprising dot might tell a story.
 
 ## Why it matters
 
-"Positive" or "negative" is only the start of what a scatter plot can tell you. Rangers at Yellowstone National Park predict when the geyser Old Faithful will erupt next from how long the last eruption lasted, and they can do it because the data fall into two clear clusters. One outlier can point to a mistake, or to the most interesting person in the study. A curved pattern, like braking distance growing with speed, warns that a straight line would predict badly. Next lesson your child fits a straight line to data, so first they need to tell when a line makes sense.
+A straight line through two clusters can miss the center of both. Before predicting, look for groups, bends and points that need a second look.
 
 ## Prep
 
@@ -20,7 +20,7 @@ Allow 6 minutes with printed cards. Allow 10 with handwritten cards.
 ## Questions to ask
 
 - **Warm-up:** "Why would a geyser never erupt for about 3 minutes?" Keep their guess for after Step 2.
-- **Ask, don't tell:** "Do the dots make one group or more?" "Is any dot far from the rest? What could explain it?" "Could a straight piece of spaghetti cover this pattern, or does it bend?" "For each equal step across, how much does the pattern go up? What will happen to the next jump?" Then play the skeptic: "What would you say to someone who wants to erase the 40-minute commute because it spoils the pattern?"
+- **Ask, don't tell:** "Where are the gaps?" "Which dot would you check first, and why?" "Can a curved pattern be strong? Show me."
 - **If your child is stuck:** Lay a strand of spaghetti on the plot. "Do the dots hug the spaghetti or wander away from it? Is one dot far from it? Does the pattern bend away from it at the ends?" Then point to the feature and ask your child to find its word on the checklist card.
 - **When they get it right:** "How could you tell from the numbers alone whether a pattern is linear?" "Why might a ranger care more about the clusters than the overall trend?"
 - **Come back to it:** Two days later, ask "Tile side lengths 1, 2, 3, 4 and areas 1, 4, 9, 16. Linear or not?" (Not linear: the jumps 3, 5, 7 grow.) Next week, ask "What are the five things to look for in a scatter plot? Why does each one matter?"
@@ -125,7 +125,7 @@ In the app game your child sorts plots by the checklist words, the same job as S
 
 ## Computer science twist
 
-*An optional harder version for a day your child finds outliers easy. No screen needed. Apps that collect data, like fitness trackers, often run a cleaning step that fixes values typed in the wrong units. A good cleaning rule fixes real mistakes without erasing real but unusual values. Your child writes and tests one. It builds toward CSTA grades 6 to 8 standard 2-DA-08: collect data with computational tools and transform it to make it more useful and reliable.*
+*Optional. Check measurement units before changing a suspicious data point (CSTA 2-DA-08). No screen needed.*
 
 ### The Data Cleaner (7 min)
 
@@ -160,14 +160,14 @@ Your child plots the pairs, spots the strange dot at the left edge and writes a 
 
 **You need:** index cards, graph paper, a pencil for each player, the checklist card
 
-Each player secretly writes a data card: a story ("hours of practice and free throws made out of 20") and 7 pairs. Six follow a clear pattern, straight or curved. The seventh can be a planted outlier, or can follow the pattern too. On your turn, hand your card over. The other player plots it and calls the direction, the form, and either "outlier at (__, __)" or "no outlier". They score 1 point for each right call. You score 1 point if they miss your outlier, but if they can show your "outlier" sits no farther from the pattern than the other dots do, they get your point instead. First to 10 points wins. The real choice is how sneaky to make your outlier.
+Each player writes seven pairs with a story. Make six follow a straight or curved pattern. Add one more pair, either on the pattern or far away. Swap, plot and score a point each for explaining direction, form and whether a dot stands apart. If you disagree, compare distances to the pattern. Play twice. Most points wins.
 
 ### Handful Survey (15 min)
 
-**You need:** a big bowl of dry pasta or beans, a ruler, graph paper, a pencil
+**You need:** graph paper and the sample pairs, or a ruler and dry pasta
 
-Measure each person's hand, from the wrist to the tip of the middle finger, and count how many pieces they can lift in one grab. Plot the pairs. Then have one person grab with both hands and add that dot in a different color. Ask "Describe the pattern with all five words. Which dot is an outlier, and why? What would you do with it?"
+Plot these fictional pairs (hand length in cm, pieces lifted in one hand): (12, 8), (14, 11), (15, 10), (16, 13), (18, 16), (19, 17). Add (15, 25) in a new color. That person used both hands. Does this trial answer the original question? Explain whether to include it. Try both methods yourself.
 
 ## Connect to life
 
-When the news shows a chart of two things together, ask your child to run the checklist out loud. Outliers make the best questions: the one town with cheap rent, the one cousin who sleeps nine hours and still yawns. On the next long drive, watch the miles-to-go number on the map app and ask whether it falls in a straight line or bends when you hit traffic.
+When a chart appears in the news, look for a surprising point. What would you ask the person who collected it before deciding whether to leave it out?

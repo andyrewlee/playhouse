@@ -2,11 +2,11 @@
 
 ## Purpose
 
-Your child will learn that straight lines are widely used to model two related quantities, but only when the scatter plot looks linear. They will fit a line by eye that follows the dots, with about as many above it as below all along its length, judge the fit by each dot's vertical miss and the total size of the misses, and argue which of two lines fits better.
+Fit a straight line by eye. Measure vertical misses and compare two lines. Decide when a curve makes a straight line a poor choice.
 
 ## Why it matters
 
-Archaeologists estimate how tall a person was from a single thigh bone (the femur), because for adults femur length and height have a strong linear association, and a line fit to many skeletons turns one measurement into a good estimate of the other. Since Grade 7 your child has drawn lines through points that fit exactly. Real data never fit exactly, so the new skill is choosing a line and judging how far to trust it. Next lesson your child writes its equation.
+A museum can estimate height from a thigh bone. The line gives a prediction. The distances from the measured heights to the line tell us how far off it might be.
 
 ## Prep
 
@@ -19,14 +19,14 @@ About 10 minutes.
 ## Questions to ask
 
 - **Warm-up:** "A museum drawer holds a thigh bone 45 cm long. About how tall was the person? What would you need to know to answer?"
-- **Ask, don't tell:** "Where would you lay the spaghetti so it matches the pattern?" "How many dots are above your line? Below? Are the ones above all at one end?" "How far is this dot from the line, straight up or down?" "What if someone draws the line through the first and last dots? Is that line right?"
+- **Ask, don't tell:** "Are the dots above your line all at one end?" "How far did this prediction miss vertically?" "How do you know which line fits better?"
 - **If your child is stuck:** Lay the spaghetti far below the dots. "Is every dot on one side? Which way should it move?" Then tilt it too steep: "Look at each end. What's happening?"
 - **When they get it right:** "Convince me your line beats mine." "Why can't a straight line ever fit the braking data well?"
 - **Come back to it:** Two days later, ask "A line has 7 dots above it and 1 below. Is it a good line? How do you know?" (No: it should move up.) Next week, ask "What is a miss, and how do you find it?"
 
 ## Day 1: Teach
 
-**Only half an hour?** Do Steps 1 to 4. Step 5, measuring a leg, is good with everybody around.
+**Short session.** Finish the first three steps in 22 minutes. Tomorrow, compare the lines and test a prediction in Steps 4 and 5 (18 minutes).
 
 ### Step 1. Story: the bone in the drawer (4 min)
 
@@ -78,7 +78,7 @@ About 10 minutes.
 
 ### Step 5. Test: your own leg, and a curve (9 min)
 
-**Do:** Measure your child's thigh, or yours if they'd rather, from the bony bump on the outside of the hip to the outside of the knee joint. Read Line A at that length, then measure their real height.
+**Do:** For a paper example, use a thigh length of 42 cm and height of 163 cm. Or measure your child's thigh, or yours if they'd rather, from the bony bump on the outside of the hip to the outside of the knee joint. Read Line A at that length, then measure their real height.
 
 **Say:** "How far off was Line A? Why might it miss by more here than for the adults on the card?"
 
@@ -119,7 +119,7 @@ The app game asks your child to judge lines, find a miss and choose the better f
 
 ## Computer science twist
 
-*An optional harder version for a day your child finds fitting lines easy. No screen needed. When a computer fits a line to data, it tries lines, scores each one by how much it misses, and keeps the one with the smallest score. It can only pick from the lines it tries. Your child plays the computer. It builds toward the AI4K12 big idea that computers can learn from data.*
+*Optional. Compare three candidate lines by total absolute error. The computer can only choose among lines it tries. This models the AI4K12 big idea that computers can learn from data.*
 
 ### The Line Learner (8 min)
 
@@ -155,14 +155,14 @@ Your child is a computer that "learns" a line by trying three lines through (40,
 
 **You need:** the femur card and the typing data from Day 2, copies of the axes, two colored pencils, a ruler, a calculator
 
-Play three rounds: femur, typing, then a data set the loser of round 2 makes up. Each round, the first player draws a line of fit in their color, and the second player studies it and draws one to beat it. Both find their misses and the total of their sizes; the smaller total wins the round. Swap who goes first each round, because going second is an advantage. Win two rounds to win the duel. Ask "What did the winning line do that the other didn't?"
+Use the femur data, the typing data and one set you invent. Alternate who draws first. Each player fits a line. Add the absolute vertical misses. Smaller total wins that round. Compare wins after three rounds.
 
 ### Arm Span Line (15 min)
 
-**You need:** a tape measure, graph paper, a ruler, uncooked spaghetti, a pencil
+**You need:** graph paper, a ruler, a pencil and sample measurements or a tape measure
 
-Measure the height and arm span (fingertip to fingertip) of at least 5 people, or of dolls and stuffed animals if people are scarce. Plot height across and arm span up, fit a line with spaghetti, and find each person's miss. Ask "Who is above the line? How big is a typical miss?"
+Plot these sample pairs (height, arm span in cm): (145, 147), (151, 150), (158, 161), (166, 163), (172, 174). Fit a line. Which dots sit above it? Find each vertical miss. You can add your own measurements.
 
 ## Connect to life
 
-At the next checkup, look at the height chart on the wall: doctors estimate a child's adult height from patterns fit to many children. When a weather app or a coach makes a prediction from past numbers, ask your child "What data could they have fit a line to? How far off might the guess be?"
+Track time spent reading and pages finished. How reliable is a prediction when the next chapter has many illustrations?
