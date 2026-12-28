@@ -49,6 +49,7 @@ export const LevelPage = Html.component({
 		const level = courseLevel(h.props.id)
 		if (!level) return Missing(h, "level", CoursePageMessage.ClickedPage({ path: "library" }))
 		const name = settings.name
+		const check = `#/check/${enc(level.id)}`
 		return sx(h.div, undefined, ps.page).children(
 			Crumbs(h, [
 				["All lessons", "#/library"],
@@ -58,6 +59,8 @@ export const LevelPage = Html.component({
 				level.ages && sx(h.p, undefined, ps.eyebrow).children(`Ages ${level.ages}`),
 				sx(h.h1, undefined, ps.m0).children(level.name),
 				sx(h.p, undefined, levelSummary.text).children(personalize(level.summary, name, "parent")),
+				level.readiness.length > 0 &&
+					h.p.children(h.a.attr("href", check).children("Year-end check")),
 			),
 			FamilyNote(h, { levelId: level.id }),
 			SampleNote(h, level.id),
@@ -86,6 +89,9 @@ export const LevelPage = Html.component({
 				sx(h.h2, undefined, ps.sectionTitle)
 					.key("ready-title")
 					.children("Ready for the next level?"),
+				h.p
+					.key("record")
+					.children(h.a.attr("href", check).children("Record marks for these questions")),
 				h.div.key("ready").children(Checks(h, level.readiness, name)),
 			],
 		)

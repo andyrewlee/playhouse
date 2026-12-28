@@ -45,6 +45,9 @@ describe("Check page view (HtmlScene)", () => {
 				s.shared(ProgressNotes, emptyProgress("g3"))
 				const text = Locator.textOf(s.root)
 				expect(text).toContain("Math day 1: ")
+				expect(text).toContain("Independent · 10 of 10 unmarked")
+				expect(text).toContain("Together · ")
+				expect(text).not.toContain("All marked")
 				expect(text).toContain("English day 4: ")
 				expect(text).toContain("Item 20")
 				expect(text).toContain("What you need, and anything to read or copy out")
@@ -58,6 +61,7 @@ describe("Check page view (HtmlScene)", () => {
 				const progress = emptyProgress(level.id)
 				for (const item of level.readiness) progress.checks["g8/0/0/" + item.id] = "got-it"
 				progress.checks["g8/0/0/g8-ready-177"] = "emerging"
+				progress.checks["g8/0/0/g8-ready-178"] = "not-yet"
 				const s = yield* HtmlScene.make(CheckPage, {
 					level: "g8",
 					unit: null,
@@ -71,6 +75,9 @@ describe("Check page view (HtmlScene)", () => {
 				expect(opened).toHaveLength(1)
 				expect(Locator.textOf(opened[0]!)).toContain("English day 4")
 				expect(Locator.textOf(opened[0]!)).toContain("Independent work")
+				expect(Locator.textOf(opened[0]!)).toContain(
+					"Independent · All marked · Not yet 1 · Getting there 1 · Got it 8",
+				)
 				s.expect(Locator.text("Practice together: ")).toHaveCount(1)
 			}),
 		))

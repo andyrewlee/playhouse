@@ -41,7 +41,7 @@ Some items are mixed (32 to 36, 65 to 69, 99 to 105, 115, 116, 125 and 126). The
 - Read each prompt in your own warm voice. Say it again as often as they ask, unless an item says "once". Wait about 5 seconds before helping.
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - Praise what your child did ("You made a new ten!"), not "smart".
-- Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 2 prints a record sheet with every item.
+- Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. In Playhouse, open Grade 2 under All lessons and choose **Year-end check** to record your marks. For a paper record, the teacher's guide PDF has a sheet with every item.
 - Item 80 (following the rules for talking together) is something you watch for during the whole check. Mark it at the end.
 - **Forty minutes is long for a seven-year-old.** Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one.
 - If your child stutters, is new to English, moves slowly or freezes at a clock, items 1, 44, 46 and 81 can mark the voice and not the skill. Before those, see "When talking, or the clock, is the hard part" at the start of this guide.

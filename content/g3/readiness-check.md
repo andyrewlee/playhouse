@@ -47,7 +47,7 @@ Some items are mixed (41 to 45, 145, 146, 155 and 156). They put skills from dif
 - Read each prompt in your own warm voice. Say it again as often as they ask, unless an item says "once". Wait about 5 seconds before helping.
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - Praise what your child did ("You broke the 7 into 5 and 2!"), not "smart".
-- Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 3 prints a record sheet with every item.
+- Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. In Playhouse, open Grade 3 under All lessons and choose **Year-end check** to record your marks. For a paper record, the teacher's guide PDF has a sheet with every item.
 - Item 97 (following the rules for talking together) is something you watch for during the whole check. Mark it at the end.
 - If your child stutters, is new to English, moves slowly or freezes at a clock, items 8, 9, 51, 53 and 101 can mark the voice and not the skill. Before those, see "When talking, or the clock, is the hard part" at the start of this guide.
 - **Stop rule:** stop the moment your child is tired, silly or upset, even in the middle. A tired child shows you less than they know.

@@ -50,7 +50,7 @@ Some items are mixed (49, 51, 54, 80, 99, 119, 128, 156, 157 and 166). They put 
 - Read each prompt in your own voice. Say it again as often as they ask, unless an item says "once". Wait at least 5 seconds before helping.
 - Give at most one small hint, then mark the item and move on. Never say "wrong"; say "Thanks, next one!"
 - Praise what your child did ("You checked both equations with your solution!"), not "smart".
-- Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right, or a right answer without the reason the item asks for) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 8 prints a record sheet with every item.
+- Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right, or a right answer without the reason the item asks for) or **Not yet**. In Playhouse, open Grade 8 under All lessons and choose **Year-end check** to record your marks. For a paper record, the teacher's guide PDF has a sheet with every item.
 - Item 142 (writing over long and short stretches) looks at all the writing, so mark it at the end. Items 102 and 103 watch how your child takes part in a discussion.
 - Sit beside your child for any online search in items 139 and 140. If you share a document online in item 138, do it yourself through your own account and share it only with family you choose. In items 106 and 107, hold any recording device yourself.
 - If your child stutters, is new to English or freezes at a clock, items 56, 103 and 106 can mark the voice and not the skill. Before those, see "When talking, or the clock, is the hard part" at the start of this guide.

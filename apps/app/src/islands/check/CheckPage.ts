@@ -47,6 +47,24 @@ export const CheckPageProps = Schema.Struct({
 
 type CheckPageProps = typeof CheckPageProps.Type
 
+function daySummary(marks: readonly (Status | undefined)[], independent: boolean) {
+	const counts = { "not-yet": 0, emerging: 0, "got-it": 0 }
+	let left = 0
+	for (const mark of marks) {
+		if (mark === undefined) left++
+		else counts[mark]++
+	}
+	const mode = independent ? "Independent" : "Together"
+	const remaining = left === 0 ? "All marked" : `${left} of ${marks.length} unmarked`
+	return [
+		mode,
+		remaining,
+		...STATUS_ORDER.filter((status) => counts[status] > 0).map(
+			(status) => `${STATUS_LABEL[status]} ${counts[status]}`,
+		),
+	].join(" · ")
+}
+
 const StatusSchema = Schema.Literals(STATUS_ORDER)
 
 export const CheckPageMessage = UiSchema.TaggedEnum({
@@ -225,7 +243,7 @@ export const CheckPage = Html.component({
 				h.h1.children(title),
 				sx(h.p, undefined, ps.muted).children(
 					days.length > 0
-						? `One day at a time, side by side. Ask as it is written and give one small hint at most, so you find out what stuck. ${days.some((d) => /\balone\b/.test(d.about)) ? "On the days your child works alone, print the pages from the guide, don't help, and mark the paper afterward. " : ""}Tap what you saw. You can change it any time. Only your family and the agents you connect can see it.`
+						? `Do one day at a time. When you work together, ask each question as written and give at most one small hint. ${days.some((d) => /\balone\b/.test(d.about)) ? "For independent work, give no hints and use the guide’s scoring rules afterward. " : ""}Leave unfinished items unmarked unless the guide says otherwise. You can change a mark any time. Only your family and the agents you connect can see it.`
 						: ofUnit && !["k1", "k2"].includes(level.id)
 							? "Ask each question as it is written and give one small hint at most, so you find out what stuck. Tap what you saw. You can change it any time. Only your family and the agents you connect can see it."
 							: "Do these in play, a few at a time, never as a test. Tap what you saw today. You can change it any time. Only your family and the agents you connect can see it.",
@@ -242,9 +260,8 @@ export const CheckPage = Html.component({
 			days.length > 0
 				? sx(h.div, undefined, styles.list).children(
 						days.map((day) => {
-							const left = day.items.filter(
-								(i) => progress.checks[checkKey(place, i.id)] === undefined,
-							).length
+							const independent = /\balone\b/.test(day.about)
+							const marks = day.items.map((item) => progress.checks[checkKey(place, item.id)])
 							return sx(h.details, undefined, ps.card)
 								.key(day.name)
 								.attrs({ open: day === next || model.marked.includes(day.name) ? "" : undefined })
@@ -252,11 +269,11 @@ export const CheckPage = Html.component({
 									sx(h.summary, undefined, styles.day).children(
 										`${day.name}: ${day.about}`,
 										sx(h.span, undefined, ps.block, ps.muted, ps.smaller).children(
-											left === 0 ? "Done" : `${left} of ${day.items.length} still to ask`,
+											daySummary(marks, independent),
 										),
 									),
 									day.pacing && h.p.children(day.pacing),
-									/\balone\b/.test(day.about) &&
+									independent &&
 										h.p.children(
 											h.strong.children("Independent work. "),
 											"Keep this answer guide with you. Give your child the student pages and no hints. Score the work afterward using the guide.",

@@ -42,7 +42,7 @@ Some items are mixed (25 to 28, 61 to 65, 94 to 99, 108, 109, 118 and 119). They
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - If your child stutters or is still learning English, let them point, write or show fingers, and forget the clock in items 2, 39 and 41. A stuttered word that comes out right is read right. English words your child hasn't met yet are no reason to wait with 2nd grade.
 - Praise what your child did ("You made a ten first!"), not "smart".
-- Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. In items 49 and 51, help with a few words still counts as Got it. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 1 prints a record sheet with every item.
+- Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. In items 49 and 51, help with a few words still counts as Got it. In Playhouse, open Grade 1 under All lessons and choose **Year-end check** to record your marks. For a paper record, the teacher's guide PDF has a sheet with every item.
 - Item 76 (listening and taking turns) is something you watch for during the whole check. Mark it at the end.
 - **Forty minutes is long for a six-year-old.** Two sittings of 20 minutes, one in the morning and one after lunch or the next day, are as good as one.
 - **Stop rule:** stop the moment your child is tired, silly or upset, even in the middle. A tired child shows you less than they know.

@@ -50,7 +50,7 @@ Some items are mixed (51 to 57, 103, 132, 162 to 164 and 173). They put skills f
 - Read each prompt in your own warm voice. Say it again as often as they ask, unless an item says "once". Wait about 10 seconds before helping, and longer while your child is checking an answer.
 - Give at most one small hint, then mark the item and move on with a smile. Never say "wrong"; say "Thanks! Let's try another."
 - Praise what your child did ("You checked your quotient by multiplying!"), not "smart".
-- Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. The level page of the lessons app has a Readiness check button that keeps your marks on this device, and the teacher's guide PDF for Grade 6 prints a record sheet with every item.
+- Mark each item **Got it** (right with no help), **Getting there** (right after one hint, or partly right) or **Not yet**. In Playhouse, open Grade 6 under All lessons and choose **Year-end check** to record your marks. For a paper record, the teacher's guide PDF has a sheet with every item.
 - Item 107 (rules, goals and roles for talking together) is partly something you watch for during the whole check. Mark it at the end.
 - If you use a shared online document in item 100, set it up yourself through your own account and share it only with family you choose. For the research project in item 101, pick the website together and stay nearby while your child uses it.
 - If your child stutters, is new to English or freezes at a clock, items 111 and 113 can mark the voice and not the skill. Before those, see "When talking, or the clock, is the hard part" at the start of this guide.
