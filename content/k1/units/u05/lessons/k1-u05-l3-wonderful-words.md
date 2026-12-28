@@ -40,7 +40,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 Sing "Five Green and Speckled Frogs" with motions, at your child's current level (see the unit guide). Then hold up the feelings card.
 
-**Say: How do you feel right now?** *Your child points or says.* Every answer is fine. If they pick sad or mad, **Say: Thanks for telling me. Want to take a turtle breath together?**
+**Say: How do you feel right now?** Accept any answer, including a point. **Say: Thanks for telling me. Shall we read or take a quiet breath first?**
 
 ### 2. Hook (2 min, off screen), session A
 

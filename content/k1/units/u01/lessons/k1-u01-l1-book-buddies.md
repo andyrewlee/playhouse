@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-This is print knowledge, the first step of reading: a book has a front, goes one way up, and turns one page at a time. Three Common Core Kindergarten standards grow from this: following print page by page (RF.K.1.a), naming the front cover, back cover and title page (RI.K.5), and joining in group reading with purpose and understanding (RL.K.10). At 3, the goal is finding the front, turning pages and enjoying books with you.
+At 3, finding the front, turning one page and enjoying a book together are enough. These small moves prepare your child to follow print (RF.K.1.a), name the covers and title page (RI.K.5) and join a group reading (RL.K.10).
 
-The evidence: print concepts are easy to teach during shared reading. Shared reading helps most when it is frequent and gets the child talking, and the vocabulary gain is largest at ages 2 to 4. Hearing the same story several times helps 3-year-olds keep new words, so this week's book comes back often.
+Read the same story again this week. Pause at a familiar picture so your child can point, supply a word or take over the telling.
 
 ## Materials
 
@@ -19,7 +19,7 @@ The evidence: print concepts are easy to teach during shared reading. Shared rea
 - **No book handy?** Stack two sheets, fold the stack in half and tuck the folds together. Draw a sock on the front and write *The Sock Boat*. On the next three right-hand pages draw a foot in a sock, a bear with just its ears poking out of a sock, then a sock sailing on a rug. Tell it as you turn the pages. "One sock for Nia. One for Bear. Too big for Bear! Just right for a boat."
 - A teddy or doll as your child's book buddy (any stuffed animal works).
 - Book Buddies page and crayons if you have them. For freeze dance, play music or clap.
-- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
+- Draw 4 faces on a card (happy, sad, mad, scared). Keep it for the next lesson.
 
 ## Before you start
 
@@ -33,13 +33,13 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 ### 1. Warm-up (1-2 min)
 
-**Sessions A and B.** Freeze dance: play a song, pause it, and freeze together, stiff as a book on a shelf. **Say: When the music stops, freeze!** Stay on the first freeze step until your child stops in time about 4 times in 5 (the steps are in the unit guide).
+**Sessions A and B.** Play music or clap. **Say: When I stop, freeze like a book on a shelf!** Stay with this game until your child stops in time about 4 times in 5.
 
-Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: How do you feel?** Every answer is fine. **Say: You're smiling. You look happy!** If your child picks sad or mad, smell the flower and blow out the candle together.
+Feelings check-in (10 seconds). Offer the card. **Say: How do you feel?** Accept a point or a word. If your child wants a quiet moment, pretend to smell a flower and blow out a candle together.
 
 ### 2. Hook (2 min, off screen)
 
-**Session A.** Hold your book upside down. Tip your head to see the pictures. **Say: Hmm. Something looks funny. Can you help me?** Wait. With *The Sock Boat*, ask where the toes should point. With an animal picture, wonder why its feet are in the sky.
+**Session A.** Hold the book upside down. Tilt your head. **Say: Hmm. Something looks funny. Can you help me?** Wait. Point to the upside-down sock or an animal with its feet in the sky.
 
 *Your child laughs, points, or grabs it and flips it.* **Say: You fixed it! Show me what you saw.** If they only stare, stand Teddy on his head. **Say: Should Teddy read like this?** Give them time to turn Teddy and then the book.
 
@@ -47,15 +47,15 @@ Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: Ho
 
 **Session A.** Show once with a real book, then let your child try. Hold it closed. **Say: Every book has a front door. Where do you think it is? Show me.** Wait for a point.
 
-*Often your child points to the back cover, because it has a picture too.* **Say: That's the back door. Let's open it. Did we find the start of the story?** Show where the story starts, then close the book and point to the front. If it has a title, run your finger under it. Open it and pinch one page corner. **Say: I turn one page. Just one. Pinch, turn.**
+*They point to the back.* **Say: Let’s open it. Is this where the story starts?** Find the front together. Trace the title, if there is one. **Say: Pinch, turn. Just one page.** Show how.
 
-Then do the screens together. Your child taps the book that is right way up, the front cover and a page corner, then tells you about a picture in your real book. Ask each parent card question.
+On screen, find the upright book, front cover and folded corner. Ask the parent card questions. Finish with a picture in your book.
 
 ### 4. Play it (5-8 min, off screen)
 
 **Session A, first round (3 min).** Right after the screen, hand your child a book with its back cover up. **Say: Open the front door for us.** One try, one page turned, then a slow look at the picture together. **Session B** plays the whole game.
 
-**Session B.** **Teddy's turn.** Teddy wants to read, and he is very sure of himself. In a big goofy voice, hold the book upside down for him. **Say (as Teddy): I'm a great reader! Once upon a... uh oh.** **Say: Teddy is holding it upside down. Can you help Teddy?** Next, Teddy opens it from the back. **Say (as Teddy): The end! Wait, I just started.** **Say: Where is the front door of this book?** Last, Teddy flips a big chunk of pages at once and shouts "Done!" Your child shows him how to pinch one page.
+**Session B. Teddy's turn.** Hold the book upside down. **Say (as Teddy): I'm a great reader! Once upon a... uh oh.** Wait for help. Open the back. **Say (as Teddy): The end! Wait, I just started. Where's the front door?** Finally, flip a handful of pages and shout "Done!" Let your child show Teddy how to pinch one page.
 
 *Your child may grab the book and fix it themselves without a word.* That counts. Then ask them to tell Teddy: **Say: What should Teddy do?**
 
@@ -104,17 +104,17 @@ End by shelving the books front side out, naming each cover as it goes up: "Elep
 
 ## Computer science twist
 
-*An optional harder version for a day your child finds the front and turns pages with ease. No screen needed. A robot can only do the steps it is told, one at a time and in order. Here they tell a robot reader each step to get a book ready, instead of doing it themselves. It is an early step toward CSTA K-2 standard 1A-AP-08: follow and make step-by-step instructions.*
+*Optional when page turning comes easily. Your child gives instructions in order, a first step toward CSTA 1A-AP-08.*
 
 ### Robot reader (4 min)
 
 **You need:** this week's book
 
-You are the robot reader. Hold the book upside down with the back cover up, and do only what your child tells you, one step at a time. If they say "Read it!" first, open it from the back, still upside down, and start to mumble. They tell you the steps: turn it right way up, find the front, open it, turn one page. Pointing and one word count as telling. Then let them be the robot while you give the steps, and give one step out of order ("turn the page" before "open it") so they can show you what goes first.
+Hold the book upside down, back cover up. Follow one instruction at a time. A point counts. If your child says "Read!" open the back and mumble. Let them correct you. Switch roles. Tell your robot to turn a page before opening the book. What step did you miss?
 
 > **Say:** “Beep. I am a robot reader. I only do what you tell me, one step at a time. What should I do first?”
 
-**Look for:** Your child gives a step that fixes the book before asking you to read, like "Turn it!" or "The front!", and laughs and fixes it when the robot reads upside down. Unit 1 is exposure only, so enjoy whatever they try.
+**Look for:** A word or gesture that fixes the book before you read. Unit 1 is for trying things out.
 
 ## Common mistakes
 
