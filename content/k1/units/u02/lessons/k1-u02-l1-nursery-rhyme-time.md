@@ -16,7 +16,7 @@ Your pause is a "completion prompt," a dialogic reading prompt that gets your ch
 ## Materials
 
 - Rhyme picture cards (to print; star, clock and mouse, egg, cake). No printer? Draw them on four sticky notes.
-- A toy mouse, a clock, crayons, and a hard-boiled egg or a ball to be Humpty Dumpty.
+- A toy mouse or a rolled sock, a clock drawn on paper, crayons and a ball to be Humpty Dumpty.
 - One clean sock (for the silly mistake in the hook).
 - Music and the 4 feeling faces (happy, sad, mad, scared) drawn on a card.
 
@@ -36,7 +36,7 @@ Your pause is a "completion prompt," a dialogic reading prompt that gets your ch
 
 **Freeze dance in a named pose.** Stop the music and call a pose: **Say: Freeze like a star!** This week: a twinkly star, a tiny mouse, a wobbly egg. Use whichever freeze-dance step your child is on this week (the ladder is in the unit guide).
 
-**Feelings check-in (10 seconds).** Point to the 4 faces. **Say: How do you feel today?** Every answer is fine. If your child picks sad or mad: **Say: Thanks for telling me. Smell the flower, now blow out the candle, slow as a sleepy mouse.** Practice that breath once each day, even when they feel fine.
+**Feelings check-in.** Show the faces. **Say: How do you feel?** Pointing, speaking or passing is fine. Tap a slow beat on your knee. Let your child set the speed for the first rhyme.
 
 ### 2. Hook (2 min, off screen, session A)
 

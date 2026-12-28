@@ -16,8 +16,8 @@ How you talk matters. Parents' counting of sets the child can see, then saying t
 ## Materials
 
 - 3 cups or spoons from your kitchen.
-- 3 counters and the five-box counting mat (both to print), with the last 2 boxes covered.
-- How Many page (to print).
+- 3 paper counters and a five-box counting mat, with the last 2 boxes covered. You can draw three boxes and use three rolled socks instead.
+- How Many page (print or draw). Make three groups of big dots, with two dots, one dot and three dots. Leave room for a counter on each dot.
 - A small basket, 3 small toys (3 stuffed animals are perfect as the three bears), music and the 4 feeling faces.
 
 ## Before you start
@@ -31,7 +31,7 @@ How you talk matters. Parents' counting of sets the child can see, then saying t
 
 **Freeze dance in a named pose.** Stop the music and call a pose: **Say: Freeze like a big papa bear!** Try a big bear, a middle bear, a tiny baby bear (from this week's book). Keep to the freeze-dance step your child does most of the time (the unit guide).
 
-**Feelings check-in (10 seconds).** Point to the 4 faces. **Say: How do you feel today?** Every answer is fine. If your child picks sad or mad: **Say: Thanks for telling me. Smell the flower, blow out the candle, soft as Baby Bear. One more time?** A daily calm breath, on good days as well, makes it easy to use on bad ones.
+**Feelings check-in.** Show the faces. **Say: How do you feel?** Pointing, speaking or passing is fine. Take one quiet breath. Let your child choose whether to take another.
 
 ### 2. Hook (2 min, off screen, session A)
 

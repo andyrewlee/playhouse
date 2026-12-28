@@ -16,8 +16,8 @@ Spatial skills can be taught, the gains last and spread, and spatial training he
 ## Materials
 
 - A teddy bear or any soft toy, and a shoebox or basket big enough to hold it.
-- Position cards (to print). Use only in, on and under today.
-- Where Is Teddy page (to print).
+- Position cards (print or draw). Sketch Teddy inside a box, on the lid and under the box on three cards.
+- Where Is Teddy page. No printer? Lay the three cards in a row. Shuffle and ask again.
 - 2 spoons for a counting review, music and the 4 feeling faces.
 
 ## Before you start
@@ -31,7 +31,7 @@ Spatial skills can be taught, the gains last and spread, and spatial training he
 
 **Freeze dance in a named pose.** Stop the music and call a pose: **Say: Freeze with your hands ON your head!** Try hands on your head, hands under your chin, a sleepy puppy. Choose poses from the freeze-dance step your child is ready for (the unit guide).
 
-**Feelings check-in (10 seconds).** Point to the 4 faces. **Say: How do you feel today?** Every answer is fine. If your child picks sad or mad: **Say: Thanks for telling me. Let's smell the flower and blow out the candle, quiet as Teddy sleeping.** One slow breath a day while calm keeps it handy for hard moments.
+**Feelings check-in.** Show the faces. **Say: How do you feel?** Pointing, speaking or passing is fine. Let your child put the bear in a comfortable spot. Describe where it is.
 
 ### 2. Hook (2 min, off screen, session A)
 

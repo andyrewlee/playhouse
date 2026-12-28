@@ -10,15 +10,15 @@
 
 ## Why this matters
 
-Young children often think the reader gets the story from the pictures. Knowing that the print holds the words is print awareness. It grows into the Common Core Kindergarten standards of following words left to right and top to bottom (RF.K.1.a) and knowing that spoken words are written with letters (RF.K.1.b). These print ideas grow through the preschool years and are easy to teach in shared reading.
+Cover the words on a card and try to read the exact message. A picture gives clues, but the words tell you what to say. Today you follow English print from left to right (RF.K.1.a) and connect spoken words to letters (RF.K.1.b).
 
-Shared reading helps print knowledge most when it is frequent and interactive, so today you talk about the print. It starts a habit that matters later: words are read from the letters, never guessed from the picture.
+If you read another language at home, show where you start on that page too. Let your child move your finger to the first word.
 
 ## Materials
 
 - A real card or note with writing and a picture on it (a birthday card is perfect), in an envelope.
 - Picture and Words page (to print). No printer? Draw a teddy and write I LOVE TEDDY under it in big capitals.
-- Your child's name card (to print) or their name in big capitals.
+- A card with your child's name, printed or handwritten.
 - A green crayon, a marker, paper, crayons and tape.
 - Music and the 4 feeling faces (happy, sad, mad, scared).
 
@@ -34,7 +34,7 @@ Shared reading helps print knowledge most when it is frequent and interactive, s
 
 **Freeze dance in a named pose.** Stop the music and call a pose: **Say: Freeze like a big hug!** Try a hug, a sleepy owl, a tall tree. Stay on your child's current freeze-dance step from the unit guide; move up only when that step is easy.
 
-**Feelings check-in (10 seconds).** Point to the 4 faces. **Say: How do you feel today?** Every answer is fine. If your child picks sad or mad: **Say: Thanks for telling me. Let's smell a flower and blow out a candle, the way the owl babies could.** Do that one slow breath together daily, while they are calm too.
+**Feelings check-in.** Show the faces. **Say: How do you feel?** Pointing, speaking or passing is fine. Draw a face on the envelope, then write the word for that feeling underneath. Read it together.
 
 ### 2. Hook (2 min, off screen, session A)
 

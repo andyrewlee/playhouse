@@ -16,9 +16,9 @@ Children move first and write later, so each stroke goes body, then finger, then
 ## Materials
 
 - Road Trip page (to print). No printer? Draw a car (left) and a house (right) with a green dot by the car.
-- Road card (to print).
+- Road card (print or draw a straight road from a green dot on the left).
 - A scrap of green paper and a green crayon for the dots.
-- Masking tape, a toy car, a stuffed animal in a shoebox (Grandma Bear's house), a tray with a little salt or sugar, big paper, short chunky crayons, music and the 4 feeling faces.
+- Masking tape, a toy car, a stuffed animal in a shoebox (Grandma Bear's house), a washable tray and damp cloth, big paper, short chunky crayons, music and the 4 feeling faces.
 
 ## Before you start
 
@@ -31,7 +31,7 @@ Children move first and write later, so each stroke goes body, then finger, then
 
 **Freeze dance in a named pose.** Stop the music and call a pose: **Say: Freeze like a car!** Try a car, a long flat road (lie down), a bridge. Keep the freeze-dance step your child has been doing; the next step waits until this one is easy (the unit guide).
 
-**Feelings check-in (10 seconds).** Point to the 4 faces. **Say: How do you feel today?** Every answer is fine. If your child picks sad or mad: **Say: Thanks for telling me. Breathe in the flower smell, then blow the candle out slowly, like a car stopping.** Do one such breath together daily, on calm days too.
+**Feelings check-in.** Show the faces. **Say: How do you feel?** Pointing, speaking or passing is fine. Drive the car slowly to the face they choose, or let them pick a parking spot instead.
 
 ### 2. Hook (2 min, off screen, session A)
 
@@ -49,10 +49,10 @@ Sit beside your child. On the app, they find the line that goes across like a ro
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play finger roads: one arm sweep, then two or three roads in the salt tray. Save the crayons for tomorrow. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, play finger roads: one arm sweep, then two or three roads on the damp tray. Save the crayons for tomorrow. **Session B** plays the whole game.
 
-1. **Finger roads.** One arm sweep, then your child drags a finger, or the wheels of the toy car, across the salt tray from left to right. **Say: Did the car make it?** Shake the tray smooth and go again, 3 or 4 times.
-2. **Crayon roads.** At the wall paper, take turns. On your turn, choose one house, draw a road from its green dot all the way across (about a hand long or more), and your child drives the car on it. On their turn, they choose the next house and draw the road with a short crayon, and you drive. **Say: Whose house gets a road next?**
+1. **Finger roads.** One arm sweep, then your child drags a finger, or the wheels of the toy car, across the damp tray from left to right. **Say: Did the car make it?** Wipe the tray with the damp cloth and go again, 3 or 4 times.
+2. **Crayon roads.** At the wall paper, take turns. On your turn, choose one house, draw a road from its green dot all the way across (about a hand long or more), and your child drives the car on it. On their turn, they choose the next house and draw the road with a short chunky crayon, and you drive. **Say: Whose house gets a road next?**
 3. **Road Trip page.** Rows 1 and 2 have a dotted road; rows 3 and 4 have only the dot and the house. That is the fade.
 
 *Likely: one of your child's roads drops down like rain.* Drive the car on it anyway and let it tumble: **Say: Whoa, the car slid down! Roads go across. Try again from the dot.** *If they start at the house and go back to the dot,* drive the car the wrong way with a silly honk, then put the crayon on the green dot.
@@ -83,7 +83,7 @@ The game ends when every house has a road: all the toys drive to the last house 
 
 ## Scaffold
 
-- Skip the crayon for now. Do arm sweeps, tape roads and finger roads in salt.
+- Skip the crayon for now. Do arm sweeps, tape roads and finger roads on the damp tray.
 - Put your hand lightly over your child's for one road, then let go.
 - Make a thick highlighter road for your child to drive over with the crayon.
 
@@ -98,7 +98,7 @@ The game ends when every house has a road: all the toys drive to the last house 
 
 ### Arrow code (4 min)
 
-**You need:** 4 index cards, big paper, a short crayon
+**You need:** 4 index cards, big paper, a short chunky crayon
 
 Draw a big arrow on each card: two pointing down (rain) and two pointing across from left to right (road). Lay 2 cards in a row, like down, then across. Your child reads the code from left to right and makes the lines: rain from the top, then a road from a green dot. Mix the cards and try 3 in a row. Then they lay out a code for you, and once you draw rain where their card says road, so they can catch it.
 
@@ -123,10 +123,10 @@ Draw a big arrow on each card: two pointing down (rain) and two pointing across 
 - **Not yet:** your child's line goes up and down, curls, or they scribble.
 - **Format:** crayon on paper counts as hands-on, chalk or a finger in sand as everyday, the screen part as app.
 - **Record** each try as on their own / a little help / not yet. **Secure** means 4 of their last 5 tries on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
-- **Next:** not yet goes back to arm sweeps, tape roads and the salt tray for a few review days.
+- **Next:** not yet goes back to arm sweeps, tape roads and the damp tray for a few review days.
 
 ## Everyday moments
 
 - **Bath time:** roads on the tub wall with a wet finger or bath crayons, from the soap to the tap.
 - **Outside:** stick roads in the dirt for toy cars, from the step to the flower pot.
-- **Kitchen:** while you cook, a finger road in a little sugar on a tray takes a car to the cookie jar.
+- **Kitchen:** while you cook, a finger road on a damp tray takes a car to the cookie jar.

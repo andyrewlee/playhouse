@@ -16,10 +16,10 @@ Children learn shapes best from many examples in different sizes, colors and tur
 ## Materials
 
 - A plate or a jar lid.
-- Shape cards (to print): 3 circles of different sizes and colors, plus 2 or 3 squares and triangles.
+- Shape cards (print or draw): 3 circles of different sizes and colors, plus 2 or 3 squares and triangles.
 - An oval drawn on paper, stretched like an egg: your main "not a circle."
 - A cloth bag or pillowcase for the feely bag.
-- Circle Hunt page (to print), crayons, a basket, music and the 4 feeling faces.
+- Circle Hunt page, crayons, a basket, music and the 4 feeling faces. No printer? Trace a lid three times. Beside each circle draw a square, triangle or stretched oval. Switch sides between rows.
 
 ## Before you start
 
@@ -32,7 +32,7 @@ Children learn shapes best from many examples in different sizes, colors and tur
 
 **Freeze dance in a named pose.** Stop the music and call a pose: **Say: Freeze like a big round circle!** (arms in a ring over your head). Try a circle, a ball, a tall tree. Stay at the freeze-dance step they reached last week (ladder in the unit guide).
 
-**Feelings check-in (10 seconds).** Point to the 4 faces. **Say: How do you feel today?** Every answer is fine. If your child picks sad or mad: **Say: Thanks for telling me. Let's sniff a flower and blow a candle out, nice and round.** Make that breath a daily habit, happy days included.
+**Feelings check-in.** Show the faces. **Say: How do you feel?** Pointing, speaking or passing is fine. Trace the round edge of one face. Invite your child to find another circle.
 
 ### 2. Hook (2 min, off screen, session A)
 

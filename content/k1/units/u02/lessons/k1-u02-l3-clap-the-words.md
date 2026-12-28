@@ -16,8 +16,8 @@ Sound awareness teaching helps preschoolers most when it targets one or two skil
 
 ## Materials
 
-- Word Train mat and family picture cards (to print). No printer? Draw 3 boxes in a row.
-- 3 counters (to print), or 3 blocks (supervise small pieces).
+- Word Train mat and family picture cards (to print). No printer? Draw an engine and three empty boxes in a row. Sketch familiar people or pets on separate cards.
+- 3 large blocks or paper counters that fit the boxes.
 - A stuffed bear, music and the 4 feeling faces.
 
 ## Before you start
@@ -34,7 +34,7 @@ Sound awareness teaching helps preschoolers most when it targets one or two skil
 
 **Freeze dance in a named pose.** Stop the music and call a pose: **Say: Freeze like a dog!** Try a dog, a duck, a cow. Play the freeze-dance step your child can already do most times (see the unit guide).
 
-**Feelings check-in (10 seconds).** Point to the 4 faces. **Say: How do you feel today?** Every answer is fine. If your child picks sad or mad: **Say: Thanks for telling me. Flower in, candle out. Let's do one together.** Try one calm breath at another time of day as well, so it is ready when they need it.
+**Feelings check-in.** Show the faces. **Say: How do you feel?** Pointing, speaking or passing is fine. Clap a short sentence together, once per word. Try "I feel happy" or "Bear sits."
 
 ### 2. Hook (2 min, off screen, session A)
 

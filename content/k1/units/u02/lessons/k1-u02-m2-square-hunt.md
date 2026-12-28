@@ -16,8 +16,8 @@ Turn a square onto one corner. Its four sides still match in length and each cor
 ## Materials
 
 - A square cracker or napkin and a plate or jar lid.
-- Shape cards (to print): 4 squares (one turned), 4 circles and 1 rectangle.
-- Square Hunt pages (to print; a sort mat and a color page). No printer? Draw a circle and a square on two sheets as "houses."
+- Shape cards (print or draw): 4 squares (one turned), 4 circles and 1 long rectangle.
+- Square Hunt pages (to print; a sort mat and a color page). No printer? Draw a circle and a square on separate sheets as "houses." For coloring, pair a square with a circle, then a tipped square with a long rectangle.
 - Crayons, music and the 4 feeling faces.
 
 ## Before you start
@@ -31,7 +31,7 @@ Turn a square onto one corner. Its four sides still match in length and each cor
 
 **Freeze dance in a named pose.** Stop the music and call a pose: **Say: Freeze like a robot!** (stiff, square arms). Try a robot, a round ball, a sleepy owl. Repeat your child's freeze-dance step from last time, and move up only once it is easy (the unit guide).
 
-**Feelings check-in (10 seconds).** Point to the 4 faces. **Say: How do you feel today?** Every answer is fine. If your child picks sad or mad: **Say: Thanks for telling me. Robot breath: smell the flower... blow the candle... beep.** Do one calm breath together every day, not only on hard ones.
+**Feelings check-in.** Show the faces. **Say: How do you feel?** Pointing, speaking or passing is fine. Find the corners of the card together. Compare them with the round faces.
 
 ### 2. Hook (2 min, off screen, session A)
 
