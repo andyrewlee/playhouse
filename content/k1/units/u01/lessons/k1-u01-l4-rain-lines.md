@@ -6,25 +6,26 @@
 - **The one thing:** start at the top and pull down. Any fist, any wobble is fine, so leave the grip alone.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
 - The path: body, finger, playdough, crayon on big paper, then copying your line.
-- Gather: stroke card, salt tray (sugar if your child still tastes everything), playdough and mat, short crayons, big paper on a wall, the Rain Lines page.
+- Gather: paper, crayons, playdough, tape, a washable tray and a damp cloth. You can draw the stroke card, mat and Rain Lines page.
 
 ## Why this matters
 
 A line from top to bottom is the first pre-writing stroke. Children usually make vertical lines before side-to-side lines, circles and crosses, and these strokes come before letters. Many uppercase letters, maybe some of {{name_letters}}, are built from straight-down lines. This supports the Common Core Kindergarten standard L.K.1.a, printing letters, which comes years later.
 
-The evidence: the usual order for each new stroke is big body movement, finger in salt, playdough, crayon on big blank paper (shapes 2 to 3 inches, or 5 to 8 cm, or more), then copying a model. Copying simple shapes is linked to copying letters well later. Most children hold a crayon with fingers and thumb by 4, not 3, so don't fix your child's grip now.
+The evidence: the usual order for each new stroke is big body movement, finger on a damp tray, playdough, crayon on big blank paper (shapes 2 to 3 inches, or 5 to 8 cm, or more), then copying a model. Copying simple shapes is linked to copying letters well later. Most children hold a crayon with fingers and thumb by 4, not 3, so don't fix your child's grip now.
 
 ## Materials
 
-- Rain stroke card (to print) and vertical-line mat (to print) with playdough.
-- A baking tray with a thin layer of salt, sugar or sand.
-- Short or broken crayons (they nudge a finger grip), big paper taped to a wall or door.
-- Rain Lines page (to print), music for freeze dance.
-- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
+- Rain stroke card (print or draw) and vertical-line mat (print or draw) with playdough.
+- A washable tray and a damp cloth.
+- Thick crayons (they nudge a finger grip), big paper taped to a wall or door.
+- Rain Lines page (print or draw), music for freeze dance.
+- Feelings card from Book Buddies (four faces).
+- **No printer?** Draw a green dot and one long line down from it. Use this for the stroke card and mat. For Rain Lines, draw a cloud with three starting dots underneath.
 
 ## Before you start
 
-- Stay beside your child at the salt tray, and rinse hands after. If your child still tastes everything, use sugar instead: a lot of salt is not safe to swallow.
+- Wipe the tray with a damp cloth. Test that a finger leaves a visible trail. If it does not, trace the line on the card instead.
 - Tape the big paper to a wall at your child's shoulder height (upright is easier for small hands). Draw a cloud at the top with a green dot under it, and a droopy, thirsty flower at the bottom.
 
 ## Teach it
@@ -35,7 +36,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 **Sessions A and B.** Freeze dance: play a song, pause it, freeze together like a raindrop hanging on a leaf. **Say: When the music stops, freeze!** The unit guide has the next freeze step; wait for about 4 on-time freezes in 5 before you use it.
 
-Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: How do you feel?** Every answer is fine. **Say: You're smiling. You look happy!** If your child picks sad or mad, smell the flower and blow out the candle together.
+Feelings check-in (10 seconds). **Say: How do you feel?** Let your child point, answer or pass. Draw a slow rain line in the air together.
 
 ### 2. Hook (2 min, off screen)
 
@@ -45,7 +46,7 @@ Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: Ho
 
 ### 3. Screen time (3-5 min, never over 7)
 
-**Session A.** Finger rain. Show the rain stroke card once: finger on the green dot. **Say: Start at the top. Pull down.** Slide to the bottom. Your child does it on the card, then 2 or 3 times in the salt tray. Shake to erase, which is the best part.
+**Session A.** Finger rain. Put your finger on the green dot. **Say: Start at the top. Pull down.** Let your child trace the line. Make two or three finger trails on the damp tray. Wipe to start again.
 
 *Often your child pushes their finger up from the bottom, or zigzags.* **Say: Rain falls down from the cloud. Finger on the dot. Down, down, splash!**
 
@@ -53,11 +54,11 @@ Then do the screens together and ask each parent card question.
 
 ### 4. Play it (5-8 min, off screen)
 
-**Session A, first round (3 min).** Right after the screen, give your child a short crayon at the wall paper. They make three rain lines from the cloud to the thirsty flower. **Say: Drink up, flower!** Save the rest of the paper for tomorrow. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, give your child a thick crayon at the wall paper. They make three rain lines from the cloud to the thirsty flower. **Say: Drink up, flower!** Save the rest of the paper for tomorrow. **Session B** plays the whole game.
 
 **Session B.** **Playdough rain.** Your child rolls a long snake and lays it on the line mat, top to bottom. Pinch off a "splash" at the bottom if they like.
 
-**Wall rain.** Back at the big paper with a short crayon. **Say: Start at the cloud. Pull down. Drip!** Wobbly lines are perfect. After each line, make the flower say "Ahh, thank you!" in a tiny voice.
+**Wall rain.** Back at the big paper with a thick crayon. **Say: Start at the cloud. Pull down. Drip!** Wobbly lines are perfect. After each line, make the flower say "Ahh, thank you!" in a tiny voice.
 
 **Movement break (1 min).** Rain arms again, then freeze dance: freeze like a raindrop that just landed.
 
@@ -83,7 +84,7 @@ End by counting your child's raindrops together on the wall: "One, two, three, l
 
 ## Questions to ask
 
-- **Warm-up:** Hand over a crayon and say "Make some rain." If your child starts at the top and pulls down, go straight to long and short rain; if they scribble, start with finger rain in the salt tray.
+- **Warm-up:** Hand over a crayon and say "Make some rain." If your child starts at the top and pulls down, go straight to long and short rain; if they scribble, start with finger rain in the damp tray.
 - **Ask, don't tell:** "Where does rain start, up in the cloud or down on the ground?" "What do you think will happen if we start at the bottom?" "How do you make long rain?" Spot the mistake: Teddy draws a line going up. "Teddy says rain goes up. Is Teddy right?"
 - **If your child is stuck:** "Put your finger on the green dot. Which way is down?" Then hold the crayon with your child and pull down together once. Show them, then let them do the next one themselves.
 - **When they get it right:** "Show me where your rain started. Now can you make big rain, then little rain?" Then try it somewhere new: "Where else do things fall down, like rain?" (leaves, water in the bath).
@@ -91,8 +92,8 @@ End by counting your child's raindrops together on the wall: "One, two, three, l
 
 ## Scaffold
 
-- Stay with body rain, the salt tray and playdough for a few days before crayons.
-- If your child hates gritty or sticky hands, let them draw in the salt with a dry paintbrush, and lay a piece of yarn on the line mat instead of dough.
+- Stay with body rain, the damp tray and playdough for a few days before crayons.
+- If your child prefers dry hands, use a dry brush to follow a rain line on paper.
 - Put your hand lightly over your child's on the crayon for one line, then let go.
 - Make the start dot bigger and draw a thick green "ground" at the bottom as a finish spot.
 - Use a fat marker or a paintbrush with water on the wall paper; it slides more easily than crayon.
@@ -109,7 +110,7 @@ End by counting your child's raindrops together on the wall: "One, two, three, l
 
 ### Rain loop (3 min)
 
-**You need:** the big wall paper with 2 or 3 clouds drawn along the top, a short crayon
+**You need:** the big wall paper with 2 or 3 clouds drawn along the top, a thick crayon
 
 Say the rain step once: "Start at the cloud, pull down." Then hold up 2 fingers: that means do the step 2 times, then stop. Your child makes 2 rain lines under the first cloud, starting at the top each time. Try 3 under the next cloud. Then they hold up fingers and you are the robot doing the loop. Once, keep going past their number ("drip, drip, drip, drip...") so they can call "Stop!"
 
@@ -121,7 +122,7 @@ Say the rain step once: "Start at the cloud, pull down." Then hold up 2 fingers:
 
 - **Your child scribbles up and down.** A natural step: their arm is enjoying the motion. Show one slow line beside theirs: "Start at the top. Stop at the flower."
 - **Your child starts at the bottom.** They start wherever their hand is. Put a finger on the green dot and wait: "Rain falls down from here."
-- **Your child grips in a fist.** Common at 3. Short or broken crayons and the upright wall nudge a finger grip without a word from you.
+- **Your child grips in a fist.** Common at 3. Thick crayons and the upright wall nudge a finger grip without a word from you.
 - **You correct your child's grip or ask for neat lines.** Praise starting at the top, not neatness.
 - **You use small paper or lined paper.** Keep lines big, at least 2 to 3 inches (5 to 8 cm), on blank paper.
 
@@ -132,7 +133,7 @@ Say the rain step once: "Start at the cloud, pull down." Then hold up 2 fingers:
 - **Got it:** your child starts near the top and makes a mostly straight line down, on 2 of 3 tries.
 - **Not yet:** your child scribbles, goes up, or makes dots only.
 - **Format:** hands-on (the app and chalk outside are other formats). Record each try as on their own, a little help or not yet.
-- **Next:** if your child got it, keep rain in daily drawing. If not yet, use body rain and the salt tray on review days.
+- **Next:** if your child got it, keep rain in daily drawing. If not yet, use body rain and the damp tray on review days.
 
 A skill is **secure** only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before. Unit 1 is exposure only: jot what you see, but nothing is scored yet.
 

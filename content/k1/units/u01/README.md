@@ -42,7 +42,7 @@ Lesson days bring the new skill. Warm-ups, Fridays and second sittings are revie
 | 1 | `k1-u01-m1` Same or Different | Sock with a lost twin; screens | Card twins, sock twins, Find the Twin page |
 | 2 | `k1-u01-l2` Listening Ears | Rice jar mystery; same and different hand signs; screens | Behind-the-back sounds, Sound Pairs page |
 | 2 | `k1-u01-m2` Color Sort | Which toy sneaked into the red family; screens | Toy sort, card sort, My Color Sort page |
-| 3 | `k1-u01-l3` My Name Is Special | Your child's photo and name card; screens | Name jump, name twin hunt, Find My Name page |
+| 3 | `k1-u01-l3` My Name Is Special | Your child's name card; screens | Name jump, name twin hunt, Find My Name page |
 | 3 | `k1-u01-m3` One and Two | One nose, two eyes in the mirror; screens | Quick looks, plate peek, One or Two page |
 | 4 | `k1-u01-l4` Rain Lines | A thirsty flower, body rain, finger rain; screens | Playdough, wall rain on big paper, copy my rain |
 | 4 | `k1-u01-m4` Counting Songs | "1, 2, 3, 4, 5, once I caught a fish alive"; screens | Counting march, mat counting, Count and Touch page |
@@ -133,6 +133,6 @@ These are first exposures, not deadlines. The unit check, on the unit's page, is
 - A card with 4 faces drawn on it (happy, sad, mad, scared), or a mirror to make them.
 - 3 pairs of your child's socks, a basket, 2 bowls, red and yellow toys.
 - 2 metal spoons, a small plastic jar with a spoonful of rice (tape the lid shut), a pot and lid.
-- A photo of your child, a small mirror, tape.
-- Playdough, a baking tray with a thin layer of salt or sand.
-- Short or broken crayons and a large sheet of paper for the wall.
+- A name card, a small mirror, tape.
+- Playdough, a washable tray and a damp cloth.
+- Thick crayons and a large sheet of paper for the wall.

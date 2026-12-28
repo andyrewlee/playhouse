@@ -15,14 +15,15 @@ The evidence: hearing the sounds inside words is one of the two strongest early 
 
 ## Materials
 
-- Sound cards (to print; dog, bell, drum, car, water, phone, duck, cow).
+- Sound cards (print or draw; dog, bell, drum, car, water, phone, duck, cow).
 - Sound makers: 2 spoons, a plastic jar with a spoonful of rice (lid taped shut, because rice is a choking risk), a pot and lid. Keys or crinkly paper also work.
-- Sound Pairs page (to print), crayons, music for freeze dance.
-- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
+- Sound Pairs page (print or draw), crayons, music for freeze dance.
+- Feelings card from Book Buddies (four faces).
+- **No printer?** Draw a bell and a dog twice each on scraps. For Sound Pairs, put two cards side by side. Try two dogs, then a dog and a bell.
 
 ## Before you start
 
-- Put the sound makers in a basket. Cut out the sound cards.
+- Put the sound makers in a basket. Set out the sound cards in matching pairs so two turns can sound the same.
 - Pick a quiet room with the TV off.
 
 ## Teach it
@@ -33,7 +34,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 **Sessions A and B.** Freeze dance: play a song, pause it, freeze together. **Say: When the music stops, freeze!** Freeze dance is a listening game too: your child's ears tell them when to stop. Try the next freeze step in the unit guide after about 4 freezes in 5 on time.
 
-Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: How do you feel?** Every answer is fine. **Say: You're smiling. You look happy!** If your child picks sad or mad, smell the flower and blow out the candle together.
+Feelings check-in (10 seconds). **Say: How do you feel?** Let your child point, answer or pass. Listen together for one quiet sound.
 
 ### 2. Hook (2 min, off screen)
 

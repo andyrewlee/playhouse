@@ -16,11 +16,12 @@ The evidence: parents who often count and name small groups the child can see ha
 
 ## Materials
 
-- Dot cards (to print), only the 1 and 2 cards in dice and line arrangements.
-- Counters (to print), about 6. Crackers or blocks work too.
+- Dot cards (print or draw), only the 1 and 2 cards in dice and line arrangements.
+- Counters (print or draw), about 6. Crackers or blocks work too.
 - A small mirror, a paper plate.
-- One or Two page (to print), crayons, music for freeze dance.
-- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
+- One or Two page (print or draw), crayons, music for freeze dance.
+- Feelings card from Book Buddies (four faces).
+- **No printer?** Draw one or two dots on each card. For One or Two, draw one ball in a box and two balls in another. Use blocks as counters.
 
 ## Before you start
 
@@ -34,7 +35,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 **Sessions A and B.** Freeze dance: play a song, pause it, freeze together with one hand up, then with two. **Say: When the music stops, freeze!** Hold off on the next freeze step in the unit guide until your child stops in time about 4 times in 5.
 
-Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: How do you feel?** Every answer is fine. **Say: You're smiling. You look happy!** If your child picks sad or mad, smell the flower and blow out the candle together.
+Feelings check-in (10 seconds). **Say: How do you feel?** Let your child point, answer or pass. Take one slow breath together, then two.
 
 ### 2. Hook (2 min, off screen)
 

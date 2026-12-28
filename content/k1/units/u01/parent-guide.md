@@ -1,6 +1,6 @@
 # Learn it yourself first
 
-This month looks like socks, songs and a photo of your child. Underneath, a 3-year-old is learning to compare, which is where both reading and math begin. Once you can see it, you'll notice it all day long.
+This month looks like socks, songs and a handwritten name card. Underneath, a 3-year-old is learning to compare, which is where both reading and math begin. Once you can see it, you'll notice it all day long.
 
 ## The big idea in plain words
 

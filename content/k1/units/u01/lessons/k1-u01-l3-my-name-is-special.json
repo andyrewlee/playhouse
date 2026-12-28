@@ -13,13 +13,12 @@
   "sessions": 2,
   "durationMin": 12,
   "materials": [
-    "name cards (to print)",
+    "paper and a marker for name cards, or printed cards",
     "tape",
-    "a photo of your child or a small mirror",
-    "Find My Name page (to print)",
+    "Find My Name page (print or draw)",
     "crayons",
     "music for freeze dance",
-    "a card with 4 faces drawn on it (happy, sad, mad, scared)"
+    "the feelings card from Book Buddies, or draw four faces (happy, sad, mad, scared)"
   ],
   "manipulatives": ["name-cards"],
   "vocabulary": [
@@ -69,12 +68,12 @@
         "type": "show",
         "say": "This says {{child_name}}. These are your letters!",
         "hints": [
-          "Watch the letters light up.",
-          "Each letter lights up, left to right.",
+          "Point to your name.",
+          "Slide your finger under the letters.",
           "Your name, {{child_name}}. Say it with me."
         ],
         "praise": "That is your name.",
-        "parentCard": "Run your finger under your child's real card as the letters light up.",
+        "parentCard": "Point to the name on the screen, then read the matching name on the card.",
         "show": {"text": "{{child_name}}"}
       },
       {

@@ -15,11 +15,12 @@ The evidence: sorting and classifying by one feature, then counting the groups, 
 
 ## Materials
 
-- Color sort mats and cards (to print), red and yellow only; red and yellow counters (to print).
+- Color sort mats and cards (print or draw), red and yellow only; red and yellow counters (print or draw).
 - 2 bowls and 6 to 8 small red and yellow toys.
-- My Color Sort page (to print), a red and a yellow crayon, music for freeze dance.
+- My Color Sort page (print or draw), a red and a yellow crayon, music for freeze dance.
 - Substitutes: red and yellow paper plates for mats; strawberries and bananas.
-- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
+- Feelings card from Book Buddies (four faces).
+- **No printer?** Color two sheets red and yellow. Sort toys onto them. For My Color Sort, sketch a lemon and a strawberry and let your child choose a crayon for each.
 
 ## Before you start
 
@@ -33,7 +34,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 **Sessions A and B.** Freeze dance: play a song, pause it, freeze together. **Say: When the music stops, freeze!** On the last freeze, call a color: "Freeze and touch something red!" Keep today's freeze step until about 4 freezes in 5 are on time (the unit guide lists the steps).
 
-Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: How do you feel?** Every answer is fine. **Say: You're smiling. You look happy!** If your child picks sad or mad, smell the flower and blow out the candle together.
+Feelings check-in (10 seconds). **Say: How do you feel?** Let your child point, answer or pass. Let them choose which bowl to fill first.
 
 ### 2. Hook (2 min, off screen)
 

@@ -15,11 +15,12 @@ The evidence: at about 3, children typically recite to 10 and count small lines 
 
 ## Materials
 
-- Counting mat with 5 big boxes in a row (to print). An egg carton row works too.
-- Counters (to print), about 5 (or crackers, blocks).
+- Counting mat with 5 big boxes in a row (print or draw). An egg carton row works too.
+- Counters (print or draw), about 5 (or crackers, blocks).
 - 3 small toys.
-- Count and Touch page (to print), crayons, music for freeze dance.
-- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
+- Count and Touch page (print or draw), crayons, music for freeze dance.
+- Feelings card from Book Buddies (four faces).
+- **No printer?** Draw five boxes in a row and use blocks as counters. For Count and Touch, draw three fish in a row with room for a mark below each one.
 
 ## Before you start
 
@@ -34,7 +35,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 **Sessions A and B.** Freeze dance: play a song, pause it, freeze together. **Say: When the music stops, freeze!** This month ends on step 3 if your child is ready: they hold the freeze while you count "1, 2, 3", once about 4 freezes in 5 come on time.
 
-Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: How do you feel?** Every answer is fine. **Say: You're smiling. You look happy!** If your child picks sad or mad, smell the flower and blow out the candle together.
+Feelings check-in (10 seconds). **Say: How do you feel?** Let your child point, answer or pass. Hum the first notes of a familiar tune.
 
 ### 2. Hook (2 min, off screen)
 

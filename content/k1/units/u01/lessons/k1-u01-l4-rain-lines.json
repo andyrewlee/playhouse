@@ -13,15 +13,15 @@
   "sessions": 2,
   "durationMin": 12,
   "materials": [
-    "rain stroke card (to print)",
-    "vertical-line playdough mat (to print)",
+    "rain stroke card (print or draw)",
+    "vertical-line playdough mat (print or draw)",
     "playdough",
-    "a baking tray with a thin layer of salt",
-    "short or broken crayons",
+    "a washable tray and a damp cloth",
+    "thick crayons",
     "a large sheet of paper and tape",
-    "Rain Lines page (to print)",
+    "Rain Lines page (print or draw)",
     "music for freeze dance",
-    "a card with 4 faces drawn on it (happy, sad, mad, scared)"
+    "the feelings card from Book Buddies, or draw four faces (happy, sad, mad, scared)"
   ],
   "manipulatives": ["stroke-cards", "playdough-mats"],
   "vocabulary": ["line", "top", "bottom", "down", "start", "rain"],
@@ -31,7 +31,7 @@
       "id": "k1-u01-l4-check",
       "prompt": "during drawing time, draw one line down as your child watches. Say: Can you make rain like mine?",
       "lookFor": "your child starts near the top and makes a mostly straight line down, on 2 of 3 tries.",
-      "ifNotYet": "Not yet looks like: your child scribbles, goes up, or makes dots only. If they got it, keep rain in daily drawing. If not yet, use body rain and the salt tray on review days.",
+      "ifNotYet": "Not yet looks like: your child scribbles, goes up, or makes dots only. If they got it, keep rain in daily drawing. If not yet, use body rain and the damp tray on review days.",
       "standards": ["L.K.1.a"]
     }
   ],

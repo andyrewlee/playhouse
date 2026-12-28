@@ -16,11 +16,12 @@ The evidence: sorting and classifying by one feature at a time is the path to th
 
 ## Materials
 
-- Same-different cards (to print). Use 3 pairs today.
+- Same-different cards (print or draw). Use 3 pairs today.
 - 3 pairs of your child's socks that look clearly different, and a basket.
-- Find the Twin page (to print), crayons, music for freeze dance.
+- Find the Twin page (print or draw), crayons, music for freeze dance.
 - Substitutes: pairs of shoes, two matching spoons and a fork.
-- For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
+- Feelings card from Book Buddies (four faces).
+- **No printer?** Draw two apples, two dogs and two cars on six cards. For Find the Twin, lay one card beside two others, one a match.
 
 ## Before you start
 
@@ -34,7 +35,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 **Sessions A and B.** Freeze dance: play a song, pause it, and freeze in the same pose as each other, twins! **Say: When the music stops, freeze!** Move to the next freeze step in the unit guide once your child stops in time about 4 times in 5.
 
-Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: How do you feel?** Every answer is fine. **Say: You're smiling. You look happy!** If your child picks sad or mad, smell the flower and blow out the candle together.
+Feelings check-in (10 seconds). **Say: How do you feel?** Let your child point, answer or pass. Can you make matching faces?
 
 ### 2. Hook (2 min, off screen)
 
