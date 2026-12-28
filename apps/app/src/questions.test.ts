@@ -362,7 +362,7 @@ describe("Questions for you, during a lesson", () => {
 		expect(document.activeElement).toBe(button)
 		expect(r.exited).toBe(0)
 		// The way out is unchanged: one press doesn't leave.
-		const back = await tabTo("Back to the lesson page (press and hold)")
+		const back = await tabTo("Back to Today (press and hold)")
 		await press()
 		expect(r.exited).toBe(0)
 		expect(back).toBeTruthy()

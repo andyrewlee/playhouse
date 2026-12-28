@@ -275,7 +275,7 @@ describe("keyboard and switch play", () => {
 
 	test("the way out needs a press and hold: one Enter or a tap doesn't leave", async () => {
 		const r = await mount("k1", [bee])
-		const back = await tabTo("Back to the lesson page (press and hold)")
+		const back = await tabTo("Back to Today (press and hold)")
 		await press()
 		await press(" ")
 		await act(async () => {

@@ -255,6 +255,7 @@ describe("Today", () => {
 		)
 		await click(game)
 		expect(window.location.hash).toBe("#/review")
+		expect(byName("Back to Today (press and hold)")).toBeTruthy()
 		expect(document.querySelector(".sp")).not.toBeNull()
 		expect(document.querySelector("main.app-child")).not.toBeNull()
 	})
@@ -400,6 +401,7 @@ describe("hand to child, help and old links", () => {
 		const first = mod.planOrder("k1")[0]!
 		await click(byName(title(first.id)))
 		expect(window.location.hash).toBe(`#/child-lesson/${encodeURIComponent(first.id)}`)
+		expect(byName("Back to my activities (press and hold)")).toBeTruthy()
 		expect(document.querySelector(".sp")).not.toBeNull()
 	})
 

@@ -157,6 +157,14 @@ export const ScreenPlayerProps = Schema.Struct({
 })
 export type ScreenPlayerProps = typeof ScreenPlayerProps.Type
 
+function backLabel(path: string) {
+	if (path === "child") return "Back to my activities"
+	if (path === "free") return "Back to free play"
+	if (path.startsWith("unit/")) return "Back to the unit"
+	if (path.startsWith("lesson/")) return "Back to the lesson page"
+	return path === "" ? "Back to Today" : "Back"
+}
+
 const HintSchema = Schema.Literals([0, 1, 2, 3])
 
 const ScreenPlayerModel = Schema.Struct({
@@ -1033,7 +1041,7 @@ export const ScreenPlayerNoDeps = Html.component({
 						// Press and hold, so a child's stray tap doesn't end the lesson.
 						HoldButton(h, {
 							key: "back",
-							label: "Back to the lesson page",
+							label: backLabel(props.back),
 							look: "btn btn-icon sp-back",
 							text: "←",
 							onHold: Msg.HeldBack(),
