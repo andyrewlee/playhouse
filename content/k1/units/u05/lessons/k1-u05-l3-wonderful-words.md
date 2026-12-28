@@ -4,7 +4,7 @@
 
 - Kid words: "Books have wonderful words in them. This week we catch three: tracks, crunch and slide!"
 - Time: 12 minutes of word play on day 1 and day 2, with 4 minutes of word screens on day 1. The book itself is read at story time, at least 3 times this week.
-- Gather: The Snowy Day, crackers, a tray of salt or sugar, socks, the Wonderful Words pages, crayons, the feelings card.
+- Gather: paper, crayons, a folded cloth and the feelings card. The book and printed pages are optional.
 - **The one thing:** for each word, four steps in half a minute: say it, say what it means, show it, use it today. Doing the word with your body counts as knowing it.
 
 ## Why this matters
@@ -15,22 +15,22 @@ Teaching new words on purpose helps young children learn them, most of all when 
 
 ## Materials
 
-- The Snowy Day by Ezra Jack Keats (library or shelf). Any snow or rain picture book works. If yours lacks these words, pick 2 or 3 that are in it (for rain: puddle, drip, soaked).
-- A few crackers or a bag of crunchy cereal.
-- A baking tray with a thin layer of sugar or salt (sugar if your child still tastes everything), for making tracks. Real snow, mud or sand is even better.
-- Socks for sliding on a smooth floor, with hard edges out of the way. Walk between the spots; socks are slippery.
-- Wonderful Words pages (to print). Crayons.
-- The feelings card, for the Peter pause too.
+- A snow picture book such as The Snowy Day by Ezra Jack Keats, or tell the short story below.
+- Two sheets of paper for drawing and a sheet of scrap paper for the crunch sound.
+- A folded cloth to slide across the table.
+- Crayons for the tracks and the story pictures.
+- Wonderful Words pages if you want to print them.
+- The feelings card.
 
 ## Before you start
 
-- Read the book once yourself. Find the tracks, crunch and slide pages, and the page where his snowball is gone.
+- Find pictures for tracks, crunch and slide. Or fold a sheet in half and draw a boot, two footprints, a hill and a mitten, one picture on each side in reading order. Tell this story as you turn the pages. **Say: Crunch! Jo steps into the snow. Two tracks lead up the hill. Whoosh! A red mitten slides all the way down. Jo looks at one cold hand. Where did my mitten go?** Let your child point to it.
 - Learn the four-step word routine. You will use it with every book of the week from now on (about 30 seconds per word):
   1. **Say it.** "Tracks. Say it with me: tracks."
   2. **Kid-friendly meaning.** "Tracks are the marks your feet leave behind."
   3. **Picture.** Point to it in the book, or act it out.
-  4. **Use it today.** "Let's make tracks in the salt!"
-- Today's meanings: **tracks**, the marks feet leave behind; **crunch**, the crackly sound when you step on snow or bite something crispy; **slide**, to move smoothly without lifting your feet.
+  4. **Use it today.** "Let’s draw tracks across the snow!"
+- Today's meanings: **tracks**, marks feet leave behind; **crunch**, a crackly sound like boots on snow; **slide**, to move smoothly along a surface.
 
 ## Teach it
 
@@ -44,11 +44,11 @@ Sing "Five Green and Speckled Frogs" with motions, at your child's current level
 
 ### 2. Hook (2 min, off screen), session A
 
-Hide a cracker in your hand behind your back. **Say: Close your eyes and listen. What made that sound?** Bite it loudly.
+Hide scrap paper behind your back. **Say: Close your eyes and listen. What made that sound?** Slowly scrunch the paper.
 
-*Your child guesses: "A cookie!" "You're eating!" Some children say "Bite!"* **Say: Open your eyes. A cracker! It went crunch.** Give them one. **Say: You try. Listen to your crunch.**
+*Your child guesses: "Leaves!" "A bag!"* **Say: Open your eyes. Paper! It went crunch. Now you try.**
 
-*Your child bites. "Crunch!"*
+*Your child scrunches the paper. "Crunch!"*
 
 **Say: Crunch is a wonderful word. Our snow book is full of wonderful words.** Show your child the tracks page and run the four steps for "tracks".
 
@@ -58,17 +58,17 @@ Sit beside your child with the book open. Act out each word as the app says it. 
 
 ### 4. Play it (5-8 min, off screen), session B
 
-**Session A, first round (3 min).** Right after the screen, play the tray spot of Call My Word: you call "Tracks!" and your child makes some and says the word. Then crunch one cracker together, saying "crunch". Sliding waits for tomorrow. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, call "Tracks!" and take turns drawing footprints. Crunch the paper together. Save sliding for tomorrow. **Session B** plays the whole game.
 
-**Call My Word.** Set up three word spots: the salt tray (tracks), a cracker on a plate (crunch) and a smooth patch of floor (slide, in socks). Put two empty plates on the table, one for each of you.
+**Call My Word.** Sit together at a table. Put out drawing paper and a crayon for tracks, scrap paper for crunch and the folded cloth for slide.
 
-- **You call first.** **Say: Tracks!** Your child goes to the tray, walks their fingers or a toy across the salt and says the word: "Tracks!" They put a cracker on their plate.
-- **Your child calls for you.** They choose the word. Now and then do the wrong one: they call "Slide!" and you crunch a cracker. **Say: Did I do it right?** They send you to the right spot.
-- **Keep taking turns** until each of you has done all three words. Then the last word is everyone's: crunch the crackers on your plates together.
+- **You call first.** **Say: Tracks!** Your child taps pairs of crayon dots across the paper and says the word. Let them choose where the tracks lead.
+- **Your child calls for you.** Now and then do the wrong one. They call "Slide!" and you crunch the paper. **Say: Did I do it right?** Let them show you how to slide the cloth.
+- **Keep taking turns** until each of you has done all three words. For the last turn, slide the cloth along the tracks together.
 
-*Your child may call "Crunch!" every time, because it ends in a snack.* That's fine. On your turn, call the one they skip.
+*Your child may call "Crunch!" every time because they like the noise.* On your turn, call one they skip.
 
-**Wonderful Words pages.** On page 1, say each word and its meaning. Your child traces the word's picture with a finger and tells you one thing about it. On page 2 they tap crayon dots across the snowy hill to make tracks. End by naming real things: **Say: What made tracks today? What went crunch?**
+**Wonderful Words pages.** Use the printed pictures or your story drawings. Say each word and its meaning as your child traces the picture with a finger. Make tracks with crayon dots down a snowy hill. **Say: What made tracks today? What went crunch?**
 
 ### 5. Talk about it (1-2 min), sessions A and B
 
@@ -76,7 +76,7 @@ Sit beside your child with the book open. Act out each word as the app says it. 
 
 **Say: You learned new words and you used them. Let's tell someone about our tracks at dinner. Word time is all done.**
 
-**At story time (any day this week):** read The Snowy Day. When Peter finds his snowball is gone, pause. **Say: Look at Peter's face. How does he feel?** Hold up the feelings card. Accept any answer, then add yours: **Say: I think he feels sad. His snowball melted. What could help him feel better?**
+**At story time (any day this week):** Pause when Jo loses the mitten, when Peter finds his snowball is gone, or when something goes wrong in your book. Hold up the feelings card. **Say: How do you think they feel? What could help?** Accept a point or a word. Add your idea. **Say: I might feel worried. I would look for my mitten at the bottom of the hill.**
 
 ## Guided play
 
@@ -86,17 +86,17 @@ Sit beside your child with the book open. Act out each word as the app says it. 
 
 ## Questions to ask
 
-- **Warm-up:** Rustle the cereal bag and ask "What does crunch mean?" If your child shows or tells you, go on to tracks and slide; if not, act out crunch together first.
-- **Ask, don't tell:** "What do you think will go crunch, a cracker or a banana?" "How do you know these are your tracks?" "Why do your socks slide on the floor but not on the rug?" Spot the mistake: Teddy says a banana goes crunch. "Is Teddy right?"
-- **If your child is stuck:** "Listen: crunch, crunch. Which one makes that noise when you bite?" Then hand over a cracker and a banana slice to try. Show them, then let them do the next one themselves.
-- **When they get it right:** "How do you know it's a slide and not a walk? Show me with your feet." Then try it somewhere new: "What makes tracks when we walk in the mud?"
+- **Warm-up:** Scrunch the paper and ask "What does crunch mean?" If your child shows or tells you, go on to tracks and slide. Otherwise, crunch the paper together.
+- **Ask, don't tell:** "Which will crunch, the paper or our soft cloth?" "How do you know these are your tracks?" "What can slide along the table?" Spot the mistake: Teddy says a banana goes crunch. "Is Teddy right?"
+- **If your child is stuck:** "Close your eyes. Which did you hear?" Scrunch the paper, then slide the cloth. Let them point to the one that went crunch. Show them, then let them do the next one themselves.
+- **When they get it right:** "How do you know it’s a slide and not a walk? Show me with your fingers." Then try it somewhere new: "What makes tracks when we walk in the mud?"
 - **Come back to it:** A day or two later, on a walk, ask "Can you find something that would go crunch?"
 
 ## Scaffold
 
 - Teach only 2 words this week: tracks and crunch.
 - Act every word out with your body each time you say it.
-- A child who falls easily can sit on a towel while you pull it: "Slide!"
+- Rest your hand on the cloth. Let your child push it slowly along the table as you say "Slide!"
 - Read the book again every day this week. Same book, same words.
 
 ## Extend
@@ -110,9 +110,9 @@ Sit beside your child with the book open. Act out each word as the app says it. 
 
 ### The robot with no camera (4 min)
 
-**You need:** the salt tray, the bag of crunchy cereal, a toy car and a cushion
+**You need:** the drawing of tracks, scrap paper and the folded cloth
 
-Close your eyes and be a robot whose camera is off: it only has ears. Your child makes a crunch with the cereal bag, tracks in the salt, or a slide with the car down the cushion, and the robot guesses the word. It hears the crunch, but it can't hear tracks, so it says "I don't know." They tell the robot what they did, using the word, and decide which sense each word needs: ears for crunch, eyes for tracks. Then swap, and they are the robot with their eyes closed.
+Close your eyes and be a robot whose camera is off. Your child crunches the paper, points to the tracks or slides the cloth. Guess only from what you hear. If it is quiet, say "I need my camera!" Open your eyes and have your child repeat the action. Ask which clues came through your ears and which came through your eyes. Swap roles.
 
 > **Say:** “Beep. My camera is off. I only have ears. I heard something! Was it crunch? Did you make tracks? Why can't I hear tracks?”
 
@@ -121,13 +121,13 @@ Close your eyes and be a robot whose camera is off: it only has ears. Your child
 ## Common mistakes
 
 - **Your child uses the word a bit wrong, like "crunch" for any loud sound.** They are trying it out, which is great. Expand: "That was a bang! Crunch is a crackly sound, like crackers."
-- **Your child flops onto the floor and calls it a slide.** Show the difference with your own feet: "Slide is smooth. My feet stay on the floor. Whoosh."
+- **Your child calls any movement a slide.** Walk two fingers across the table, then slide them along it. "When I slide, my fingers stay on the table."
 - **Parent mistake: dictionary definitions.** "An impression left in a surface" is too hard. Use one short kid sentence.
 - **Parent mistake: quizzing, rewards or too many words.** "What does slide mean? What does slide mean?" turns play into a test, and more than 3 words per book means fewer stick. Praise what your child did: "You told teddy about tracks!"
 
 ## Check for understanding
 
-A day or two later, without the book, play and listen. **Say: Show me how you make tracks.** Then: **Say: What sound does a cracker make?** Then: **Say: Can you slide like Peter?**
+A day or two later, without the book, play and listen. **Say: Show me how you make tracks.** Then: **Say: What sound did our paper make?** Then: **Say: Can you make the cloth slide?**
 
 - **Got it:** your child shows or tells the meaning of at least 2 of the 3 words, and during the week you hear them use one on their own.
 - **Hardly talks yet?** Acting out or pointing to all 3 is a "got it" too. Children understand a word long before they say it.

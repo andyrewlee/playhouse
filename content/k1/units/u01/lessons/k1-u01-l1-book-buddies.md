@@ -5,7 +5,7 @@
 - Kid words: "Books have a front door. Let's open it and turn one page at a time."
 - **The one thing:** the front is where the story starts. Hand over the book and let your child turn it around. Don't fix it for them.
 - Session A (day 1): about 13 minutes, 4 on screen. Session B (day 2): about 12 minutes, off screen.
-- Gather: a favorite book, a toy and a crayon. Two more books and the printed page are optional.
+- Gather: a favorite book or two sheets of paper, a toy, a crayon and the feelings card. The printed page is optional.
 
 ## Why this matters
 
@@ -15,7 +15,8 @@ The evidence: print concepts are easy to teach during shared reading. Shared rea
 
 ## Materials
 
-- Use a familiar book in any language. If you have *From Head to Toe* by Eric Carle, use it this week. Otherwise pick a picture your child knows for the upside-down joke and act out two pictures for the movement break.
+- Use a familiar picture book in any language. *From Head to Toe* by Eric Carle is one option.
+- **No book handy?** Stack two sheets, fold the stack in half and tuck the folds together. Draw a sock on the front and write *The Sock Boat*. On the next three right-hand pages draw a foot in a sock, a bear with just its ears poking out of a sock, then a sock sailing on a rug. Tell it as you turn the pages. "One sock for Nia. One for Bear. Too big for Bear! Just right for a boat."
 - A teddy or doll as your child's book buddy (any stuffed animal works).
 - Book Buddies page and crayons if you have them. For freeze dance, play music or clap.
 - For the warm-up: a card with 4 faces you drew on it (happy, sad, mad, scared).
@@ -38,9 +39,9 @@ Feelings check-in, 10 seconds, with 4 faces (happy, sad, mad, scared). **Say: Ho
 
 ### 2. Hook (2 min, off screen)
 
-**Session A.** Pick up *From Head to Toe* upside down and start to "read" in a puzzled voice. Tip your head lower and lower to see the pictures. **Say: Hmm. This gorilla is standing on his head. And my neck hurts! What is wrong with this book?**
+**Session A.** Hold your book upside down. Tip your head to see the pictures. **Say: Hmm. Something looks funny. Can you help me?** Wait. With *The Sock Boat*, ask where the toes should point. With an animal picture, wonder why its feet are in the sky.
 
-*Your child laughs, points, or grabs it and flips it.* **Say: You fixed it! Now the gorilla's feet are on the ground.** If they only stare, stand Teddy on his head: **Say: Should Teddy read like this?** That usually gets a giggle and a fix.
+*Your child laughs, points, or grabs it and flips it.* **Say: You fixed it! Show me what you saw.** If they only stare, stand Teddy on his head. **Say: Should Teddy read like this?** Give them time to turn Teddy and then the book.
 
 ### 3. Screen time (3-5 min, never over 7)
 
@@ -58,7 +59,7 @@ Then do the screens together. Your child taps the book that is right way up, the
 
 *Your child may grab the book and fix it themselves without a word.* That counts. Then ask them to tell Teddy: **Say: What should Teddy do?**
 
-**Movement break (1 min).** Read two pages of *From Head to Toe* and do the moves: stomp like the elephant, clap like the seal.
+**Movement break (1 min).** Act out two pictures. Wiggle your toes and rock like a boat, or stomp like an elephant and clap like a seal.
 
 Then your child "reads" to Teddy, one page at a time, while you name things. If two pages flip: **Say: Oops, two pages are stuck together. Let's peel one off.**
 
@@ -84,8 +85,8 @@ End by shelving the books front side out, naming each cover as it goes up: "Elep
 
 - **Warm-up:** Hand your child a book upside down and back cover up, and say nothing. If they turn it and open the front right away, skip ahead to turning pages; if not, start with the front door.
 - **Ask, don't tell:** "Where do you think the story starts?" "What will happen if we turn two pages at once?" "How do you know this is the front, not the back?" Spot the mistake: Teddy holds the book upside down. "Teddy says he is ready to read. Is Teddy right?"
-- **If your child is stuck:** "Find the gorilla's feet. Are they on the ground or up in the sky?" Then: "Put your hand on the side with the big words." Show them, then let them do the next one themselves.
-- **When they get it right:** "How do you know the gorilla is right way up now? Show me his feet." Then try it somewhere new: "Which way up does the cereal box go?"
+- **If your child is stuck:** Turn a familiar picture upside down. "Which part should be at the top?" Point to the cover you drew or read together. "Can you find that cover again?" Show them, then let them do the next one themselves.
+- **When they get it right:** "How do you know the picture is right way up now? Show me." Then try it somewhere new: "Which way up does the cereal box go?"
 - **Come back to it:** A day or two later, at bedtime, hand over the book backwards without a word and watch what your child does.
 
 ## Scaffold

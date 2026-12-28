@@ -5,7 +5,7 @@
 - Today we look at story pictures and answer: Who is it? Where are they?
 - **The one thing:** say your child's answer back with a few words more. They say "There!" and you say "There, under the pillow." A few questions are plenty.
 - Two 12-minute sessions: A (day 1) hook and screen; B (day 2) reading together and the Where's Duck? hiding game.
-- Gather: the Little Duck's Walk mini book, Where's Spot?, a toy duck, a blue towel.
+- Gather: Little Duck's Walk, a toy animal, a towel, a pillow, red and green paper circles and the feelings card.
 - New: PEER, a read-aloud method for all year, and this unit's "How does she feel?" pause.
 
 ## Why this matters
@@ -16,9 +16,9 @@ Dialogic reading (you ask, your child talks, you build on their words) grew spok
 
 ## Materials
 
-- Printable (to print), cut and stapled into a 4-page book with no words.
-- Where's Spot? by Eric Hill, or any animal book with big, clear pictures.
-- A toy duck, a blue towel (pond), a pillow (log); red and green paper circles; 4 feelings faces.
+- Little Duck's Walk (printable). An adult can cut out the pictures and staple them into a book. Or fold a sheet in half and sketch one scene on each of its four sides in reading order. Draw Duck in the pond, Frog on a log beside Duck, Owl in a tree and Duck in a nest.
+- Optional: Where's Spot? by Eric Hill, or any animal book. You can play both games with Little Duck's Walk.
+- A toy duck or another animal to play Duck, a towel (pond), a pillow (log), red and green paper circles and the feelings card.
 
 ## Before you start
 
@@ -57,7 +57,7 @@ No screen today? Ask the same questions in the mini book.
 
 - **Read Little Duck's Walk with PEER.** The pictures are simple, so you tell the story as you turn the pages. Page 1: **Say: Duck is swimming in the water. Who is this? Where is she?** Page 2: **Say: Frog jumps off a log. Splash! Duck is all wet.** Pause here, the unit's feelings stop. Make a mad face for Duck. **Say: Look at my Duck face. How does she feel?** *Mad!* **Say: Duck feels mad. What could she do?** Be turtles together for one breath. Page 3: **Say: Who is up high? Where is the owl?** Page 4: **Say: Night night, Duck, in your cozy ___.** *Nest!*
 - **Where's Duck? (the game).** Take turns being the hider and the finder. The hider chooses a spot for the toy duck (in the "pond" towel, on a pillow "log", under a chair, behind a book) while the finder covers their eyes. The finder looks, and the hider asks two questions: **Say: Who did you find? Where was she?** A where answer ("on the log", "under the chair") gets a big quack from the hider. On one of your turns as finder, give a silly wrong where ("She was on the moon!") so they can fix you. After three hides each, Duck goes to sleep in the towel nest, and the last finder tucks her in.
-- **Read Where's Spot?** At each flap: **Say: Who is in there? Where is Spot?**
+- **One more surprise.** Cover an animal in your book with your hand. **Say: Who is hiding? Where are they?** Lift your hand to check together. If you have a flap book, let your child lift the flap.
 
 Past 10 minutes? Play one minute of Red Light, Green Light.
 
