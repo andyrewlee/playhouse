@@ -76,7 +76,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "To compare groups of different sizes, divide each cell by its row total to get percents. If the percents are very different from row to row, the variables are associated. If they are about the same, there is no association.", "show": [{"text": "Relative frequency = cell ÷ total"}, {"text": "Each row's percents add to 100%"}, {"text": "Very different percents: association"}, {"text": "About the same percents: no association"}]},
+      {"type": "show", "say": "Divide each count by its row total. Compare the same column across rows. Equal shares in every column mean no association in the table. A small gap shows a weak pattern that could be due to chance.", "show": [{"text": "Relative frequency = cell ÷ total"}, {"text": "Each nonempty row totals 100% before rounding"}, {"text": "Large gap: strong association here"}, {"text": "Equal shares: no association here"}]},
       {
         "type": "choose",
         "say": "What percent of the students who live close walk?",
@@ -101,16 +101,16 @@
       },
       {
         "type": "sort",
-        "say": "Sort each set of row percents: association, or no association?",
+        "say": "Compare the two shares in each survey. Do the groups show an association in this sample?",
         "bins": [{"text": "Association"}, {"text": "No association"}],
         "items": [
           {"text": "Phone in the bedroom: 30% sleep 8 hours. No phone: 75% do.", "bin": 0},
-          {"text": "Wears glasses: 25% like chess. No glasses: 26% do.", "bin": 1},
+          {"text": "Wears glasses: 25% like chess. No glasses: 25% do.", "bin": 1},
           {"text": "Left-handed: 60% play a sport. Right-handed: 60% do.", "bin": 1},
           {"text": "Lives close: 80% walk. Lives far: 16% walk.", "bin": 0}
         ],
         "hints": [
-          "Are the two percents far apart or nearly the same?",
+          "Are the two shares equal?",
           "Would knowing the group help you guess the answer?"
         ]
       },

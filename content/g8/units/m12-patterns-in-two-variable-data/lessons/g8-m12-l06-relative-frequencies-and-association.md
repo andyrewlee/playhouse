@@ -23,7 +23,7 @@ About 10 minutes.
 - **Ask, don't tell:** "Which people are we comparing?" "Which total counts just that group?" "Would doubling every count change the percentages? Why?"
 - **If your child is stuck:** Cover every row but one. "How many people are in just this row? How many of them are in this column? So what fraction is that?"
 - **When they get it right:** "Convince me you divided by the right total." "How different do two percents have to be before you'd call it an association?"
-- **Come back to it:** Two days later, ask "In one group 45% said yes, in the other 44%. Association?" (No: about the same.) Next week, ask "Why do we divide by the row total when we compare rows?"
+- **Come back to it:** Two days later, ask "One group said yes 45% of the time, the other 44%. How big is the gap?" (One percentage point. A small difference in this sample.) Next week, ask "Why do we divide by the row total when we compare rows?"
 
 ## Day 1: Teach
 
@@ -89,7 +89,7 @@ About 10 minutes.
 
 **Your child:** "It makes sense. But maybe families with bedtimes also have no screens at night." If they say "yes, proved", ask "Could something else cause both?"
 
-**Tip:** There's no fixed cutoff for "very different". A few points apart suggests no association; 20 or 30 suggests a real one. In small surveys a medium gap could be chance.
+**Tip:** Compare unrounded shares. Equal shares across all groups mean no association in this table. A small gap may reflect chance. Check how many people replied and how they were chosen before generalizing.
 
 ### Step 6. Write: the verdict sentence (3 min)
 
@@ -145,13 +145,13 @@ Your child plays the club's data officer. The club wants to post the table so th
 - **Comparing counts instead of percents.** Pour the coin cups: 8 pennies beat 6, but 40% doesn't beat 60%. Ask "Out of how many?"
 - **Dividing by the wrong total.** Underline the group in the question, then circle the one total that counts exactly that group before dividing.
 - **Expecting the percents in a column to add to 100%.** Add the dog table's Walks column: 82% + 22% = 104%. "Each row adds to 100%, because each row is one whole group."
-- **Calling any difference an association.** Put 45% beside 44%, then 80% beside 16%: "Which gap is real?" Then ask how many people were surveyed.
+- **Overstating a small gap.** Compare 45% with 44%, then 80% with 16%. Ask, "Which difference is larger? How many people answered each survey?"
 - **Saying one variable causes the other.** Ask "Could something else explain both? Could it work the other way round?"
 
 ## Quick check
 
 1. "In a row of 40 people, 10 said yes. What is the row relative frequency of yes?" **Answer:** 25%
-2. "Group A: 55% say yes. Group B: 54% say yes. Association?" **Answer:** No; the percents are about the same
+2. "Group A: 55% say yes. Group B: 54% say yes. How strong is the pattern?" **Answer:** Very weak in this sample. The gap is one percentage point.
 3. "Within 1 mile, 80% walk or bike; over 1 mile, 16% do. Association?" **Answer:** Yes; the percents are very different
 4. "To find what percent of walkers live within 1 mile, which total do you divide by?" **Answer:** The walkers' column total (32)
 5. Bonus: "Does a strong association in a two-way table prove that one variable causes the other?" **Answer:** No; it shows they tend to go together, and other explanations are possible

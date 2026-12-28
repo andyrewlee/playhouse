@@ -12,7 +12,7 @@ Look for other things too: a curve, a clump of dots called a **cluster**, or one
 
 If the dots fall roughly in a band, you can lay a straight line through the middle of them. A good line has dots scattered above and below it all the way along. That line has an equation, so it can make predictions. Inside the range of the data, they're reasonable. Far outside, they're a gamble.
 
-If both answers are *categories* (yes or no, cat or dog), you make a **two-way table**: rows for one, columns for the other, and a count in each box. The trap is comparing the counts when the groups are different sizes. Turn them into percents of each group first.
+If both answers are *categories* (yes or no, cat or dog), you make a **two-way table**: rows for one, columns for the other, and a count in each box. The trap is comparing the counts when the groups are different sizes. Turn them into percents of each group first. If 5 of 10 and 10 of 20 say yes, both shares are 50%. There is no association in that table. If 50 of 100 and 51 of 100 say yes, the gap is one percentage point. Ask how the survey was done before drawing conclusions about anyone outside it.
 
 And whichever kind you have, remember the ice cream. **Two things going together doesn't mean that one causes the other.** Hot sunny days bring both.
 
