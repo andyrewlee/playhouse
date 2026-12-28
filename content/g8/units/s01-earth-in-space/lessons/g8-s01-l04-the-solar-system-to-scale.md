@@ -139,7 +139,7 @@ Voyager has a little power left. One day soon it will be too weak to call home. 
 
 ### Step 2. Read: One Light-Day from Home (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "But the radio still works." Then your child rereads the paragraph that begins "This explains why astronomers care" alone and says how a picture can mislead without a false word.
+**Do:** Take turns. Stop after "But the radio still works." After you finish the passage, your child rereads the paragraph that begins "This explains why astronomers care" alone and says how a picture can mislead without a false word.
 
 **Say:** "Voyager has gone past every planet. On our model, how far down the road do you think it is?" Later: "Has Voyager gone far or not?"
 

@@ -122,7 +122,7 @@ Historians depend on the sources that survive, and survival is not accidental. E
 
 ### Step 2. Read: Nearly Seven Years (14 min)
 
-**Do:** This text is harder than most, so read it twice. Read together. Stop after "People stopped believing it." After the end, your child rereads the paragraph that begins "Consider what we would know" alone and says why Norcom's sentence isn't a neutral record.
+**Do:** Read together. Stop after "People stopped believing it." After you finish the passage, your child rereads the paragraph that begins "Consider what we would know" alone and says why Norcom's sentence isn't a neutral record.
 
 **Say:** "Why might readers doubt her and not him? What would it take to prove that she was telling the truth?" Later: "What does 'survival is not accidental' mean?"
 

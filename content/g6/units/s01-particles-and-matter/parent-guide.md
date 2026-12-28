@@ -10,7 +10,7 @@ The particles are **atoms**, or small groups of atoms joined together, called **
 
 Now add the motion. In a **solid**, particles are packed and jiggle in place. In a **liquid**, they're still touching but they slide past each other. In a **gas**, they fly around with a lot of empty space between them. **Temperature** tells you how fast they're moving, on average.
 
-Then comes the surprise. Put ice on a warm stove. Heat is going in, but the thermometer won't budge until all the ice is gone. The heat isn't speeding up the particles. It is pulling them out of their places. Once they are all loose, the temperature begins to climb. On a graph, melting is a flat line.
+Then comes the surprise. Imagine a pan of melting ice over low heat. Heat is going in, but the thermometer won't budge until all the ice is gone. The heat isn't speeding up the particles. It is pulling them out of their places. Once they are all loose, the temperature begins to climb. On a graph, melting is a flat line.
 
 Last, people learned to rearrange particles on purpose. Take a small molecule from natural gas, hook thousands together in a chain, and you have plastic. The new material is **synthetic**. Its atoms are as old as the Earth, but the arrangement is new.
 

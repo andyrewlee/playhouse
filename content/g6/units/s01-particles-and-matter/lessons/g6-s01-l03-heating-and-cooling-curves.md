@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will heat a pan of ice, take its temperature every minute and find something odd on the graph: a long flat stretch while the burner is still on. They will explain where that heat goes, and use the idea to read and predict heating and cooling curves.
+Your child will graph temperature readings from a pan of melting ice and find something odd on the graph: a long flat stretch while the burner is still on. They will explain where that heat goes, and use the idea to read and predict heating and cooling curves.
 
 ## Understand it first
 
@@ -24,38 +24,40 @@ About 10 minutes.
 
 - 2 cups of crushed or small ice and a quarter cup of cold water.
 - A small saucepan, a wooden spoon and a stove.
-- A kitchen thermometer that reads from freezing up to boiling (0 °C to 100 °C, or 32 °F to 212 °F). A fever thermometer won't do. Celsius is easier for this graph, but either works.
+- A kitchen probe thermometer that reads from freezing to at least 40 °C (32 to 104 °F). A fever thermometer won't do. Celsius is easier for this graph, but either works.
 - A timer, graph paper, a pencil and a ruler.
-- Pan holders. **Adult only:** you run the burner and move the pan.
+- Dry oven mitts. **Adult only:** you handle the stove, pan, spoon and thermometer. Your child works at a table at least 1 meter (about 3 feet) from the stove. You can skip the stove and use the sample readings in Step 2.
 - On the graph paper, write *Time (minutes)* along the bottom, 0 to 20, and *Temperature* up the side, 0 to 50 °C (or 30 to 120 °F).
 
 ## Questions to ask
 
 - **Warm-up:** "Which is colder: a glass of ice water after one minute, or the same glass after ten minutes, if there's still ice in it?"
 - **Ask, don't tell:** "The burner is on. So why isn't the number moving?" "What do you think the graph will do next?" "How will we know that all the ice has melted, just by looking at the graph?"
-- **If your child is stuck:** Put a hand near the side of the pan. "Is heat going in? Then it must be doing *something*. What do you see changing?"
+- **If your child is stuck:** Point to two readings taken while the ice was melting. "Is heat going in? Then it must be doing *something*. What do you see changing?"
 - **When they get it right:** "Draw me the graph if we'd used twice as much ice." "What would it look like if we ran the film backward, in the freezer?"
-- **Come back to it:** Next time you boil pasta, ask, "If I turn it up to high, will the water get hotter?" Then check it with the thermometer.
+- **Come back to it:** Next time you boil pasta, ask, "If I turn it up to high, will the water get hotter?" Ask what changes about the bubbles.
 
 ## Day 1: Explore
 
 ### Step 1. Hook: draw it before you do it (7 min)
 
-**Do:** Show your child the ice, the pan and the empty graph. They lightly sketch the line they expect, from the first minute to the twentieth.
+**Do:** Show your child the empty graph. Describe a pan of ice water on low heat. They lightly sketch the line they expect, starting at minute zero. Use 8 minutes for the sample graph or up to 20 for the demonstration.
 
-**Say:** "I'll put this on low heat and leave it there. Draw what the temperature will do."
+**Say:** "Imagine the pan over low heat. Draw what the temperature will do."
 
 **Your child:** Nearly always draws one straight line going up. Don't react. Ask, "How sure are you, from 1 to 10?" and write the number beside the line.
 
 ### Step 2. Measure: one number a minute (20 min)
 
-**Do:** **Adult only:** put the ice and the splash of water in the pan on low heat. Your child stirs the whole time, holds the tip of the thermometer in the slush (not touching the metal) and calls out the temperature every minute. You write it in a table. Stop when it reads about 40 °C (104 °F).
+**Do:** **Adult only:** put the ice and water on low heat. Stir gently and measure in the slush, clear of the metal. Call out the temperature and how much ice remains. Your child runs the timer and records both at the table at minute zero and every minute after. Turn off the heat at 40 °C (104 °F) or after 20 minutes, whichever comes first.
 
-**Say:** "What do you see in the pan right now? Tell me that along with each number."
+Without a stove or thermometer, read these sample temperatures one at a time for minutes 0 through 8, in °C. Use 0, 0, 0, 0, 0, 10, 20, 30, 40. The last ice melts at minute 4. Have your child predict each next reading before you give it.
+
+**Say:** "How much ice is left? What is happening to the temperature as the ice disappears?"
 
 **Your child:** Gets restless at about the fourth reading. "Is it broken? It keeps saying the same thing!" Perfect. "The burner is on. Is heat going in? So where do you think it's going?" The number may creep from 0 to 2 or 3 degrees as the ice thins out, because it's hard to stir perfectly.
 
-**Tip:** If the ice is gone in under four minutes, the burner was too high. Say so on the graph and run it again with more ice.
+**Tip:** If melting is too quick to see a flat stretch or the ice lasts the whole time, keep your data. Draw the sample curve separately and compare.
 
 ### Step 3. Graph: plot the points (8 min)
 
@@ -67,7 +69,7 @@ About 10 minutes.
 
 ### Step 4. Check: one more flat place (5 min)
 
-**Do:** **Adult only:** bring the same water to a boil and hold the thermometer in it, clear of the bottom and the steam, for one reading. Turn the burner up high and take another a minute later.
+**Do:** Use sample readings from a pot at sea level. Write *gentle boil, 100 °C (212 °F)* and *rolling boil, ___*. Ask for a prediction before filling in the second reading, 100 °C (212 °F).
 
 **Say:** "Big bubbles now. Will the second number be higher?"
 
@@ -79,7 +81,7 @@ About 10 minutes.
 
 **Say:** "What are the particles doing here? And here?"
 
-**Your child:** May say they speed up all the way along. Point to the flat part. "Temperature is speed. Is the speed changing? Then what is?"
+**Your child:** May say they speed up all the way along. Point to the flat part. "Is the average energy of motion changing? Then what is?"
 
 ## Reading passage
 
@@ -119,7 +121,7 @@ Once the decision has been made, there is nothing left to do but listen to the p
 
 ### Step 2. Read: Saving Oranges With Ice (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns reading. Stop right after "They turn on the sprinklers" and cover the rest. Then your child rereads the paragraph that begins "There is a second danger" alone and says how sprinklers can harm a tree.
+**Do:** Take turns reading. Stop right after "They turn on the sprinklers" and cover the rest. After you finish the passage, your child rereads the paragraph that begins "There is a second danger" alone and says how sprinklers can harm a tree.
 
 **Say:** "Freezing water, on a tree you don't want to freeze. How could that possibly help?" Later: "Why isn't it the finished ice that protects the tree?"
 

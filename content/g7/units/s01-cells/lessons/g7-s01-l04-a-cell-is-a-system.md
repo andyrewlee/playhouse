@@ -123,7 +123,7 @@ A bacterium has no blood, and no use for insulin. It produces the protein anyway
 
 ### Step 2. Read: A Cell That Tastes Your Breakfast (17 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know, while your child puts a tick on a list each time a cell part turns up. Stop after "a rise in energy inside it." After the end, your child rereads the paragraph that begins "That energy starts" alone and draws its steps as a chain of boxes.
+**Do:** Take turns, looking back at the words to know, while your child puts a tick on a list each time a cell part turns up. Stop after "a rise in energy inside it." After you finish the passage, your child rereads the paragraph that begins "That energy starts" alone and draws its steps as a chain of boxes.
 
 **Say:** "How does the cell 'know' you've eaten, if it can't taste?" Later: "Which gates close, and which open? What does each one lead to?" "Why could bacteria make human insulin?"
 

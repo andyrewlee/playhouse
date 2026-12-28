@@ -116,7 +116,7 @@ The boycott is often described as if it had been spontaneous: one woman was tire
 
 ### Step 2. Read: Fifty Thousand Leaflets (13 min)
 
-**Do:** This text is harder than most, so read it twice. Read together. Stop after "and they let it pass." After the end, your child rereads the paragraph that begins "The boycott is often described" alone and says what is wrong with the simple version.
+**Do:** Read together. Stop after "and they let it pass." After you finish the passage, your child rereads the paragraph that begins "The boycott is often described" alone and says what is wrong with the simple version.
 
 **Say:** "Was that a wise choice, an unfair one, or both? What would you have said to Claudette Colvin?" Later: "How did the boycott and the lawsuit push different people?" "Why did Robinson's own caution help to hide her from history?"
 

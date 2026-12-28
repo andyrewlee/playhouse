@@ -126,7 +126,7 @@ For this reason a policy should not be judged only by its purpose, or only on th
 
 ### Step 2. Read: Six Inches (13 min)
 
-**Do:** This text is harder than most, so read it twice. Read together. Stop after "Then something happened that no one had put in the plan." After the end, your child rereads the paragraph that begins "It would be easy to conclude" alone and says what each group knew that the other didn't.
+**Do:** Read together. Stop after "Then something happened that no one had put in the plan." After you finish the passage, your child rereads the paragraph that begins "It would be easy to conclude" alone and says what each group knew that the other didn't.
 
 **Say:** "What do you think it was? Good or bad?" Later: "Why does the text say a policy shouldn't be judged only on the day it is adopted?"
 

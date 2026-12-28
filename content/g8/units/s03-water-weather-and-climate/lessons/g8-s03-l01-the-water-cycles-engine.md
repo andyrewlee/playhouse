@@ -117,7 +117,7 @@ A bit of water spends about nine days in the air, on average, before it falls, a
 
 ### Step 2. Read: The River That Flies (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns, a paragraph each. Stop after "In many places that would be the end of the story." Then your child rereads the paragraph that begins "As a result, the rain that fell" alone and says what the forest does and what it doesn't do.
+**Do:** Take turns, a paragraph each. Stop after "In many places that would be the end of the story." After you finish the passage, your child rereads the paragraph that begins "As a result, the rain that fell" alone and says what the forest does and what it doesn't do.
 
 **Say:** "How could rain ever get to the middle of a continent, thousands of kilometers from the sea?" Later: "How could losing some trees harm the trees that are left?"
 

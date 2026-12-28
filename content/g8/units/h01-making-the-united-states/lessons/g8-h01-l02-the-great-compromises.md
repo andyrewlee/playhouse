@@ -129,7 +129,7 @@ His caution was reasonable. The document created a government strong enough to l
 
 ### Step 2. Read: The Summer of Shut Windows (14 min)
 
-**Do:** This text is harder than most, so read it twice. Read it together. Stop after "He was a slaveholder himself." After the end, your child rereads the paragraph that begins "It is worth considering who was absent" alone and puts its last sentence into their own words.
+**Do:** Read it together. Stop after "He was a slaveholder himself." After you finish the passage, your child rereads the paragraph that begins "It is worth considering who was absent" alone and puts its last sentence into their own words.
 
 **Say:** "Why might Madison see this so clearly? Does owning people make his notes more useful, or less?" Later: "Why does the text say that no principle of justice produced the fraction three fifths?" "What had the delegates postponed?"
 

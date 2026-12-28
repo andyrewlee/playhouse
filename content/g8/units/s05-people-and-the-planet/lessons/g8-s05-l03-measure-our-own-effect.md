@@ -121,7 +121,7 @@ This success depended on several things, and if any one had been missing, the re
 
 ### Step 2. Read: Two-Thirds of the Sky (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "They weren't the same." Then your child rereads the paragraph that begins "A surprising result can mean" alone and says what Shanklin did about it.
+**Do:** Take turns. Stop after "They weren't the same." After you finish the passage, your child rereads the paragraph that begins "A surprising result can mean" alone and says what Shanklin did about it.
 
 **Say:** "He was sure that it would be fine. What are his choices now?" Later: "Why did the countries act before they knew everything? How did they make that safe?"
 

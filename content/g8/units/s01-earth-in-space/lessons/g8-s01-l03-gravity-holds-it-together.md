@@ -129,7 +129,7 @@ Astronomers still reason as Le Verrier did. On the largest scale, gravity holds 
 
 ### Step 2. Read: The Planet Found with a Pen (16 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know, and stop after "Or perhaps the law was fine, and something that nobody had seen was pulling on Uranus." After the end, your child rereads the Mercury paragraph alone and tells you what it says.
+**Do:** Take turns, looking back at the words to know, and stop after "Or perhaps the law was fine, and something that nobody had seen was pulling on Uranus." After you finish the passage, your child rereads the Mercury paragraph alone and compares the searches for planets near Mercury and beyond Uranus.
 
 **Say:** "Which would you bet on, and how would you test it?" Later: "Le Verrier used the same reasoning on Mercury. Why did it fail there? Was it bad science?" "What does the last line of the text mean?"
 

@@ -125,7 +125,7 @@ Power is only part of the story, though. The village church or temple was where 
 
 ### Step 2. Read: The Samurai Who Sold His Horses (17 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "he hadn't done anything". After the end, your child rereads the paragraph that begins "Europe and Japan had not copied each other" alone and explains the problem that both rulers had.
+**Do:** Take turns by paragraph. Stop after "he hadn't done anything". After you finish the passage, your child rereads the paragraph that begins "Europe and Japan had not copied each other" alone and explains the problem that both rulers had.
 
 **Say:** "He risked his life and has nothing to show for it. If you were the shogun, what would you worry about if he went home angry?" Later: "The last sentence says that the same connections protected people and held them in place. Give me an example of each."
 

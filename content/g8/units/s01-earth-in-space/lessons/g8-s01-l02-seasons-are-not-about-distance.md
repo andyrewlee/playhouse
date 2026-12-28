@@ -133,7 +133,7 @@ The two effects therefore have to be considered together. To know what a season 
 
 ### Step 2. Read: The Town That Waits on the Steps (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Your child reads aloud, and you stop them after "The festival goes on for days." Find 78 degrees north on a map or a globe. Then your child rereads the paragraph that begins "It is tempting to explain this by distance" alone and gives the two facts that defeat the idea.
+**Do:** Your child reads aloud, and you stop them after "The festival goes on for days." Find 78 degrees north on a map or a globe. After you finish the passage, your child rereads the paragraph that begins "It is tempting to explain this by distance" alone and gives the two facts that defeat the idea.
 
 **Say:** "What do you predict happens there in summer? Use the orange to prove it." Later: "Why isn't a place with 24 hours of sun hot?"
 

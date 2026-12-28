@@ -4,7 +4,7 @@
 
 What is matter, up close? This is the first science unit of Grade 6, and middle school science asks for something new. Your child doesn't only find out what happens. They explain it with a model of things nobody can see, and back up the explanation with evidence.
 
-They begin by cutting foil in half until it's a speck, and by building molecules out of dough. Next they trap air under a balloon and watch color race through hot and cold water, to work out how particles move in solids, liquids and gases. In the third week they heat a pan of ice and find that the temperature refuses to rise. The unit ends with milk turned into plastic, and with a hard question about what plastic has given us and what it has cost.
+They begin by cutting foil in half until it's a speck, and by building molecules out of dough. Next they trap air under a balloon and watch color race through hot and cold water, to work out how particles move in solids, liquids and gases. In the third week they graph readings from an adult demonstration or sample data and find that the temperature holds steady while ice melts. The unit ends with milk turned into plastic, and with a hard question about what plastic has given us and what it has cost.
 
 Every lesson has one piece of writing in the same form: a **claim** (my answer), the **evidence** (what I saw) and the **reasoning** (why that evidence supports my answer). It will feel stiff at first. By the end of the year it will be how your child argues about everything, bedtime included. At one lesson a week, with three days of about 45 minutes each, the unit takes four weeks, plus a few days for the project and the check.
 
@@ -25,7 +25,7 @@ A kitchen thermometer is the one thing worth buying if you don't have it. You'll
 - Table salt, sugar, a dark plate and a magnifying glass (a phone camera works)
 - Three plastic drink bottles of the same kind, a balloon, food coloring and two clear glasses
 - A baking tray with sides and about 60 dried beans
-- Crushed ice, a small saucepan, and a kitchen thermometer that reads down to freezing
+- Optional adult demonstration: crushed ice, a small saucepan, a wooden spoon, dry oven mitts and a kitchen probe thermometer covering 0 to 40 °C
 - Graph paper, a ruler and a timer
 - Milk, white vinegar, a strainer, waxed paper and cookie cutters
 - 20 paper clips, 3 dice and small slips of paper

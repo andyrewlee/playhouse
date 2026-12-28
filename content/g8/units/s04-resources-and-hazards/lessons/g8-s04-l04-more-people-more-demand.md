@@ -119,7 +119,7 @@ Was the plan a mistake, then? It would be too simple to say that people should n
 
 ### Step 2. Read: The Sea That Walked Away (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "until one day it was too far." Then your child rereads the paragraph that begins "The damage did not stop at the shore" alone and finds the consequence that made the problem worse.
+**Do:** Take turns. Stop after "until one day it was too far." After you finish the passage, your child rereads the paragraph that begins "The damage did not stop at the shore" alone and finds the consequence that made the problem worse.
 
 **Say:** "List everybody who gained so far, and everybody who lost. Predict what happens next." Later: "The dam made no new water. So how did it help?"
 

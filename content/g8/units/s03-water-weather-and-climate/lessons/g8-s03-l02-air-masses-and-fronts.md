@@ -125,7 +125,7 @@ Today a front like that would be on your phone days ahead. Satellites and comput
 
 ### Step 2. Read: The Day of the Blue Norther (14 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "On one side of it was October. On the other was January." Then your child rereads the paragraph that begins "Could anyone have seen it coming?" alone and says what the map showed that no single person could.
+**Do:** Take turns. Stop after "On one side of it was October. On the other was January." After you finish the passage, your child rereads the paragraph that begins "Could anyone have seen it coming?" alone and says what the map showed that no single person could.
 
 **Say:** "Which air will go under and which will go up? What will the people on the line see?" Later: "How could one front bring both a tornado and snow?"
 

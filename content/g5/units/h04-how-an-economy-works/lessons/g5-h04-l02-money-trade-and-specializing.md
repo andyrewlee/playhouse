@@ -107,7 +107,7 @@ Every day, without noticing, we count on people we'll never meet to grow things,
 
 ### Step 2. Read: The Ship That Got Stuck (10 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "Nothing could get past." Then your child rereads the paragraph that begins "Why could one ship" alone, or hears it again, and gives one good thing and one risk of trading far away.
+**Do:** Take turns. Stop after "Nothing could get past." After you finish the passage, your child rereads the paragraph that begins "Why could one ship" alone, or hears it again, and gives one good thing and one risk of trading far away.
 
 **Say:** "Who in the world is going to be upset about this? Go farther. Who else?" Later: "What would you have done as a captain? What didn't you know?"
 

@@ -110,7 +110,7 @@ Ethiopians still celebrate the victory every year on March 2. The dispute over A
 
 ### Step 2. Read: One Treaty, Two Languages (17 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after Article 17, and after "few others had all four". After the end, your child rereads the paragraph that begins "Why did Ethiopia succeed" alone and lists what Ethiopia had that others didn't.
+**Do:** Take turns by paragraph. Stop after Article 17, and after "few others had all four". After you finish the passage, your child rereads the paragraph that begins "Why did Ethiopia succeed" alone and lists what Ethiopia had that others didn't.
 
 **Say:** "Why was one verb worth a war?" Later: "What does 'A ruler can defend the freedom of one people while denying it to another' mean here?"
 

@@ -122,7 +122,7 @@ Nobody was directing the process, and nobody could have watched it happen. An ob
 
 ### Step 2. Read: Black Rock, Pale Sand (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. First take turns, looking back at the words to know, and stop after "A mouse has the fur that it has." After the end, your child rereads the paragraph with the 5 percent in it alone and explains it in their own words.
+**Do:** Take turns, looking back at the words to know, and stop after "A mouse has the fur that it has." After you finish the passage, your child rereads the paragraph with the 5 percent in it alone and explains it in their own words.
 
 **Say:** "So how *did* black rock get black mice? You've got everything you need." Later: "How can such a small advantage make such a big change?" "Which part of this story is luck, and which part isn't?"
 

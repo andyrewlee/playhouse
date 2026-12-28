@@ -130,7 +130,7 @@ It is possible to understand this without sharing the belief. Many families keep
 
 ### Step 2. Read: A River and a Tree (14 min)
 
-**Do:** This text is harder than most, so read it twice. Read it together. Mark each place where the passage says "believe" or "say". After the end, your child rereads the paragraph that begins "Meanwhile the tree at Bodh Gaya" alone and tells you the two accounts of the new tree.
+**Do:** Read it together. Mark each place where the passage says "believe" or "say". After you finish the passage, your child rereads the paragraph that begins "Meanwhile the tree at Bodh Gaya" alone and tells you the two accounts of the new tree.
 
 **Say:** "Why did the writer put those words in? What would change if you took them out?" Later: "How can it be the same tree if the old one died? What does 'since on either account it is a descendant of the original' mean?"
 

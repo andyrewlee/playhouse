@@ -113,7 +113,7 @@ For a very long time, people have asked how the ancient Egyptians could possibly
 
 ### Step 2. Read: The Logbook of Inspector Merer (14 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns. Stop after "There is food instead." After the end, your child rereads the paragraph that begins "A modern reader might expect" alone and names everyone whose work Merer's team depended on.
+**Do:** Take turns. Stop after "There is food instead." After you finish the passage, your child rereads the paragraph that begins "A modern reader might expect" alone and names everyone whose work Merer's team depended on.
 
 **Say:** "Why might a list of deliveries be more useful to us than a king's monument?" Later: "Why does the writer trust a dull list more than a king's monument?"
 

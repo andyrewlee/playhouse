@@ -110,7 +110,7 @@ Harriet Hanson Robinson became a writer who fought for women's right to vote, an
 
 ### Step 2. Read: Fifteen Minutes in Every Hour (16 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after the paragraph about cotton from the South, and after the law of 1833. After the end, your child rereads the paragraph that begins "Higher productivity did not automatically" alone and says who decided how the gains were shared.
+**Do:** Take turns by paragraph. Stop after the paragraph about cotton from the South, and after the law of 1833. After you finish the passage, your child rereads the paragraph that begins "Higher productivity did not automatically" alone and says who decided how the gains were shared.
 
 **Say:** "List everyone who gained from cheap cloth. Now list everyone who paid for it in some way." Later: "Why did the law of 1833 need inspectors?"
 

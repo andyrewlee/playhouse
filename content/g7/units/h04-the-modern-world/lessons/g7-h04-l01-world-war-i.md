@@ -119,7 +119,7 @@ Gavrilo Princip, who had fired the shots, was too young to be executed. He died 
 
 ### Step 2. Read: Thirty-Seven Days (17 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "Neither would go first", and before the last paragraph. Ask your child whether Princip was to blame, and then read on. After the end, your child rereads the paragraph that begins "At this point the armies' own plans" alone and tells you why each side thought that waiting was dangerous.
+**Do:** Take turns by paragraph. Stop after "Neither would go first", and before the last paragraph. Ask your child whether Princip was to blame, and then read on. After you finish the passage, your child rereads the paragraph that begins "At this point the armies' own plans" alone and tells you why each side thought that waiting was dangerous.
 
 **Say:** "The Tsar and the Kaiser both said that they didn't want war. What did they want more?" Later: "What does the last sentence mean by *ready to burn* and *caught fire*?"
 

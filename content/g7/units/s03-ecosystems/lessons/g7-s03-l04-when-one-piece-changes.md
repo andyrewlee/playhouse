@@ -115,7 +115,7 @@ These plans fail in different ways, which is a reason to use more than one of th
 
 ### Step 2. Read: The Forest That Was Eaten (16 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Read in turns. Stop after "found none." Then your child rereads the paragraph that begins "A few attacks could not prove" alone and says what the lagoon shows.
+**Do:** Read in turns. Stop after "found none." After you finish the passage, your child rereads the paragraph that begins "A few attacks could not prove" alone and says what the lagoon shows.
 
 **Say:** "The otters are vanishing, with no disease and no hunger. What would you check next? And what do you think will happen to the kelp?" Later: "Which part are scientists sure of, and which part are they still arguing about?"
 

@@ -116,7 +116,7 @@ You carry a great many of these as well. How tall you'll be, how strong your bon
 
 ### Step 2. Read: The Cat That Wears a Thermometer (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Read and stop after "It was white, like the cat's belly." Then your child rereads the paragraph that begins "These answers seem to compete" alone and says what is wrong with the question "Which one is it?"
+**Do:** Read and stop after "It was white, like the cat's belly." After you finish the passage, your child rereads the paragraph that begins "These answers seem to compete" alone and says what is wrong with the question "Which one is it?"
 
 **Say:** "Why white? Its genes hadn't changed." Later: "Which fact did the explanation cover that nobody had asked it to?"
 

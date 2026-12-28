@@ -110,7 +110,7 @@ Printing also weakened the control that authorities had over ideas. A book copie
 
 ### Step 2. Read: The Business of Ten Thousand Letters (16 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "It was already paid for." After the end, your child rereads the paragraph that begins "The same feature that made printing powerful" alone and says why printing was riskier than copying by hand.
+**Do:** Take turns by paragraph. Stop after "It was already paid for." After you finish the passage, your child rereads the paragraph that begins "The same feature that made printing powerful" alone and says why printing was riskier than copying by hand.
 
 **Say:** "Gutenberg had the great invention and lost his money. Aldus had a small idea and did well. What did each one bring that was new, and who took the risk?" Later: "One answer in the text is that hundreds of copies were nearly the same. Why could that matter more than one beautiful book?"
 

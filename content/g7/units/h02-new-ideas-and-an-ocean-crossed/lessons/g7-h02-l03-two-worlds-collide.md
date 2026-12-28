@@ -115,7 +115,7 @@ The finished work was taken to Europe and eventually reached a library in Floren
 
 ### Step 2. Read: The Book That Took Thirty Years (17 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after the paragraph about Cortés, and after the one about the Nahua team's limits. After the end, your child rereads the paragraph that begins "It does not follow" alone and says when two accounts together are strong evidence.
+**Do:** Take turns by paragraph. Stop after the paragraph about Cortés, and after the one about the Nahua team's limits. After you finish the passage, your child rereads the paragraph that begins "It does not follow" alone and says when two accounts together are strong evidence.
 
 **Say:** "Both were close to the events. Why don't they match?" Later: "How can a writer mislead you without one false statement?"
 

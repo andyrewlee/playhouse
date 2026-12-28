@@ -120,7 +120,7 @@ Even so, a leaf in Brazil may hold a speck of a lake that vanished from Africa l
 
 ### Step 2. Read: The Desert That Feeds a Forest (12 min)
 
-**Do:** This text is harder than most, so read it twice. Find Africa and South America on a globe or map. Read together, and stop after "So why hasn't the forest run out?" Then your child rereads the paragraph that begins "No single part of the Earth" alone and takes out one step and says what happens.
+**Do:** Find Africa and South America on a globe or map. Read together, and stop after "So why hasn't the forest run out?" After you finish the passage, your child rereads the paragraph that begins "No single part of the Earth" alone and takes out one step and says what happens.
 
 **Say:** "Put one finger on the desert and one on the forest. What could connect them?" Later: "What does the text say that scientists still don't know?"
 

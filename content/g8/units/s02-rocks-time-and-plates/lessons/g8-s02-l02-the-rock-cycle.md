@@ -120,7 +120,7 @@ Bits of shell are settling in the Bay of Bengal too, mixed with the dust of the 
 
 ### Step 2. Read: The Sea on Top of the World (16 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Your child reads the first part aloud. Stop after "So how did the bottom of a sea get to the top of the world?" Then your child rereads the paragraph that begins "One possibility is that the sea" alone and says why it is the weaker explanation.
+**Do:** Your child reads the first part aloud. Stop after "So how did the bottom of a sea get to the top of the world?" After you finish the passage, your child rereads the paragraph that begins "One possibility is that the sea" alone and says why it is the weaker explanation.
 
 **Say:** "What are your ideas? What would you want to know?" Later: "How can the highest mountain on Earth be only temporary?"
 

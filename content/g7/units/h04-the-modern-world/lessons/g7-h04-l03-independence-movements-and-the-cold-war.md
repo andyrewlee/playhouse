@@ -117,7 +117,7 @@ The methods nevertheless spread. In the Gold Coast, in West Africa, Kwame Nkruma
 
 ### Step 2. Read: A Pinch of Salt (16 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "The next ones walked forward", and at "So what had it done?" After the end, your child rereads the paragraph that begins "Within days people all over India" alone and explains the choice that the government faced.
+**Do:** Take turns by paragraph. Stop after "The next ones walked forward", and at "So what had it done?" After you finish the passage, your child rereads the paragraph that begins "Within days people all over India" alone and explains the choice that the government faced.
 
 **Say:** "The law was hardly changed. Was the march a failure?" Later: "What does the last sentence mean? Who needed whom?"
 

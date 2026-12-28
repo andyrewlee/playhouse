@@ -120,7 +120,7 @@ The Cuyahoga didn't become clean in a day. It took years of work by the city, th
 
 ### Step 2. Read: The River That Burned (12 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Each time a branch acts, your child names it. Stop after "He vetoed the bill." Then your child rereads the paragraph that begins "One branch had written the law" alone and names the three branches.
+**Do:** Take turns by paragraph. Each time a branch acts, your child names it. Stop after "He vetoed the bill." After you finish the passage, your child rereads the paragraph that begins "One branch had written the law" alone and names the three branches.
 
 **Say:** "Who acts next? What can they do?" Later: "Why did James Madison want the powers to be divided, even if it made things slower?"
 

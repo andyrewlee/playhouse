@@ -106,7 +106,7 @@ She liked to tell women not to sit and wait for a chance to come along. They sho
 
 ### Step 2. Read: A Dollar and a Quarter (11 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "But her cleverest idea wasn't a machine." Then your child rereads the paragraph that begins "She liked to tell women" alone, or hears it again, and says what hard work needed to go with it.
+**Do:** Take turns. Stop after "But her cleverest idea wasn't a machine." After you finish the passage, your child rereads the paragraph that begins "She liked to tell women" alone, or hears it again, and says what hard work needed to go with it.
 
 **Say:** "What do you think it was? If you had a factory, what would you need next?" Later: "How is a skill different from a machine?"
 

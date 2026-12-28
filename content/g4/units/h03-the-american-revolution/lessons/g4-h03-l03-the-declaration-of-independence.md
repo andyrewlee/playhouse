@@ -128,7 +128,7 @@ So the missing lead is evidence, too. The Declaration speaks for the colonists a
 
 ### Step 2. Read: The King Who Became Bullets (12 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after "Six years later, they felt differently." Then your child rereads the paragraph that begins "The numbers, however" alone and does the sum: how much lead is missing?
+**Do:** Take turns by paragraph. Stop after "Six years later, they felt differently." After you finish the passage, your child rereads the paragraph that begins "The numbers, however" alone and does the sum: how much lead is missing?
 
 **Say:** "What happened in those six years? Use your chain from the first lesson." Later: "How can missing lead be evidence?"
 

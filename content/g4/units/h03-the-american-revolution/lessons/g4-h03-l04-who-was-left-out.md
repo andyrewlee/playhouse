@@ -121,7 +121,7 @@ Her case, and others soon after, helped end slavery in Massachusetts. In much of
 
 ### Step 2. Read: One Minute's Freedom (13 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Read this one aloud together, slowly. Stop after "it must be the law for her." Then your child rereads the paragraph that begins "Her case, and others soon after" alone and says what a law needs besides words.
+**Do:** Read this one aloud together, slowly. Stop after "it must be the law for her." After you finish the passage, your child rereads the paragraph that begins "Her case, and others soon after" alone and says what a law needs besides words.
 
 **Say:** "What has she noticed? What's dangerous about saying it?" Later: "What did the jury have to decide about the word 'all'?"
 

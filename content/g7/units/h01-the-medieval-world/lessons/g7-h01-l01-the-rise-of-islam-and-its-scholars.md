@@ -110,7 +110,7 @@ Who, then, created this knowledge? It is tempting to name one person or one peop
 
 ### Step 2. Read: The City That Ran on Paper (17 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop after the paragraph about paper. After the end, your child rereads the paragraph that begins "Who, then, created this knowledge?" alone and puts its last sentence into their own words.
+**Do:** Take turns by paragraph. Stop after the paragraph about paper. After you finish the passage, your child rereads the paragraph that begins "Who, then, created this knowledge?" alone and puts its last sentence into their own words.
 
 **Say:** "Al-Jahiz could rent a bookshop for a day. Why would that have been impossible if every book were written on animal skin?" Later: "The text says al-Khwarizmi 'did more than pass on what others had discovered.' What did he add?"
 

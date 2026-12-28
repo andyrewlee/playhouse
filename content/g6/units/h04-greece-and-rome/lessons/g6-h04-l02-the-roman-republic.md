@@ -131,7 +131,7 @@ How much of this is true? Historians doubt many of the details, and some doubt a
 
 ### Step 2. Read: The Day the Soldiers Sat Down (14 min)
 
-**Do:** This text is harder than most, so read it twice. Pause after the fable, before "It's a clever story". Ask your child what the plebeians should answer. After the end, your child rereads the paragraph that begins "It's a clever story" alone and says what the fable takes for granted.
+**Do:** Pause after the fable, before "It's a clever story". Ask your child what the plebeians should answer. After you finish the passage, your child rereads the paragraph that begins "It's a clever story" alone and says what the fable takes for granted.
 
 **Say:** "Is the belly fair to them? Tell it again from the hands' side." Later: "Livy wrote more than 450 years afterward. What is his story good evidence of, and what is it weak evidence of?"
 

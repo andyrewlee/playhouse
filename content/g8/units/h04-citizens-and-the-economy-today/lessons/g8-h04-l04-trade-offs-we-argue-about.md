@@ -123,7 +123,7 @@ A final question is often forgotten: who should make such a decision? The possib
 
 ### Step 2. Read: The Trouble with Washing Machines (12 min)
 
-**Do:** This text is harder than most, so read it twice. Read together. Stop after "had money left over." After the end, your child rereads the paragraph that begins "Does this settle the argument?" alone and sorts its questions into two kinds.
+**Do:** Read together. Stop after "had money left over." After you finish the passage, your child rereads the paragraph that begins "Does this settle the argument?" alone and sorts its questions into two kinds.
 
 **Say:** "Has the author made up your mind? What hasn't been said yet?" Later: "Three people accept every number and still disagree. How can that be?"
 

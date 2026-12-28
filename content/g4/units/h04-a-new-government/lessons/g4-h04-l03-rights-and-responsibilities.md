@@ -123,7 +123,7 @@ It is easy to protect speech that everybody likes, since nobody is trying to sto
 
 ### Step 2. Read: The Black Armband (12 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Lay the black strip on the table. Take turns by paragraph. Stop after "The rule stayed." Then your child rereads the paragraph that begins "It is easy to protect speech" alone and says when a right matters most.
+**Do:** Lay the black strip on the table. Take turns by paragraph. Stop after "The rule stayed." After you finish the passage, your child rereads the paragraph that begins "It is easy to protect speech" alone and says when a right matters most.
 
 **Say:** "What's the best reason on the students' side? What's the best reason on the school's?" Later: "What did the two sides agree about, and what did they disagree about?"
 

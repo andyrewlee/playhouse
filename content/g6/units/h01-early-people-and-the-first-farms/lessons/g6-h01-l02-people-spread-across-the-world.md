@@ -118,7 +118,7 @@ When did the first people reach the Americas? At present nobody can give a certa
 
 ### Step 2. Read: A Walk in the Mud (15 min)
 
-**Do:** This text is harder than most, so read it twice. Share the reading. Stop after "Others still want more evidence." After the end, your child rereads the paragraph that begins "Some experts were not convinced" alone and explains the problem with the seeds.
+**Do:** Share the reading. Stop after "Others still want more evidence." After you finish the passage, your child rereads the paragraph that begins "Some experts were not convinced" alone and explains the problem with the seeds.
 
 **Say:** "Why did the scientists do the test again in two different ways? What would it mean if all three had disagreed?" Later: "The text says each method could be mistaken, but not for the same reason. Why does that matter?"
 

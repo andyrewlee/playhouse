@@ -112,7 +112,7 @@ You need both lists. A person who ignores the facts may be afraid of something t
 
 ### Step 2. Read: The Papaya Problem (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Read, and stop after "each year there are fewer farms." Then your child rereads the paragraph that begins "Was it the right thing to do?" alone and makes two lists: questions of fact and questions of value.
+**Do:** Read, and stop after "each year there are fewer farms." After you finish the passage, your child rereads the paragraph that begins "Was it the right thing to do?" alone and makes two lists: questions of fact and questions of value.
 
 **Say:** "Make the list better. For each thing it must do, how would you measure it? What are the limits?" Later: "What goes wrong if you use only one of the lists?"
 

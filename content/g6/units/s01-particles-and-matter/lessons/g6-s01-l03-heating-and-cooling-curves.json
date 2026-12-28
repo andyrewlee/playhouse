@@ -7,15 +7,15 @@
   "standards": [
     "MS-PS1-4"
   ],
-  "objective": "Your child heats ice, records the temperature each minute and graphs it. They explain the flat part of the curve as heat that pulls particles loose instead of speeding them up, and use the shape of a curve to predict and identify changes of state.",
+  "objective": "Your child graphs minute-by-minute temperatures of melting ice from an adult demonstration or sample data. They explain the flat part of the curve as heat that pulls particles loose instead of speeding them up, and use the shape of a curve to predict and identify changes of state.",
   "objectiveChild": "I can read a heating curve and explain where the heat goes when the temperature stays flat.",
   "durationMin": 45,
   "sessions": 3,
   "materials": [
-    "2 cups of crushed ice and a quarter cup of cold water",
-    "A small saucepan and a wooden spoon",
-    "A kitchen thermometer that reads down to freezing",
-    "A stove, run by an adult",
+    "For the demonstration, 2 cups of crushed ice and a quarter cup of cold water",
+    "For the optional adult demonstration, a small saucepan, wooden spoon and dry oven mitts",
+    "A kitchen probe thermometer covering 0 to 40 °C (32 to 104 °F) for the demonstration",
+    "A stove for the adult demonstration, or use the sample readings in Step 2",
     "A timer",
     "Graph paper, a ruler and a pencil",
     "Three dice"
@@ -60,7 +60,7 @@
       "id": "g6-s01-l03-c2",
       "prompt": "Say: 'Two pots of water are boiling, one gently and one hard. Which one cooks an egg faster? How could we check?'",
       "lookFor": "Neither, or hardly any difference: both are at the boiling temperature. Your child suggests measuring both pots with a thermometer.",
-      "ifNotYet": "Do it with an adult at the stove: read the boiling water on medium, then on high. Ask what the extra heat is doing, and look at how much steam there is.",
+      "ifNotYet": "Compare the sample readings in Step 4. Both say 100 °C. Ask what the extra heat does if the water boils away faster.",
       "standards": [
         "MS-PS1-4"
       ],
@@ -145,7 +145,7 @@
       },
       {
         "type": "order",
-        "say": "Heat ice from the freezer until it boils. Put the parts of the graph in order.",
+        "say": "Imagine an adult heating ice from the freezer until the water boils. Put the parts of the graph in order.",
         "items": [
           {"text": "a slope: the ice warms up"},
           {"text": "a flat part: the ice melts"},

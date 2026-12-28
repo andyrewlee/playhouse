@@ -126,7 +126,7 @@ The owl doesn't understand any of this, of course. It knows only that dinner is 
 
 ### Step 2. Read: The Owl in the Pitch-Black Room (12 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns. Stop after "Then a mouse was let loose" and again after "he set out to cross them off one by one." Then your child rereads the paragraph that begins "How had the owl found it?" alone and says what the paper proved.
+**Do:** Take turns. Listen for ways the owl might find the mouse. Stop after "Then a mouse was let loose" and again after "he set out to cross them off one by one." After you finish the passage, your child rereads the paragraph that begins "How had the owl found it?" alone and says what the paper proved.
 
 **Say:** "What ways could the owl have found the mouse? How would *you* test each one?" Later: "Why wasn't it enough for the owl to have two good ears?"
 

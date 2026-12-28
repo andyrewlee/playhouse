@@ -32,6 +32,31 @@ describe("science and history", () => {
 		expect(all.filter((c) => !taught.has(c))).toEqual([])
 	})
 
+	test("parents can find quoted reading stops and paragraph openings in the passage", () => {
+		const plain = (text: string) => text.replace(/[*_]/g, "").replace(/\s+/g, " ").trim()
+		const missing: string[] = []
+		for (const lesson of mine.flatMap((unit) => unit.lessons)) {
+			const section = (heading: string) =>
+				lesson.teacherEdition.find((s) => s.heading === heading)?.markdown ?? ""
+			const paragraphs = section("Reading passage")
+				.split(/\n\s*\n/)
+				.map(plain)
+			const directions = section("Day 2: Read and explain")
+				.split("\n")
+				.filter((line) => line.startsWith("**Do:**"))
+				.join("\n")
+			const cue =
+				/(paragraph (?:that )?(?:begins|starts)(?: with)?|stop (?:just |right )?(?:before|after|at)) ["“]([^"”]+)["”]/gi
+			for (const match of directions.matchAll(cue)) {
+				const quote = plain(match[2]!).replace(/[.!?]$/, "")
+				const opening = /^paragraph/i.test(match[1]!)
+				if (!paragraphs.some((p) => (opening ? p.startsWith(quote) : p.includes(quote))))
+					missing.push(lesson.id + ": " + match[0])
+			}
+		}
+		expect(missing).toEqual([])
+	})
+
 	for (const u of mine)
 		test(`${u.id}: ${u.title}`, () => {
 			expect([

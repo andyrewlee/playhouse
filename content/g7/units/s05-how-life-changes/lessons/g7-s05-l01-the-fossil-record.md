@@ -122,7 +122,7 @@ What matters most is the way that Tiktaalik was found. Anybody can explain a fos
 
 ### Step 2. Read: Digging for a Date (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Read the first four paragraphs and stop at "in the Arctic." Then your child rereads the paragraph that begins "What matters most is the way" alone and says why a prediction is worth more than a later explanation.
+**Do:** Read together up to "in the Arctic." Pause for a prediction. After you finish the passage, your child rereads the paragraph that begins "What matters most is the way" alone and says why a prediction is worth more than a later explanation.
 
 **Say:** "If you were in charge, what would you tell the team to look for? What would the animal have, and what wouldn't it have yet?" Later: "Do the older footprints ruin the story?"
 

@@ -117,7 +117,7 @@ The boy with two big names stands exactly between these two views. If we ask whe
 
 ### Step 2. Read: The Boy With Two Big Names (13 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns. Your child collects two columns as you go: *ended* and *carried on*. After the end, your child rereads the paragraph that begins "Historians therefore disagree" alone and says what each side looks at.
+**Do:** Take turns. Your child collects two columns as you go: *ended* and *carried on*. After you finish the passage, your child rereads the paragraph that begins "Historians therefore disagree" alone and says what each side looks at.
 
 **Say:** "Is 476 a good date for the fall of Rome? What for? What not?" Later: "How can both groups of historians be right?"
 

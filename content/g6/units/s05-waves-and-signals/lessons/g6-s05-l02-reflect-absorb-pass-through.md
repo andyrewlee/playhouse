@@ -117,7 +117,7 @@ They wouldn't need to copy the moth exactly. A bat's squeak is much higher than 
 
 ### Step 2. Read: The Moth in the Quiet Coat (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns reading. Stop after "If you were a moth, what would you do about it?" Then your child rereads the paragraph that begins "How strong is this evidence?" alone and says what is known and what isn't.
+**Do:** Take turns reading. Stop after "If you were a moth, what would you do about it?" After you finish the passage, your child rereads the paragraph that begins "How strong is this evidence?" alone and says what is known and what isn't.
 
 **Say:** "You can't hear the bat. What sort of coat would help you?" Later: "Why can't engineers just copy the moth's scale exactly?"
 

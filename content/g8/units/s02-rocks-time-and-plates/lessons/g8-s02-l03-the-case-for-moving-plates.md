@@ -136,7 +136,7 @@ For a long time her part in the discovery was often left out, perhaps because it
 
 ### Step 2. Read: The Valley Nobody Believed In (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "The valley was still there." Then your child rereads the paragraph that begins "At the next table" alone and says why two different maps are stronger than one.
+**Do:** Take turns. Stop after "The valley was still there." After you finish the passage, your child rereads the paragraph that begins "At the next table" alone and says why two different maps are stronger than one.
 
 **Say:** "Heezen still has doubts. What would you want to see next, to know that it's real?" Later: "Why did Cousteau's film count for so much?"
 

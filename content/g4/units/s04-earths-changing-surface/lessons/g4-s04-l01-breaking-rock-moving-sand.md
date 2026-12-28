@@ -118,7 +118,7 @@ It is easy to say that the Old Man fell in one night. It would be more accurate 
 
 ### Step 2. Read: The Night the Old Man Fell (12 min)
 
-**Do:** This text is harder than most, so read it twice. Take turns by paragraph. Stop at "People could see that the forehead was slipping." Then your child rereads the paragraph that begins "It is easy to say that the Old Man fell" alone and says it another way.
+**Do:** Take turns by paragraph. Stop at "People could see that the forehead was slipping." After you finish the passage, your child rereads the paragraph that begins "It is easy to say that the Old Man fell" alone and says it another way.
 
 **Say:** "You're in charge of saving it. What would you do? What are you really fighting?" Later: "Why could the repairs slow the damage but not stop it?"
 

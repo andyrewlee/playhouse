@@ -127,7 +127,7 @@ Smalls himself kept his house. He was still living in it when he died, in 1915.
 
 ### Step 2. Read: The House in Beaufort (13 min)
 
-**Do:** This text is harder than most, so read it twice. Read together. Stop after "fewer Black men could reach the polls." After the end, your child rereads the paragraph that begins "The two constitutions" alone and explains the two ways that a plan can end.
+**Do:** Read together. Stop after "fewer Black men could reach the polls." After you finish the passage, your child rereads the paragraph that begins "The two constitutions" alone and explains the two ways that a plan can end.
 
 **Say:** "The Fifteenth Amendment is still the law. What is a law worth if no one enforces it?" Later: "The text takes a side here. Which facts does it use, and what would someone say who disagrees?"
 

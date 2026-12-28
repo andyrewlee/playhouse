@@ -22,7 +22,7 @@ About 10 minutes. The milk shapes need about two days to dry, so make them on a 
 - A mug, a spoon, a strainer or an old thin cloth, paper towels, waxed paper and cookie cutters.
 - About 10 things from around the house: something of wood, cotton, metal, glass and wool, and several plastics. Include one piece of clothing with a polyester or nylon label.
 - 20 paper clips.
-- **Adult only:** heat the milk until it steams but doesn't boil, pour it, and strain it later. It can scald.
+- **Adult only:** handle the milk until cool, including heating, pouring, stirring and straining it. It can scald.
 - If anyone is allergic to milk, skip the milk shapes and do the rest of the lesson. The shapes are still milk, even when they're dry.
 
 ## Questions to ask
@@ -53,7 +53,7 @@ About 10 minutes. The milk shapes need about two days to dry, so make them on a 
 
 ### Step 3. Predict: milk and vinegar (4 min)
 
-**Do:** **Adult only:** pour the hot milk into the mug. Your child smells it, looks at it and has the vinegar ready.
+**Do:** **Adult only:** heat the milk until it steams without boiling and pour it into a heatproof mug. Before you start, have your child measure the vinegar at a separate table.
 
 **Say:** "In a minute I'll ask you to add this. What do you expect to see? What will it be good for?"
 
@@ -61,11 +61,11 @@ About 10 minutes. The milk shapes need about two days to dry, so make them on a 
 
 ### Step 4. Make: plastic from the fridge (16 min)
 
-**Do:** Your child adds the vinegar and stirs slowly for a minute. Lumps form and the liquid goes thin. **Adult only:** strain it over the sink. When the lumps are cool enough to hold, your child can press them between paper towels until they stop dripping. Knead for a minute, then press into cookie cutters on waxed paper. If one will be a button, poke the holes now with a sharp pencil, while it's soft. Leave the shapes somewhere dry for two days and turn them once.
+**Do:** **Adult only:** add the vinegar and stir slowly for a minute. Describe the lumps and the thin liquid as your child records the changes. Strain it over the sink. When the lumps are cool enough to hold, your child can press them between paper towels until they stop dripping. Knead for a minute, then press into cookie cutters on waxed paper. If one will be a button, poke the holes now with a sharp pencil, while it's soft. Leave the shapes somewhere dry for two days and turn them once.
 
 **Say:** "What could this do that milk can't?"
 
-**Your child:** Is usually amazed at the lumps and a bit disgusted by them. If it only goes grainy, the milk wasn't hot enough: warm it again and add another teaspoon of vinegar. This isn't food any more, so nobody eats it. If they say "But the casein was in the milk all along", that's a sharp point, and true. Its long chains came from the cow, and we only made them clump and hold together in a new way. Nylon goes further: people build the chains too.
+**Your child:** Is usually amazed at the lumps and a bit disgusted by them. If it only goes grainy, the milk wasn't hot enough: only the adult should warm it again and add another teaspoon of vinegar. This isn't food any more, so nobody eats it. If they say "But the casein was in the milk all along", that's a sharp point, and true. Its long chains came from the cow, and we only made them clump and hold together in a new way. Nylon goes further: people build the chains too.
 
 ### Step 5. Record: the life of one thing (9 min)
 
@@ -111,7 +111,7 @@ A material invented partly to replace ivory now causes trouble for animals of it
 
 ### Step 2. Read: The Elephant in the Game (16 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns reading. After each paragraph, your child puts a plus or a minus on a scrap of paper for anything that helped or harmed somebody. Then your child rereads the paragraph that begins "Was it a good trade?" alone and names one cause that is both good and bad.
+**Do:** Take turns reading. After each paragraph, your child puts a plus or a minus on a scrap of paper for anything that helped or harmed somebody. After you finish the passage, your child rereads the paragraph that begins "Was it a good trade?" alone and names one cause that is both good and bad.
 
 **Say:** "Who is this good for? Is anyone missing from the story?" Later: "Which two questions aren't enough? Which two should come next?"
 
@@ -156,7 +156,7 @@ Bring the hardened shapes to the table, but keep the reading out of sight. Quest
 
 ## If your child is ready for more
 
-- Make milk plastic with 1, 4 and 8 teaspoons of vinegar. Weigh the dried pieces. Which makes the most?
+- Have an adult repeat the hot steps with 1, 4 and 8 teaspoons of vinegar in separate batches. Weigh the dried pieces. Which makes the most?
 - Interview someone over 60: "What did milk, toys and shampoo come in when you were small?" Turn it into a one-page history of one object.
 - "If you could un-invent one synthetic material, should you?" Let them choose one, argue for it and then argue against themselves.
 

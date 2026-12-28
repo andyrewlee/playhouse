@@ -123,7 +123,7 @@ The priests still go down to the lake. In January, before dawn, they gather on t
 
 ### Step 2. Read: The Priests, the Lake and the God (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "in 2016 a team of scientists sat down to see what it said." Then your child rereads the paragraph that begins "The ice records also have limits" alone and says what they don't show.
+**Do:** Take turns. Stop after "in 2016 a team of scientists sat down to see what it said." After you finish the passage, your child rereads the paragraph that begins "The ice records also have limits" alone and says what they don't show.
 
 **Say:** "Before we go on: what would you look for in 570 years of dates?" Later: "Why does it help that the priests weren't thinking about the climate?"
 

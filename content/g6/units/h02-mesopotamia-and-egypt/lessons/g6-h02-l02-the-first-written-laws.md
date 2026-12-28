@@ -121,7 +121,7 @@ Today the pillar stands in the Louvre museum in Paris. It has been moved again, 
 
 ### Step 2. Read: The Stone That Moved (14 min)
 
-**Do:** This text is harder than most, so read it twice. Share the reading. Stop after "We don't know if anybody ever did." After the end, your child rereads the paragraph that begins "A second reason" alone and lists the three explanations in it.
+**Do:** Share the reading. Stop after "We don't know if anybody ever did." After you finish the passage, your child rereads the paragraph that begins "A second reason" alone and lists the three explanations in it.
 
 **Say:** "Then who was the stone really talking to?" Later: "What would you expect to find on the court tablets if judges had to obey the stone? What do we find?"
 

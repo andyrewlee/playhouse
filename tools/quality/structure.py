@@ -6,7 +6,7 @@ Compares each lesson and unit activities file with its version at REF (default H
 commit), and checks:
 - the same ## headings in the same order;
 - Day 1 steps: 4 to 6 '### Step N. Part: what (M min)' lines in grade levels and K3 (K1/K2 keep their numbered parts);
-- Questions to ask has the five labels; the Day 2 answer key is there (grades);
+- Questions to ask has the five labels; the practice or knowledge assessment answer key is there (grades);
 - no em dash; grade levels never call the learner she/he;
 - the number of numbered practice items in grades matches the worksheet spec's numbered items;
 - no markdown line shape (list, numbered item, sub-heading, table, quote) that no other lesson in the level
@@ -172,10 +172,12 @@ def check_md(p: Path) -> list[str]:
             body = "\n".join(section(t, h) for h in headings(t) if h != "Reading passage")
             if re.search(r"\bIf she\b|\bShe says\b|\bher own\b|\bhis own\b", body):
                 errs.append("she/he for the learner")
-            day2 = section(t, "Day 2: Practice")
-            if "**Answer key:**" not in day2:
-                errs.append("no **Answer key:** in Day 2")
-            n_md = len(re.findall(r"^\d+\. ", day2.split("**Answer key:**")[0], re.M))
+            knowledge = re.match(r"g[1-8]-[sh]\d", p.name)
+            heading = "Day 3: Show what you know" if knowledge else "Day 2: Practice"
+            assessment = section(t, heading)
+            if "**Answer key:**" not in assessment:
+                errs.append(f"no **Answer key:** in {heading}")
+            n_md = len(re.findall(r"^\d+\. ", assessment.split("**Answer key:**")[0], re.M))
             js = p.with_suffix(".json")
             try:
                 spec = json.loads(js.read_text())["printableSpec"]["worksheets"]

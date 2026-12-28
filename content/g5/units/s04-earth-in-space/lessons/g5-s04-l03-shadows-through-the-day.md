@@ -115,7 +115,7 @@ What we do know is that one day, more than three thousand years ago, someone sat
 
 ### Step 3. Read: The Workers' Clock (12 min)
 
-**Do:** This text is harder than most, so read it twice. Read together. Stop after "In the middle of the straight edge was a small dent." Then your child rereads the paragraph that begins "Finding the cause is a separate problem" alone and explains it with a lamp and a ball, or a drawing.
+**Do:** Read together. Stop after "In the middle of the straight edge was a small dent." After you finish the passage, your child rereads the paragraph that begins "Finding the cause is a separate problem" alone and explains it with a lamp and a ball, or a drawing.
 
 **Say:** "What do you think it is? What is the dent for?" Later: "The people who drew the lines were wrong about the sun. Why did their sundial still work?"
 

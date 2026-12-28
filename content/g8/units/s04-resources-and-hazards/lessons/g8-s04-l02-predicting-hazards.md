@@ -125,7 +125,7 @@ They never found a way to know the day. They found out, instead, how to be ready
 
 ### Step 2. Read: The Town That Waited for an Earthquake (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Take turns. Stop after "In January 1993 the time ran out. Nothing had happened." Then your child rereads the paragraph that begins "With hindsight" alone and says what an average can't tell you.
+**Do:** Take turns. Stop after "In January 1993 the time ran out. Nothing had happened." After you finish the passage, your child rereads the paragraph that begins "With hindsight" alone and says what an average can't tell you.
 
 **Say:** "What would you do now if you were in charge? Pack up, or keep waiting?" Later: "Did the experiment fail?"
 

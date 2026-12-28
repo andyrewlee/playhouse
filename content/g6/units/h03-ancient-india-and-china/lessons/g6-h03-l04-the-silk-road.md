@@ -117,7 +117,7 @@ That is what had happened to Miwnay. She was surrounded by merchants, animals an
 
 ### Step 2. Read: The Letters That Never Arrived (14 min)
 
-**Do:** This text is harder than most, so read it twice. Read it aloud together. The words in quotation marks were translated from Miwnay's real letters. After the end, your child rereads the paragraph that begins "The Silk Road is usually described" alone and finds the three kinds of trust in it.
+**Do:** Read it aloud together. The words in quotation marks were translated from Miwnay's real letters. After you finish the passage, your child rereads the paragraph that begins "The Silk Road is usually described" alone and finds the three kinds of trust in it.
 
 **Say:** "What do you know about this family that you'd never find out from a list of goods?" Later: "What does 'What she lacked was not a road but someone reliable' mean?" "Why do we know more about Miwnay than about travelers whose letters arrived?"
 

@@ -112,7 +112,7 @@ This is common in design. A useful product is seldom perfect. It does the job th
 
 ### Step 2. Read: Dinner Without a Fire (15 min)
 
-**Do:** This text has a story and an argument in it, so read it twice. Before reading, your child guesses what must be on the designers' list. Then take turns reading and tick off the ones they guessed. Then your child rereads the paragraph that begins "An early version fell short" alone and says how the two results can both be right.
+**Do:** Before reading, your child guesses what must be on the designers' list. Then take turns reading and tick off the ones they guessed. After you finish the passage, your child rereads the paragraph that begins "An early version fell short" alone and says how the two results can both be right.
 
 **Say:** "What's on their list that we never thought about?" Later: "Why couldn't they just get rid of the hydrogen?"
 

@@ -126,7 +126,7 @@ There is wider agreement about what the banking crisis demonstrated. An economy 
 
 ### Step 2. Read: The Week Without Banks (13 min)
 
-**Do:** This text is harder than most, so read it twice. Read together. Stop after "The fear of failure made banks fail." After the end, your child rereads the paragraph that begins "Economists continue to disagree" alone and says why the same numbers don't settle it.
+**Do:** Read together. Stop after "The fear of failure made banks fail." After you finish the passage, your child rereads the paragraph that begins "Economists continue to disagree" alone and says why the same numbers don't settle it.
 
 **Say:** "You hear a rumor that your bank is in trouble. It's probably false. Do you go and get your money? What if everyone thinks the way you do?" Later: "What does it mean that people can 'make their own prediction come true'?"
 

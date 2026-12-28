@@ -122,7 +122,7 @@ Madison had written that a government must be obliged to "control itself". He wa
 
 ### Step 2. Read: The President and the Steel Mills (15 min)
 
-**Do:** This text is harder than most, so read it twice. Read together. Stop before "On June 2 the Court decided". After the end, your child rereads the paragraph that begins "What happened next is easily overlooked" alone and says why it matters that Truman obeyed.
+**Do:** Read together. Stop before "On June 2 the Court decided". After you finish the passage, your child rereads the paragraph that begins "What happened next is easily overlooked" alone and says why it matters that Truman obeyed.
 
 **Say:** "You're a justice. How do you vote, and which argument worries you most?" Later: "Congress had thought about giving presidents this power and said no. Why did that make Truman's case weaker?" "What can't the system 'supply for itself'?"
 
