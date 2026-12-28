@@ -1117,12 +1117,15 @@ export function planDay(input: PlanInput): DayPlan {
 	// Count a full seven days for attendance, but let a weekly habit recur on the same weekday.
 	const missed = (days: number, kind: string, minimum = 3) => {
 		const start = daysBefore(today, days)
-		const past = log.filter((e) => e.day < today && e.day >= start)
-		const since = daysBefore(today, 6)
-		return (
-			new Set(past.map((e) => e.day)).size >= minimum &&
-			!past.some((e) => e.day >= since && habitKind(e.key) === kind)
-		)
+		// A Friday make-up belongs to the previous week when Thursday comes around.
+		const since = daysBefore(today, kind === "book" && weekday === 3 ? 5 : 6)
+		const attendance = new Set<string>()
+		for (const e of log) {
+			if (e.day >= today) continue
+			if (e.day >= since && habitKind(e.key) === kind) return false
+			if (e.day >= start) attendance.add(e.day)
+		}
+		return attendance.size >= minimum
 	}
 	// A family may always be away on the same weekday. Count teaching days in
 	// these tracks, so a subject does not fall behind for a whole year.
@@ -1206,10 +1209,12 @@ export function planDay(input: PlanInput): DayPlan {
 			: "wait"
 	const weekly = habitsOf(level, weekday, input.english, mixLevel, facts, {
 		mix: mix !== "wait",
+		// Thursday is the usual book day. A family teaching Saturday through Tuesday
+		// also needs an opportunity, without repeating the talk later in the week.
 		book:
-			weekday === 3 ||
+			(weekday === 3 && missed(7, "book", 0)) ||
 			(weekday === 4 && missed(4, "book", 2)) ||
-			(weekday === 2 && missed(7, "book")),
+			((weekday === 2 || weekday === 0) && missed(7, "book")),
 		words: !tracks.some(
 			(t) =>
 				t.id === "phonics" &&
