@@ -13,11 +13,11 @@
   "sessions": 2,
   "durationMin": 12,
   "materials": [
-    "Uppercase letter cards M and S plus your child's first name letter (to print)",
+    "Uppercase M and S cards (draw or print), plus a familiar first initial if different",
     "an empty cereal box",
     "scissors for you",
-    "a few food boxes or cans with big print",
-    "a real spoon or a moon picture",
+    "food boxes with a big M or S (add a paper label if needed)",
+    "drawings of the moon and sun",
     "red and green paper circles",
     "4 feeling faces",
     "printable page (to print)",
@@ -36,7 +36,7 @@
   "checks": [
     {
       "id": "k1-u04-l2-check",
-      "prompt": "On Friday or in a second sitting, lay out M, S and one letter your child hasn't met. Ask, \"Show me M.\" Then point to S: \"What is this letter's name?\"",
+      "prompt": "Put M and S side by side. Ask, \"Show me M.\" Then ask for S. Swap the cards. Point to each in turn and ask, \"What is this letter\u2019s name?\"",
       "lookFor": "Your child points to M and S when asked and says each name when you point, on their own. A sound answer is lovely but is not what you record.",
       "ifNotYet": "Your child mixes them up. Pointing to each one when you name it, without saying the names yet, is a little help. Keep playing Munch's Letter Feast with two letters.",
       "standards": ["RF.K.1.d"]

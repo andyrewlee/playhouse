@@ -28,7 +28,7 @@ It also builds on First, Next, Last from this unit: putting events in order is t
 
 ## Teach it
 
-Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B (day 2): parts 1, 4 and 5.
+Session A (day 1): parts 1, 2, 3, an optional 3-minute round of part 4, then 5. Session B (day 2): parts 1, 4 and 5.
 
 ### 1. Warm-up (1-2 min)
 

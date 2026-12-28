@@ -19,7 +19,7 @@ Kindergartners who can copy the basic shapes copy letters better. Each stroke go
 - Stroke cards (to print): rain, road, ball and plus, each with a green start dot.
 - Playdough mats (to print): the cross mat and the circle mat, plus playdough. If your child doesn't like sticky hands, pieces of yarn or string make the same lines and buns.
 - Big paper taped to the table or a wall, and short or broken crayons. Short crayons invite a finger grip.
-- Optional: a tray of salt or sugar, or a plate with a thin layer of plain yogurt for finger drawing. Check for allergies first.
+- Optional: a damp cloth to draw lines on a washable surface.
 - A metal spoon and a pot to ring as the bakery bell.
 - Warm-up kit: a red and a green paper circle, and the happy, sad, mad and scared faces.
 - Printable page (to print).
@@ -27,17 +27,17 @@ Kindergartners who can copy the basic shapes copy letters better. Each stroke go
 ## Before you start
 
 - Tape the big paper down so it doesn't slide.
-- If you use yogurt, salt or sugar, cover the table and stay close. Wash hands before and after. Does your child still taste everything? Use yogurt, not salt: mouthfuls of salt can make a small child sick.
+- Try the cloth first. Can you see the line it leaves?
 
 ## Teach it
 
-**Session A (day 1):** parts 1, 2, 3, a 3-minute first round of 4, and 5. **Session B (day 2):** parts 1, 4, 5. If a session runs past 10 minutes, wiggle out the hands with one minute of Red Light, Green Light.
+**Session A (day 1):** parts 1, 2, 3, an optional 3-minute round of part 4, then 5. **Session B (day 2):** parts 1, 4, 5.
 
 ### 1. Warm-up (1-2 min, session A and session B)
 
 Red Light, Green Light. **Say: "Green light, slow walk! Red light, freeze!"** Once your child stops on red about 4 times in 5, add **"Green light, fast!"**
 
-Feelings check-in (10 seconds) with the 4 faces. **Say: "How do you feel right now?"** Every answer is fine. Scared, sad or mad? **Say: "Thanks for telling me. Let's be turtles."** Tuck, 3 breaths, come out, or tell your grown-up.
+Offer the four faces. **Say: "How do you feel?"** Your child can point, tell you or pass. Try a slow breath as you draw a big circle in the air.
 
 ### 2. Hook (2 min, off screen, session A)
 
@@ -48,13 +48,13 @@ Back at the table, sing "Hot Cross Buns" and make it big. **Say: "Rain goes down
 ### 3. Screen time (3-5 min, never over 7, session A)
 
 First, finger in the air: down, across. Then put your child's finger on the green dot of the plus card and trace it once together. **Say: "Down... stop. Across... stop. A plus!"**
-Open the app and sit beside your child. They see how a down line and an across line make a cross, tap the line that goes down and the line that goes across, then draw a round cookie with a finger. Move your arm down, then across, with them.
+Move your arms down and across together as your child chooses each line. For the cookie, let them trace a circle with a finger.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, flip three stroke cards and make each one in playdough, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, flip three stroke cards and make each one in playdough. **Session B** plays the whole game.
 
-**Dough first.** Roll playdough snakes. Lay one down the cross mat, then one across. Roll a long snake into a circle bun on the circle mat. **Say: "Round and round, close it up!"** Then finger lines in the tray or yogurt, if you set it up.
+**Dough first.** Roll playdough snakes. Lay one down the cross mat, then one across. Roll a long snake into a circle bun on the circle mat. **Say: "Round and round, close it up!"** Try drawing the same shapes with the damp cloth.
 
 **Bun Tray Flip.** The big paper is the bakery tray. The 4 stroke cards (rain, road, ball, plus) go face down in a pile.
 1. Take turns. On your turn, flip the top card and make that mark on the tray with a crayon, as big as your hand: a rain line, a road line or a round bun.
@@ -80,7 +80,7 @@ Session B: **Say: "Which bun on the tray is yours?"** End on a win: **Say: "You 
 
 ## Questions to ask
 
-- **Warm-up:** Hand your child a crayon and ask for rain, then a road. If both come easily, add a bun; if not, go back to big arm moves and a finger in the salt.
+- **Warm-up:** Hand your child a crayon and ask for rain, then a road. If both come easily, add a bun; if not, go back to big arm moves and tracing with a finger.
 - **Ask, don't tell:** "What will happen if the road line goes right through the middle of the rain line?" "Why does the road go across and not down?" Spot the mistake: Teddy draws two rain lines side by side and says "Look, a plus!" "Is Teddy right?"
 - **If your child is stuck:** "Start at the green dot. Pull down. Stop." Then: "Now start on this side. Go across." Show them, then let them do the next one themselves.
 - **When they get it right:** "How did you close your bun? Show me with your finger." Then try it somewhere new: "Can you make a plus with two spoons on the table?"

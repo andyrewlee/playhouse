@@ -106,6 +106,16 @@ describe("content/k1 in the canonical format", () => {
 		expect(screens.filter((s) => s.type === "place").length).toBeGreaterThanOrEqual(23)
 	})
 
+	test("plate instructions match the tap controls for adding and removing items", () => {
+		for (const lesson of lessons) {
+			for (const screen of lesson.interactive?.screens ?? []) {
+				if (screen.type !== "build" || screen.container !== "plate") continue
+				const directions = [screen.say, screen.parentCard, ...(screen.hints ?? [])].join(" ")
+				expect(directions, lesson.id).not.toMatch(/\bdrag(?:s|ging|ged)?\b/i)
+			}
+		}
+	})
+
 	test("printable and manipulative PDFs exist, and each lesson keeps its printable spec", () => {
 		for (const l of lessons) {
 			for (const p of l.printablePdfs) expect(existsSync(join(REPO, p)), p).toBe(true)

@@ -190,7 +190,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Benchmark:** Names circle, square and triangle in usual orientation; knows the word rectangle.
 - **Builds toward:** K.G.A.2
 - **Draws on:** `k1-u02-m1` Circles All Around, `k1-u02-m2` Square Hunt, `k1-u03-m1` Triangle Time, `k1-u04-m1` Shape Sort, `k1-u07-m1` Shape Hunt
-- **Game: Shape safari.** Hold up a circle, a square and a triangle, one at a time, in their usual position. **Say: "What's this one called?"** Then a rectangle and a square: **"Show me the rectangle."** Turned shapes and not-shapes are for talk only.
+- **Game: Shape safari.** Hold up a circle, a square and a triangle, one at a time, in their usual position. **Say: "What's this one called?"** Then show a long rectangle and the circle: **"Show me the rectangle."** Turned shapes and not-shapes are for talk only.
 - **M8a on their own:** names all 3.
 - **M8b on their own:** points to the rectangle when you name it.
 - **A little help:** after you touch the corners with your child, or doesn't say the names but points to each shape you name. **Not yet:** mixes them up, even with corners.

@@ -35,7 +35,7 @@
   "checks": [
     {
       "id": "k1-u04-m4-check",
-      "prompt": "On Friday or in a second sitting, put about 8 counters in a pile. Say: \"Can you put 3 on the plate for Teddy?\" Then put them back and ask for 4.",
+      "prompt": "Offer about 8 counters. Ask, \"Can you put 3 on the plate for Teddy?\" Pause, then ask, \"How many did you give him?\" Let your child say it or show it with fingers. Put the counters back and try 4 for fun.",
       "lookFor": "On their own, they put exactly 3 on the plate, stop, and say \"3\" or hold up 3 fingers when you ask how many. Getting 4 is a bonus at Pre-K 3.",
       "ifNotYet": "Your child grabs a handful or keeps going. Play Just-Right Diner with 2s in the next review sessions, and model the stop.",
       "standards": ["K.CC.B.5"]
@@ -80,7 +80,7 @@
         "hints": [
           "Hmm, let's try again. Teddy wants 3.",
           "One at a time. Let's count.",
-          "One, two, three. Stop! Drag them with me."
+          "One, two, three. Stop! Tap I'm done."
         ],
         "praise": "You gave Teddy 3 apples and stopped at 3!",
         "parentCard": "Count each apple out loud with your child.",
@@ -110,7 +110,7 @@
         "hints": [
           "Hmm, let's try again. Bunny wants 4.",
           "One at a time. Let's count to 4.",
-          "One, two, three, four. Stop! Drag them with me."
+          "One, two, three, four. Stop! Tap I'm done."
         ],
         "praise": "You gave Bunny 4 apples. You stopped at 4!",
         "parentCard": "Four is a stretch. Count with your child.",

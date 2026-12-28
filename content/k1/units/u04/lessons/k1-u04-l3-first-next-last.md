@@ -30,13 +30,13 @@ Talking about books together grows vocabulary, and the effect is largest at ages
 
 ## Teach it
 
-**Session A (day 1):** parts 1, 2, 3, a 3-minute first round of 4, and 5. **Session B (day 2):** parts 1, 4, 5. If a session runs past 10 minutes, take a 1-minute bear walk: Red Light, Green Light, Papa Bear speed.
+**Session A (day 1):** parts 1, 2, 3, an optional 3-minute round of part 4, then 5. **Session B (day 2):** parts 1, 4, 5.
 
 ### 1. Warm-up (1-2 min, session A and session B)
 
 Red Light, Green Light, bear style. **Say: "Green light, slow like Baby Bear! Red light, freeze!"** Once your child stops on red about 4 times in 5, add **"Green light, fast like Papa Bear!"**
 
-Feelings check-in (10 seconds) with the 4 faces. **Say: "How do you feel right now?"** Every answer is fine. Scared, sad or mad? **Say: "Thanks for telling me. Want to be a turtle?"** Tuck, 3 breaths, come out, or tell your grown-up.
+Offer the four faces. **Say: "How do you feel?"** Your child can point, tell you or pass. Let your child choose whether to tell the story or watch you act it out.
 
 ### 2. Hook (2 min, off screen, session A)
 
@@ -48,11 +48,11 @@ Turn the 3 sandwich cards face up, mixed. Your child points to one. If they pick
 
 Lay out the 3 Goldilocks cards and show once, finger on each card.
 **Say: "First, Goldilocks tastes the porridge. What do you think she does next?"** Wait for any idea. **Say: "Next, she sleeps in the little bed. Last, the bears come home and find her!"**
-Open the app and sit beside your child. They watch the story, tap what happens first and last, and drag the bed into the middle. Say "first, next, last" with them. If they pick the other picture, let the hint play, then point to the same card on the table.
+Tell the story together as your child picks the first and last pictures. For the middle, drag the bed or tap it and then its spot.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, lay the 3 cards on the floor stones once and hop the story together, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, lay the 3 cards on the floor stones once and hop the story together. **Session B** plays the whole game.
 
 **Porridge Path.** Lay 3 dish towels in a row on the floor, left to right: the path to the bears' house. On a smooth floor towels slide, so tape them down or have your child hop or step beside them. Put the 3 Goldilocks cards face down in the big bowl.
 1. Take turns. On your turn, pull a card from the bowl, look at it and choose a stone for it: first, next or last.

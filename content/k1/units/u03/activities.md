@@ -242,20 +242,20 @@ Seven of these are take-turns games with a clear finish, where you play too and 
 - **Skills:** draws a closed circle after watching you
 - **Lessons:** k1-u03-l4
 - **Time:** 10 min
-- **Mess:** medium (salt or sand tray)
+- **Mess:** low
 - **Where:** indoors or outdoors
 - **Manipulative:** optional: playdough-mats (circle), stroke-cards (ball)
 
-**Why:** Drawing a circle when shown how is a typical skill at 3. Going big in the air and in sand first, then on paper, follows the order of body, finger, then crayon.
+**Why:** Drawing a circle when shown how is a typical skill at 3. Going big in the air and on the table first, then on paper, follows the order of body, finger, then crayon.
 
-**Materials:** a baking tray with a thin layer of salt, sugar or sand; playdough; crayons and paper.
+**Materials:** a damp cloth and a washable surface; playdough; crayons and paper.
 
-**Setup:** Put the tray on a towel to catch spills.
+**Setup:** Test a small mark. If it is hard to see, trace on paper with a dry finger instead.
 
 **How to play:**
 1. Draw a giant circle in the air with your whole arm. "Round and round and stop where you started."
 2. Roll playdough into a long snake. Curl it into a circle so its head touches its tail.
-3. Draw a circle with a finger in the salt tray. Shake it smooth and draw again.
+3. Wrap the cloth around one finger. Draw a circle, wipe it away and draw again.
 4. Draw a circle on paper. Your child draws one next to yours.
 5. Turn the circles into animals: add ears for a cat face, if your child wants.
 
@@ -264,11 +264,11 @@ Seven of these are take-turns games with a clear finish, where you play too and 
 - **Say: "Make the snake's head touch its tail."**
 - **Say: "Your circle closed all the way around."**
 
-**Make it easier:** Stay with the air and salt tray. Put a sticker dot as the start and end point.
+**Make it easier:** Draw in the air. Then trace on the table, starting and ending at your fingertip.
 
 **Make it harder:** Make a big circle and a little circle. Make a circle and put a dot in the middle.
 
-**Safety:** Playdough and salt are not for eating; homemade playdough has lots of salt, so supervise. Wash hands after.
+**Safety:** Stay with your child. Keep playdough out of mouths. Wash hands after.
 
 ---
 

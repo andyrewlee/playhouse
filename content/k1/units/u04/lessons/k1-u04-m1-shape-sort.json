@@ -15,8 +15,8 @@
   "materials": [
     "Shape cards in different sizes and turns (to print)",
     "4 paper plates",
-    "2 not-shapes you draw (an oval and a triangle with a gap)",
-    "crackers or toast cut into circles squares and triangles (optional)",
+    "2 extra cards you draw (an oval and a triangle outline with a gap)",
+    "crackers or toast cut into circles, squares and triangles (optional)",
     "4 stuffed animals or toys",
     "a mixing bowl",
     "red and green paper circles",
@@ -40,9 +40,9 @@
   "checks": [
     {
       "id": "k1-u04-m1-check",
-      "prompt": "On Friday or in a second sitting, mix 2 circles, 2 squares and 2 triangles in their usual position, plus 1 rectangle. Put out 3 labeled plates. Say: \"Can you sort these?\" Then hold up the rectangle and a square: \"Which is the rectangle?\"",
-      "lookFor": "On their own, they sort the 6 shapes correctly (fixing a slip themselves is fine). Pointing to the rectangle is a bonus at Pre-K 3.",
-      "ifNotYet": "Your child mixes up two groups, often squares and triangles. Play Picky Plates with just those two in review sessions.",
+      "prompt": "Mix 2 circles, 2 squares and 2 triangles, all upright. Set out 3 plates labeled with those shapes. Ask, \"Can you sort these?\" After the sort, show a long rectangle and a circle. For fun, ask, \"Which is the rectangle?\"",
+      "lookFor": "On their own, they sort at least 5 of the 6 shapes correctly (fixing a slip themselves is fine). Pointing to the rectangle is a bonus at Pre-K 3.",
+      "ifNotYet": "If a hint about corners gets them to 5 of 6, record a little help. If they still mix up groups, try two shapes next time. Play Picky Plates with just those two in review sessions.",
       "standards": ["K.G.A.2", "K.MD.B.3"]
     }
   ],

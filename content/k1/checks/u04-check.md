@@ -34,15 +34,15 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Sorts circles, squares and triangles into groups and meets the rectangle.
 - **Builds toward:** K.G.A.2, K.MD.B.3 · **Skill ids:** geo-shapes-2d-name, md-sort-classify
-- **Materials:** `shape-cards`: 2 circles, 2 squares, 2 triangles (usual positions, mixed sizes and colors), 2 rectangles, plus one turned triangle and one not-triangle for play; 3 plates or sheets of paper with a circle, a square and a triangle drawn on them.
+- **Materials:** `shape-cards`: 2 circles, 2 squares, 2 triangles (usual positions, mixed sizes and colors), 1 long rectangle set aside for later; 3 plates or sheets of paper with a circle, a square and a triangle drawn on them.
 - **One try:** 6 cards into 3 shape houses, then "Show me the rectangle" with 2 cards.
 
 **Game: Shape houses.** The 3 plates are the houses.
 
 1. **Say: "Every shape wants to go home. Where does this one live?"** Let your child sort without correcting.
 2. **Say: "Let's check each house."** Strays your child moves themselves count.
-3. Show a rectangle and a square. **Say: "One of these is a rectangle. Show me the rectangle."**
-4. **Say: "You put every triangle in the triangle house!"**
+3. Show the long rectangle and one of the circles. **Say: "Show me the rectangle."**
+4. **Say: "Let’s trace the three sides of a triangle together."**
 
 - **On their own:** at least 5 of 6 in the right house. The rectangle is brand new, so write "found it" or "not yet" in the notes; it doesn't change the result. Knowing the word is the goal for the end of the year, and saying it is not needed.
 - **A little help:** 5 of 6 after you ask "How many corners?" about one card.
@@ -54,14 +54,14 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Names the uppercase letters M and S and plays with their sounds.
 - **Builds toward:** RF.K.1.d · **Skill ids:** abc-letter-names-upper, ph-letter-sound-concept
-- **Materials:** `letter-cards`: M, S, and your child's first letter.
+- **Materials:** `letter-cards`: M and S.
 - **One try:** 2 finds ("Show me M", "Show me S", 2 cards each time) and 2 names. Sounds are played, never noted.
 
 **Game: Letter friends.** Say each letter as name, sound and keyword: "M, /mmm/, moon." "S, /sss/, sun."
 
 1. Lay out M and S. **Say: "Show me M."** Then **"Show me S."** Shuffle between.
 2. Hold up M, then S. For each, **say: "What's this letter called?"**
-3. **Say: "You know M! M, /mmm/, moon."**
+3. **Say: "M, /mmm/, moon. S, /sss/, sun."**
 
 - **On their own:** 2 of 2 finds and names both letters.
 - **A little help:** names one after you give the keyword ("It's the moon letter..."), or finds both when you name them but doesn't say the names yet.

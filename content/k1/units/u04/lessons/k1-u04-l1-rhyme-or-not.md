@@ -12,7 +12,7 @@
 
 Rhyme is step 4 on the sound ladder: listening, words, syllables, then rhyme. Hearing that "cake" and "snake" end the same teaches your child to listen inside words. In Pre-K 4 they will make rhymes and hear first sounds; in Kindergarten they will blend sounds to read. This builds toward the Common Core Kindergarten standard of recognizing and producing rhymes (RF.K.2.a). At Pre-K 3 we only ask them to recognize one.
 
-Hearing the sounds in words is one of the two strongest early predictors of later reading, alongside knowing letters, and it can be taught. Rhyme is an on-ramp, not the end goal. By the end of Pre-K 3 a child gets rhyme-or-not right about 7 times in 10, so misses now are normal.
+Try saying “cake, snake” without pictures. If your child groups cake with milk instead, they may be thinking about snack time. Stretch the ends so they can hear the match.
 
 ## Materials
 
@@ -25,22 +25,22 @@ Hearing the sounds in words is one of the two strongest early predictors of late
 ## Before you start
 
 - Practice each pair slowly, with a tiny pause between words: "cake... snake."
-- Set out the 4 guests (cake, pear, spoon, goat) and put their buddies and 2 "not" cards in the pillowcase.
+- For the first story, stack cake, snake and milk in that order inside the pillowcase. Save the rest for the game.
 - Clear a short path across the room for Red Light, Green Light.
 
 ## Teach it
 
-**Session A (day 1):** parts 1, 2, 3, a 3-minute first round of 4, and 5. **Session B (day 2):** parts 1, 4, 5. If a session runs past 10 minutes, play one more Red Light, Green Light lap to the blanket and back.
+**Session A (day 1):** parts 1, 2, 3, an optional 3-minute round of part 4, then 5. **Session B (day 2):** parts 1, 4, 5.
 
 ### 1. Warm-up (1-2 min, session A and session B)
 
 Red Light, Green Light from the door to the picnic blanket. **Say: "Green light, walk! Red light, freeze!"** Once your child stops on red about 4 times in 5, add **"Green light, slow like a turtle!"** and **"fast like a bunny!"**
 
-Feelings check-in (10 seconds) with the 4 faces. **Say: "How do you feel right now?"** Every answer is fine. This month's new word: **Say: "Scared is a feeling too. Grown-ups feel scared sometimes."** Scared, sad or mad? **Say: "Thanks for telling me. Want to be a turtle?"** Tuck, 3 breaths, come out, or tell your grown-up.
+Offer the four faces. **Say: "How do you feel?"** Let your child point, tell you or pass. **Say: "Grown-ups feel scared sometimes too."** Chef can wait while you take a break.
 
 ### 2. Hook (2 min, off screen, session A)
 
-Before your child sits down, put the rhyme cards in a pillowcase: Chef's picnic basket. Chef reaches in and pulls out cake.
+Chef reaches into the pillowcase and pulls out cake.
 **Say (as Chef): "Cake! Yum."** Chef pulls out snake and gasps.
 **Say: "A snake in my picnic? Oh, I hear why. Cake... snake. They sound alike at the end! Words like that are called rhymes."**
 Chef pulls out milk. **Say: "Cake... milk. Do those sound alike?"** *Many 3-year-olds say "yes!" to everything.* Stretch the ends: **Say: "Caaake... miiilk. Same at the end? No. Milk has to wait on the grass."** A head shake or a puzzled look is fine today.
@@ -49,11 +49,11 @@ Chef pulls out milk. **Say: "Cake... milk. Do those sound alike?"** *Many 3-year
 
 Chef shows one pair each way. **Say: "Spoon... moon. Do they sound alike?"** Wait. **Say: "They do! Thumbs up!"** Show a big thumb.
 **Say: "Spoon... milk. Not alike. Thumbs down."**
-Open the app and sit beside your child. They tap a thumb after each pair; say each pair again with them. Thumbs up for every pair is the yes habit. Let the hint play, then stretch the ends of both words.
+Listen together. Let your child tap a thumb before you repeat the pair. If every answer is yes, stretch the ends of “cake” and “milk.”
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play Picnic Gate with just 2 guests and 3 cards in the bag, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Seat cake and spoon. Put snake, moon and milk in the bag. Stop while they still want more. **Session B** plays the whole game.
 
 **Picnic Gate.** Four picnic guests sit on the edge of the blanket: cake, pear, spoon and goat. Each one is waiting for a rhyming buddy. Chef guards the gate.
 1. Put snake, bear, moon, boat, milk and apple in the pillowcase.
@@ -89,7 +89,7 @@ Session B: **Say: "Who found a buddy at the picnic?"** End on a win: **Say: "You
 
 ## Scaffold
 
-- Play with 2 guests (cake and spoon) and one "not" card that sounds nothing alike (banana).
+- Seat cake and spoon. Put snake, moon and banana in the bag.
 - Stretch the ends and say each pair twice: "caaake... snaaake."
 - Show your thumb first and let your child copy. Copying still counts as a try with a little help.
 - Thumbs fiddly for small hands? A nod or a shake of the head is just as good an answer.

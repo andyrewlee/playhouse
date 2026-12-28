@@ -168,7 +168,7 @@ Columns: **Lessons** are the lesson ids the activity supports. **Where:** In, Ou
 | k1-act-u03-04 | Big and Little Animal Walks | math (measurement) | compares two things and says which is bigger and which is littler | k1-u03-m2 | 10 min | low | In and out, moves | Optional: big-little-cards |
 | k1-act-u03-05 | Zoo Story Who and Where | literacy (comprehension) | answers who and where questions about a story's pictures | k1-u03-l3 | 10 min | low | In | No |
 | k1-act-u03-06 | Paw Print Dash | math (subitizing) | names dot groups of 1, 2 and 3 at a glance | k1-u03-m3 | 10 min | low | In and out, moves | Optional: dot-cards |
-| k1-act-u03-07 | Snake Circles | literacy (prewriting) | draws a closed circle after watching you | k1-u03-l4 | 10 min | medium (salt or sand tray) | In and out | Optional: playdough-mats, stroke-cards |
+| k1-act-u03-07 | Snake Circles | literacy (prewriting) | draws a closed circle after watching you | k1-u03-l4 | 10 min | low | In and out | Optional: playdough-mats, stroke-cards |
 | k1-act-u03-08 | Feed the Animals | math (counting) | counts a line of up to 5 animals, touching each one once | k1-u03-m4 | 10 min | low | In | Optional: counters, counting-mats |
 | k1-act-u03-09 | Animal Freeze | math (counting) and literacy (phonological) | counts movements to 5, claps animal names, stops on a signal | k1-u03-m4, k1-u03-l1 | 5 to 10 min | low | In and out, moves | No |
 | k1-act-u03-10 | Copy My Tower | math (spatial) | copies a 3-block model; uses on top, next to and under | k1-u03-m5 | 5 to 10 min | low | In | No |
@@ -183,7 +183,7 @@ Columns: **Lessons** are the lesson ids the activity supports. **Where:** In, Ou
 | k1-act-u04-06 | More Please Snack Bowls | math (comparing) | tells which of two groups has more when they are clearly different, then checks by matching with your help | k1-u04-m2 | 5 to 10 min (at snack time) | medium | In | Optional: more-fewer-cards |
 | k1-act-u04-07 | Sandwich Steps | literacy (comprehension) | puts 3 steps in order and tells what happened first, next and last | k1-u04-l3 | 10 to 15 min | medium | In | Yes: sequence-cards |
 | k1-act-u04-08 | Clap-Stomp Pattern Dance | math (patterns) | copies an AB pattern with the model next to it | k1-u04-m3 | 5 to 10 min | low | In and out, moves | Optional: pattern-strips |
-| k1-act-u04-09 | Plus Sign Paths | literacy (prewriting) | plays with crosses (exposure): one line down, one line across; practices lines and circles | k1-u04-l4 | 10 min | low (medium with a salt tray) | In and out, moves | Optional: stroke-cards, playdough-mats |
+| k1-act-u04-09 | Plus Sign Paths | literacy (prewriting) | plays with crosses (exposure): one line down, one line across; practices lines and circles | k1-u04-l4 | 10 min | low | In and out, moves | Optional: stroke-cards, playdough-mats |
 | k1-act-u04-10 | Grocery Store: Give Me 3 | math (counting) | counts out 3, then 4, from a larger pile when asked | k1-u04-m4 | 10 to 15 min | low | In | Optional: counters, counting-mats |
 | k1-act-u04-11 | Number Road: Picnic Road | math (counting, numerals as exposure) | says the counting words in order as your child moves along a 1 to 10 road; hears and sees the numerals | k1-u04-m4, k1-u03-m4, k1-u06-m2 | 5 to 10 min | low | In | Yes: number-road (homemade ok) |
 | k1-act-u04-12 | Picture Recipe Snack | computing (steps in order) | puts three picture steps in first, next, last order; spots a step in the wrong place | k1-u04-c1 | 10 min | medium | In | Optional: sequence-cards |

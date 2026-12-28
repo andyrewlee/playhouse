@@ -189,7 +189,7 @@
     },
     {
       "id": "k1-exit-m8",
-      "prompt": "You need: shape cards: a circle, a square, a triangle and a rectangle in their usual position. One try: 3 names and 1 find. Game: Shape safari. 1. Hold up the circle. Say: \"What's this one called?\" Do the same with the square and the triangle. 2. Lay the rectangle and the square side by side. Say: \"Show me the rectangle.\" 3. Just for talk, turn the square on its corner. Say: \"Is it still a square?\" (Yes. Any answer is fine.)",
+      "prompt": "You need: shape cards: a circle, a square, a triangle and a rectangle in their usual position. One try: 3 names and 1 find. Game: Shape safari. 1. Hold up the circle. Say: \"What's this one called?\" Do the same with the square and the triangle. 2. Lay the long rectangle and the circle side by side. Say: \"Show me the rectangle.\" 3. Just for talk, turn the square on its corner. Say: \"Is it still a square?\" (Yes. Any answer is fine.)",
       "lookFor": "On their own: (a) names all 3. (b) points to the rectangle when you name it. A little help: after you touch the corners with your child, or doesn't say the names but points to each shape you name. Not yet: mixes them up, even with corners.",
       "ifNotYet": "Choose one shape a week and find it around the house. Trace its sides and corners with a finger while you say its name.",
       "milestone": "Names circle, square and triangle in usual orientation; knows the word rectangle.",

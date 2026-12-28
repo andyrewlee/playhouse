@@ -4,26 +4,26 @@
 
 - Today we go round and round and close the circle, like a pond for a duck.
 - **The one thing:** the line comes back home to the dot. Round but wobbly is fine. A gap lets the duck out.
-- Two 12-minute sessions: A (day 1) the leaky scarf pond and the screen; B (day 2) sand, playdough, then the Ducks in the Ponds crayon game.
-- Gather: a scarf, a salt tray (sugar if your child still tastes everything), playdough, the circle mat, short crayons, big wall paper.
+- Two 12-minute sessions: A (day 1) the leaky scarf pond and the screen; B (day 2) finger ponds, playdough, then the Ducks in the Ponds crayon game.
+- Gather: a scarf, a damp cloth, playdough, the circle mat, short crayons, big wall paper.
 - Always big body first, then finger, then crayon, then copying your circle.
 
 ## Why this matters
 
 Vertical line, horizontal line, circle, cross: the first pre-writing strokes, in the order most children learn them. A closed circle is the base of O, C and G. In Pre-K 4 your child adds the cross and square; in Kindergarten they print letters, Common Core L.K.1.a, which this lesson supports.
 
-Most 3-year-olds can draw a circle when shown how. Children who copy basic shapes copy letters better. Each stroke goes big body movement, then finger in sand, then playdough, then crayon on big paper, then copying from a model. Tracing alone helps least, so the finger tracing here is only a short step.
+Most 3-year-olds can draw a circle when shown how. Children who copy basic shapes copy letters better. Each stroke goes big body movement, then finger on the table, then playdough, then crayon on big paper, then copying from a model. Tracing alone helps least, so the finger tracing here is only a short step.
 
 ## Materials
 
 - Circle mat (to print), ball stroke card (to print).
 - Printable (to print; finger-trace page, Pond for Duck page).
-- Short or broken crayons (they invite a finger grip); a tray of salt, sugar or sand; a scarf.
+- Short or broken crayons (they invite a finger grip); a damp cloth and a washable surface; a scarf.
 - Big paper on the wall; red and green paper circles; 4 feelings faces.
 
 ## Before you start
 
-- Tape the paper at your child's shoulder height; upright paper helps little wrists. For session A's first round, set out the salt tray. Use sugar instead if your child still tastes everything: a lot of salt is not safe to swallow. Stay beside them.
+- Tape the paper at your child's shoulder height; upright paper helps little wrists. For session A's first round, try a small mark with the cloth. If it leaves no trail, trace on paper with a dry finger instead.
 - Put a green dot near the top. Every circle starts there and goes round to the left, like C.
 - Circles on paper should be big, at least 2 to 3 inches (5 to 8 cm) across, with no lines to stay inside.
 
@@ -52,12 +52,12 @@ No screen today? Finger-trace the ball stroke card.
 
 ### 4. Play it (5-8 min, off screen): session B
 
-**Session A, first round (3 min).** Right after the screen, bring out the salt tray for sand ponds. Your child draws three or four ponds with one finger (or a dry paintbrush, if they don't like the feel), and shakes the tray smooth after each. Crayons wait for tomorrow. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, wrap a damp cloth around one finger. Draw a round pond on the table. Take turns making ponds and wiping them away. Crayons wait for tomorrow. **Session B** plays the whole game.
 
 Big body first, then smaller, a minute or two each:
 
 - **Big body.** At the wall, your child's whole arm goes round with the scarf, starting and stopping at the green dot.
-- **Sand ponds.** Your child draws circles with a finger in the salt tray. Shake to erase.
+- **Finger ponds.** Trace circles with the damp cloth. Can Duck swim all the way around?
 - **Playdough snake.** Your child lays a snake on the circle mat and pinches its head to its tail.
 - **Ducks in the Ponds (the game).** Roll 6 thumb-sized playdough balls: they are the ducks (small pieces of sticky note work too). Take turns on the wall paper. On your turn, draw one pond, starting at a green dot: **Say: I start at the dot. Round, and home!** Then the drawer puts a duck in it. A closed pond keeps its duck. A pond with a gap? The other player gets to say "Quack, quack, it swam away!" and pull the duck out until the gap is closed. Leave a gap on one of your turns so your child can catch it. When all 6 ducks are safe in ponds, they all quack goodnight together. Then they draw one more pond for Duck on page 2 of the printable.
 - End by naming round things in the room: a plate, a clock, a ball.
@@ -80,7 +80,7 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 
 ## Questions to ask
 
-- **Warm-up:** Hand your child a short crayon and say "Draw a pond for a duck." The line comes back to where it started? Try big and tiny ponds. It stays open or spirals? Start with finger ponds in the salt tray.
+- **Warm-up:** Hand your child a short crayon and say "Draw a pond for a duck." The line comes back to where it started? Try big and tiny ponds. It stays open or spirals? Start with finger ponds on the table.
 - **Ask, don't tell:** "Where do you think your line should stop?" "What will happen to the duck if the line doesn't come home?" "How do you know this pond is closed?" Spot the mistake: Teddy draws a C and puts a duck in it. "Teddy says the duck is safe. Is Teddy right?"
 - **If your child is stuck:** "Put your finger on the green dot. Go round. Where is home?" Then draw it together, your hand around theirs. Show them, then let them do the next one themselves.
 - **When they get it right:** "How do you know your duck can't swim away? Show me with your finger where the line closes." Then: "Can you make a pond with a jump rope?"
@@ -119,7 +119,7 @@ You are a robot crayon with one step: "Go round." Start at a green dot and go ro
 - **Your child leaves a gap.** They think "round" is enough. Put a playdough duck inside: "Will the duck stay in? Close the gate!"
 - **Your child scribbles back and forth and calls it a circle.** Draw yours beside theirs, slowly, saying "round, and home," then trace yours together once.
 - **Your child holds the crayon in a fist.** Normal at 3; fingers and thumb come by about 4. Offer a short crayon; don't correct their grip by hand.
-- **You skip to the crayon, or hand your child page after page to trace.** Keep the big-body and sand steps, and keep paper time short.
+- **You skip to the crayon, or hand your child page after page to trace.** Keep the arm and finger movements, and keep paper time short.
 
 ## Check for understanding
 
@@ -128,7 +128,7 @@ On a later day, during drawing time, draw a circle on blank paper while your chi
 - **Got it:** on their own, a round shape whose ends meet or nearly meet, 2 of 3 tries.
 - **Not yet:** a spiral, a scribble, an open C or a line.
 - **Format:** hands-on (the app counts as app; a chalk circle outside counts as everyday).
-- **Next:** a week of sand, playdough and arm circles.
+- **Next:** a week of finger ponds, playdough and arm circles.
 
 Record each try: on their own, a little help, or not yet. The skill is secure when 4 of their last 5 tries were on their own, across 3+ days spanning a week or more, in 2+ formats, with one success a week or more after the try before.
 

@@ -30,13 +30,13 @@ A common trap is being fooled by spread: a long row of a few things looks like m
 
 ## Teach it
 
-**Session A (day 1):** parts 1, 2, 3, a 3-minute first round of 4, and 5. **Session B (day 2):** parts 1, 4, 5. If a session runs past 10 minutes, Bear and Bunny lead one minute of Red Light, Green Light around the table.
+**Session A (day 1):** parts 1, 2, 3, an optional 3-minute round of part 4, then 5. **Session B (day 2):** parts 1, 4, 5.
 
 ### 1. Warm-up (1-2 min, session A and session B)
 
 Red Light, Green Light to the snack table. **Say: "Green light, slow walk! Red light, freeze!"** Once your child stops on red about 4 times in 5, add **"Green light, fast!"**
 
-Feelings check-in (10 seconds) with the 4 faces. **Say: "How do you feel right now?"** Every answer is fine. Scared, sad or mad? **Say: "Thanks for telling me. Let's be turtles."** Tuck, 3 breaths, come out, or tell your grown-up.
+Offer the four faces. **Say: "How do you feel?"** Your child can point, tell you or pass. If they like, ask how Bear feels today.
 
 ### 2. Hook (2 min, off screen, session A)
 
@@ -48,11 +48,11 @@ Set the two plates in front of the two animals: 2 apples for Bear, 6 for Bunny. 
 
 Show matching once. **Say: "Let's give each snack a partner."** Take one from each plate and set them side by side in two rows. Keep going until Bear's plate is empty.
 **Say: "Bear's snacks all have partners. Look at Bunny's plate. What do you notice?"** Wait. **Say: "Bunny has extras. Bunny has more."**
-Open the app and sit beside your child. They tap the plate with more, watch the matching check, and drag one apple to its partner. Say "more" and "fewer" out loud with them. If they tap the plate with fewer, let the hint play, then point to the extras.
+Compare the plates together. Ask, “Which has more?” To make a pair, drag the apple or tap it and then its partner. Point to the extras.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, play two rounds of Lift the Bowls, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, play two rounds of Lift the Bowls. **Session B** plays the whole game.
 
 **Lift the Bowls.** Two plates hide under two upside-down bowls, one for Bear and one for Bunny.
 1. Without your child looking, put clearly different snacks under the bowls: 1 and 4, 2 and 5, 6 and 2.

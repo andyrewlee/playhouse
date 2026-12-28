@@ -30,13 +30,13 @@ Repeating-pattern skill in preschool predicts later math, even beyond other earl
 
 ## Teach it
 
-**Session A (day 1):** parts 1, 2, 3, a 3-minute first round of 4, and 5. **Session B (day 2):** parts 1, 4, 5. If a session runs past 10 minutes, play one minute of clap-pat Red Light, Green Light.
+**Session A (day 1):** parts 1, 2, 3, an optional 3-minute round of part 4, then 5. **Session B (day 2):** parts 1, 4, 5.
 
 ### 1. Warm-up (1-2 min, session A and session B)
 
 Red Light, Green Light with a pattern: **Say: "Green light, slow! Red light, freeze! Green light, slow! Red light, freeze!"** Once your child stops on red about 4 times in 5, make it **"Green light, fast!"**
 
-Feelings check-in (10 seconds) with the 4 faces. **Say: "How do you feel right now?"** Every answer is fine. Scared, sad or mad? **Say: "Thanks for telling me. Want to be a turtle?"** Tuck, 3 breaths, come out, or tell your grown-up.
+Offer the four faces. **Say: "How do you feel?"** Your child can point, tell you or pass. Offer a quiet clap and a pat before you begin.
 
 ### 2. Hook (2 min, off screen, session A)
 
@@ -48,11 +48,11 @@ Then clap, pat your knees, clap, pat. **Say: "Clap, pat, clap, pat. That's a pat
 
 Show copying once. Point to your model. **Say: "Here's my snack train: apple, star, apple, star."** Touch each piece.
 **Say: "Watch me copy it."** Put one apple right under your first apple. **Say: "Apple under apple."** Then star under star.
-Open the app and sit beside your child. They pick the piece that goes under each part of the model. Say the pattern out loud as they go. If they pick the other piece, let the hint play, then point to the model piece above.
+Read the pattern together. Tap the apple and then its spot. For each new choice, point to the piece just above the empty space.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, build one 4-piece snack train under your model, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, build one 4-piece snack train under your model. **Session B** plays the whole game.
 
 **Peekaboo Train.** Behind a cereal box, hide an apple, star, apple, star, apple, star train under 6 upside-down cups in a row.
 1. Take turns lifting one cup, left to right. The lifter says what's under it: "Apple!"

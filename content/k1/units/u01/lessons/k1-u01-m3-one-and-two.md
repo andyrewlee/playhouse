@@ -47,7 +47,7 @@ Feelings check-in (10 seconds). **Say: How do you feel?** Let your child point, 
 
 **Session A.** Show once. Put 2 counters on the plate. **Say: How many do you see? Quick!** Wait for a guess. **Say: Let's check by counting. One, two. Two counters!** Touch each one, then circle both with your finger. Flash one dot card for about 2 seconds. **Say: Quick look! One or two?**
 
-Then do the screens together. Dots appear for a moment and your child taps one or two; then they put 2 apples in a bowl. Ask each parent card question.
+Then do the screens together. Dots appear for a moment and your child taps one or two; then they tap two empty spots on the plate to add apples and press “I'm done.” Ask each parent card question.
 
 ### 4. Play it (5-8 min, off screen)
 

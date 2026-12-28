@@ -5,20 +5,20 @@
 - Goal in kid words: "Today we meet two new letter friends, M and S."
 - **The one thing:** you say all three, "M, /mmm/, moon", but only the name is the goal. Say the sound clean, mmm and not muh, and never quiz it.
 - Two sessions of about 12 minutes: session A (day 1) meets M and S on screen; session B (day 2) is Munch's Letter Feast.
-- Gather: letter cards M, S and your child's first letter, an empty cereal box to turn into Munch, food boxes, the warm-up circles and faces.
+- Gather: M and S cards, an empty cereal box to turn into Munch, food boxes, the warm-up circles and faces.
 
 ## Why this matters
 
-Knowing letter names is one of the strongest early predictors of later reading. Your child already knows the first letter of their name, the letter children learn best of all. Now they meet M and S, the first letters they will use for sounds in Pre-K 4 and read in words like "Sam" in Kindergarten. This builds toward the Common Core Kindergarten standard of naming upper and lowercase letters (RF.K.1.d). The sound is playful exposure at Pre-K 3 and is never scored; letter sounds are taught in Pre-K 4.
+Knowing letter names is one of the strongest early predictors of later reading. Your child may recognize one of these letters from their name. Now they meet M and S, the first letters they will use for sounds in Pre-K 4 and read in words like "Sam" in Kindergarten. This builds toward the Common Core Kindergarten standard of naming upper and lowercase letters (RF.K.1.d). The sound is playful exposure at Pre-K 3 and is never scored; letter sounds are taught in Pre-K 4.
 
-Why name, sound and keyword together? Teaching a letter's name and sound together beat teaching the sound alone, and letters like M and S, whose names hold their sound ("em," "ess"), are learned more easily. Brief lessons with spaced review help letters stick.
+Listen to the end of “em” and “ess.” You can hear the sound each letter makes. Offer a quick reminder each time Munch eats a card.
 
 ## Materials
 
-- Letter cards (to print): M, S and the first letter of your child's name (from {{name_letters}}).
+- Draw or print uppercase M and S on separate cards. Add your child's first letter only if it's familiar and different from both.
 - Munch: an empty cereal box with a wide mouth cut in the front and a flap cut in the back, so cards go in and slide out. Cut it with your scissors, out of your child's reach.
-- A few food boxes or cans with a big uppercase M or S.
-- Keyword helpers: a moon picture or the window at night for M, the sun outside for S.
+- Food boxes with a big M or S. You can add a paper label.
+- Keyword helpers: sketch a moon for M and a sun for S.
 - Red and green circles for the warm-up and the 4 feeling-face plates.
 - Printable page (to print) and crayons.
 
@@ -30,13 +30,13 @@ Why name, sound and keyword together? Teaching a letter's name and sound togethe
 
 ## Teach it
 
-**Session A (day 1):** parts 1, 2, 3, a 3-minute first round of 4, and 5. **Session B (day 2):** parts 1, 4, 5. If a session runs past 10 minutes, let Munch call one minute of Red Light, Green Light.
+**Session A (day 1):** parts 1, 2, 3, an optional 3-minute round of part 4, then 5. **Session B (day 2):** parts 1, 4, 5.
 
 ### 1. Warm-up (1-2 min, session A and session B)
 
 Red Light, Green Light with the paper circles. **Say: "Green light, slow walk! Red light, freeze!"** When your child stops on red about 4 times in 5, mix in **"Green light, fast!"**
 
-Feelings check-in (10 seconds) with the 4 faces. **Say: "How do you feel right now?"** Every answer is fine. Scared, sad or mad? **Say: "Thanks for telling me. Let's be turtles."** Tuck, 3 breaths, come out, or tell your grown-up.
+Offer the four faces. **Say: "How do you feel?"** Your child can point, tell you or pass. If they need a moment, put Munch to bed.
 
 ### 2. Hook (2 min, off screen, session A)
 
@@ -49,15 +49,15 @@ Munch, the cereal-box monster, sits on the table with M and S hidden inside. Mak
 
 Munch burps. Reach in again and pull out S. Wiggle it. **Say: "This is S. S, /sss/, sun. Curvy, like a snake."**
 Put M and S side by side and show once: **Say: "This is M. This is S. Where is M?"** *Your child points.* **Say: "You found M."**
-Open the app and sit beside your child. They hear each letter's name, sound and keyword, tap M and S, and say one name out loud. If they tap the other letter, let the hint ladder play, then trace M's pointy tops together with one finger.
+Let your child tap M and S and try naming one. If they mix them up, trace M’s two peaks in the air together.
 If your child says the sound instead of the name, smile. **Say: "Yes, S says /sss/. Its name is S."** That still counts as a try with a little help.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, Munch orders 3 letters from the 3 cards, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, Munch orders three times. Return each card before the next order. Stop while they still want more. **Session B** plays the whole game.
 
 **Munch's Letter Feast.** Munch only eats letters, and only the letter it orders.
-1. Lay M, S and your child's first letter face up in a row. That is the lunch counter.
+1. Lay the two or three cards face up. That is the lunch counter.
 2. Munch growls an order: **Say (as Munch): "I'm hungry for M!"** Your child finds M, says its name and posts it into Munch's mouth. **Say: "M, /mmm/, moon. Mmmm, yummy!"** Shake the box so the card rattles, then slide it out the back flap and onto the counter.
 3. Take turns. Now your child is Munch's voice and orders a letter for you. They choose which one.
 4. On one of your turns, feed Munch the wrong card on purpose. Munch spits it out: **Say: "Blech! I said S!"** Let your child show you the right one.
@@ -91,7 +91,7 @@ Session B: **Say: "What did Munch eat for lunch?"** End on a win: **Say: "You ca
 ## Scaffold
 
 - Use just M today. Add S in a review session when M feels easy.
-- Give two choices only: M and your child's name letter, which they know well.
+- When ready, offer M and S together. Let your child point while you name the letter.
 - Name it, then ask your child to point: "This is M. Show me M."
 - Act out the shapes: arms up for M's pointy tops, a wiggle for S.
 
@@ -107,9 +107,9 @@ Session B: **Say: "What did Munch eat for lunch?"** End on a win: **Say: "You ca
 
 ### Letter password (4 min)
 
-**You need:** Munch, one other toy, the M, S and first-letter cards
+**You need:** Munch, one other toy, the M and S cards
 
-Show your child the password card, M, then slide it face down under Munch. Munch guards the lunch counter. To get a turn, they whisper the password's name: "M!" Change the password to S, and later to their first letter, showing each card only before you hide it. Then a toy dinosaur (or any toy) tries to sneak in by saying "S!" when the password is M, and they tell the toy that is not the password. End by talking about real passwords: we keep them secret and share them only with our grown-up.
+Show your child the password card, M, then slide it face down under Munch. Munch guards the lunch counter. To get a turn, they whisper the password's name: "M!" Change the password to S, then back to M. Show each card before hiding it. Then a toy dinosaur (or any toy) tries to sneak in by saying "S!" when the password is M, and they tell the toy that is not the password. End by talking about real passwords: we keep them secret and share them only with our grown-up.
 
 > **Say:** “The password is this letter. Look, then I'll hide it. Can you whisper its name to get past Munch?”
 
@@ -126,7 +126,7 @@ Show your child the password card, M, then slide it face down under Munch. Munch
 
 ## Check for understanding
 
-**What to do:** On Friday or in a second sitting, lay out M, S and one letter your child hasn't met. Ask, "Show me M." Then point to S: "What is this letter's name?"
+**What to do:** Put M and S side by side. Ask, "Show me M." Then ask for S. Swap the cards. Point to each in turn and ask, "What is this letter’s name?"
 
 **Got it:** Your child points to M and S when asked and says each name when you point, on their own. A sound answer is lovely but is not what you record.
 

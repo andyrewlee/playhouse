@@ -17,7 +17,7 @@
     "Round and Round printable (to print)",
     "short fat crayons",
     "playdough",
-    "a tray of salt or sand",
+    "a damp cloth and a washable surface",
     "big paper taped to a wall",
     "a scarf or ribbon",
     "big red and green cards",
@@ -37,7 +37,7 @@
       "id": "k1-u03-l4-check",
       "prompt": "On a later day, during drawing time, draw a circle on blank paper while your child watches. Give them a crayon. Say: Can you make one like mine?",
       "lookFor": "on their own, a round shape whose ends meet or nearly meet, 2 of 3 tries.",
-      "ifNotYet": "Not yet looks like: a spiral, a scribble, an open C or a line. A week of sand, playdough and arm circles.",
+      "ifNotYet": "Not yet looks like: a spiral, a scribble, an open C or a line. A week of finger ponds, playdough and arm circles.",
       "standards": ["L.K.1.a"]
     }
   ],
@@ -144,8 +144,8 @@
       },
       {
         "type": "done",
-        "say": "All done! Next time, sand and crayons.",
-        "offscreen": "Big arm circles, sand ponds, playdough snake, then a crayon pond"
+        "say": "All done! Next time, draw ponds with your finger and crayons.",
+        "offscreen": "Big arm circles, finger ponds, playdough snake, then a crayon pond"
       }
     ]
   }

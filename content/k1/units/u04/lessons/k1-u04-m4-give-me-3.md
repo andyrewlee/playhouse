@@ -30,13 +30,13 @@ Children usually make a set of up to 4 on request around age 4, so 3 is the main
 
 ## Teach it
 
-**Session A (day 1):** parts 1, 2, 3, a 3-minute first round of 4, and 5. **Session B (day 2):** parts 1, 4, 5. If a session runs past 10 minutes, take one minute of Red Light, Green Light in 3 big steps.
+**Session A (day 1):** parts 1, 2, 3, an optional 3-minute round of part 4, then 5. **Session B (day 2):** parts 1, 4, 5.
 
 ### 1. Warm-up (1-2 min, session A and session B)
 
 Red Light, Green Light with counting. **Say: "Green light: 1, 2, 3 slow steps! Red light, freeze!"** Once your child stops on red about 4 times in 5, add **"Green light, 3 fast steps!"** Stopping on a number is the same skill they need today.
 
-Feelings check-in (10 seconds) with the 4 faces. **Say: "How do you feel right now?"** Every answer is fine. Scared, sad or mad? **Say: "Thanks for telling me. Let's be turtles."** Tuck, 3 breaths, come out, or tell your grown-up.
+Offer the four faces. **Say: "How do you feel?"** Your child can point, tell you or pass. Teddy can sit beside them for a moment.
 
 ### 2. Hook (2 min, off screen, session A)
 
@@ -48,11 +48,11 @@ Make Teddy rub a hungry tummy and groan.
 
 Show once. Move one counter at a time from the bowl to the plate, touching each as it lands.
 **Say: "One... two... three. Stop!"** Freeze your hands in the air on "stop" so your child sees it. **Say: "How many does Teddy have?"** *Three!* **Say: "Just right. Here you go, Teddy."**
-Open the app and sit beside your child. They drag apples onto the plate one at a time while the app counts with them, then tell how many. Count out loud with them and say "stop!" together. If they keep going, let the hint play, then count again with their finger.
+Count together as your child taps empty spots to add apples. Tap an apple again to remove it. At three, pause and press “I'm done.” Try four for Bunny.
 
 ### 4. Play it (5-8 min, off screen, session B)
 
-**Session A, first round (3 min).** Right after the screen, serve Teddy 3 apples twice, so what your child just saw goes straight into their hands. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Right after the screen, serve Teddy 3 apples twice. **Session B** plays the whole game.
 
 **Just-Right Diner.** Teddy, Bunny and one more animal sit at the table, each with a plate. One of you is the server and one is the customer's voice.
 1. The customer picks an animal and orders: **Say: "Bunny would like 3 apples, please."** Use 2s and 3s, and 4 when 3 is easy.
@@ -122,7 +122,7 @@ Teddy orders: "2 apples and 1 star, please." Your child serves them one at a tim
 
 ## Check for understanding
 
-**What to do:** On Friday or in a second sitting, put about 8 counters in a pile. **Say: "Can you put 3 on the plate for Teddy?"** Then put them back and ask for 4.
+**What to do:** Offer about 8 counters. Ask, "Can you put 3 on the plate for Teddy?" Pause, then ask, "How many did you give him?" Let your child say it or show it with fingers. Put the counters back and try 4 for fun.
 
 **Got it:** On their own, they put exactly 3 on the plate, stop, and say "3" or hold up 3 fingers when you ask how many. Getting 4 is a bonus at Pre-K 3.
 

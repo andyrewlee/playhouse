@@ -148,9 +148,9 @@ Several lessons use real snacks. They are always optional. Counters and pictures
 - An empty cereal box (for Munch, the letter-eating monster)
 - 4 paper plates and 3 bowls (big, medium and small)
 - A blanket or towel for a pretend picnic
-- A few food boxes or cans with big print (for the letter hunt)
+- Food boxes with a big M or S, or paper labels you make for the letter hunt
 - Playdough, big paper, short chunky crayons, glue stick, safety scissors for you
-- An oval and a gappy triangle drawn on card (the not-shapes)
+- Two extra cards showing an oval and a triangle outline with a gap
 - The four books of the week
 - Optional snacks: round and square crackers, toast, O-shaped cereal
 

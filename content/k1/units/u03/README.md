@@ -107,7 +107,7 @@ Print on cardstock, from the cards to print on this unit's page: `syllable-cards
 
 Print the lesson pages: each lesson has one, at the end of its own page here.
 
-From around the house: big red and green paper circles; 4 feelings faces on a card; 5 toy animals, including a big and a little stuffed animal and a duck; 6 to 10 blocks (or cans and cups); a big and a little bowl, a cup, a dish towel, a blue towel, an envelope; 3 craft sticks; short crayons, playdough, big paper on the wall, a scarf; a baking tray with a thin layer of salt or sand; a drum or a pot and spoon; tape and scissors for you; a triangle snack.
+From around the house: big red and green paper circles; 4 feelings faces on a card; 5 toy animals, including a big and a little stuffed animal and a duck; 6 to 10 blocks (or cans and cups); a big and a little bowl, a cup, a dish towel, a blue towel, an envelope; 3 craft sticks; short crayons, playdough, big paper on the wall, a scarf; a damp cloth and a washable surface; a drum or a pot and spoon; tape and scissors for you; a triangle snack.
 
 ## A few reminders
 
