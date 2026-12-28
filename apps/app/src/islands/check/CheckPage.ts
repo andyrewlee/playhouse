@@ -116,18 +116,17 @@ export function checkOf(props: CheckPageProps) {
 		: unit
 			? `Unit ${unit.number} check: ${unit.title}`
 			: `${level.name}: the year-end check`
+	const course = courseLevel(level.id)
+	const days = unit || !course ? [] : checkDays(course.guide, items)
+	const scheduled = scheduledDay(days, props.sitting)
 	const back = week
 		? `practice/level/${level.id}/unit/${unit!.number}/week/${week.inUnit}`
 		: unit
 			? `unit/${encodeURIComponent(unit.id)}`
-			: `practice/level/${level.id}`
-	return { level, unit, place, items, title, back }
-}
-
-/** The days a year-end check is spread over; none for a week's or a unit's. */
-function daysOf({ level, unit, items }: NonNullable<ReturnType<typeof checkOf>>) {
-	const course = courseLevel(level.id)
-	return unit || !course ? [] : checkDays(course.guide, items)
+			: scheduled
+				? ""
+				: `practice/level/${level.id}`
+	return { level, unit, place, items, title, back, days, scheduled, course }
 }
 
 const isStatus = (value: string | undefined): value is Status =>
@@ -149,7 +148,7 @@ export const CheckPage = Html.component({
 			const check = checkOf($.props)
 			const item = check?.items.find((i) => i.id === id)
 			if (!check || !item) return $
-			const day = daysOf(check).find((d) => d.items.includes(item))?.name
+			const day = check.days.find((d) => d.items.includes(item))?.name
 			const { marked } = $.model
 			return $.set({
 				marked: day === undefined || marked.includes(day) ? marked : [...marked, day],
@@ -159,31 +158,30 @@ export const CheckPage = Html.component({
 	view: (h, model) => {
 		const check = checkOf(h.props)
 		if (!check) return NotFoundView(h, CheckPageMessage.ClickedPage({ path: "" }))
-		const { level, unit, place, items, title, back } = check
+		const { level, unit, place, items, title, back, days, scheduled, course } = check
 		const progress = h.reads.progress
-		// A unit's check is a day of the course; a week's belongs to the practice games.
+		// Unit checks and scheduled year-end sittings belong to the course.
 		const ofUnit = unit !== undefined && place.week === 0
-		const crumbs: Array<[string, string]> = ofUnit
-			? [
-					["All lessons", "library"],
-					[level.name, `level/${level.id}`],
-				]
-			: [
-					["Practice games", "practice"],
-					[level.name, `practice/level/${level.id}`],
-				]
+		const crumbs: Array<[string, string]> =
+			ofUnit || scheduled
+				? [
+						["All lessons", "library"],
+						[level.name, `level/${level.id}`],
+					]
+				: [
+						["Practice games", "practice"],
+						[level.name, `practice/level/${level.id}`],
+					]
 		if (unit)
 			crumbs.push([
 				`Unit ${unit.number}`,
 				ofUnit ? back : `practice/level/${level.id}/unit/${unit.number}`,
 			])
 		crumbs.push(["Check", ""])
-		const course = courseLevel(level.id)
-		const days = daysOf(check)
 		/** Scheduled links open their sitting even when earlier subjects are unfinished. */
 		const next =
 			days.find((day) => day.items.some((item) => checkAnchor(item) === h.props.at)) ??
-			scheduledDay(days, h.props.sitting) ??
+			scheduled ??
 			days.find((d) => d.items.some((i) => progress.checks[checkKey(place, i.id)] === undefined))
 		const unitId = course?.units.find((u) => u.number === unit?.number)?.id
 		const about = place.week

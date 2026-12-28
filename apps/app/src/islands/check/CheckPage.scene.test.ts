@@ -105,6 +105,35 @@ describe("Check page view (HtmlScene)", () => {
 					)
 					expect(opened).toHaveLength(1)
 					expect(Locator.textOf(opened[0]!)).toContain(title)
+					s.expect(HtmlLocator.role("link", { name: "All lessons" }))
+						.toHaveAttribute("href", "#/library")
+						.click(button("Back"))
+						.emitted(CheckPageEvents.RequestedPage({ path: "" }))
+				}
+			}),
+		))
+	test("middle school scheduled checks return to Today and practice checks stay in practice", () =>
+		run(
+			Effect.gen(function* () {
+				for (const level of ["g6", "g7", "g8"] as const) {
+					for (const sitting of [
+						"math/1",
+						"english/1",
+						"world/1",
+						"world/2",
+						undefined,
+						"math/9",
+					]) {
+						const s = yield* HtmlScene.make(CheckPage, {
+							level,
+							unit: null,
+							week: null,
+							...(sitting ? { sitting } : {}),
+						})
+						s.shared(Settings, DEFAULT_SETTINGS).shared(ProgressNotes, emptyProgress(level))
+						const path = sitting && sitting !== "math/9" ? "" : `practice/level/${level}`
+						s.click(button("Back")).emitted(CheckPageEvents.RequestedPage({ path }))
+					}
 				}
 			}),
 		))
