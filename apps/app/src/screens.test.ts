@@ -42,6 +42,19 @@ describe("screens render", () => {
 		for (const l of levels) expect(html).toContain(l.name)
 	})
 
+	test("practice summaries address the family even without a saved name", async () => {
+		for (const name of ["", "Mia"]) {
+			const registry = withNotes(emptyProgress(), { ...DEFAULT_SETTINGS, name })
+			for (const html of [
+				await renderPage(PracticeHome, {}, registry),
+				await renderPage(PracticeLevel, { level: "k1" }, registry),
+			]) {
+				expect(html).not.toContain("{{child_name}}")
+				expect(html).toContain((name || "your child") + " walks into")
+			}
+		}
+	})
+
 	test("level, unit and child screens render for each level's first week with games", async () => {
 		for (const l of levels) {
 			const u = l.units.find((x) => x.weeks.some((w) => w.games.length > 0))

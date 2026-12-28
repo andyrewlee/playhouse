@@ -1,14 +1,16 @@
 /**
  * A level's practice games page in Effect UI (`#/practice/level/<id>`): links to the level's
  * lessons, its progress and its readiness check, then its units. A press asks the host for another
- * page; the page reads nothing shared.
+ * page; the summary uses the name in settings.
  */
 import { LEVEL_IDS } from "@playhouse/curriculum"
 import { Button } from "@playhouse/uicontext/Button"
 import { Schema } from "effect"
 import { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
+import { personalize } from "../../course/personalize"
 import { findLevel } from "../../data"
+import { Settings } from "../atoms"
 import { Crumbs } from "../shared/Crumbs"
 import { sx } from "../sx"
 import { styles } from "./parts"
@@ -23,6 +25,7 @@ export const PracticeLevel = Html.component({
 	model: Schema.Null,
 	message: PracticePageMessage,
 	events: PracticePageEvents,
+	reads: { settings: Settings },
 }).make({
 	init: () => null,
 	update: {
@@ -42,7 +45,7 @@ export const PracticeLevel = Html.component({
 					" ",
 					sx(h.span, undefined, ps.muted).children(`· ages ${level.ages}`),
 				),
-				h.p.children(level.summary),
+				h.p.children(personalize(level.summary, h.reads.settings.name, "parent")),
 				sx(h.div, undefined, ps.actions).children(
 					Button(h)
 						.on("click", go(`level/${level.id}`))

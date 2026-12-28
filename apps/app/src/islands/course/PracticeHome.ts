@@ -8,6 +8,7 @@ import { Button } from "@playhouse/uicontext/Button"
 import { Schema } from "effect"
 import { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
+import { personalize } from "../../course/personalize"
 import { findUnit, findWeek, practiceLevels } from "../../data"
 import { Settings } from "../atoms"
 import { Crumbs } from "../shared/Crumbs"
@@ -69,7 +70,7 @@ export const PracticeHome = Html.component({
 						.children(
 							sx(h.span, undefined, ps.levelBadge).children(l.name),
 							sx(h.span, undefined, ps.levelAges).children(`Ages ${l.ages}`),
-							h.span.children(l.summary),
+							h.span.children(personalize(l.summary, h.reads.settings.name, "parent")),
 							sx(h.span, undefined, ps.small, ps.muted).children(`${l.units.length} units`),
 						),
 				),

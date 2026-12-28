@@ -57,7 +57,10 @@ describe("Practice level view (HtmlScene)", () => {
 		run(
 			Effect.gen(function* () {
 				const level = findLevel("k1")!
-				const s = yield* HtmlScene.make(PracticeLevel, { level: "k1" })
+				const s = (yield* HtmlScene.make(PracticeLevel, { level: "k1" })).shared(
+					Settings,
+					DEFAULT_SETTINGS,
+				)
 				s.expect(HtmlLocator.role("heading", { name: /^Pre-K 3/, level: 1 }))
 					.toExist()
 					.expect(HtmlLocator.role("heading", { name: "Units", level: 2 }))
