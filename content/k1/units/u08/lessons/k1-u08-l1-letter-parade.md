@@ -42,11 +42,11 @@ Feelings check-in, 10 seconds. Lay out the 4 faces. **Say: "How do you feel righ
 
 **Session A.** Set the float on the table and bang the pot softly: bum, bum, bum. **Say: "The parade is about to start, but someone is peeking out of the float! Who is it?"** Let your child pull the card out.
 
-*Your child often says "That's me!" instead of the letter's name.* Name the letter for them, then **Say: "It's your letter! It starts {{child_name}}, so it leads the parade."**
+*Your child often says "That's me!" instead of the letter's name.* Name the letter for them, then **Say: "It's your letter! It starts your name, so it leads the parade."**
 
 ### 3. Screen time (3-5 min, never over 7)
 
-**Session A.** Sit beside your child for a few short screens. When the app names a letter, you say it three ways: **Say: "M, /mmm/, moon."** Never ask for the sound. If they pause, the hint ladder asks again, narrows the choice, then shows them and lets them tap it.
+**Session A.** Sit beside your child for a few short screens. If the name is blank, start with your name card and two letter cards. When the app names a letter, say it three ways: **Say: "M, /mmm/, moon."** Never ask for the sound. If they pause, the hint ladder asks again, narrows the choice, then shows them and lets them tap it.
 
 No screen? Do the same with 2 cards on the table: **Say: "Which one is S?"**
 

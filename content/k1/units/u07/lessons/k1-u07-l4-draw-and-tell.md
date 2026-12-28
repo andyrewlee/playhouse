@@ -24,7 +24,7 @@ Telling an adult what to write about a drawing is the expected Pre-K 3 step on t
 
 ## Before you start
 
-- Write "By {{child_name}}" at the top of the printable before they start.
+- At the top of the page, write "By" followed by your child’s name.
 - Decide now to write every word your child says, in their order, even the silly ones. Write in whatever language they say it.
 
 ## Teach it

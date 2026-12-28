@@ -54,14 +54,14 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Names the first letter of own name and builds own name with letter tiles from a model.
 - **Builds toward:** RF.K.1.d · **Skill ids:** abc-letter-names-upper, print-own-name, ph-letter-sound-concept
-- **Materials:** `name-cards` (your child's card as the model); `letter-tiles` for {{name_letters}}.
+- **Materials:** `name-cards` (your child's card as the model); `letter-tiles`, one per letter on the card, including repeats.
 - **One try:** 1 "what's your first letter?" and 1 name build with the model next to your child.
 
 **Game: Name puzzle.** Say your child's first letter as name, sound and keyword in play ("M, /mmm/, moon"). Only the letter name is noted.
 
 1. Point to your child's first letter. **Say: "This is the first letter in your name. What's it called?"** *They name it.*
 2. Mix up the tiles. **Say: "Can you make your name, just like your card?"**
-3. **Say: "You made {{child_name}}, one letter after another!"**
+3. **Say: "You made your name, one letter after another!"**
 
 - **On their own:** names their first letter and builds their name in order with the model beside them. Fixes they make themselves count.
 - **A little help:** names it after you say "It starts like... " with the sound, or builds it after you place the first tile. Finding the right letter when you say its name counts here too.

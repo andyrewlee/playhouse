@@ -60,7 +60,7 @@
     },
     {
       "id": "k1-u01-check-k1-u01-l3",
-      "prompt": "You need: name cards ({{child_name}} plus decoy names). One try (from week 5): 3 finds among 3 cards (your child's name and 2 decoys, shuffled). Game: Where's my name? 1. Warm up with 2 cards: your child's name and a very different decoy. 2. Lay out 3 cards. Say: \"One of these says {{child_name}}. Can you find your name?\" 3. Say: \"How did you know?\" Say back what your child noticed: \"Yes, it starts with your first letter.\" 4. Tape your child's name on their chair or cup.",
+      "prompt": "You need: name cards (your child's name plus other names). One try (from week 5): 3 finds among 3 cards (your child's name and 2 decoys, shuffled). Game: Where's my name? 1. Warm up with 2 cards: your child's name and a very different decoy. 2. Lay out 3 cards. Say: \"Which of these cards says your name?\" 3. Say: \"How did you know?\" Say back what your child noticed: \"Yes, it starts with your first letter.\" 4. Tape your child's name on their chair or cup.",
       "lookFor": "On their own: 3 of 3 finds among 3 cards. A little help: 3 of 3 after you point to your child's first letter, or with 2 cards only.",
       "ifNotYet": "Not yet looks like: picks the first or the longest card, even with a hint. Secure: try 4 cards for fun. Not yet twice: go back to 2 cards and point to your child's first letter whenever you see it.",
       "milestone": "Finds own written name among 2 to 4 name cards.",
@@ -109,7 +109,7 @@
     },
     {
       "id": "k1-u01-check-x2",
-      "prompt": "You need: name cards (your child's and one very different name); 5 bear counters. One try: 1 name find, then 1 \"give me 2\". Game: Bears visit my name. 1. Say: \"Which card says {{child_name}}?\" (They point to theirs.) 2. Say: \"Two bears want to sit on your name. Put two bears on it.\" (Your child puts 2 bears on the card.) 3. Say: \"You found your name and gave it two bears. Not one, not three!\"",
+      "prompt": "You need: name cards (your child's and one very different name); 5 bear counters. One try: 1 name find, then 1 \"give me 2\". Game: Bears visit my name. 1. Say: \"Which card says your name?\" (They point to theirs.) 2. Say: \"Two bears want to sit on your name. Put two bears on it.\" (Your child puts 2 bears on the card.) 3. Say: \"You found your name and gave it two bears. Not one, not three!\"",
       "lookFor": "On their own: finds your child's name and puts exactly 2 bears, then stops. A little help: finds it after you say \"Look at the first letter\", or gives 2 after you count the first bear with them.",
       "ifNotYet": "Not yet looks like: picks either card, or puts down a handful. Secure in both rows but not here: play it again at snack time with your child's name on a napkin. Not yet: name finding and \"give me 2\" on different days for a week.",
       "milestone": "Finds their name card among 2 cards, then puts exactly 2 bears on it.",

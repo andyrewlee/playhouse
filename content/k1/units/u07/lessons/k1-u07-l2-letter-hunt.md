@@ -54,7 +54,7 @@ Hold up a cereal box or seed packet, the busier the better.
 
 ### 3. Screen time (3-5 min, never over 7, session A)
 
-Sit beside your child. The app says a letter and shows 2 to pick from. Hold the matching letter card beside the screen. No screen today? Lay a card next to a box and ask the same questions.
+Sit beside your child. The app shows two choices for M and S. For the name round, use two letter cards if you left the name blank. Hold the matching letter card beside the screen. No screen today? Lay a card next to a box and ask the same questions.
 
 **Say: "Let's find M. M, /mmm/, moon. Which one is M?"**
 

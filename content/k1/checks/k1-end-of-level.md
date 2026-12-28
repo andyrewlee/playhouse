@@ -81,7 +81,7 @@ Two or three short games a day, between other play, is plenty. Mornings or after
 - **Benchmark:** Finds your child's name among 3 or 4 name cards; names the first letter of their name and about 6 to 10 uppercase letters, including their name letters and M, S, A, T, P, I.
 - **Builds toward:** RF.K.1.b, RF.K.1.d
 - **Draws on:** `k1-u01-l3` My Name Is Special, `k1-u03-l2` My Name Letters, `k1-u04-l2` Meet M and S, `k1-u05-l2` Meet A and T, `k1-u06-l2` Meet P and I, `k1-u06-l4` My First Letter, `k1-u07-l2` Letter Hunt, `k1-u08-l1` Letter Parade
-- **Game: Name hunt, then letter parade.** Your child's name among 4 cards. **Say: "Which one says {{child_name}}?"** Then point to their first letter: **"What's this letter called?"** Then the parade of their name letters and M, S, A, T, P, I, shuffled. Say name, sound and keyword back to them; only the name is noted.
+- **Game: Name hunt, then letter parade.** Your child's name among 4 cards. **Say: "Which one says your name?"** Then point to their first letter: **"What's this letter called?"** Then the parade of their name letters and M, S, A, T, P, I, shuffled. Say name, sound and keyword back to them; only the name is noted.
 - **L5a on their own:** finds their name among 4 cards, 3 of 3 times (shuffled).
 - **L5b on their own:** names their first letter.
 - **L5c on their own:** names at least 6 letters, including their first letter and at least 4 of M, S, A, T, P, I. Write down every letter they knew: that list goes to Pre-K 4.
@@ -313,7 +313,7 @@ The rows above check one benchmark at a time. The mixed review checks that your 
 
 **Game: Name count.** Your child's name card among 3 other name cards.
 
-1. **Say: "Which one says {{child_name}}?"** *They point.* **"What's the first letter?"**
+1. **Say: "Which one says your name?"** *They point.* **"What's the first letter?"**
 2. **Say: "How many letters are in your name? Touch each one."** For a name longer than 5 letters, count it together and note only that your child touched each once.
 3. **Say: "Now count all the way to 10, and we'll jump!"**
 

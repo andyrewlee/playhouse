@@ -69,7 +69,7 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 
 **Say: Who lives in the two-clap house?** Your child points to the mat. *Monkey! Turtle!*
 
-**Say: Now the best name of all. {{child_name}}!** Clap it together, slowly.
+**Say: Now let’s clap your name!** Say your child’s name slowly and clap each beat together.
 
 **Say: You listened for every part. Bye-bye, zoo!**
 

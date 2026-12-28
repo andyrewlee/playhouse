@@ -255,14 +255,14 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 **Setup:** Put your child's first letter card at the top of the table as the model.
 
 **How to play:**
-1. Name your child's letter. "This is the first letter of {{child_name}}."
+1. Name your child's letter. "This is the first letter of your name."
 2. Roll playdough snakes and lay them on the letter mat to make the letter.
 3. Make the same letter with sticks or straws next to the card.
 4. Make it with your bodies: lie on the floor together, or stand and use your arms. Take a photo if your child likes.
 5. Go on a hunt for your child's letter in print: a cereal box, a book cover, a sign. Hold the card next to it. "Same letter!"
 
 **What to say:**
-- **Say: "This is your letter, the first letter in {{child_name}}."**
+- **Say: "This is your letter, the first letter in your name."**
 - **Say: "Can we make your letter with our bodies?"**
 - **Say: "You made your letter three ways: playdough, sticks and your body!"**
 

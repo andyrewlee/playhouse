@@ -246,7 +246,7 @@ How to read each activity: "Lessons" are the lesson ids it supports. "Manipulati
 - **Time:** 10 min
 - **Mess:** low
 - **Where:** indoors or outdoors; gross motor
-- **Manipulative:** name-cards (or write {{child_name}} and 2 or 3 other names in big uppercase on paper)
+- **Manipulative:** name-cards (or write your child’s name twice and two or three other names on separate pieces of paper)
 
 **Why:** Children know their own name and its first letter best, so your child's name is the natural first word to find.
 
@@ -262,9 +262,9 @@ How to read each activity: "Lessons" are the lesson ids it supports. "Manipulati
 5. The seeker who brings back the right name card wins the round and becomes the hider. After 3 rounds each, tape your child's name card on their bedroom door.
 
 **What to say:**
-- **Say: "This says {{child_name}}. Let's go find your name!"**
+- **Say: "This card says your name. Let’s find its twin!"**
 - **Say: "Is this your name? Let's check. Your name starts like this."**
-- **Say: "You found {{child_name}}! You looked at the letters."**
+- **Say: "You found your name! You looked at the letters."**
 
 **Make it easier:** Use only your child's name and one decoy that looks very different (short versus long).
 

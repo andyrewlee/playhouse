@@ -137,8 +137,21 @@ describe("Check page view (HtmlScene)", () => {
 		run(
 			Effect.gen(function* () {
 				const name = yield* scene({ unit: null, week: null })
-				name.expect(HtmlLocator.role("group", { name: /Maya! How many train cars/ })).toExist()
+				name
+					.expect(
+						HtmlLocator.role("group", { name: /Say Maya’s name, then ask: .How many train cars/ }),
+					)
+					.toExist()
 				expect(Locator.textOf(name.root)).not.toContain("{{")
+				name.shared(Settings, { ...DEFAULT_SETTINGS, name: "" })
+				name
+					.expect(
+						HtmlLocator.role("group", {
+							name: /Say your child’s name, then ask: .How many train cars/,
+						}),
+					)
+					.toExist()
+				name.expect(HtmlLocator.role("group", { name: /Which one says your name/ })).toExist()
 				const of = findLevel("g2")!.units.find((u) =>
 					u.assessment.some((c) => /g2-l02-l05/.test(c.prompt)),
 				)!

@@ -136,7 +136,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 **Game: Sign your work.** Your child "signs" a drawing like an artist.
 
 1. **Say: "Artists sign their pictures. Can you put your name on yours, your way?"** Any marks are right.
-2. **Say: "Tell me what it says."** *{{child_name}}!*
+2. **Say: "Tell me what it says."** *They say their name.*
 3. Then show your child's name card. **Say: "Let's say the letters in your name."** They name them, pointing.
 4. **Say: "You signed your picture, and you know the letters in your name!"**
 

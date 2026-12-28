@@ -260,7 +260,7 @@ Lines in bold that start with Say: are things you can say out loud. Stop while y
 **What to say:**
 - **Say: "Can you make your name marks? Any way you like."**
 - **Say: "Tell me about your marks. What do they say?"**
-- **Say: "You made marks for {{child_name}} and read them to me!"**
+- **Say: "You made marks for your name and read them to me!"**
 
 **Make it easier:** Stay at the tile station and the sand tray. Any mark your child says is their name counts.
 

@@ -42,13 +42,13 @@ Feelings check-in, 10 seconds: show the 4 faces. **Say: Which face is you today?
 
 ### 2. Hook (2 min, off screen)
 
-*Session A.* Drive the toy car up with both envelopes on its roof. **Say: Beep! Mail came. One envelope is for you. Which one?** *Your child may grab the one closest or say "both!"* **Say: Look at the big letter on the front. Which one starts your name?** Open theirs together and pull out their name card. **Say: This is your name, {{child_name}}. It starts with this letter. It's your letter!** Say its name. *They say it.*
+*Session A.* Drive the toy car up with both envelopes on its roof. **Say: Beep! Mail came. One envelope is for you. Which one?** *Your child may grab the one closest or say "both!"* **Say: Look at the big letter on the front. Which one starts your name?** Open theirs together and pull out their name card. **Say: Here’s your name. It starts with this letter. It's your letter!** Say its name. *They say it.*
 
 Draw it in the air with your child's whole arm. Then your child lies on the floor and makes it with their body. Join in, or be the builder who says where the arms and legs go.
 
 ### 3. Screen time (3-5 min, never over 7)
 
-*Session A.* Sit beside your child. The app shows their letter. **Say: Let's drive your letter. Start at the top.** Drive it with a finger together. Then they find their letter, find their name, and say their letter's name. *They may say their own name when you ask the letter's name.* **Say: Yes, it starts your name. The letter's name is...** and say it.
+*Session A.* Find the first letter on screen or on your name card. **Say: Let's drive your letter. Start at the top.** Drive it with a finger together. Then they find their letter, find their name, and say their letter's name. *They may say their own name when you ask the letter's name.* **Say: Yes, it starts your name. The letter's name is...** and say it.
 
 No app? Drive your child's finger along their letter on the name card.
 

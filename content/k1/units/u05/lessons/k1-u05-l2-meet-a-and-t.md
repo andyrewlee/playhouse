@@ -27,7 +27,7 @@ T's sound is right at the start of its name, and letters like that are learned m
 
 - Practice the sounds alone. /a/ is the start of "apple" with your mouth wide open, not "ay". /t/ is a quick tongue tap and a tiny puff, not "tuh".
 - Bury the A, T, M and S cards in the "snow" with only a corner showing. Keep the dish towel nearby as the letters' blanket.
-- Check {{name_letters}}. If A or T is in {{child_name}}, get ready for a happy "That's in your name!" moment.
+- Look at your child's name card. If you see A or T, get ready for a happy "That's in your name!" moment.
 
 ## Teach it
 

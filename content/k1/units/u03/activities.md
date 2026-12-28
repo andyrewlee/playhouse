@@ -104,7 +104,7 @@ Seven of these are take-turns games with a clear finish, where you play too and 
 
 **Why:** Children know the first letter of their own name better than other letters, so your child's name is the best first set of letters to learn.
 
-**Materials:** your child's name card (model), letter tiles for {{name_letters}}, and tiles for a short name of yours to build (Mom, Dad, or a pet's name) with its own name card. A bag or a sock to draw from. Household option: write each letter on a separate sticky note.
+**Materials:** your child's name card (model), one tile for each letter on the card, including repeats, and tiles for a short name of yours to build (Mom, Dad, or a pet's name) with its own name card. A bag or a sock to draw from. Household option: write each letter on a separate sticky note.
 
 **Setup:** Lay both name cards on the table, your child's in front of them and yours in front of you. Put all the tiles together in the bag.
 
@@ -113,12 +113,12 @@ Seven of these are take-turns games with a clear finish, where you play too and 
 2. If it is the next letter your train needs (start with the engine, the first letter, then go left to right), match it to your card and add it under the model.
 3. If it isn't your next letter, you choose: put it back, or give it to the other player if it's the letter their train needs next. Say its name as you hand it over.
 4. On one of your turns, add a car out of order. Your child checks your train against your card and tells you to fix it.
-5. The first train with every car in place toots and drives a finger along its name: "Choo choo, {{child_name}}!" Then help finish the other train.
+5. The first train with every car in place toots and drives a finger along its name: "Choo choo!" Say the name as you go. Then help finish the other train.
 
 **What to say:**
 - **Say: "Your train needs its engine first. Is this your engine?"**
 - **Say: "That's not my next letter. Do you need it?"**
-- **Say: "You built {{child_name}}! You matched every letter in order."**
+- **Say: "You built your name! You matched every letter in order."**
 
 **Make it easier:** Put only your child's tiles in the bag, and play cooperatively: every tile you pull, you give to them to place.
 

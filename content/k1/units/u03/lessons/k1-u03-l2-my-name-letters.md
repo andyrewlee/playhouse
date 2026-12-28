@@ -5,7 +5,7 @@
 - Today we meet the first letter of your name and build your name like a train.
 - **The one thing:** only the first letter's name counts today. Say it every time the letter turns up, and keep the name card in sight to copy.
 - Two 12-minute sessions: A (day 1) hook and screen; B (day 2) Engine Hunt, a hide-and-find game that ends with your child's name train.
-- Gather: name card, tiles for {{name_letters}}, three letter cards, the printable, an envelope.
+- Gather: name card, one tile for each letter, including repeats, three letter cards, the printable, an envelope.
 
 
 ## Why this matters
@@ -16,16 +16,16 @@ Letter knowledge strongly predicts reading. Children know their own first letter
 
 ## Materials
 
-- Name card (to print); letter tiles (to print) for {{name_letters}}, or capitals written on squares of paper.
+- Copy your child's name onto a card. Print or write one tile for every letter, including repeats. For EMMA, make four tiles (E, M, M, A). Use the same spelling and accents as the card.
 - Letter cards (to print): your child's first letter plus 2 very different ones.
 - Printable (to print; Build My Name mat and My Letter page).
 - An envelope, a stuffed animal, playdough; red and green paper circles; 4 feelings faces.
 
 ## Before you start
 
-- Write your child's name in big capitals on the envelope and tuck the name card inside.
+- Write your child's name on the envelope exactly as it appears on the card and tuck the name card inside.
 - Pick a keyword for your child's first letter and practice its short, pure sound: A apple, B ball, C cat, D dog, E egg, F fish, G goat, H hat, I itch, J jar, K kite, L lion, M moon, N nose, O octopus, P pig, Q queen, R rabbit, S sun, T tiger, U up, V van, W web, X box (the sound is at the end), Y yo-yo, Z zebra. If their name starts with another sound, as Charlotte or Eve does, say the letter's name and then the sound it makes in their name.
-- Before you play: write your child's name and first letter on the printed pages, and put their tiles in a bowl. A long name is fine: they match, you help.
+- Before you play: write your child's name and first letter on the printed pages, and put their tiles in a bowl. If you need more boxes, draw a row on plain paper.
 
 ## Teach it
 
@@ -42,15 +42,15 @@ Tuck the envelope under the stuffed animal's arm and walk it over. Knock on the 
 
 **Say: Mail for... someone! Teddy can't read the name. Can you?** Hold the envelope so your child sees the big letters. *Mine! That's me!*
 
-If your child says "That's Daddy's" or just stares, point to the first letter and say their name slowly, leaning on its first sound: "{{child_name}}?" Then: **Say: This letter is at the start of your name every single time.**
+If your child says "That's Daddy's" or just stares, point to the first letter and say their name slowly, stretching the first sound if you can. Then: **Say: This letter is at the start of your name every single time.**
 
 **Say: You found your name! Let's open it and meet the first letter.** Pull out the name card.
 
 ### 3. Screen time (3-5 min, never over 7): session A
 
-Sit beside your child. Run your finger under their name on the screen. The app shows their letter. You say its name, sound and keyword, like "M, /mmm/, moon." Say it with them in a mouse voice, then a lion voice.
+Point to the name on screen or on your card. Trace the first letter. You say its name, sound and keyword, like "M, /mmm/, moon." Say it with them in a mouse voice, then a lion voice.
 
-Your child taps their first letter, then drags it under their name. Name it as it lands.
+If you saved a name, your child taps the first letter and drags it under their name. Otherwise, offer two letter cards and let them slide the matching one under the first letter on the name card. Say the letter together.
 
 No screen today? Use your child's name card and letter cards.
 
@@ -58,7 +58,7 @@ No screen today? Use your child's name card and letter cards.
 
 **Session A, first round (3 min).** Right after the screen, hide only the first-letter card somewhere easy. Your child finds it, says its name, and puts its tile in the first box of the Build My Name mat. Leave the engine there for tomorrow. **Session B** plays the whole game.
 
-- **Engine Hunt (the game).** While your child hides their eyes, tuck the 3 letter cards around the room: under a cushion, behind a book, in a shoe. Take turns hunting, one card per turn, and the hunter chooses where to look. Found their first letter? It's the engine: the finder says its name (on your turn, say it and they echo), and they put the matching engine tile in the first box of the Build My Name mat. Found another letter? It's a visitor: you say its name and it waits on the side. Once the engine is home, take turns pulling a tile from the bowl and matching it to the model, left to right like train cars. Whoever places the last car drives the train: a finger along the name, "Choo choo, {{child_name}}!"
+- **Engine Hunt (the game).** While your child hides their eyes, tuck the 3 letter cards around the room: under a cushion, behind a book, in a shoe. Take turns hunting, one card per turn, and the hunter chooses where to look. Found their first letter? It's the engine: the finder says its name (on your turn, say it and they echo), and they put the matching engine tile in the first box of the Build My Name mat. Found another letter? It's a visitor: you say its name and it waits on the side. Once the engine is home, take turns pulling a tile from the bowl and matching it to the model, in the order you read the name. Whoever places the last car drives the train: a finger along the name, "Choo choo!" Say the name as you go.
 - **My Letter page.** Your child presses playdough balls (or lays torn paper, if they don't like dough) along their big first letter, saying its name each time.
 - End by finding your child's letter on a real cereal box or book cover.
 
@@ -104,7 +104,7 @@ Past 10 minutes? Play one minute of Red Light, Green Light.
 
 ### The mixed-up name robot (4 min)
 
-**You need:** your child's name card, the tiles for {{name_letters}}
+**You need:** your child's name card, a full set of matching tiles
 
 You are a robot builder. Build your child's name with the tiles, but swap two letters, or put the engine (their first letter) at the end. They compare it with their name card, find the letters in the wrong place and move them back. Next time, build it with one letter missing and let them find which one. They name the engine letter each time it goes back to the front.
 

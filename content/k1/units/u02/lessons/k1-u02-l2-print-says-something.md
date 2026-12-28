@@ -66,7 +66,7 @@ On your turn, pick the plain drawing once and read it with great confidence: **S
 
 The game ends when the note goes in the envelope and your child "mails" it: in the mailbox, on Dad's pillow or on the fridge.
 
-**Name Read.** **Say: These letters say {{child_name}}. Slide from the green dot.** They tape it under the note. Past 10 minutes? Take a 1-minute freeze dance break.
+**Name Read.** Read the name aloud. **Say: Slide your finger under your name from the green dot.** They tape it under the note. Past 10 minutes? Take a 1-minute freeze dance break.
 
 ### 5. Talk about it (1-2 min, sessions A and B)
 

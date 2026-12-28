@@ -102,13 +102,13 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 - **Skill:** Finds own written name among 2 to 4 name cards.
 - **Builds toward:** RF.K.1.b, RF.K.1.d · **Skill ids:** print-own-name
-- **Materials:** `name-cards` ({{child_name}} plus decoy names).
+- **Materials:** `name-cards` (your child's name plus other names).
 - **One try (from week 5):** 3 finds among 3 cards (your child's name and 2 decoys, shuffled).
 
 **Game: Where's my name?**
 
 1. Warm up with 2 cards: your child's name and a very different decoy.
-2. Lay out 3 cards. **Say: "One of these says {{child_name}}. Can you find your name?"**
+2. Lay out 3 cards. **Say: "Which of these cards says your name?"**
 3. **Say: "How did you know?"** Say back what your child noticed: **"Yes, it starts with your first letter."**
 4. Tape your child's name on their chair or cup.
 
@@ -215,7 +215,7 @@ From week 5, these two games put two unit 1 skills together in one task. In week
 
 **Game: Bears visit my name.**
 
-1. **Say: "Which card says {{child_name}}?"** *They point to theirs.*
+1. **Say: "Which card says your name?"** *They point to theirs.*
 2. **Say: "Two bears want to sit on your name. Put two bears on it."** *Your child puts 2 bears on the card.*
 3. **Say: "You found your name and gave it two bears. Not one, not three!"**
 

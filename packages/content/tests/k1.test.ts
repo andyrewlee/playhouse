@@ -52,6 +52,25 @@ describe("content/k1 in the canonical format", () => {
 		expect(k1.readiness.length).toBeGreaterThan(0)
 	})
 
+	test("scripts work when a parent has not entered a name", () => {
+		// In parent prose the placeholder becomes "your child". In direct speech the
+		// listener is the child, so ask for "your name" or cue the adult to say it.
+		const checks = [
+			...k1.readiness,
+			...k1.units.flatMap((u) => u.checks),
+			...lessons.flatMap((l) => l.checks),
+		]
+		for (const check of checks) {
+			for (const [line] of check.prompt.matchAll(/"[^"\n]*"/g))
+				expect(line, check.id).not.toContain("{{child_name}}")
+			expect(check.prompt, check.id).not.toContain("tiles for {{name_letters}}")
+		}
+		for (const lesson of lessons) {
+			for (const section of lesson.teacherEdition)
+				expect(section.markdown, lesson.id).not.toMatch(/\*\*Say:[^*]*\{\{child_name\}\}/)
+		}
+	})
+
 	test("every lesson has a title, objective, canonical standards, a teacher's edition and one check", () => {
 		for (const l of lessons) {
 			expect(l.id, l.id).toMatch(/^k1-u\d\d-[lmc]\d+$/)

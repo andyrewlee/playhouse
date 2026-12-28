@@ -47,7 +47,7 @@ Then lay out the 3 name cards. **Say: "One of these says your name. Can you find
 
 ### 3. Screen time (3-5 min, never over 7)
 
-**Session A.** Sit beside your child for a few short screens about name marks and name letters. If they pause, the hint ladder asks again, narrows the choice, then shows them and lets them tap it.
+**Session A.** Use the name and letter cards if you left the name blank. Let your child point or answer aloud. If they pause, trace the first letter together. When a name is saved, tap Help for a hint on screen.
 
 No screen? Make air name marks together, then name your child's first letter on the card.
 
@@ -110,7 +110,7 @@ Your child makes their name marks on two sticky notes and sticks them on their t
 ## Common mistakes
 
 - **Your child says "I can't write my name."** They think it has to look like yours. Say: "Your name marks are your way. A line and a circle can say you." Then make a silly scribble of your own and read it proudly.
-- **Your child calls their first letter by their whole name ("That's {{child_name}}!").** Point along the card: "This is just your first letter. All of these letters together say {{child_name}}."
+- **Your child calls their first letter by their whole name.** Point along the card: "This is just your first letter. All these letters together say your name."
 - **You show the name card while your child makes marks.** That turns it into copying. Card down until they are done.
 - **You correct, trace or hold your child's hand.** Let it be. Short crayons help them grip.
 - **You ask your child to do it again "neater," or offer a prize.** One try is the whole lesson. Praise what they did.
