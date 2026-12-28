@@ -45,7 +45,7 @@
       {
         "title": "Find My Name",
         "skill_ids": ["print-own-name"],
-        "instruction_for_parent": "Each row shows your child's name and one other name in big uppercase. Ask: Which one says your name? They put a crayon mark by their name. The last box shows their name two ways: just say both say their name.",
+        "instruction_for_parent": "Fill the blanks. If a printed name matches your child's, cover it and write a different one. Ask which name is theirs. Mark it in each row. In the last box both names are theirs. Mark both.",
         "layout": "pairs",
         "items": [
           {"names": ["{{child_name}}", "decoy-short"], "task": "mark your name"},

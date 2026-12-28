@@ -23,6 +23,7 @@ Write the name the way your family uses it. If your writing system has no upperc
 
 ## Before you start
 
+- **Using the printouts?** Fill the blanks before you play. If a printed example matches your child’s name, cover it with paper and write a different name. In the last box both names should match your child.
 - Choose one decoy that looks very different from your child's name: another first letter, another length.
 - Make two matching cards with your child's name in uppercase and one in its usual form. Write three other names on separate cards.
 
