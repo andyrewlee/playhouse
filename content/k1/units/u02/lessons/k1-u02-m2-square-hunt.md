@@ -11,7 +11,7 @@
 
 The square is one of the three shapes 3-year-olds usually learn first. Today your child notices what makes shapes different: round with no corners, or straight sides and pointy corners. That grows into the Common Core Kindergarten standards of naming shapes (K.G.A.2) and comparing them by their parts (K.G.B.4). Counting sides and corners comes around age 5, so today corners are just something they feel.
 
-Show squares in many sizes, colors and turns, plus "not squares": a square tipped onto its corner (still a square) and a long rectangle (not a square). Check only upright squares at Pre-K 3. Guided play, where you set up a game and ask questions, helps shape learning.
+Turn a square onto one corner. Its four sides still match in length and each corner still fits the corner of a sheet of paper. Compare it with a long rectangle. The corners fit, but the sides are not all the same length. Check only upright squares at Pre-K 3. Guided play, where you set up a game and ask questions, helps shape learning.
 
 ## Materials
 

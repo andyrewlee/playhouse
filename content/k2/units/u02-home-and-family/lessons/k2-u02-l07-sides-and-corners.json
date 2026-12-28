@@ -34,9 +34,9 @@
     {"word": "closed", "meaning": "With no gaps. The line meets itself all the way around."},
     "open",
     {"word": "triangle", "meaning": "A shape with 3 straight sides and 3 corners."},
-    {"word": "square", "meaning": "A shape with 4 corners and 4 straight sides that are all the same length."},
+    {"word": "square", "meaning": "A shape with 4 equal straight sides and 4 corners like the corner of a book."},
     {"word": "rectangle", "meaning": "A shape with 4 straight sides and 4 square corners, like a door."},
-    {"word": "circle", "meaning": "A round shape with no corners."},
+    {"word": "circle", "meaning": "A flat, round shape. Every point on its edge is the same distance from the middle."},
     {"word": "turned", "meaning": "Moved around to point another way. It is still the same shape."},
     {"word": "tilted", "meaning": "Leaning to one side."},
     {"word": "skinny", "meaning": "Long and thin."},
@@ -123,7 +123,7 @@
       },
       {
         "type": "show",
-        "say": "A rectangle has 4 sides. Two long and two short.",
+        "say": "A rectangle has four square corners. This one has two long sides and two short sides.",
         "show": {"shape": "rectangle"}
       },
       {

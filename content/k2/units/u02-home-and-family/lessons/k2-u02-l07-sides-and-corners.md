@@ -53,7 +53,7 @@ The Kindergarten standards ask children to name shapes "regardless of their orie
 **Do:** Build a triangle with 3 straws. Your child counts the straws and squishes a dough ball at each place two straws meet. "What did we make?"
 **Do:** Build a square with 4 long straws. "How many sides? Corners? Look, all 4 sides are the same length." Then turn it to stand on a corner.
 **Say:** "Lots of people call this a diamond. Let's check the clues. 4 same sides, 4 corners. It's our square, just turned."
-**Do:** Build a rectangle with 2 long and 2 short straws. "4 sides, 4 corners. Two long, two short. A rectangle."
+**Do:** Build a rectangle with 2 long and 2 short straws. Check each corner against the corner of a sheet of paper. "Four straight sides, four square corners. A rectangle!" Try the same check on the square. "A square is a rectangle too. Its sides all match."
 **Say:** "Can we make a circle with straight straws?" (No!) "A circle is round all the way. No straight sides, and zero corners. That's why the circle didn't belong!"
 
 ### You do: your child's turn (3 min)

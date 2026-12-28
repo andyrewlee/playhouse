@@ -57,7 +57,7 @@ Open the app and sit beside your child. They sort, see a tipped triangle, and sa
 1. Take turns. On your turn, pull one card from the oven, name it if you can, and choose an animal to serve it to.
 2. The animal checks: **Say (as Bunny): "Corner, corner, corner, corner. A square! Yum!"** A wrong plate gets a polite "Not my shape!" and the server tries again.
 3. A not-shape gets a big **"Blech!"** from every animal: **Say: "It's stretched. An oval, not a circle."** It goes back to you, in a not-this-time pile.
-4. Halfway through, lift the empty plate for a surprise: **Say: "A new shape! Long sides and short sides. Its name is rectangle."** A fourth toy joins the cafe to eat rectangles, and the rectangles go into the oven too.
+4. Halfway through, lift the empty plate for a surprise: **Say: "A rectangle! Feel its four corners. This one has two long sides and two short sides."** A fourth toy joins the cafe to eat rectangles, and the rectangles go into the oven too.
 5. When the oven is empty, every animal counts its plate and the cafe closes.
 
 *Likely:* your child serves a tipped square to Duck, because a point is up. **Say: "Let's count corners with Bunny. 1, 2, 3, 4. Four corners: a square, even tipped."**
@@ -115,7 +115,7 @@ Without saying your rule, sort 4 cards onto two plates: circles on one plate, sh
 ## Common mistakes
 
 - **Your child sorts by color, not shape.** Color is easier to see. Say, "Yes, both red! Now look at the shape. Round or pointy?"
-- **Your child puts the rectangle on the square plate.** A good guess. Say, "Close! A rectangle is longer. It gets its own plate."
+- **Your child puts the rectangle on the square plate.** Line it up with a square. Say, "Their corners match! Are all four sides the same length on this one?" Put rectangles with unequal side lengths on the fourth plate. A square is a special rectangle with all four sides equal.
 - **A turned shape confuses your child.** Normal at 3. Turn it back, then again: "Still a triangle." Don't count it against them.
 - **You rush to fix it.** Wait. Ask, "Look again?" Let your child fix their own sort.
 
