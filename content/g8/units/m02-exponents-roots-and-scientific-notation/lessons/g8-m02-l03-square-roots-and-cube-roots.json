@@ -28,7 +28,7 @@
   "checks": [
     {
       "id": "g8-m02-l03-c1",
-      "prompt": "Write x² = 81 and x³ = 125. Say: 'Solve each equation. How many solutions does each one have, and why?'",
+      "prompt": "Write x² = 81 and x³ = 125. Say: 'Solve each equation. How many real solutions does each have, and why?'",
       "lookFor": "x = 9 or x = −9, because both 9 × 9 and (−9)(−9) are 81. x = 5 only, because (−5)³ is −125, not 125. Your child writes x = ±√81 and x = ∛125 or says it in words.",
       "ifNotYet": "Have your child check each candidate by multiplying it out: 'Is (−9)(−9) equal to 81? Is (−5)(−5)(−5) equal to 125?' Do one square and one cube equation a day for a week.",
       "standards": ["8.EE.A.2"],
@@ -76,7 +76,7 @@
   "interactive": {
     "screenMin": 9,
     "screens": [
-      {"type": "show", "say": "x² = 36 has two solutions, 6 and −6, because both square to 36. x³ = 27 has just one: 3.", "show": [{"text": "x² = 36"}, {"text": "x = 6 or x = −6"}, {"text": "x³ = 27"}, {"text": "x = 3"}]},
+      {"type": "show", "say": "x² = 36 has two real solutions, 6 and −6, because both square to 36. x³ = 27 has just one: 3.", "show": [{"text": "x² = 36"}, {"text": "x = 6 or x = −6"}, {"text": "x³ = 27"}, {"text": "x = 3"}]},
       {
         "type": "choose",
         "say": "Solve x² = 121.",
@@ -94,7 +94,7 @@
       },
       {
         "type": "choose",
-        "say": "Which equation has exactly one solution?",
+        "say": "Which equation has exactly one real solution?",
         "options": [{"text": "x² = 64"}, {"text": "x³ = 64"}, {"text": "x² = 0.25"}, {"text": "x² = 1/9"}],
         "answer": 1,
         "hints": [
