@@ -1,6 +1,6 @@
 import { expect, test } from "bun:test"
 import type { LogEntry } from "../src/log"
-import { bookKey, planDay } from "../src/year"
+import { bookKey, mixKey, planDay, wordKey, YEAR_DAYS, YEAR_WEEKS } from "../src/year"
 
 test("weekly book discussions reach families on any three to five days, including weekends", () => {
 	// Start on Monday. The first week can be short until the planner has seen three school days.
@@ -45,4 +45,44 @@ test("last Friday's make-up still leaves this Thursday for the next book discuss
 	const log = [{ day: "2027-01-08", key, minutes: 20 }]
 	const { blocks } = planDay({ level: "g3", tracks: [], log, today: "2027-01-14" })
 	expect(blocks.find((b) => b.key === key)?.done).toBe(false)
+})
+
+test("a longer calendar keeps the final mark without assigning the last page again", () => {
+	for (const [key, count, today, later] of [
+		[bookKey("g2"), YEAR_WEEKS, "2027-01-07", "2027-01-14"],
+		[mixKey("g4"), YEAR_WEEKS, "2027-01-08", "2027-01-15"],
+		[wordKey("g2"), YEAR_DAYS, "2027-01-07", "2027-01-08"],
+	] as const) {
+		const log: LogEntry[] = Array.from({ length: count - 1 }, (_, i) => ({
+			key,
+			day: new Date(Date.UTC(2026, 0, 1 + i)).toISOString().slice(0, 10),
+			minutes: 10,
+		}))
+		// A duplicate, a future mark and another grade must not advance today's page.
+		log.push(
+			log[0]!,
+			{ key, day: "2028-01-01", minutes: 10 },
+			{ key: key.replace(/g[24]/, "g3"), day: "2026-12-01", minutes: 10 },
+		)
+		const blocks = (day: string, separate = true) =>
+			planDay({
+				today: day,
+				log,
+				level: "g3",
+				english: separate ? "g2" : "g3",
+				math: separate ? "g4" : "g3",
+				tracks: [{ id: "math", name: "Math", steps: [], perWeek: 5 }],
+			}).blocks
+		expect(blocks(today).find((b) => b.key === key)?.done, key).toBe(false)
+		log.push({ key, day: today, minutes: 10 })
+		expect(blocks(today).find((b) => b.key === key)?.done, key).toBe(true)
+		expect(
+			blocks(later).some((b) => b.key === key),
+			key,
+		).toBe(false)
+		expect(
+			blocks(later, false).some((b) => b.key === key.replace(/g[24]/, "g3")),
+			key,
+		).toBe(true)
+	}
 })

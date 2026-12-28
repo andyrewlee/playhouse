@@ -1047,6 +1047,13 @@ function doneSince(
 	return new Set(ticks).size + played.length
 }
 
+/** The page advances once per date, after the day is over, just as on the weekly page. */
+function pagesDone(log: readonly LogEntry[], key: string, today: string): number {
+	const dates = new Set<string>()
+	for (const e of log) if (e.key === key && e.day < today) dates.add(e.day)
+	return dates.size
+}
+
 /**
  * A mix can draw on any lesson through the end of its week. Wait for those lessons even on a
  * short school week. If the last one is today's math, put the mix after it. A placement counts
@@ -1063,7 +1070,8 @@ function mixTiming(
 	from?: string,
 ): "before" | "after" | "wait" {
 	const key = mixKey(level)
-	const weeks = new Set(log.filter((e) => e.day < today && e.key === key).map((e) => e.day)).size
+	const weeks = pagesDone(log, key, today)
+	if (weeks >= YEAR_WEEKS) return "wait"
 	const steps = math.steps.filter((s) => levelOfId(s.unitId) === level)
 	const pace = Math.ceil(steps.length / YEAR_WEEKS)
 	const start = from
@@ -1207,20 +1215,26 @@ export function planDay(input: PlanInput): DayPlan {
 		mixDay && mathPlan
 			? mixTiming(mathPlan.track, mathPlan.steps, mixLevel, before, log, today, input.starts?.math)
 			: "wait"
-	const weekly = habitsOf(level, weekday, input.english, mixLevel, facts, {
+	const english = input.english ?? level
+	const weekly = habitsOf(level, weekday, english, mixLevel, facts, {
 		mix: mix !== "wait",
 		// Thursday is the usual book day. A family teaching Saturday through Tuesday
 		// also needs an opportunity, without repeating the talk later in the week.
 		book:
-			(weekday === 3 && missed(7, "book", 0)) ||
-			(weekday === 4 && missed(4, "book", 2)) ||
-			((weekday === 2 || weekday === 0) && missed(7, "book")),
-		words: !tracks.some(
-			(t) =>
-				t.id === "phonics" &&
-				t.catchUp &&
-				nextSteps(t, before, 1, input.starts?.phonics).length > 0,
-		),
+			hasBook(english) &&
+			((weekday === 3 && missed(7, "book", 0)) ||
+				(weekday === 4 && missed(4, "book", 2)) ||
+				((weekday === 2 || weekday === 0) && missed(7, "book"))) &&
+			pagesDone(log, bookKey(english), today) < YEAR_WEEKS,
+		words:
+			isElementary(english) &&
+			pagesDone(log, wordKey(english), today) < YEAR_DAYS &&
+			!tracks.some(
+				(t) =>
+					t.id === "phonics" &&
+					t.catchUp &&
+					nextSteps(t, before, 1, input.starts?.phonics).length > 0,
+			),
 	})
 	const lessons = selections.flatMap(({ track, trackLevel, steps }): Block[] => {
 		if (steps.length > 0)
