@@ -29,6 +29,7 @@ import {
 	type CompareRound,
 	type NationalQuestion,
 } from "../../engine/compare"
+import { practiceFor } from "../../engine/comparePractice"
 import { AddRound, Rounds, Settings } from "../atoms"
 import { ChoiceRow } from "../shared/ChoiceRow"
 import { sx } from "../sx"
@@ -339,6 +340,7 @@ export const ComparePageNoDeps = Html.component({
 		const round = rounds.find((r) => r.at === model.showing)
 		if (round && all.length > 0) {
 			const score = scoreOf(round, all, rounds)
+			const practice = practiceFor(round.grade, score)
 			return page(
 				sx(h.div, undefined, ps.header).children(
 					PageHeader(h, {
@@ -379,6 +381,26 @@ export const ComparePageNoDeps = Html.component({
 				sx(h.p, undefined, ps.small, ps.muted).children(
 					"The average adds up the share of U.S. public school students who got each question right in its test year. This short round cannot tell you a child's national rank or overall grade level.",
 				),
+				practice.length > 0 &&
+					sx(h.section, undefined, ps.card)
+						.key("practice-" + round.at)
+						.children(
+							sx(h.h2, undefined, ps.sectionTitle).children("A question for tomorrow"),
+							h.p(
+								"Choose one topic and ask for an explanation before opening the help. These Playhouse examples sample one skill per topic and do not count toward the score.",
+							),
+							...practice.map(({ area, ask, lookFor, help }, index) =>
+								sx(h.details, undefined, styles.missed)
+									.key(area)
+									.attrs({ open: index === 0 ? "" : undefined })
+									.children(
+										h.summary.children(area),
+										h.p(ask),
+										h.details.children(h.summary.children("Give a hint"), h.p(help)),
+										h.details.children(h.summary.children("Check the reasoning"), h.p(lookFor)),
+									),
+							),
+						),
 				sx(h.h2, undefined, ps.sectionTitle).children("By topic"),
 				Table(h, {
 					label: "By topic",
@@ -492,7 +514,7 @@ export const ComparePageNoDeps = Html.component({
 						label: "Earlier rounds",
 						empty: "",
 						density: "compact",
-						rows: [...rounds].reverse().map((r) => ({ r, score: scoreOf(r, all) })),
+						rows: [...rounds].reverse().map((r) => ({ r, score: scoreOf(r, all, rounds) })),
 						rowKey: ({ r }) => r.at,
 						columns: [
 							{ key: "day", heading: "Day", nowrap: true, cell: ({ r }) => when(r.at) },
@@ -506,13 +528,21 @@ export const ComparePageNoDeps = Html.component({
 								key: "child",
 								heading: name || "Your child",
 								numeric: true,
-								cell: ({ score }) => `${score.right} of ${score.of}`,
+								cell: ({ score }) =>
+									score.of === 0 ? "Unavailable" : `${score.right} of ${score.of}`,
 							},
 							{
 								key: "public",
 								heading: "Public school",
 								numeric: true,
-								cell: ({ score }) => String(score.public),
+								cell: ({ score }) => (score.of === 0 ? "Unavailable" : String(score.public)),
+							},
+							{
+								key: "fresh",
+								heading: "New questions",
+								numeric: true,
+								cell: ({ score }) =>
+									score.fresh.of === 0 ? "None" : `${score.fresh.right} of ${score.fresh.of} right`,
 							},
 							{
 								key: "open",

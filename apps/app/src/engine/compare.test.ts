@@ -1,5 +1,6 @@
 import { describe, expect, test } from "bun:test"
 import { existsSync } from "node:fs"
+import { practiceFor } from "./comparePractice"
 import questions from "@playhouse/content/national/questions.json"
 import {
 	addRound,
@@ -144,4 +145,31 @@ describe("a round", () => {
 		expect(gradeFor("g2")).toBeNull()
 		expect(gradeFor("k1")).toBeNull()
 	})
+})
+
+test("every comparison topic offers one unscored follow-up with a hint and reasoning", () => {
+	for (const grade of [4, 8] as const)
+		for (const subject of COMPARE_SUBJECTS) {
+			const questions = ALL.filter((q) => q.grade === grade && q.subject === subject)
+			const missed = scoreOf(
+				roundOf(questions, () => null),
+				ALL,
+			)
+			const practice = practiceFor(grade, missed)
+			expect(practice.map((p) => p.area).sort()).toEqual(missed.topics.map((t) => t.area).sort())
+			for (const task of practice) {
+				expect(task.ask.length).toBeGreaterThan(30)
+				expect(task.help.length).toBeGreaterThan(20)
+				expect(task.lookFor.length).toBeGreaterThan(25)
+			}
+			expect(
+				practiceFor(
+					grade,
+					scoreOf(
+						roundOf(questions, (q) => q.answer),
+						ALL,
+					),
+				),
+			).toHaveLength(0)
+		}
 })

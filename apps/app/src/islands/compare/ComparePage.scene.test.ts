@@ -70,6 +70,12 @@ describe("Compare with public school", () => {
 				expect(words).toContain("national rank")
 				expect(words).not.toContain("luck")
 				expect(words).toContain("different example tomorrow")
+				expect(words).toContain("A question for tomorrow")
+				expect(words).toContain("Give a hint")
+				expect(words).toContain("Check the reasoning")
+				expect(
+					Locator.all(s.root, Locator.tag("details")).filter((d) => d.attrs?.open === ""),
+				).toHaveLength(1)
 				expect(words).toContain("Public school students, on average")
 				expect(words).toContain("National Assessment of Educational Progress")
 				expect(words.match(/got this right in/g)).toHaveLength(5)
