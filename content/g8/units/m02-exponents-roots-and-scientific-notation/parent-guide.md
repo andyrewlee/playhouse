@@ -14,7 +14,7 @@ People memorize rules for these and then mix them up. You don't need to memorize
 
 Now for the odd ones. What could 2⁰ mean? Look at the pattern 8, 4, 2, which is 2³, 2², 2¹. Each step divides by 2. The next step gives 1, so 2⁰ = 1. Keep going: 2⁻¹ = 1/2 and 2⁻² = 1/4. A **negative exponent** doesn't make a negative number. It makes a small one, a fraction.
 
-A **root** goes the other way. If x² = 49, then x is 7 or −7. The symbol √49 means just 7. Try x² = 0 next. Only 0 works. No real number solves x² = −1 because a real number squared is never negative. If x³ = 64, then x is 4. Only one answer this time, because a negative cubed stays negative.
+A **root** goes the other way. If x² = 49, then x is 7 or −7. The symbol √49 means just 7. Try x² = 0 next. Only 0 works. No real number solves x² = −1 because a real number squared is never negative. If x³ = 64, then x is 4. There is just one real answer. As x increases, its cube always increases.
 
 Last comes **scientific notation**, which is made for enormous and tiny numbers. You write a number from 1 up to 10, times a power of 10. So 45,000 is 4.5 × 10⁴, and 0.003 is 3 × 10⁻³. The exponent tells you the size at a glance. That's why scientists read it first.
 
@@ -33,7 +33,8 @@ Last comes **scientific notation**, which is made for enormous and tiny numbers.
 - **power**: a number written with a base and an exponent, such as 2⁵
 - **base and exponent**: the number being multiplied, and how many times
 - **reciprocal**: one over a number; the reciprocal of 8 is 1/8
-- **square root and cube root**: the number used twice, or three times, to make a given number
+- **Square root.** A number whose square is the original number. Both 5 and −5 square to 25. The symbol √25 selects the nonnegative root, 5.
+- **Cube root.** A number whose cube is the original number. The real cube root of −8 is −2 because (−2)³ = −8.
 - **scientific notation**: a number from 1 up to (not including) 10, times a power of 10
 - **coefficient**: the front part in scientific notation
 - **standard form**: the number written out with all its digits

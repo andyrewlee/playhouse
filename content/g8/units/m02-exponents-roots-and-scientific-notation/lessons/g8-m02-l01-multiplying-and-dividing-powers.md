@@ -2,11 +2,11 @@
 
 ## Purpose
 
-Your child will find the properties of exponents for themselves by writing powers out as repeated factors and looking for the pattern. When the bases match, multiplying powers adds the exponents (2³ × 2⁴ = 2⁷), dividing subtracts them (5⁶ ÷ 5⁴ = 5²), and raising a power to a power multiplies them ((3²)⁴ = 3⁸). They will also raise a product to a power, use the sign rules for negative bases, and explain why each shortcut works, not just use it.
+Fold paper to see why 2³ × 2⁴ = 2⁷. Your child will explain when to add, subtract or multiply exponents, then use parentheses to tell (−2)⁴ from −2⁴.
 
 ## Why it matters
 
-The properties in this lesson are the engine of the whole unit: next lesson they explain what 5⁰ and 2⁻³ must mean, and later they make multiplying numbers such as 3 × 10⁸ and 4 × 10⁵ quick. They return in high school algebra with letters in place of numbers. The habit that matters most is the one this lesson builds: when your child is unsure of a rule, they write the factors out and count, so they can rebuild the rule instead of guessing.
+If a rule slips away, write out the factors. In (3²)⁴ there are four pairs of 3s, so the exponent is 8. This way of counting works again when you reach algebra.
 
 ## Prep
 
@@ -21,14 +21,14 @@ About 10 minutes.
 ## Questions to ask
 
 - **Warm-up:** "I'll fold this paper 3 times, then fold the whole stack 2 more times. How many layers will there be? Guess before we fold."
-- **Ask, don't tell:** "Three folds made 8 layers. Two more folds doubled it twice. How do you know that's 2⁵ and not 2⁶?" "Why does the base stay 2 when you multiply 2³ by 2²?" "When you unfolded twice, the layers went from 32 to 8. Which exponent rule did your hands just do?" "What if the bases are different, like 2³ × 3²? Show me what happens when you write the factors out."
+- **Ask, don't tell:** "Which factors can you cancel in 5⁶ ÷ 5⁴?" "How many 3s do you see in (3²)⁴?" "What exactly gets raised to the fourth power in −2⁴?"
 - **If your child is stuck:** Go back to the paper. Fold once and ask "How many layers? Fold again. Now? What did each fold do to the count?" Then write each power as a row of factors in two colors and count. For division, write the problem as a fraction and cross out one factor on top for each matching factor on the bottom.
 - **When they get it right:** "Convince me the adding rule works for any exponents, not just the ones we folded." "Is 3² × 3⁴ the same as 9⁶? Check both on the calculator." "Why does (2²)³ multiply the exponents when 2² × 2³ adds them?"
 - **Come back to it:** Two days later, ask "What is 10⁵ × 10³ as one power? And 10⁵ ÷ 10³?" (10⁸ and 10².) Next week, hand your child a sheet of paper and ask "If I fold this 4 times, then unfold 1 fold, how many layers, as one power?" (2⁴ ÷ 2¹ = 2³ = 8.)
 
 ## Day 1: Teach
 
-**Only half an hour?** Do Steps 1 to 4, which give the adding rule and the subtracting rule. Steps 5 and 6 are 13 minutes, tomorrow, before the practice page.
+**Short session.** Stop after dividing powers in Step 4 (27 minutes). Save the last sheet for Steps 5 and 6 tomorrow (13 minutes), before practice.
 
 ### Step 1. Hook: how many layers after five folds? (4 min)
 
@@ -96,7 +96,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Print the page, or copy these onto paper. Your child writes each answer as one power, and finds the value where the problem asks. For any they doubt, they write the factors out.
+Use the worksheet or cover the answers below. Write one power first. Where a value is requested, calculate it too. If stuck, draw each factor.
 
 1. 7² × 7⁵
 2. A paper company ships 10⁴ boxes, and each box holds 10³ sheets. How many sheets is that, as one power of 10?
@@ -163,14 +163,16 @@ Together, write a procedure in plain steps: "power(base, count): set answer to 1
 
 **You need:** a deck of playing cards with the face cards removed, paper and a pencil
 
-Each round, flip one card for the base (use only 2 to 5; put others back) and two cards whose sum is the target exponent. Deal each player three cards (aces are 1). On your turn, pick two of your cards, a and b, and one move: multiply (base to a times base to b), divide (the bigger over the smaller) or a power of a power ((base to a) to b). Write it and simplify it to one power, such as 3⁴ × 3⁵ = 3⁹ or (3⁴)² = 3⁸. The exponent closest to the target wins the round, and hitting it exactly scores 2 points. Once a game, either player can say "prove it", and the other must write the factors out for their move. First to 5 points wins. The choice is real: with cards 2, 3 and 6 and a target of 12, adding 6 + 3 gets 9, but (b²)⁶ hits 12 exactly.
+Use 3 as the base. Aces count as 1. Flip two cards and add them for the target exponent. Deal three cards each. Choose two of yours as exponents and multiply or divide the powers, or raise one to the other. Divide only unequal powers, with the larger exponent first.
+
+With 2, 3 and 6 and a target of 12, try (3²)⁶ = 3¹². Each player writes a move, then both reveal. Score 2 for an exact hit or 1 for closest if neither hits. Equally close guesses earn equal points. Shuffle all cards back in. First to 5 wins. A tie at 5 or more is a shared win.
 
 ### Rumor Tree (8 min)
 
 **You need:** a big sheet of paper, sticky notes or small paper squares, a marker
 
-Your child starts a pretend rumor: every 10 minutes, each person who has just heard it tells 2 new people, then stops telling. They build the tree with sticky notes for 3 rounds (2, then 4, then 8 new people) and write each round as a power of 2. Then ask "In round 10, how many new people hear it?" (2¹⁰ = 1,024.) "If it keeps going 10 more rounds, how many times bigger is round 20 than round 10?" (2²⁰ ÷ 2¹⁰ = 2¹⁰, about a thousand times.) Finish with "Why do real rumors stop growing?" (People run out: there are only so many people to tell.)
+Start with one sticky note. Each new person tells two new people once. Build three rounds (2, 4, 8) and label each with a power of 2. Ask how many new people hear in round 10 (2¹⁰ = 1,024). How many times as many hear in round 20? Divide 2²⁰ by 2¹⁰ to get 1,024. When would the model break down?
 
 ## Connect to life
 
-Doubling hides in everyday things: fold a napkin for the table and count the layers, or look at phone storage, which comes in sizes like 64 and 128 gigabytes because those are 2⁶ and 2⁷. When a recipe gets doubled and then doubled again, ask "How many times the original is that, as a power of 2? What if we double it 3 more times?"
+A recipe doubles twice. How many times the original is that? (2² = 4.) Double it three more times. Can you explain why 2² × 2³ = 2⁵ using the recipe?

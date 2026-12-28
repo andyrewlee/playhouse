@@ -2,18 +2,18 @@
 
 ## Purpose
 
-Your child will add and subtract numbers in scientific notation by first rewriting them with the same power of 10, as in (3.2 × 10⁵) + (4.5 × 10⁴) = 32 × 10⁴ + 4.5 × 10⁴ = 36.5 × 10⁴ = 3.65 × 10⁵, including problems that mix decimal form and scientific notation. They will read scientific notation the way calculators and spreadsheets show it (5.2E−6 means 5.2 × 10⁻⁶), and choose units of a sensible size for a measurement, such as millimeters per year for how fast the seafloor spreads.
+Your child will rewrite two quantities with the same power of 10 before adding or subtracting. They will also read calculator displays such as 5.2E−6 and choose useful units for measurements.
 
 ## Why it matters
 
-Multiplying in scientific notation was quick because the powers of 10 combine. Adding is different, for the same reason you can't add 3 meters and 4 centimeters by adding 3 + 4: amounts must be counted in the same unit first. Your child will also meet E notation on every calculator, spreadsheet and science website, and choosing a sensible unit turns 0.000025 kilometers into something a person can picture: 25 millimeters.
+Three meters plus four centimeters gives 304 centimeters. The same reasoning works with powers of ten. First choose a common unit, then combine the counts.
 
 ## Prep
 
 Allow 5 minutes with printed cards. Allow 10 with handwritten cards.
 
 - [Print and cut cards](/printables/g8/printables/lessons/g8-m02-l06-cards-to-cut.pdf) or handwrite them.
-- A handful of coins: at least 5 dimes and 10 pennies, plus 2 one-dollar bills or coins.
+- Use real coins, paper tokens or drawings. A penny represents 1 cent, a dime 10 cents and a dollar 100 cents. To act out both trades, make 34 pennies, 25 dimes and 2 dollars.
 - On index cards, write: (2.4 × 10⁶) + (5.1 × 10⁶), (3.2 × 10⁵) + (4.5 × 10⁴), (6.1 × 10⁷) − (8 × 10⁶), 4,500,000 + (2.5 × 10⁷), 4.8E7, 2.1E−5.
 - On one more card: "The seafloor at the Mid-Atlantic Ridge spreads about 2.5 × 10⁻⁵ kilometers a year."
 - A calculator (a phone calculator turned sideways shows more keys), a ruler marked in millimeters, paper and a pencil.
@@ -21,14 +21,14 @@ Allow 5 minutes with printed cards. Allow 10 with handwritten cards.
 ## Questions to ask
 
 - **Warm-up:** "I worked out (3 × 10⁵) + (4 × 10⁴) = 7 × 10⁹. Is my answer right? How do you know?"
-- **Ask, don't tell:** "3 dimes and 4 pennies: is that 7 of something? What could you trade so they're the same kind of coin?" "Why can you add 2.4 × 10⁶ and 5.1 × 10⁶ just by adding 2.4 and 5.1?" "What do you think the E on the calculator screen means?" "Would you rather say the seafloor spreads 0.000025 kilometers a year or 25 millimeters a year? Why?"
+- **Ask, don't tell:** "How many pennies match three dimes?" "What power of ten could both terms use?" "How can you tell whether 2.1E−5 is bigger or smaller than 1?"
 - **If your child is stuck:** Write both numbers in standard form, one above the other, lined up by place value, and add or subtract the usual way. Then put the coins back on the table: matching the powers of 10 is the same as trading dimes for pennies.
 - **When they get it right:** "Check it on the calculator. Did it show E notation? Read it to me." "In the Earth and Moon total, which number mattered most, and why?" "What if you rewrote the smaller number instead of the bigger one? Do you get the same answer?"
 - **Come back to it:** Two days later, ask "What is (5 × 10⁴) + (3 × 10³)?" (5.3 × 10⁴.) Next week, ask "A calculator shows 3E−4. What number is that?" (0.0003.)
 
 ## Day 1: Teach
 
-**Only half an hour?** Do Steps 1 to 4. Step 5, about sensible units, makes a good start tomorrow.
+**Short session.** Spend 30 minutes on Steps 1 to 4. Tomorrow, start with the 10-minute unit comparison in Step 5.
 
 ### Step 1. Hook: catch my mistake (4 min)
 
@@ -50,7 +50,7 @@ Allow 5 minutes with printed cards. Allow 10 with handwritten cards.
 
 **Say:** "Trade so every coin is the same kind. Then write it with powers of 10."
 
-**Do:** Your child swaps each dime for 10 pennies from the pile (or pretends to), and counts.
+**Do:** Trade each dime for 10 pennies, or draw ten dots for each dime. Count the total.
 
 **Your child:** "34 pennies. So 34 × 10⁻² dollars, which is 3.4 × 10⁻¹ dollars, $0.34."
 
@@ -110,7 +110,7 @@ Allow 5 minutes with printed cards. Allow 10 with handwritten cards.
 
 ## Day 2: Practice
 
-Print the page, or copy these onto paper. Your child gives answers in scientific notation unless the problem asks for something else, and checks two with the calculator.
+On the worksheet or plain paper, use scientific notation unless asked otherwise. Check two answers on a calculator and explain what its E means.
 
 1. (2.4 × 10⁶) + (5.1 × 10⁶)
 2. (8.3 × 10⁻⁴) − (2.1 × 10⁻⁴)
@@ -141,17 +141,17 @@ The app game for this lesson mixes sums, differences and calculator screens (abo
 
 ## Computer science twist
 
-*An optional harder version for a day your child finds scientific notation easy. No screen needed. Programs store decimals in a data type that works like scientific notation with a fixed number of digits in the front part, often called a floating-point number. Your child plays a pretend computer that keeps only 3 digits and discovers why a programmer must choose the right type for each variable. It builds toward CSTA grades 6 to 8 standard 2-AP-11: create clearly named variables that stand for different types of data and perform operations on their values.*
+*Optional. Choose a data type for a counting variable and model how rounding changes its value (CSTA 2-AP-11). No screen needed.*
 
 ### The 3-Digit Computer (7 min)
 
 **You need:** paper and a pencil
 
-Your child is a computer whose decimal variables can hold only 3 digits in the front part, such as 1.00 × 10⁴ or 2.35 × 10⁻²; anything more is rounded to 3 digits. Set a variable named total to 1.00 × 10⁴. Your child adds 1 to total: 10,001 is 1.0001 × 10⁴, which rounds to 1.00 × 10⁴. Ask what happens if the program adds 1 to total a thousand times, one at a time. Then reset total and add 1,000 once instead.
+Keep just three significant digits after each addition. Start with 1.00 × 10⁴. Add 1. The exact sum, 10,001, rounds back to 1.00 × 10⁴. Predict what happens after a thousand such steps. Reset and add 1,000 in a single step.
 
 > **Say:** "Adding 1 a thousand times and adding 1,000 once should give the same total. Do they, on this computer? What kind of variable would you use to count people coming through a door, and why?"
 
-**Look for:** Your child sees that adding 1 a thousand times leaves total stuck at 1.00 × 10⁴, because each tiny addition is rounded away, while adding 1,000 once gives 1.10 × 10⁴. They suggest using a whole-number type for counts, which stores every digit exactly, and saving the scientific notation type for measurements that are huge or tiny.
+**Look for:** Each small step rounds back to 10,000. Adding 1,000 once gives 1.10 × 10⁴. For counting people, use an integer that can hold the largest expected count.
 
 ## Common mistakes and fixes
 
@@ -177,14 +177,27 @@ Your child is a computer whose decimal variables can hold only 3 digits in the f
 
 **You need:** a calculator, paper and a pencil
 
-On your turn, secretly type a multiplication with very big or very small numbers, such as 0.0004 × 0.0003 or 60,000,000 × 900,000, and show the other player only the screen (such as 1.2E−7 or 5.4E13). They score 1 point for writing it correctly in scientific notation and in standard form, and 1 more point for naming a multiplication that gives exactly that answer (it doesn't have to be yours), checked by hand in scientific notation. Then switch. First to 8 points wins. The choice: pick numbers that make a tricky screen, like a negative exponent or a front number like 1.05.
+Write a calculator display for your partner to decode. Try 1.2E−7 (0.00000012) or 5.4E13 (54,000,000,000,000). Award one point for both scientific and ordinary notation, plus one for a multiplication giving that value. Check by hand. Switch after each display. After four turns each, compare totals.
 
 ### Unit Detective (8 min)
 
-**You need:** 10 index cards, a ruler marked in millimeters
+**You need:** 10 starred cards or 10 index cards and a ruler marked in millimeters
 
-Write measurements in awkward units on the cards: a coin is 1.5 × 10⁻⁶ kilometers thick; a road trip is 4.8 × 10⁵ meters; a tablet holds 6.4 × 10¹⁰ bytes; a fingernail grows 4 × 10⁻⁵ kilometers a year; a pencil is 1.9 × 10⁻¹ meters long; a flight lasts 2.7 × 10⁴ seconds; a grain of rice is 6 × 10⁻³ meters long; an elephant has a mass of 5 × 10⁶ grams; a bathtub holds 1.5 × 10⁵ milliliters; a movie lasts 7.2 × 10³ seconds. Shuffle them face down. On your turn, flip a card, rewrite it in a unit you think fits best, and give a reason (1.5 millimeters, 480 kilometers, 64 gigabytes, 40 millimeters a year, 19 centimeters, 7.5 hours, 6 millimeters, 5,000 kilograms, 150 liters, 2 hours). A correct conversion scores a point. The other player may name a different unit; if their reason is no better than yours, you score a bonus point. When the last card is flipped, the higher score wins.
+Use the printed cards or copy each measurement. Put the answer in parentheses on the back.
+
+- A coin is 1.5 × 10⁻⁶ kilometers thick (1.5 mm).
+- A road trip is 4.8 × 10⁵ meters (480 km).
+- A tablet holds 6.4 × 10¹⁰ bytes (64 GB).
+- A fingernail grows 4 × 10⁻⁵ kilometers a year (40 mm per year).
+- A pencil is 1.9 × 10⁻¹ meters long (19 cm).
+- A flight lasts 2.7 × 10⁴ seconds (7.5 hours).
+- A grain of rice is 6 × 10⁻³ meters long (6 mm).
+- An elephant has a mass of 5 × 10⁶ grams (5,000 kg).
+- A bathtub holds 1.5 × 10⁵ milliliters (150 L).
+- A movie lasts 7.2 × 10³ seconds (2 hours).
+
+Take turns drawing cards. Convert and explain your choice before turning the card over. Accept any equivalent measurement with a clear reason. Most correct after five turns each wins.
 
 ## Connect to life
 
-Scientific notation and units come up on screens and labels all week: a spreadsheet of country populations, a calculator after a big multiplication, phone storage in gigabytes, a medicine dose in milligrams. When you're at the store, try one with coins: "We have 4 dollars and 7 dimes. Write it with powers of 10." When a number looks awkward, ask "Is that a sensible unit, or would a bigger or smaller one be easier to picture?"
+Find a file size on a device. Would you describe it in bytes, kilobytes or megabytes? Convert it two ways and explain which you would use in a message.

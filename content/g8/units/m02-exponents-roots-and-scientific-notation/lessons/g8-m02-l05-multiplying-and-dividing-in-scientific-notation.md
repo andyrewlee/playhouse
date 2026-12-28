@@ -2,11 +2,11 @@
 
 ## Purpose
 
-Your child will write numbers in scientific notation, a decimal from 1 up to (but not including) 10 times a power of 10, and back again: 45,000 = 4.5 × 10⁴ and 0.00308 = 3.08 × 10⁻³. Then they will multiply and divide numbers in scientific notation by working with the decimals and the powers of 10 separately and adjusting the result, as in (3 × 10⁴)(5 × 10⁶) = 15 × 10¹⁰ = 1.5 × 10¹¹. They will also solve problems that mix decimal form and scientific notation, such as how long sunlight takes to reach Earth.
+Measure a stack of sheets to estimate the thickness of one. Write the result in scientific notation, then multiply and divide to find how many sheets would reach the Moon.
 
 ## Why it matters
 
-Last lesson your child estimated with a single digit. Scientific notation keeps as many digits as the job needs, so it is how science, medicine and engineering write measured values, from the mass of a planet to the size of a virus. Multiplying and dividing in scientific notation is exactly the exponent rules from the start of this unit put to work: the decimals are multiplied as usual, and the powers of 10 add or subtract their exponents. Next lesson adds adding, subtracting, choosing sensible units, and reading the way calculators and computers show these numbers.
+Scientific notation keeps more digits than a rough estimate. Write 0.00308 as 3.08 × 10⁻³. The first number must be at least 1 and less than 10 for these positive quantities. Moving the decimal one place means adjusting the exponent to keep the value unchanged.
 
 ## Prep
 
@@ -102,7 +102,7 @@ Allow 7 minutes with printed cards. Allow 10 with handwritten cards.
 
 ## Day 2: Practice
 
-Print the page, or copy these onto paper. Your child gives every answer in scientific notation unless the problem asks for standard form.
+Use the worksheet or a notebook. Write answers in scientific notation unless asked for standard form. Check that each positive coefficient lies between 1 (included) and 10 (excluded).
 
 1. A stadium holds 52,000 fans. Write 52,000 in scientific notation.
 2. A cat flea is about 0.00308 meters long. Write 0.00308 in scientific notation.
@@ -133,17 +133,17 @@ The app game for this lesson multiplies and divides in scientific notation (abou
 
 ## Computer science twist
 
-*An optional harder version for a day your child finds scientific notation easy. No screen needed. One reason long passwords are safer is the size of the numbers involved: a computer trying every possible password needs time proportional to how many there are. Your child uses scientific notation to compare how long a fast computer would take to guess a short password and a long one. It builds toward CSTA grades 6 to 8 standard 2-NI-05: explain how physical and digital security measures protect electronic information.*
+*Optional. Compare two ways to encode the same image and estimate the storage each needs (CSTA 2-DA-07). Explain how to protect a private recording (CSTA 2-NI-05). No screen needed.*
 
-### How Long to Crack It? (8 min)
+### Will the frames fit? (8 min)
 
-**You need:** paper and a pencil
+**You need:** paper, a pencil and a calculator
 
-Give your child these counts: there are about 2.1 × 10¹¹ passwords of 8 lowercase letters (that is 26⁸), and about 3.2 × 10²¹ passwords of 12 characters chosen from lowercase letters, capital letters and digits (that is 62¹²). Suppose a fast computer tries 1 × 10¹⁰ guesses every second. Your child divides to find the seconds needed to try every password of each kind, and then uses about 3 × 10⁷ seconds in a year to turn the second answer into years.
+Each uncompressed frame has 2 × 10⁶ pixels. A color pixel takes 3 bytes, one each for red, green and blue. A grayscale pixel uses 1 byte for brightness. Write a white pixel both ways, as (255, 255, 255) and as 255. A second of video uses 25 frames. Ask your child to find the number of bytes in one color frame, one second and one minute. Ignore sound and file headers.
 
-> **Say:** "How long for the short password? How long for the long one? What does that tell you about how to choose a password, and why do websites lock you out after a few wrong tries?"
+> **Say:** "We have 1.2 × 10¹⁰ bytes free. Can we store a minute? How many seconds fit in color? What changes in grayscale? If this is a private family video, how could we protect both the drive and the file?"
 
-**Look for:** About 21 seconds for 8 lowercase letters, and about 3.2 × 10¹¹ seconds, which is about 1 × 10⁴ (ten thousand) years, for the 12-character password. Your child explains that a longer password with more kinds of characters makes the count, and the time, enormously bigger, and that locking out after a few tries stops a computer from guessing billions of times.
+**Look for:** One color frame takes 6 × 10⁶ bytes. One second takes 1.5 × 10⁸ bytes. One minute takes 9 × 10⁹ bytes, so it fits. Dividing the free space by the bytes per second gives 80 seconds. Grayscale uses a third as many bytes per pixel. It fits 240 seconds but loses the color information. Listen for two different protections. A locked drawer limits who can take the drive. Encryption keeps the video unreadable without the key even if someone takes the drive.
 
 ## Common mistakes and fixes
 
@@ -169,14 +169,21 @@ Give your child these counts: there are about 2.1 × 10¹¹ passwords of 8 lower
 
 **You need:** index cards, a calculator for checking
 
-Write these distances from Earth on cards: the Moon, about 3.84 × 10⁸ meters; the Sun, about 1.5 × 10¹¹ meters; Mars at its closest, about 5.5 × 10¹⁰ meters; Neptune, about 4.5 × 10¹² meters. Light travels about 3 × 10⁸ meters per second. Your child finds how long light takes from each one, in scientific notation and then in friendlier units (the Moon: about 1.3 seconds; Mars: about 183 seconds, or 3 minutes; Neptune: about 1.5 × 10⁴ seconds, about 4 hours). Then ask "A rover on Mars sends a photo. A scientist sends back 'turn left'. How long before the rover can turn?" (Two trips: at least 6 minutes at Mars's closest.)
+Use the distance cards or copy these values. Divide each distance by the speed of light, about 3 × 10⁸ meters per second.
+
+- The Moon, about 3.84 × 10⁸ meters (1.28 seconds).
+- The Sun, about 1.5 × 10¹¹ meters (500 seconds).
+- Mars at its closest, about 5.5 × 10¹⁰ meters (about 183 seconds).
+- Neptune, about 4.5 × 10¹² meters (15,000 seconds).
+
+Why must a rover wait about six minutes for a reply at that Mars distance? The signal travels both ways.
 
 ### Coefficient Clash (8 min)
 
 **You need:** a deck of playing cards with the face cards and tens removed, one die, paper and a pencil
 
-On your turn, draw three cards and keep two of them as front numbers (aces are 1). Roll the die twice for two exponents, and choose a sign, positive or negative, for each. That makes two numbers in scientific notation, such as 7 × 10³ and 4 × 10⁻². Multiply them and write the product in true scientific notation. After both players have a product, the bigger one wins the round; a product not in true scientific notation loses the round. Every third round, divide instead, and the smaller quotient wins. The choices are which two cards to keep and which signs to give the exponents. First to 5 rounds wins.
+Each player draws three cards, keeps two as coefficients (ace = 1) and rolls twice for exponents. Use one positive and one negative exponent. Choose which coefficient gets each. Multiply, except on every third round when you divide the first number by the second. Write the result in scientific notation. A correct answer beats an incorrect one. If both are correct, the larger product or smaller quotient wins. Award one point per win. Split tied wins evenly. Two errors score zero. Reshuffle each round. Play six rounds and compare totals.
 
 ## Connect to life
 
-Scientific notation is how science news talks: the distance to a planet, the number of cells in a body, the size of a virus, the bytes on a phone. When one comes up, ask your child to multiply or divide with it: "If each photo uses 4 × 10⁶ bytes, how many photos fit on a phone with 6.4 × 10¹⁰ bytes free?" (1.6 × 10⁴, 16,000 photos.) Or, at the printer: "How tall would a stack of a million sheets be?"
+If each photo uses 4 × 10⁶ bytes, how many fit in 6.4 × 10¹⁰ free bytes? Divide to get 1.6 × 10⁴, or 16,000 photos.

@@ -23,7 +23,7 @@ About 10 minutes.
 - **Warm-up:** "Which of these four numbers doesn't belong: 16, 27, 64, 50? Give me a different reason for every card."
 - **Ask, don't tell:** "You built 16 blocks into a flat square. How long is a side, and how do you know without counting every block?" "x² = 196. Is 14 the only number that works? What about −14?" "Why does x³ = 343 have only one solution?" "What would you say to someone who thinks √(25/49) is 5/49?" "Is there a decimal that squares to exactly 2? Show me how you'd hunt for one."
 - **If your child is stuck:** Build it. "Make a flat square from 9 blocks. How many along a side? Now stack 8 blocks into a cube. How many along an edge?" For a fraction, cover the bottom and ask "What squares to the top?", then cover the top. Have your child check every root by multiplying it back.
-- **When they get it right:** "Convince me x² = 196 has exactly two solutions." "Why can a negative number have a cube root but not a square root?" "Why can't a calculator ever prove that √2 never ends?"
+- **When they get it right:** "Convince me x² = 196 has exactly two real solutions." "Why does a negative number have a real cube root but no real square root?" "Why can't a calculator ever prove that √2 never ends?"
 - **Come back to it:** Two days later, ask "Solve x² = 144 and x³ = 1,000." (12 or −12; 10.) Next week, ask "Why is √2 irrational? Tell it to me like a short story."
 
 ## Day 1: Teach
@@ -64,7 +64,7 @@ About 10 minutes.
 
 **Do:** Show x³ = 343. Your child tries 7 and then −7.
 
-**Your child:** "7 × 7 × 7 = 343. But (−7)³ is three negatives, so −343. Only one solution." Ask "So why do square equations get two and cube equations get one?" ("A negative times a negative hides the sign. Three negatives keep it.")
+**Your child:** "7 × 7 × 7 = 343. But (−7)³ is three negatives, so −343. Only one real solution." Ask "Why does x² = 196 have two real solutions while x³ = 343 has one?" ("A negative times a negative hides the sign. Three negatives keep it.")
 
 ### Step 4. Shrink: roots of fractions and decimals (7 min)
 
@@ -96,7 +96,7 @@ About 10 minutes.
 
 ## Day 2: Practice
 
-Print the page, or copy these onto paper. Your child solves or finds each one and checks at least three by multiplying.
+Use the worksheet or a notebook. Check at least three answers by multiplying. Keep both signs when solving x² = 81, but choose a positive side length for the patio.
 
 1. Solve x² = 81.
 2. Solve x³ = 125.

@@ -28,7 +28,7 @@ Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
 ## Day 1: Teach
 
-**Only half an hour?** Do Steps 1 to 4. By then your child knows what 2⁰ and 2⁻³ mean and why. Steps 5 and 6 start tomorrow.
+**Short session.** Build the ladder and justify 2⁰ and 2⁻³ in Steps 1 to 4 (28 minutes). Tomorrow, spend 12 minutes combining powers and checking the opening guesses before practice.
 
 ### Step 1. Hook: the calculator's strange answers (4 min)
 
@@ -96,7 +96,7 @@ Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
 ## Day 2: Practice
 
-Print the page, or copy these onto paper. Your child finds each value, writing a fraction or a decimal as it fits. For any they doubt, they build a short ladder.
+On the worksheet or plain paper, write each value as a fraction or decimal. Check a doubtful answer by stepping down a ladder of powers.
 
 1. 4⁰
 2. 3⁻²
@@ -162,7 +162,7 @@ Write the pretend program: "power(base, exponent): set answer to 1. Repeat expon
 
 **You need:** 20 index cards
 
-Write these on the cards: 2⁻³, 2⁻², 2⁻¹, 2⁰, 2², 3⁻², 3⁻¹, 3⁰, 3², 4⁻¹, 5⁻¹, 5⁰, 10⁻², 10⁻¹, 10⁰, 10¹, (1/2)⁻¹, (1/2)⁻³, (1/3)⁻², 6⁰. Shuffle and deal 4 cards to each player; the rest are the draw pile. Each round, the leader calls "high" or "low", and both players lay one card face down, then flip. On "high" the bigger value takes both cards; on "low" the smaller does. Ties (and there are many, since every zero power is 1) go to whoever explains first why the two are equal. A player must say the value of the card they won ("3⁻² is 1/9"), or it goes back. Both draw back up to 4, and the leader switches. When the pile runs out, the most cards wins. The choice is when to spend a big card like (1/2)⁻³ = 8 and when to save it.
+Write these on the cards: 2⁻³, 2⁻², 2⁻¹, 2⁰, 2², 3⁻², 3⁻¹, 3⁰, 3², 4⁻¹, 5⁻¹, 5⁰, 10⁻², 10⁻¹, 10⁰, 10¹, (1/2)⁻¹, (1/2)⁻³, (1/3)⁻², 6⁰. Shuffle and deal 4 cards to each player; the rest are the draw pile. Each round, the leader calls "high" or "low", and both players lay one card face down, then flip. On "high" the bigger value takes both cards; on "low" the smaller does. To collect a pair, explain both values. If you disagree, check on a ladder of powers. For a tie, each keeps one card in their scoring pile. Move won cards out of play. Each player draws one replacement if available. Switch leaders. After ten rounds the larger scoring pile wins. The choice is when to spend a big card like (1/2)⁻³ = 8 and when to save it.
 
 ### Milli and Micro Hunt (8 min)
 

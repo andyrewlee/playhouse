@@ -63,7 +63,7 @@ Generated from the lessons by `bun run --cwd packages/content standards-map`, so
 | 2-NI-04 | Networks and the Internet | Model the role of protocols (agreed rules) in sending data across networks and the Internet. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 2 |
 | 2-NI-05 | Networks and the Internet | Explain how physical and digital security measures protect electronic information. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 2 |
 | 2-NI-06 | Networks and the Internet | Apply several methods of encryption to model sending information securely. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |
-| 2-DA-07 | Data and Analysis | Represent data using several encoding schemes. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 9 | 5 |
+| 2-DA-07 | Data and Analysis | Represent data using several encoding schemes. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 12 | 9 | 6 |
 | 2-DA-08 | Data and Analysis | Collect data with computational tools and transform it to make it more useful and reliable. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 7 | 5 |
 | 2-DA-09 | Data and Analysis | Refine computational models based on the data they generate. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 | 1 |
 | 2-AP-10 | Algorithms and Programming | Use flowcharts or pseudocode to address complex problems as algorithms. | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 20 | 13 | 18 |
@@ -431,7 +431,7 @@ Represent data using several encoding schemes.
 
 - **G6:** What a ratio is (`g6-m01-l01`), Percent as a rate per 100 (`g6-m02-l01`), Adding and subtracting multi-digit decimals (`g6-m04-l03`), Positive and negative numbers in the world (`g6-m06-l01`), Graphing points to solve problems (`g6-m07-l03`), Exponents as repeated multiplication (`g6-m08-l01`), Nets and surface area (`g6-m11-l05`), Figurative language, connotation and tone (`g6-r01-l04`), Citing evidence for what a text says and suggests (`g6-r02-l01`), How a history text is organized (`g6-r03-l04`), Developing a topic with evidence and precise vocabulary (`g6-w01-l05`), Transitions that signal shifts and a conclusion that follows (`g6-w02-l04`)
 - **G7:** Fractions as decimals with long division (`g7-m04-l05`), Factoring linear expressions (`g7-m05-l04`), Multi-step problems with any kind of number (`g7-m06-l01`), Actual areas and redrawing at a new scale (`g7-m07-l03`), The area of a circle (`g7-m08-l02`), Probability of compound events (`g7-m10-l06`), Figurative language and the sounds of words (`g7-r01-l04`), Symbols, units and key terms (`g7-r03-l03`), Choosing and using references (`g7-l02-l03`)
-- **G8:** Estimating with powers of 10 (`g8-m02-l04`), Rotations with coordinates (`g8-m08-l04`), How a paragraph is built, and choosing a medium (`g8-r02-l05`), Explaining a historical event with headings and graphics (`g8-w04-l03`), Commas, ellipses and dashes for pauses, breaks and omissions (`g8-l01-l05`)
+- **G8:** Estimating with powers of 10 (`g8-m02-l04`), Multiplying and dividing in scientific notation (`g8-m02-l05`), Rotations with coordinates (`g8-m08-l04`), How a paragraph is built, and choosing a medium (`g8-r02-l05`), Explaining a historical event with headings and graphics (`g8-w04-l03`), Commas, ellipses and dashes for pauses, breaks and omissions (`g8-l01-l05`)
 
 ### 2-DA-08: Data and Analysis
 

@@ -2,25 +2,25 @@
 
 ## Purpose
 
-Your child will estimate very large and very small quantities as a single digit times a power of 10: about 8 × 10⁹ people on Earth, about 3 × 10⁷ seconds in a year, about 2 × 10⁻⁶ meters for the length of a bacterium. Then they will compare two estimates by dividing the digits and the powers of 10 separately, to say how many times as large one is as the other, such as "the world's population is more than 20 times that of the United States."
+Estimate the grains in a bag of rice from a small sample. Your child will round very large and very small numbers to one significant digit and compare them by division.
 
 ## Why it matters
 
-Numbers like 8,200,000,000 and 0.0000021 are hard to read, easy to miscopy and almost impossible to compare at a glance. Rounded to one digit and a power of 10, they become easy to picture and compare, and "how many times as large?" becomes a quick division. This lesson is the bridge between the exponent rules and scientific notation, which comes next and keeps more digits for precise work.
+Writing 8,200,000,000 as about 8 × 10⁹ makes its size easier to compare. Next lesson, scientific notation keeps more digits when precision matters.
 
 ## Prep
 
 Allow 4 minutes with printed cards. Allow 10 with handwritten cards.
 
 - [Print and cut cards](/printables/g8/printables/lessons/g8-m02-l04-cards-to-cut.pdf) or handwrite them.
-- A bag of uncooked rice (a 2-pound bag is about 900 grams), a measuring teaspoon and quarter teaspoon, a measuring cup and a small plate.
+- Uncooked rice, a plate, a measuring cup and a quarter teaspoon. Without measures, use the sample counts in Step 2.
 - On index cards, write: 8,200,000,000 (people on Earth), 340,000,000 (people in the United States), 31,536,000 (seconds in a year), 0.0001 (meters, the width of a hair), 0.0000021 (meters, the length of a bacterium).
 - Paper, a pencil and a calculator.
 
 ## Questions to ask
 
 - **Warm-up:** "How many grains of rice are in this bag? Write down a guess before we touch it."
-- **Ask, don't tell:** "You counted about 50 grains in a quarter teaspoon. How could you get to the whole bag without counting every grain?" "Why is 31,536,000 about 3 × 10⁷ and not 3 × 10⁸? Show me where you started counting." "Is 0.0000021 more or less than a millionth? How do you know?" "What would you say to someone who thinks 9 × 10⁴ is bigger than 2 × 10⁵ because 9 is bigger than 2?"
+- **Ask, don't tell:** "How could one scoop tell us about the whole bag?" "Why is 31,536,000 closer to 3 × 10⁷ than 3 × 10⁸?" "Which is larger, 9 × 10⁴ or 2 × 10⁵?"
 - **If your child is stuck:** Write the number on paper and circle its first digit. "Round to that digit. Now count the places from the circle to the ones place." For a comparison, draw two boxes: "First the digits: 8 ÷ 3. Then the powers of 10: 10⁹ ÷ 10⁸. Now multiply the two answers."
 - **When they get it right:** "Check with the calculator using the exact numbers. How far off was your one-digit estimate? Does it change the answer to the question?" "Could you have answered without dividing, just from the exponents?"
 - **Come back to it:** Two days later, ask "About how many seconds are in a year, as a single digit times a power of 10?" (3 × 10⁷.) Next week, ask "How many times as large is 6 × 10⁹ as 2 × 10⁶?" (3,000.)
@@ -39,17 +39,17 @@ Allow 4 minutes with printed cards. Allow 10 with handwritten cards.
 
 ### Step 2. Count: a quarter teaspoon of rice (9 min)
 
-**Do:** Your child scoops a level quarter teaspoon of rice onto the plate and counts the grains in piles of 10. (Most bags give about 50.)
+**Do:** Spread a level quarter teaspoon of rice on the plate. Count the grains in piles of ten. Use your count or try this example with 50 grains.
 
 **Say:** "That's a quarter teaspoon. About how many in a whole teaspoon? Write it as a single digit times a power of 10."
 
 **Your child:** "50 × 4 is 200, so 2 × 10²."
 
-**Say:** "A cup holds 48 teaspoons. Round that to one digit and a power of 10 too. Then multiply the digits and the powers of 10 separately."
+**Say:** "A US cup holds 48 US teaspoons. With a 250 mL cup and a 5 mL teaspoon, it’s 50. What do 48 and 50 each round to with one significant digit?"
 
-**Your child:** "48 is about 50, so 5 × 10¹. 2 × 5 is 10 and 10² × 10¹ is 10³, so 10 × 10³ grains in a cup. That's 10⁴, about ten thousand." If they write 10 × 10³ and stop, ask "Is 10 a single digit? How could you fold it into the power of 10?"
+**Your child:** "Both give 5 × 10¹. So a cup holds about (2 × 10²)(5 × 10¹) = 10 × 10³ = 10⁴ grains."
 
-**Do:** Your child fills the measuring cup from the bag to see how many cups it holds, or reads the bag: a 2-pound bag holds about 5 cups. "So the bag holds about 5 × 10⁴ grains, about 50,000. How close was your guess?"
+**Do:** Count how many level cups of rice the bag holds. Multiply by your estimate per cup. For five cups at 10⁴ grains each, expect about 50,000 grains. Compare with your guess.
 
 ### Step 3. Round: giant numbers to one digit (8 min)
 
@@ -95,7 +95,7 @@ Allow 4 minutes with printed cards. Allow 10 with handwritten cards.
 
 ## Day 2: Practice
 
-Print the page, or copy these onto paper. For 1 to 4, your child writes each number as a single digit times a power of 10. For 5 to 10, they estimate and compare.
+On paper, round items 1 to 4 to one digit times a power of 10. For items 5 to 10, estimate and compare.
 
 1. Rafael's favorite music video has 4,200,000 views.
 2. A grain of sand is about 0.00063 meters across.
@@ -162,14 +162,25 @@ Your child lists how many patterns 1, 2 and 3 bits can make (2, 4 and 8) to see 
 
 **You need:** 15 index cards, paper and a pencil
 
-Make cards that each show a single digit times a power of 10, mixing big and small: 6 × 10⁵, 2 × 10⁻³, 8 × 10⁹, 3 × 10⁻⁶, 5 × 10², 4 × 10⁸, 9 × 10⁻⁵, 2 × 10⁴, 1 × 10⁷, 5 × 10⁻¹, 8 × 10⁻⁸, 3 × 10³, 6 × 10⁻⁴, 4 × 10⁻² and 2 × 10¹⁰. On your turn, draw 3 cards, choose 2 of them, and say how many times as large the bigger is as the smaller, as a single digit times a power of 10, rounding the digit if you need to (8 ÷ 3 is about 3). The other player checks with the two boxes (digits, powers of 10). A correct answer scores its exponent in points, so 4 × 10⁶ times scores 6. A wrong answer scores 0. First to 30 wins. The choice: the pair with the biggest gap in exponents isn't always the best, because a digit answer under 1, like 2 ÷ 5, drops the exponent by one.
+Use the 15 starred cards or write one number per card. Start with 8 × 10⁻⁸, 3 × 10⁻⁶, 9 × 10⁻⁵, 6 × 10⁻⁴, 2 × 10⁻³, 4 × 10⁻² and 5 × 10⁻¹. Add 5 × 10², 3 × 10³, 2 × 10⁴, 6 × 10⁵, 1 × 10⁷, 4 × 10⁸, 8 × 10⁹ and 2 × 10¹⁰.
+
+Draw three cards. Choose two and divide the larger by the smaller. Round to one significant digit. Your partner checks. Score the exponent of a correct result (4 × 10⁶ earns 6 points), otherwise zero. Return all three, shuffle and switch. After five turns each, highest score wins. A tie is a shared win.
 
 ### The Powers of 10 Line (10 min)
 
 **You need:** a long strip of paper, a marker, index cards
 
-Your child draws a number line of powers of 10 from 10⁻⁶ to 10¹⁰, with the marks spaced evenly, each one ten times the mark to its left. Write one thing on each card: a grain of rice (about 7 × 10⁻³ m long), the thickness of a sheet of paper (about 1 × 10⁻⁴ m), a person (about 2 × 10⁰ m), Mount Everest (about 9 × 10³ m), the width of Earth (about 1 × 10⁷ m) and the distance to the Moon (about 4 × 10⁸ m). Your child places each card on the line, then answers two "how many times" questions they pick themselves, such as "How many rice grains laid end to end would match Mount Everest?" (About 1 × 10⁶.)
+Mark equal steps from 10⁻⁶ to 10¹⁰ on a strip. This is a logarithmic scale. Each step to the right multiplies by ten. Place the six cards between the surrounding powers, or on the mark for an exact match.
+
+- A grain of rice, about 7 × 10⁻³ m long.
+- The thickness of a sheet of paper, about 1 × 10⁻⁴ m.
+- A person, about 2 × 10⁰ m.
+- Mount Everest, about 9 × 10³ m.
+- The width of Earth, about 1 × 10⁷ m.
+- The distance to the Moon, about 4 × 10⁸ m.
+
+How many rice grains end to end match the height of Mount Everest? About 10⁶.
 
 ## Connect to life
 
-Big and small numbers show up all week: a video's view count, a country's budget in the news, the number of stars in the sky on a clear night, the storage left on a phone. When one comes up, ask your child to say it as a single digit times a power of 10, and then compare it with something at home: "About how many bags of rice is that many grains?"
+Find two video view counts. Estimate how many times as many views the more popular video has. Check with a calculator and discuss how rounding changed the answer.
