@@ -19,7 +19,7 @@ import {
 	type UnitWord,
 } from "@playhouse/curriculum"
 import { isMoving } from "../engine/gradegames"
-import { personalize } from "./personalize"
+import { lessonForPlayer } from "./nameCards"
 import { gamesForLesson, ofLesson } from "./practice"
 import type { Pace } from "../engine/types"
 import {
@@ -358,10 +358,10 @@ export const askFrom = (seed: number, pace: Pace, name = ""): AskContext => ({
 	pace,
 	lesson: (id) => {
 		const lesson = courseLesson(id)
-		return lesson && personalize(lesson, name)
+		return lesson && lessonForPlayer(lesson, name)
 	},
 	words: wordsBy,
-	before: (lesson) => lessonsBefore(lesson).map((each) => personalize(each, name)),
+	before: (lesson) => lessonsBefore(lesson).map((each) => lessonForPlayer(each, name)),
 	small: smallRounds,
 	games: (lesson) => {
 		const made = { ...lesson }

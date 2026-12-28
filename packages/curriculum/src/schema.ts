@@ -133,7 +133,7 @@ const Numbers = mut(Schema.Finite)
 export const ScreenSchema = Schema.Union([
 	screen("show", { show: Schema.Union([VisualSchema, Visuals]) }),
 	screen("listen", { word: opt(Schema.String) }),
-	screen("say-aloud", {}),
+	screen("say-aloud", { allowPointing: opt(Schema.Boolean) }),
 	screen("choose", { options: Visuals, answer: Schema.Union([Schema.Finite, Numbers]) }),
 	screen("count", {
 		picture: Schema.String,

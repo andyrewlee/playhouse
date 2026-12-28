@@ -25,6 +25,12 @@ Object.defineProperty(window, "speechSynthesis", {
 	value: { getVoices: () => [], cancel: () => {}, speak: () => {} },
 })
 
+// Happy DOM has no print dialog. Record the route that requests it during the walk.
+const printRequests = new Set<string>()
+window.print = () => {
+	printRequests.add(hash())
+}
+
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 let act: typeof import("./shell/testing").act
 let T: typeof import("./shell/testing")
@@ -273,6 +279,7 @@ describe("navigation", () => {
 		"every grown-up page can be reached from Today with links and buttons",
 		async () => {
 			baseline("k1")
+			printRequests.clear()
 			const seen = new Map<string, string>([["", ""]])
 			const queue = [""]
 			while (queue.length) {
@@ -336,6 +343,7 @@ describe("navigation", () => {
 				"child",
 			]
 			expect(want.filter((k) => !seen.has(k))).toEqual([])
+			expect(printRequests.has("records")).toBe(true)
 		},
 		300_000,
 	)

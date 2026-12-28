@@ -581,14 +581,15 @@ function ScreenBody(h: H, screen: Screen, base: TaskBaseProps, key: string): Bod
 						: h.span.class("pic-emoji").attr("aria-hidden", "true").children("👂"),
 				)
 		case "say-aloud":
-			return h.div
-				.class("sp-show")
-				.children(
-					h.span
-						.class("pic-emoji")
-						.attrs({ role: "img", "aria-label": "Say it out loud" })
-						.children("🗣️"),
-				)
+			return h.div.class("sp-show").children(
+				h.span
+					.class("pic-emoji")
+					.attrs({
+						role: "img",
+						"aria-label": screen.allowPointing ? "Point or say it" : "Say it out loud",
+					})
+					.children(screen.allowPointing ? "👉" : "🗣️"),
+			)
 		case "choose": {
 			const ans = Array.isArray(screen.answer) ? screen.answer : [screen.answer]
 			return h.div.children(Grid(h, base, visualItems(screen.options), ans))
@@ -993,6 +994,7 @@ export const ScreenPlayerNoDeps = Html.component({
 		const scored = isScored(screen)
 		const showNext = !scored || model.solved
 		// Handed to the child, no grown-up is listening, so a speaking screen is not marked.
+		const allowPointing = screen.type === "say-aloud" && screen.allowPointing
 		const markable = isSpoken(screen) && !props.handedToChild
 		// The voice line is the grown-up's to start, so not in Hand to child or the warm-up. Keyed by
 		// screen, so the microphone goes off the moment the screen ends.
@@ -1111,9 +1113,18 @@ export const ScreenPlayerNoDeps = Html.component({
 					h.aside
 						.key("mark")
 						.class("adult-strip sp-why sp-mark-say")
-						.attrs({ "data-adult": "", "aria-label": "For grown-ups: did your child say it?" })
+						.attrs({
+							"data-adult": "",
+							"aria-label": allowPointing
+								? "For grown-ups: did your child show or say the answer?"
+								: "For grown-ups: did your child say it?",
+						})
 						.children(
-							h.span.children("For grown-ups: listen, then tap one. Your child sees no score."),
+							h.span.children(
+								allowPointing
+									? "For grown-ups: pointing or saying the answer counts. Tap one."
+									: "For grown-ups: listen, then tap one. Your child sees no score.",
+							),
 							h.button
 								.class("btn btn-soft")
 								.attrs({ type: "button", "aria-label": "Got it" })

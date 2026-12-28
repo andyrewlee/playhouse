@@ -12,7 +12,7 @@ import { FamilyClient } from "../../account/Client"
 import { courseLesson } from "../../course/data"
 import { FAMILY } from "../../course/family"
 import { askFrom } from "../../course/movinggames"
-import { personalize } from "../../course/personalize"
+import { lessonForPlayer } from "../../course/nameCards"
 import { PARTS } from "../../course/parts"
 import { dayOf, type Attempt } from "../../engine/mastery"
 import { DEFAULT_SETTINGS, type Settings } from "../../engine/settings"
@@ -55,7 +55,7 @@ const asks = (lesson: CourseLesson): PlaySpec => ({
 const questionsOf = (spec: PlaySpec, lesson: CourseLesson, seed: number, pace: Pace, name = "") =>
 	questionsFor(
 		{ ...spec, ask: { from: "lesson", lesson: lesson.id } },
-		{ ...askFrom(seed, pace, name), lesson: () => personalize(lesson, name) },
+		{ ...askFrom(seed, pace, name), lesson: () => lessonForPlayer(lesson, name) },
 	)
 
 /**
@@ -88,7 +88,7 @@ export function lessonFor(
 	for (const lesson of [...plan.slice(0, at + 1).toReversed(), ...plan.slice(at + 1)]) {
 		if (FAMILY?.lessons[lesson.id]) continue
 		const own = editLesson(lesson, theirs[lesson.id])
-		if (questionsOf(asks(own), own, 1, "steady").length > 0) return own
+		if (questionsOf(asks(own), own, 1, "steady", settings.name).length > 0) return own
 	}
 	return null
 }

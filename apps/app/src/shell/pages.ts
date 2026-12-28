@@ -10,7 +10,7 @@ import type { PlaySpec, CourseLesson, LevelId, SubjectLevels } from "@playhouse/
 import { Effect, Layer } from "effect"
 import { gradePassages } from "../course/passages"
 import { readingOf } from "../course/reading"
-import { personalize } from "../course/personalize"
+import { lessonForPlayer } from "../course/nameCards"
 import { recordedIds, canKeepClips } from "../engine/clips"
 import type { Cues } from "../engine/cues"
 import {
@@ -303,7 +303,7 @@ export function playerProps(p: PlayerOptions): ScreenPlayerProps {
 	const { lesson: raw, settings } = p
 	const mode = p.mode ?? "lesson"
 	const warmup = mode === "warmup"
-	const lesson = personalize(raw, settings.name, "child")
+	const lesson = lessonForPlayer(raw, settings.name)
 	const cues =
 		settings.letterCues === false ? new Map<string, number>() : (p.cues ?? childCues(raw.id))
 	const kept = p.record?._tag === "Lesson" || p.record?._tag === "Warmup"

@@ -57,7 +57,7 @@ const SCREENS: Screen[] = [
 		praise: "You found a rhyme!",
 	},
 	{ type: "read-word", say: "Read this word to your grown-up.", word: "dog" },
-	{ type: "say-aloud", say: "Tell me something heavy." },
+	{ type: "say-aloud", allowPointing: true, say: "Show or tell me something heavy." },
 	{ type: "done", say: "All done!" },
 ]
 
@@ -149,6 +149,8 @@ describe("grown-up marks on speaking screens", () => {
 		expect(spoken.at(-1)).toContain("come back to it another day")
 		await tap("Next")
 
+		expect(host.querySelector(".sp-mark-say")?.textContent).toContain("pointing or saying")
+		expect(host.querySelector('[aria-label="Point or say it"]')).not.toBeNull()
 		// Skipping the marks (just Next) logs nothing.
 		expect(type()).toBe("say-aloud")
 		await tap("Next")

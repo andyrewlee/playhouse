@@ -101,7 +101,7 @@ interface ScreenBase {
 export type Screen =
 	| (ScreenBase & { type: "show"; show: Visual | Visual[] })
 	| (ScreenBase & { type: "listen"; word?: string })
-	| (ScreenBase & { type: "say-aloud" })
+	| (ScreenBase & { type: "say-aloud"; allowPointing?: boolean })
 	| (ScreenBase & { type: "choose"; options: Visual[]; answer: number | number[] })
 	| (ScreenBase & {
 			type: "count"
