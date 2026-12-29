@@ -148,7 +148,7 @@ Tell your child a library uses a program that learned from last year's sign-up s
 
 **You need:** a clear jar of beans, buttons or paper clips (counted ahead, the count hidden), a hardcover book, a kitchen scale, a tape measure, a stopwatch, paper, a pencil
 
-Set up four stations: how many things are in the jar, how much the book weighs in grams, how long the hallway is in centimeters, and how many seconds it takes to fill a glass from the tap. At each station, every player writes a guess. Here is the choice: before checking, a player may bet that their guess is within 10% of the truth. Then count, weigh, measure or time it together, and each player finds their percent error. The smallest percent error at a station scores 2 points. A won bet scores 1 more point, and a lost bet loses 1. The most points after all four stations wins. Swap in new stations the next time, such as the length of the couch or the number of steps to the mailbox.
+Set up four stations: how many things are in the jar, how much the book weighs in grams, how long the hallway is in centimeters, and how many seconds it takes to fill a glass from the tap. At each station, every player writes a guess. Here is the choice: before checking, a player may bet that their guess is within 10% of the truth. Then count, weigh, measure or time it together, and each player finds their percent error. The smallest percent error at a station scores 2 points. Tied closest guesses each score 2. A bet earns 1 extra point for an error of 10% or less and costs 1 point otherwise. The most points after all four stations wins. Swap in new stations the next time, such as the length of the couch or the number of steps to the mailbox.
 
 ### Savings Planner (8 min)
 

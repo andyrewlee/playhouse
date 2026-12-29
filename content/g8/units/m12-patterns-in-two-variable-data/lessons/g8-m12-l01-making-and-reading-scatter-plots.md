@@ -156,13 +156,13 @@ Your child is the computer. They run the pseudocode exactly as written on the mo
 
 **You need:** three scraps of paper, graph paper and pencils
 
-Use three starred cards or write these pairs on separate slips. Both players predict the direction before seeing the numbers. For each plot, use 1 to 5 across. Read the five vertical values below.
+Write each pair of variables on the front of a slip and its five numbers on the back. Take turns guessing the direction from the front of a slip your partner prepared. Flip it over and plot the points together. Use 1 to 5 across for the first variable and the five numbers below for the second.
 
 - Hours of reading and pages read: 9, 22, 28, 43, 50.
 - Miles driven and gas left: 9, 8, 7, 5, 4 (liters).
 - Letters in a person’s name and their age: 2, 5, 1, 4, 2.
 
-Take turns plotting. Score one point for a correct prediction and one for explaining it from the dots. Look for positive, negative and no clear association, respectively. Compare scores.
+After each plot, compare your prediction with the dots and explain what you see. Look for positive, negative and no clear association, respectively.
 
 For another round, make up five points for each pair you choose. Write them on the back. Try a puppy's age in months and its weight in pounds, the temperature outside and ice cream cones sold, a child's age and shoe size, minutes a candle has burned and its height, or a bike's speed and the minutes the ride takes over a fixed distance. Try unrelated pairs too, such as hair length and math score or a person's height and the last digit of their phone number. Use imaginary data throughout.
 
@@ -170,7 +170,7 @@ For another round, make up five points for each pair you choose. Write them on t
 
 **You need:** graph paper and either the sample or eight containers and a ruler
 
-Plot height in centimeters against net mass in grams. Use the same units throughout. Sample pairs are (6, 100), (8, 180), (9, 200), (10, 250), (11, 280), (12, 310), (14, 150), (15, 400). Why might a tall jar weigh less? Consider its width or contents.
+Put height in centimeters on the horizontal axis and net mass in grams on the vertical axis. Use the same units throughout. Sample pairs are (6, 100), (8, 180), (9, 200), (10, 250), (11, 280), (12, 310), (14, 150), (15, 400). Why might a tall jar weigh less? Consider its width or contents.
 
 ## Connect to life
 

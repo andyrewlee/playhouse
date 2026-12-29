@@ -153,7 +153,7 @@ Your child plays the club's data officer. The club wants to post the table so th
 1. "In a row of 40 people, 10 said yes. What is the row relative frequency of yes?" **Answer:** 25%
 2. "Group A: 55% say yes. Group B: 54% say yes. How strong is the pattern?" **Answer:** Very weak in this sample. The gap is one percentage point.
 3. "Within 1 mile, 80% walk or bike; over 1 mile, 16% do. Association?" **Answer:** Yes; the percents are very different
-4. "To find what percent of walkers live within 1 mile, which total do you divide by?" **Answer:** The walkers' column total (32)
+4. "To find what percent of students who walk or bike live within 1 mile, which total do you divide by?" **Answer:** The walk or bike column total (32)
 5. Bonus: "Does a strong association in a two-way table prove that one variable causes the other?" **Answer:** No; it shows they tend to go together, and other explanations are possible
 
 **Mastery:** 3 of 4 correct. If not yet, underline the group in the question and circle the one total that counts exactly that group, then divide. Play Fair Fight this week and ask items 1 and 4 again.

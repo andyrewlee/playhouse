@@ -147,13 +147,13 @@ Draw a table of visitors to three websites in two months: Site A, 200 then 260; 
 
 **You need:** a deck of playing cards with the face cards taken out (aces count as 1 and tens as 0), 8 index cards, a marker, paper, a pencil, a calculator for checking
 
-Write target cards: "up 25%", "up 50%", "up 75%", "up 100%", "down 20%", "down 25%", "down 40%", "down 50%". Each round, flip a target card, and each player draws four number cards. Use some or all of your cards to make a "from" number and a "to" number, each one or two digits and not starting with 0. With a 1, 2, 1 and 5 you could go from 12 to 15, which is up exactly 25%. Show your numbers and your percent change. The player closer to the target scores 1 point, and hitting it exactly scores 2. If the other player catches a mistake in your percent, they score your points instead. Put the cards back, shuffle, and play to 7 points.
+Write target cards: "up 25%", "up 50%", "up 75%", "up 100%", "down 20%", "down 25%", "down 40%", "down 50%". Each round, flip a target card, and each player draws four number cards. If either player has fewer than two nonzero cards, trade a zero for a nonzero card from the remaining deck as often as needed. Use each card at most once to make a "from" number and a "to" number, each one or two digits and not starting with 0. With a 1, 2, 1 and 5 you could go from 12 to 15, which is up exactly 25%. Show your numbers and calculate (to − from) ÷ from × 100. Treat decreases as negative. Check both calculations together. A mistake earns 0. Each exact hit earns 2 points. If neither hits, the closest correct calculation earns 1 point. Compare distances in percentage points before rounding. Equally close correct answers each earn 1. Return and reshuffle both sets of cards after each round. Play eight rounds. The higher score wins, or share the win on a tie.
 
 ### Growth Tracker (10 min over a week)
 
 **You need:** graph paper, a pencil, something that changes (a plant, the number of push-ups your child can do, the minutes a family member reads)
 
-On the first day, your child measures and writes the starting amount. They measure again each day for a week. On the last day they find the percent change from the first day to the last and from each day to the next, draw a bar graph, and mark the biggest daily percent change. Ask "Was the biggest jump in amount also the biggest jump in percent?"
+On the first day, your child measures and writes the starting amount. They measure again each day for a week. On the last day they find the percent change from the first day to the last and from each day to the next, draw a bar graph, and mark the biggest daily percent change. If a starting value is zero, record the change in amount and write “undefined” for that percent change. Skip it when comparing percents. Ask "Was the biggest jump in amount also the biggest jump in percent?"
 
 ## Connect to life
 

@@ -155,7 +155,7 @@ Your child traces three orders: $30 (shipping $5, total 35 × 1.06 = $37.10), $4
 
 **You need:** 8 index cards, a marker, two dice, paper, a pencil, a calculator for checking
 
-Write these tip cards: 10%, 12%, 15%, 15%, 18%, 20%, 20%, 25%. Shuffle them face down. Each player is a server with a tip jar (a running total on paper). On your turn, roll both dice to make the bill: the bigger die is the tens digit and the smaller die the ones digit, so a 6 and a 2 make a $62 bill. Now choose: take a sure 15% tip, or flip the top tip card and take whatever it says. Flipped cards are out of the game, so watch which ones are left. Work out your tip to the cent while the other player checks with the calculator. A right tip goes in your jar; a wrong one goes in the other player's jar. After five turns each, the fuller jar wins.
+Write these tip cards: 10%, 12%, 15%, 15%, 18%, 20%, 20%, 25%. Shuffle them face down. Each player is a server with a tip jar (a running total on paper). On your turn, roll both dice to make the bill: the bigger die is the tens digit and the smaller die the ones digit, so a 6 and a 2 make a $62 bill. Now choose: take a sure 15% tip, or flip the top tip card and take whatever it says. Flipped cards are out of the game, so watch which ones are left. Once all eight cards are gone, take 15% on every remaining turn. Work out your tip to the cent while the other player checks with the calculator. A right tip goes in your jar; if you made a mistake, the correct tip goes in the other player's jar. After five turns each, the fuller jar wins. Equal totals share the win.
 
 ### Commission Challenge (10 min)
 
