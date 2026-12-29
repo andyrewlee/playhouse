@@ -437,6 +437,19 @@
 	.sp-done h1:focus {
 		outline: none;
 	}
+	.sp-books {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: center;
+		gap: var(--child-gap);
+		max-width: 100%;
+	}
+	.sp-books select {
+		min-height: var(--tap) !important;
+		max-width: min(100%, 20rem);
+		font-size: 1rem !important;
+	}
 	.sp-body {
 		display: flex;
 		flex-direction: column;

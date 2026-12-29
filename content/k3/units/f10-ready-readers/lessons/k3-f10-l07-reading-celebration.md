@@ -82,7 +82,7 @@ Lay out all your child's mini-books from the 'Short a' unit to this unit like a 
 
 ## Day 2: Practice
 
-Day 2 is the celebration. Your child hands the guest the ticket, sits in the reading chair (a paper crown is a nice touch), and introduces and reads each chosen book. The guest asks one question about each book; they ask the guest which part they liked. Finish with a special snack. Do the app and the practice page on another day this week if you like. The app shows all eight books, one after another: your child reads the favorites and taps Next page through the rest, or you save some for later in the week.
+Day 2 is the celebration. Your child hands the guest the ticket, sits in the reading chair (a paper crown is a nice touch), and introduces and reads each chosen book. The guest asks one question about each book; they ask the guest which part they liked. Finish with a special snack. Do the app and the practice page on another day this week if you like. After the word warm-up, open “Choose a book” to go straight to a favorite. Choose another title to start it, or pick “Talk about my favorite” when your child is ready to share.
 
 ### Worksheet: I Am a Reader!
 

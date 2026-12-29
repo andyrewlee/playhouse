@@ -12,6 +12,7 @@
  *   screenPlayerPage({ onFinish })  // a player whose Session reports to onFinish (tests)
  *   ScreenPlayerPage                // the app's player
  */
+import { Select } from "@playhouse/uicontext/FormControls"
 import {
 	LEVEL_NAMES,
 	EQUATION_SIGNS,
@@ -188,7 +189,12 @@ type ScreenPlayerModel = typeof ScreenPlayerModel.Type
 export const ScreenPlayerMessage = UiSchema.TaggedEnum({
 	Task: { event: TaskEvents },
 	ClickedNext: {},
-	CheckedTime: { index: Schema.Finite, limit: Schema.NullOr(Schema.Literals(["lesson", "day"])) },
+	PickedBook: { index: Schema.Finite },
+	CheckedTime: {
+		index: Schema.Finite,
+		book: Schema.optional(Schema.Finite),
+		limit: Schema.NullOr(Schema.Literals(["lesson", "day"])),
+	},
 	ClickedHelp: {},
 	ClickedMark: { mark: Schema.Literals(["got-it", "not-yet"]) },
 	ClickedWhyDone: {},
@@ -217,6 +223,24 @@ type P = ScreenPlayerProps
 type M = ScreenPlayerModel
 
 const screenOf = (props: P, index: number) => props.screens[index] as Screen
+
+/** Only consecutive stories are a shelf. Never jump past a question between stories. */
+function bookChoices(props: P, index: number) {
+	const choices: { index: number; title: string }[] = []
+	if (screenOf(props, index)?.type !== "story") return choices
+	let first = index
+	while (first > 0 && screenOf(props, first - 1).type === "story") first--
+	let i = first
+	for (; i < props.screens.length; i++) {
+		const book = screenOf(props, i)
+		if (book.type !== "story") break
+		choices.push({ index: i, title: book.say || `Book ${i - first + 1}` })
+	}
+	if (choices.length < 2) return []
+	if (screenOf(props, i)?.type === "say-aloud")
+		choices.push({ index: i, title: "Talk about my favorite" })
+	return choices
+}
 
 const STOP_LINES = {
 	day: "That's all the screen time for today. Let's play away from the screen!",
@@ -828,6 +852,21 @@ export const ScreenPlayerNoDeps = Html.component({
 		ClickedWhyDone: ($) => $.evolve({ why: null }),
 		ClickedReplay: ($) => $.run(say($.props, $.model, lineOf($.props, $.model))),
 		ClickedSound: ($, { id }) => $.run(PlayClip.make({ id })),
+		PickedBook: ($, { index }) => {
+			const { props, model } = $
+			if (
+				model.waiting ||
+				index === model.index ||
+				!bookChoices(props, model.index).some((b) => b.index === index)
+			)
+				return model
+			return $.evolve({ waiting: true }).run(
+				UnlockAudio.make(),
+				CheckTime.make({ level: props.level, usedAtStart: props.usedAtStart }).pipe(
+					Command.map((limit) => Msg.CheckedTime({ index: model.index, book: index, limit })),
+				),
+			)
+		},
 		ClickedNext: ($) => {
 			const { props, model } = $
 			const screen = screenOf(props, model.index)
@@ -858,10 +897,11 @@ export const ScreenPlayerNoDeps = Html.component({
 				),
 			)
 		},
-		CheckedTime: ($, { index, limit }) => {
+		CheckedTime: ($, { index, book, limit }) => {
+			const destination = book ?? index + 1
 			const { props, model } = $
 			if (index !== model.index || !model.waiting) return model
-			if (limit && screenOf(props, index + 1)?.type !== "done") {
+			if (limit && screenOf(props, destination)?.type !== "done") {
 				const stopped = { ...model, waiting: false, stopped: limit, caption: "" }
 				return $.set(stopped).run(
 					SayLine.make({ text: STOP_LINES[limit], rate: props.rate }),
@@ -871,7 +911,8 @@ export const ScreenPlayerNoDeps = Html.component({
 			}
 			const next: M = {
 				...model,
-				index: index + 1,
+				index: destination,
+				completed: Math.max(model.completed, destination),
 				page: 0,
 				hint: 0,
 				maxHint: 0,
@@ -883,7 +924,11 @@ export const ScreenPlayerNoDeps = Html.component({
 				caption: "",
 			}
 			const done = screenOf(props, next.index)?.type === "done"
-			return $.set(next).run(...arrive(props, next), done ? focusHead : focusSay)
+			return $.set(next).run(
+				...(book !== undefined ? reach(props, next) : []),
+				...arrive(props, next),
+				done ? focusHead : focusSay,
+			)
 		},
 		ClickedStartOver: ($) => {
 			const { props, model } = $
@@ -1001,6 +1046,7 @@ export const ScreenPlayerNoDeps = Html.component({
 		// screen, so the microphone goes off the moment the screen ends.
 		const voiceMeter =
 			props.voiceMeter && !props.handedToChild && !warmup && isBlendPractice(screen)
+		const books = bookChoices(props, model.index)
 		const storyPage = screen.type === "story" ? screen.pages[model.page] : undefined
 		const total = props.screens.length - 1
 		const cues = new Map(props.cues)
@@ -1076,6 +1122,25 @@ export const ScreenPlayerNoDeps = Html.component({
 						.class("adult-strip")
 						.attrs({ "data-adult": "", "data-testid": "sounds-card" })
 						.children(`For grown-ups: ${soundCard}`),
+				books.length > 0 &&
+					h.label
+						.key("books")
+						.class("sp-books")
+						.children(
+							"Choose a book",
+							Select(h)
+								.attrs({ "aria-label": "Choose a book" })
+								.value(String(model.index))
+								.on("change", ({ value }) => Msg.PickedBook({ index: Number(value) }))
+								.children(
+									books.map((book) =>
+										h.option
+											.key(String(book.index))
+											.attrs({ value: String(book.index) })
+											.children(book.title),
+									),
+								),
+						),
 				h.p
 					.key("say")
 					.ref(SayRef)

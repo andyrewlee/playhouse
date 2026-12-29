@@ -137,6 +137,35 @@ describe("Lesson player update (Story)", () => {
 			}),
 		))
 
+	test("a child can pick a favorite book and go to the discussion without skipping a question", () =>
+		run(
+			Effect.gen(function* () {
+				const story = (title: string): Screen => ({
+					type: "story",
+					say: title,
+					pages: [{ say: title }],
+				})
+				const screens = [story("One"), story("Two"), story("Three"), ...SCREENS.slice(1)]
+				const s = yield* Story.make(ScreenPlayerNoDeps, { ...PROPS, name: "", screens })
+				s.resolve(said("One"), Component.noop)
+				s.send(Msg.PickedBook({ index: 4 }))
+				expect(s.model.waiting).toBe(false)
+				for (const [index, title] of [
+					[2, "Three"],
+					[0, "One"],
+					[3, "Say cat."],
+				] as const) {
+					s.send(Msg.PickedBook({ index })).resolve(UnlockAudio.make(), Component.noop)
+					expect(s.model.waiting).toBe(true)
+					s.resolve(CheckTime, null).resolve(said(title), Component.noop)
+					focus(s)
+					expect(s.model).toMatchObject({ index, page: 0, waiting: false })
+				}
+				s.send(Msg.PickedBook({ index: 0 }))
+				expect(s.model.index).toBe(3)
+			}),
+		))
+
 	test("Next waits for the screen-time check, then the next screen opens and has the focus", () =>
 		run(
 			Effect.gen(function* () {
