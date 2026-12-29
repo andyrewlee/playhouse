@@ -7,6 +7,8 @@
  * ratio is". Links to files in the content folders, which the app does not serve, become a link to the lesson
  * or plain words.
  */
+import { itemNumber } from "../parent/checkDays"
+import { checkAnchor } from "../parent/checkPractice"
 import { courseLesson, courseUnit } from "./data"
 
 const LESSON = String.raw`(?:k[12]-u\d\d-[a-z]\d{1,2}|(?:k3|g\d)-[a-z]\d\d-l\d\d)`
@@ -19,6 +21,7 @@ const ID = new RegExp(
 	String.raw`(\s*\()?(?<![\w/#-])\`?(${LESSON}|${UNIT})(-check)?\`?(?![\w/]|-\w|\.\w)(\))?`,
 	"g",
 )
+const CHECK_ITEM = /(?<![\w/#-])`?((k2-u\d\d)-[cm]\d+)`?(?![\w/-]|\.\w)/g
 const CARD = /\s*\(`?k3-pr-[a-z0-9-]+`?\)|`?(?<![\w/-])k3-pr-([a-z0-9-]+)`?(?![\w/]|\.\w)/g
 /** "g7-h02-l03 and l04" names the second one only by its number. */
 const SHORT = /\b((?:k3|g\d)-[a-z]\d\d|k[12]-u\d\d)-(l\d\d)((?:(?:,| and|, and) l\d\d)+)/g
@@ -95,6 +98,15 @@ export function named(text: string): string {
 	}
 	out += files.slice(last)
 	return out
+		.replace(CHECK_ITEM, (whole, id: string, unitId: string) => {
+			const unit = courseUnit(unitId)
+			const number = itemNumber(id)
+			if (!unit || !number) return whole
+			const item = unit.checks.find((i) => i.id === id)
+			return item
+				? `[${number}](#/check/${unit.level}/${unit.number}?at=${checkAnchor(item)})`
+				: number
+		})
 		.replace(CARD, (_, id: string | undefined) => (id ? cardName(id) : ""))
 		.replace(GAME, "")
 }

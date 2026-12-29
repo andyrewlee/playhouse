@@ -15,6 +15,9 @@ export interface CheckDay {
 
 /** An item's number in the guide: "17" for g3-ready-17, "2.12" for k3-ready-2-12, "4.M2" for k3-ready-4-m2. */
 export const itemNumber = (id: string): string | undefined => {
+	// Pre-K 4 alternates subject areas, so an item's number differs from its position.
+	const preschool = /^k2-u[0-9]{2}-([cm])([0-9]+)$/.exec(id)
+	if (preschool) return (preschool[1] === "m" ? "M" : "") + Number(preschool[2])
 	const tail = /-ready-(.+)$/.exec(id)?.[1]
 	if (!tail) return undefined
 	return tail.includes("-") ? tail.replace("-", ".").toUpperCase() : String(Number(tail))

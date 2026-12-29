@@ -1,10 +1,27 @@
 import { describe, expect, test } from "bun:test"
-import { courseLesson } from "./data"
+import { courseLesson, courseUnit } from "./data"
 import { named } from "./names"
 
 const title = (id: string) => courseLesson(id)!.title
 
 describe("course prose names lessons, not ids", () => {
+	test("Pre-K 4 check references open the named question even when the items are out of order", async () => {
+		const unit = courseUnit("k2-u05")!
+		const original = unit.checks
+		const level = await import("../../../../packages/content/generated/app/level-k2.json")
+		try {
+			unit.checks = level.units["k2-u05"].checks as typeof original
+			const linked =
+				"Record items **[11](#/check/k2/5?at=question-k2-u05-c11)** and [12](#/check/k2/5?at=question-k2-u05-c12)."
+			expect(named("Record items **k2-u05-c11** and k2-u05-c12.")).toBe(linked)
+			expect(named(linked)).toBe(linked)
+			expect(named("k2-u05-m1")).toBe("[M1](#/check/k2/5?at=question-k2-u05-m1)")
+			unit.checks = []
+			expect(named("Record item k2-u05-c11.")).toBe("Record item 11.")
+		} finally {
+			unit.checks = original
+		}
+	})
 	test("an id becomes a link with the lesson's name", () => {
 		expect(named("Revisit g3-m01-l01. Play Cup Shop.")).toBe(
 			`Revisit [${title("g3-m01-l01")}](#/lesson/g3-m01-l01). Play Cup Shop.`,
