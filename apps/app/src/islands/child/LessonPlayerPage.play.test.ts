@@ -113,7 +113,7 @@ describe("Lesson player on TestHost (HtmlPlay)", () => {
 			Effect.gen(function* () {
 				const play = yield* HtmlPlay.make(Page, props)
 				yield* play.expect(Locator.text("Quick check")).toExist()
-				yield* play.expect(button("Back to lessons (press and hold)")).toExist()
+				yield* play.expect(button("Back to practice games (press and hold)")).toExist()
 				yield* play.expect(button("Say it again")).toExist()
 				for (let i = 0; i < rounds.length; i++) {
 					const r = rounds[i]!
@@ -182,7 +182,7 @@ describe("Lesson player on TestHost (HtmlPlay)", () => {
 				yield* play.click(button("Play again"))
 				yield* play.expect(Locator.text(playerRounds(props, props.seed + 1)[0]!.prompt)).toExist()
 				// Held, the back button stops speech and leaves.
-				yield* play.fire(button("Back to lessons (press and hold)"), "pointerdown")
+				yield* play.fire(button("Back to practice games (press and hold)"), "pointerdown")
 				yield* TestClock.adjust(HOLD_MS)
 				expect(voice.cues.at(-1)).toBe("stop")
 				expect(play.root.emitted).toEqual([LessonPlayerEvents.RequestedPage({ path: "practice" })])

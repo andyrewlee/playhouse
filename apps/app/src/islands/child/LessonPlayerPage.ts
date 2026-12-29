@@ -37,6 +37,7 @@ import type { Round } from "../../engine/types"
 import { MarkDone, RecordLessonCheck } from "../atoms"
 import { NotFoundView } from "../course/NotFoundPage"
 import { Art, countInGroup } from "../shared/Art"
+import { backLabel } from "../shared/backLabel"
 import { HoldButton } from "../shared/HoldButton"
 import { sx } from "../sx"
 import { kidFocus } from "./Kid"
@@ -702,7 +703,7 @@ function Round(
 		sx(h.div, undefined, s.top).children(
 			// Press and hold, so a child's stray tap doesn't leave the game.
 			HoldButton(h, {
-				label: "Back to lessons",
+				label: backLabel(props.back),
 				look: "btn btn-icon player-back kid-hold",
 				text: "←",
 				onHold: LessonPlayerMessage.HeldBack(),

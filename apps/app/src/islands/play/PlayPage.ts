@@ -55,6 +55,7 @@ import {
 } from "../child/LessonPlayerPage"
 import { kidFocus } from "../child/Kid"
 import { Art } from "../shared/Art"
+import { backLabel } from "../shared/backLabel"
 import { HoldButton } from "../shared/HoldButton"
 import { PictureArt } from "../shared/Pic"
 import { sx } from "../sx"
@@ -715,7 +716,7 @@ function Ready(
 				.class("btn btn-soft")
 				.attr("type", "button")
 				.on("click", PlayMessage.ClickedLeave())
-				.children("Back"),
+				.children(backLabel(props.back)),
 			h.button
 				.class("btn btn-soft")
 				.attrs({ type: "button", role: "switch", "aria-checked": seated ? "true" : "false" })
@@ -856,7 +857,7 @@ function Game(
 	return sx(h.div, "play", s.page).children(
 		sx(h.div, undefined, s.top).children(
 			HoldButton(h, {
-				label: "Leave the game",
+				label: backLabel(props.back),
 				look: "btn btn-icon player-back kid-hold",
 				text: "←",
 				onHold: PlayMessage.ClickedLeave(),

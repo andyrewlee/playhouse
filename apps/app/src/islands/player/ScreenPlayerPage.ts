@@ -34,6 +34,7 @@ import { limitReached } from "../../engine/screentime"
 import { withoutSoundTokens } from "../../engine/sounds"
 import type { LevelSource } from "../../engine/voicelevel"
 import { isBlendPractice } from "../../engine/voicemeter"
+import { backLabel } from "../shared/backLabel"
 import { HoldButton } from "../shared/HoldButton"
 import { CuedText, CuedTile, CuedWord } from "../shared/Cued"
 import { digits, Pic, PictureArt, TokenArt, visualLabel } from "../shared/Pic"
@@ -156,14 +157,6 @@ export const ScreenPlayerProps = Schema.Struct({
 	finished: Schema.optional(Schema.String),
 })
 export type ScreenPlayerProps = typeof ScreenPlayerProps.Type
-
-function backLabel(path: string) {
-	if (path === "child") return "Back to my activities"
-	if (path === "free") return "Back to free play"
-	if (path.startsWith("unit/")) return "Back to the unit"
-	if (path.startsWith("lesson/")) return "Back to the lesson page"
-	return path === "" ? "Back to Today" : "Back"
-}
 
 const HintSchema = Schema.Literals([0, 1, 2, 3])
 
