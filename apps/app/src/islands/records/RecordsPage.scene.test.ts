@@ -13,6 +13,54 @@ const run = <A>(effect: Effect.Effect<A, never, Scope.Scope>) =>
 	Effect.runPromise(Effect.scoped(effect))
 
 describe("School records", () => {
+	test("choosing a report start month regroups entries without changing dates", () =>
+		run(
+			Effect.gen(function* () {
+				const s = yield* HtmlScene.make(RecordsPageNoDeps, { today: "2028-03-10" })
+				s.shared(Settings, DEFAULT_SETTINGS)
+					.shared(Attempts, [])
+					.shared(ProgressNotes, emptyProgress())
+					.shared(Log, [
+						{
+							day: "2027-12-31",
+							key: "other:swim",
+							title: "Swimming",
+							minutes: 30,
+							subject: "other",
+						},
+						{
+							day: "2028-02-29",
+							key: "other:zoo",
+							title: "Zoo trip",
+							minutes: 45,
+							subject: "science",
+						},
+						{
+							day: "2028-03-01",
+							key: "other:piano",
+							title: "Piano lesson",
+							minutes: 60,
+							subject: "other",
+						},
+					])
+				const change = (month: string) =>
+					s.change(HtmlLocator.role("combobox", { name: "Report starts in" }), month)
+				const text = () => Locator.textOf(s.root)
+				expect(text()).toContain("Swimming")
+				change("1")
+				expect(text()).toContain("School year 2028. January through December.")
+				expect(text()).not.toContain("Swimming")
+				expect(text()).toContain("Zoo trip")
+				change("3")
+				expect(text()).toContain("March through February")
+				expect(text()).not.toContain("Zoo trip")
+				expect(text()).toContain("Piano lesson")
+				s.change(HtmlLocator.role("combobox", { name: "School year" }), "2027-03-01")
+				expect(text()).toContain("Swimming")
+				expect(text()).toContain("Zoo trip")
+				expect(text()).not.toContain("Piano lesson")
+			}),
+		))
 	test("an earlier school year can be opened, with what was taught then", () =>
 		run(
 			Effect.gen(function* () {

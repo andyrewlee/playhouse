@@ -1418,11 +1418,18 @@ export function hoursOf(
 	return { days: days.size, minutes, bySubject }
 }
 
-/** The school year a day falls in, July to June: "2026-07-01" to "2027-06-30". */
-export function schoolYearOf(day: string): { from: string; to: string; name: string } {
+/** Report dates only. Lesson progress continues across the boundary. Months run from 1 to 12. */
+export function schoolYearOf(
+	day: string,
+	firstMonth = 7,
+): { from: string; to: string; name: string } {
+	const month = Number.isInteger(firstMonth) && firstMonth >= 1 && firstMonth <= 12 ? firstMonth : 7
 	const [y, m] = day.split("-").map(Number) as [number, number]
-	const start = m >= 7 ? y : y - 1
-	return { from: `${start}-07-01`, to: `${start + 1}-06-30`, name: `${start} to ${start + 1}` }
+	const start = m >= month ? y : y - 1
+	const from = String(start) + "-" + String(month).padStart(2, "0") + "-01"
+	// Day zero is the last day of the previous month, including February 29 in leap years.
+	const to = new Date(Date.UTC(start + 1, month - 1, 0)).toISOString().slice(0, 10)
+	return { from, to, name: month === 1 ? String(start) : start + " to " + (start + 1) }
 }
 
 const READY_PARTS: Readonly<Record<string, string>> = {

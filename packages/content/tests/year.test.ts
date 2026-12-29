@@ -401,6 +401,24 @@ describe("where to go next in a track", () => {
 })
 
 describe("the record", () => {
+	test("report years cover all twelve starts, including calendar years and leap days", () => {
+		expect(schoolYearOf("2028-12-31", 1)).toEqual({
+			from: "2028-01-01",
+			to: "2028-12-31",
+			name: "2028",
+		})
+		expect(schoolYearOf("2028-02-29", 3)).toEqual({
+			from: "2027-03-01",
+			to: "2028-02-29",
+			name: "2027 to 2028",
+		})
+		for (let month = 1; month <= 12; month++) {
+			const first = "2028-" + String(month).padStart(2, "0") + "-01"
+			const before = new Date(Date.UTC(2028, month - 1, 0)).toISOString().slice(0, 10)
+			expect(schoolYearOf(first, month).from).toBe(first)
+			expect(schoolYearOf(before, month).to).toBe(before)
+		}
+	})
 	test("counts days and minutes by subject", () => {
 		const strand = (id: string) =>
 			level("g3")

@@ -40,9 +40,25 @@ import { Attempts, Log, ProgressNotes, Settings, ToggleLog } from "../atoms"
 import { sx } from "../sx"
 import { checkRows, checkDates } from "./checks"
 
+const months = [
+	"January",
+	"February",
+	"March",
+	"April",
+	"May",
+	"June",
+	"July",
+	"August",
+	"September",
+	"October",
+	"November",
+	"December",
+] as const
+
 const Draft = Schema.Struct({
 	/** A day in the school year on show, when it isn't this one. */
 	yearOf: Schema.NullOr(Schema.String),
+	firstMonth: Schema.Finite,
 	title: Schema.String,
 	subject: Schema.Literals(SUBJECT_IDS),
 	minutes: Schema.String,
@@ -62,6 +78,7 @@ const Draft = Schema.Struct({
 })
 
 export const RecordsPageMessage = UiSchema.TaggedEnum({
+	PickedMonth: { month: Schema.Finite },
 	PickedYear: { from: Schema.String },
 	ChangedTitle: { value: Schema.String },
 	PickedSubject: { value: Schema.Literals(SUBJECT_IDS) },
@@ -117,6 +134,7 @@ export const RecordsPageNoDeps = Html.component({
 }).make({
 	init: ($) => ({
 		yearOf: null,
+		firstMonth: 7,
 		title: "",
 		subject: "other" as const,
 		minutes: "60",
@@ -125,6 +143,7 @@ export const RecordsPageNoDeps = Html.component({
 		removed: null,
 	}),
 	update: {
+		PickedMonth: ($, { month }) => $.evolve({ firstMonth: month }),
 		PickedYear: ($, { from }) => $.evolve({ yearOf: from }),
 		ChangedTitle: ($, { value }) => $.evolve({ title: value, problem: null }),
 		PickedSubject: ($, { value }) => $.evolve({ subject: value }),
@@ -169,13 +188,13 @@ export const RecordsPageNoDeps = Html.component({
 		const { settings, attempts, progress } = h.reads
 		const log = recorded(h.reads.log)
 		const name = settings.name.trim()
-		const year = schoolYearOf(model.yearOf ?? h.props.today)
+		const year = schoolYearOf(model.yearOf ?? h.props.today, model.firstMonth)
 		// Every school year with something in it, and this one: the record of the whole journey.
 		const years = [
 			...new Map(
 				[h.props.today, year.from, ...log.map((e) => e.day), ...checkDates(progress.entries)].map(
 					(day) => {
-						const y = schoolYearOf(day)
+						const y = schoolYearOf(day, model.firstMonth)
 						return [y.from, y] as const
 					},
 				),
@@ -212,16 +231,39 @@ export const RecordsPageNoDeps = Html.component({
 		)
 		const levels = grades.map((id) => LEVEL_NAMES[id])
 		const onlyPreK = grades.length > 0 && grades.every((id) => id === "k1" || id === "k2")
+		const reportTitle = `${name ? `${name}, ` : ""}${inWords(levels) || (mine.length ? "Home study" : LEVEL_NAMES[settings.current.level])}. School year ${year.name}. ${months[model.firstMonth - 1]} through ${months[(model.firstMonth + 10) % 12]}.`
 		const when = (day: string) =>
-			new Date(`${day}T12:00:00`).toLocaleDateString(undefined, { month: "short", day: "numeric" })
+			new Date(`${day}T12:00:00`).toLocaleDateString(undefined, {
+				month: "short",
+				day: "numeric",
+				year: "numeric",
+			})
 		return sx(h.div, undefined, ps.page).children(
 			PageHeader(h, {
 				title: "School records",
-				description: `${name ? `${name}, ` : ""}${inWords(levels) || (mine.length ? "Home study" : LEVEL_NAMES[settings.current.level])}. School year ${year.name}.`,
+				description: reportTitle,
 				actions: Button(h, { tone: "neutral", emphasis: "soft", style: styles.noPrint })
 					.on("click", RecordsPageMessage.ClickedPrint())
 					.children("Print or save as PDF"),
 			}),
+			sx(h.div, undefined, styles.year, styles.noPrint)
+				.key("report-month")
+				.children(
+					FormField(h, { id: "record-start", label: "Report starts in" }, (attrs) =>
+						Select(h)
+							.attrs(attrs)
+							.value(String(model.firstMonth))
+							.on("change", ({ value }) => RecordsPageMessage.PickedMonth({ month: Number(value) }))
+							.children(
+								months.map((name, i) =>
+									h.option
+										.key(name)
+										.attr("value", String(i + 1))
+										.children(name),
+								),
+							),
+					),
+				),
 			years.length > 1
 				? sx(h.div, undefined, styles.year, styles.noPrint)
 						.key("year")
@@ -259,7 +301,7 @@ export const RecordsPageNoDeps = Html.component({
 					.children(sx(h.b, undefined, styles.number).children(duration(hours.minutes))),
 			),
 			sx(h.p, undefined, ps.small, ps.muted, styles.noPrint).children(
-				"Ticking things on Today, or on a lesson's page, fills this in. 180 days is what many public schools do. Your state's rule may be different, or it may have none: ",
+				"Mark lessons done to add them here. The starting month applies only to this report. Your saved dates and progress stay the same. The 180 days shown are a guide. Check local requirements. See ",
 				h.a.attr("href", "#/help?at=help-law").children("how to find your state's rules"),
 				". Is your child joining a school? ",
 				h.a.attr("href", "#/help?at=help-school").children("What to print and bring"),
@@ -413,6 +455,7 @@ export const RecordsPageNoDeps = Html.component({
 				model.problem !== null && Callout(h, { tone: "warning" }, model.problem),
 			),
 			sx(h.h2, undefined, ps.sectionTitle, styles.newPage).children("Day by day"),
+			sx(h.p, undefined, styles.onlyPrint).children(reportTitle),
 			model.removed !== null &&
 				sx(h.div, undefined, styles.noPrint)
 					.key("removed")
