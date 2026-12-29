@@ -784,6 +784,76 @@ describe("screens the lesson writers asked for", () => {
 		expect(eq().textContent).toBe("4 \u00d7 2 = 8")
 	})
 
+	test("array controls reflect touch and change the shaded rows and columns", async () => {
+		const lesson = structuredClone(lessonOf("k3"))
+		lesson.interactive!.screens = [
+			{ type: "model", say: "Shade 3 rows of 4.", model: { kind: "array", rows: 3, columns: 4 } },
+			lesson.interactive!.screens.at(-1)!,
+		]
+		await mount(lesson, { stepMs: 0 })
+		await tap("2 by 5")
+		for (const [name, before, after] of [
+			["Rows", "2", "3"],
+			["Columns", "5", "4"],
+		] as const) {
+			const field = host.querySelector<HTMLSelectElement>(`select[aria-label="${name}"]`)!
+			expect(field.value).toBe(before)
+			await act(async () => {
+				field.value = after
+				field.dispatchEvent(new Event("change", { bubbles: true }))
+				await sleep(5)
+			})
+		}
+		expect(host.querySelectorAll(".sp-model-spot[aria-pressed=true]").length).toBe(12)
+		await tap("I'm done")
+		expect(buttons("Next").length).toBe(1)
+	})
+	test("coordinate controls plot and remove points on the same grid as touch", async () => {
+		const lesson = structuredClone(lessonOf("k3"))
+		lesson.interactive!.screens = [
+			{
+				type: "model",
+				say: "Plot the two points.",
+				model: {
+					kind: "coordinate-plane",
+					min: -8,
+					max: 8,
+					points: [
+						{ x: -2, y: 3 },
+						{ x: 0, y: 0 },
+					],
+				},
+			},
+			lesson.interactive!.screens.at(-1)!,
+		]
+		await mount(lesson, { stepMs: 0 })
+		const dots = host.querySelectorAll<HTMLButtonElement>(".sp-model-spot")
+		expect(dots.length).toBe(289)
+		expect([...dots].every((dot) => dot.tabIndex === -1)).toBe(true)
+		await tap("Plot point")
+		expect(text()).toContain("Plotted: (0, 0)")
+		await tap("Remove point")
+		expect(text()).toContain("No points yet")
+		await tap("(0, 0)")
+		expect(buttons("Remove point").length).toBe(1)
+		for (const [axis, choice] of [
+			["x", "-2"],
+			["y", "3"],
+		] as const)
+			await act(async () => {
+				const select = host.querySelector<HTMLSelectElement>(
+					`select[aria-label="${axis} coordinate"]`,
+				)!
+				select.value = choice
+				select.dispatchEvent(new Event("change", { bubbles: true }))
+				await sleep(5)
+			})
+		await tap("Plot point")
+		expect(text()).toContain("Plotted: (0, 0), (-2, 3)")
+		await tap("I'm done")
+		expect(host.querySelector(".sp-axes")).toBeNull()
+		expect(buttons("Next").length).toBe(1)
+	})
 	test("math tools: set by touch or by buttons, a wrong one is named, and the last hint sets it", async () => {
 		const lesson = structuredClone(lessonOf("k3"))
 		const end = lesson.interactive!.screens.at(-1)!
