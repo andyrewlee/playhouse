@@ -41,8 +41,8 @@
   "checks": [
     {
       "id": "k1-u08-l4-check",
-      "prompt": "On a review day, give your child paper and a crayon. Say: \"Make your name marks. Then tell me the letters on your name card.\"",
-      "lookFor": "your child makes marks on their own and calls them their name, then names their first letter and at least one more on the card.",
+      "prompt": "Keep the name card hidden. Offer paper and a crayon. Say: Sign your picture your way. Then ask, What does it say? Show the card. Say: What is the first letter? If the name has more letters, ask for one more.",
+      "lookFor": "your child makes marks and shows they mean their name by speaking or pointing to themselves. They name the first letter and one more if present. Repeats count.",
       "ifNotYet": "Not yet looks like: your child won't make marks for their name, or neither names nor finds a letter on the card. Pointing to the letters as you name them is a little help. Not yet, offer name marks on every drawing for a week and name the card letters with tiles; got it, check again a week later.",
       "standards": ["RF.K.1.d", "L.K.1.a"]
     }

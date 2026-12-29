@@ -82,8 +82,8 @@
     },
     {
       "id": "k1-u07-check-k1-u07-m5",
-      "prompt": "You need: 4 safe snack pieces your child has eaten before (or 4 apple counters) in a bowl; 2 plates; a teddy as the friend. One try: 1 share of 4 (or 6 if 4 is easy). Game: Snack for two. 1. Say: \"Teddy is hungry too. Can you share so it's fair?\" Show the first two: \"One for you, one for Teddy.\" 2. Let your child finish, one at a time. 3. Say: \"Is it fair? Do you both have the same?\" (Yes, 2 and 2.) Your child can count or line them up. 4. Say: \"You gave one to each plate. Now it's fair!\"",
-      "lookFor": "On their own: deals one at a time to each plate until all are shared, and says or shows that both plates have the same (counting or lining up to check is great). A little help: fair after you say \"one for you, one for Teddy\" once more partway through.",
+      "prompt": "You need: 4 safe snack pieces your child has eaten before (or 4 apple counters) in a bowl; 2 plates; a teddy as the friend. One try: 1 share of 4 (or 6 if 4 is easy). Game: Snack for two. 1. Say: \"Teddy is hungry too. Can you share so it's fair?\" 2. Wait while your child shares all the pieces. Save the demonstration for a second try. 3. Say: \"Is it fair? Do you both have the same?\" (Look for 2 and 2, or 3 and 3 if you started with 6.) Your child can count or line them up. 4. Say: \"You gave one to each plate. Now it's fair!\"",
+      "lookFor": "On their own: deals one at a time to each plate until all are shared, and says or shows that both plates have the same (counting or lining up to check is great). A little help: fair after you demonstrate the first pair or say \"one for you, one for Teddy.\"",
       "ifNotYet": "Not yet looks like: puts most on one plate, or grabs handfuls, even with the chant. Secure: let your child share snacks at the table. Not yet twice: share 2, then 4, saying the chant together.",
       "milestone": "Shares 4 or 6 snacks between two plates one at a time and checks that both have the same.",
       "skills": ["oa-fair-share", "cc-compare-groups"],

@@ -34,9 +34,9 @@
   "checks": [
     {
       "id": "k1-u07-m4-check",
-      "prompt": "Run it during play on a review day. Line up 5 small toys. Say: \"Can you count these for me? Touch each one.\" Then: \"How many?\" Another time, ask your child to count out loud to 10.",
-      "lookFor": "on their own, they touch each of the 5 once, say the words in order and answer \"five\" without recounting. Or they say 1 to 10 in order, with at most one slip they fix themselves.",
-      "ifNotYet": "Not yet looks like: your child skips, double-touches, recounts to answer, or loses the order after 5. Play \"pick up and plant\" with rows of 3 to 5 and sing to 10 for a week. Score each skill on its own. Counting 7 to 10 objects is not scored. Keep both in review at 1, 3, 7 and 14 days.",
+      "prompt": "Say: Can you count out loud to 10? Wait. Line up five toys. Say: Count these. Touch each one. Then ask, How many? Record one result for both parts.",
+      "lookFor": "your child says 1 to 10 in order with at most one slip they fix themselves, then touches each toy once while counting to five. Note separately if they can say how many without recounting. A little help means they finish both after you start the count or guide the first touch.",
+      "ifNotYet": "Not yet looks like: your child skips or repeats a toy or loses the number order. Play \"pick up and plant\" with rows of 3 to 5 and sing to 10 for a week. Score both parts together. Note which part needs practice. Counting 7 to 10 objects is not scored. Keep both in review at 1, 3, 7 and 14 days.",
       "standards": ["K.CC.A.1", "K.CC.B.5"]
     }
   ],

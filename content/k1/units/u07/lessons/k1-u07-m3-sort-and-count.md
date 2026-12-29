@@ -10,9 +10,9 @@
 
 ## Why this matters
 
-{{child_name}} has sorted by color, counted lines of 5 and spotted "more" when groups were very different. Today they do all three in a row: sort, count, compare. This is their first taste of working with data. It builds toward the Common Core Kindergarten standard to sort objects into groups, count how many are in each, and sort the groups by count (K.MD.B.3). In Pre-K 4 they re-sort a new way and make picture graphs; in Kindergarten they compare counts up to 10.
+{{child_name}} has sorted by color, counted a row of five and spotted which group has more. Now put those skills together. Start with very different amounts like five cups and two spoons. If your child is unsure, pair each spoon with a cup. Which things are left over? Count each group to check.
 
-Sorting by one feature, then counting the groups, is the research path to K.MD.B.3. Comparing grows in steps: first seeing "more" when groups look very different, then matching one to one, then counting to compare. That is why today's groups are lopsided: your child can see "more" and also count it. Counting real things they can see and touch, then saying the total, is the kind of number talk most linked to knowing what numbers mean.
+In Pre-K 4 your child sorts the same objects another way and makes picture graphs. In Kindergarten they group objects, count each group and sort the groups by size (K.MD.B.3).
 
 ## Materials
 

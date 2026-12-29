@@ -36,8 +36,8 @@
   "checks": [
     {
       "id": "k1-u07-l2-check",
-      "prompt": "Run it during play on a review day. Give your child a box and one card at a time: their first initial, then another Pre-K 3 letter. Say: \"Can you find this letter on the box?\"",
-      "lookFor": "your child finds both letters on their own, without your finger leading.",
+      "prompt": "Find large capitals on a box or book. Check that it shows your child’s initial and a different familiar letter. If either is missing, make a pretend shop sign with both letters and two others. Show one matching card at a time. Say: Can you find this letter?",
+      "lookFor": "your child finds both letters without you pointing to the right place.",
       "ifNotYet": "Not yet looks like: your child points at random or needs you to show them. Hunt only their first initial, card beside the print, for a week. Keep the letters in review on the schedule (1, 3, 7, then 14 days).",
       "standards": ["RF.K.1.b", "RF.K.1.d"]
     }

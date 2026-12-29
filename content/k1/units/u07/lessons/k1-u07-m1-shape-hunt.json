@@ -36,9 +36,9 @@
   "checks": [
     {
       "id": "k1-u07-m1-check",
-      "prompt": "Run it during play on a review day. Lay out 4 cards in their usual position: a big triangle, a small triangle, a square and a circle. Say: \"Can you give me all the triangles?\" Another day, ask for the circles or the squares.",
-      "lookFor": "your child gives both triangles, big and small, on their own, and leaves the others.",
-      "ifNotYet": "Not yet looks like: your child gives only the big one, or adds the square. Hunt only triangles for a week, counting corners together. Turned shapes are shown and talked about, not scored at Pre-K 3. Keep the skill in review at 1, 3, 7 and 14 days.",
+      "prompt": "Lay out four upright cards in mixed order. Use a big triangle, a small triangle, a square and a circle. Say: Can you give me all the triangles? On another day, try two sizes of square with a circle and a triangle. Ask for all the squares.",
+      "lookFor": "your child gives both sizes of the requested shape and leaves the other two. Record each set separately.",
+      "ifNotYet": "Not yet looks like: your child gives only one size or adds a different shape. Hunt only triangles for a week, counting corners together. Turned shapes are shown and talked about, not scored at Pre-K 3. Keep the skill in review at 1, 3, 7 and 14 days.",
       "standards": ["K.G.A.1", "K.G.A.2"]
     }
   ],

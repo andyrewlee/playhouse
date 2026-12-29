@@ -10,9 +10,9 @@
 
 ## Why this matters
 
-{{child_name}} already knows circles, squares and triangles when they sit the usual way. Today they see that a shape keeps its name when it gets bigger, smaller or turns around, and that some look-alikes are not the shape at all. This builds toward the Common Core Kindergarten standards to name shapes whatever their size or turn (K.G.A.2) and to find shapes in the world around them (K.G.A.1). In Pre-K 4 they sort odd-looking triangles; in Kindergarten they count sides and corners.
+Show a small triangle beside a large one. Ask {{child_name}} to trace each edge. What changed? What stayed the same? Now turn one so a corner points down. Point out that it still has three straight sides. Try the game with a square, too.
 
-Three-year-olds usually know only the "picture book" version of each shape; turned and odd triangles and squares come at about age 4. Seeing many sizes and turns, plus non-examples, keeps your child from learning that only flat-bottom triangles count. So you show turned shapes today, but the check only scores shapes in their usual position. Learning shapes through guided play, with an adult asking questions, beat both free play and direct teaching, and spatial skills grow with practice.
+For this check, use familiar upright shapes. Explore turns together and save unusual triangles for more practice in Pre-K 4. This prepares your child to find shapes around the house (K.G.A.1) and name them at any size or angle (K.G.A.2) in Kindergarten.
 
 ## Materials
 
@@ -142,12 +142,10 @@ Be a learning robot. Show the robot three big triangles, all pointing up, and sa
 
 ## Check for understanding
 
-On a review day, set it up as a quick card game. Lay out 4 cards in their usual position: a big triangle, a small triangle, a square and a circle.
+Lay out four upright cards in mixed order. Use a big triangle, a small triangle, a square and a circle. **Say: Can you give me all the triangles?** On another day, try two sizes of square with a circle and a triangle. Ask for all the squares.
 
-**Say: "Can you give me all the triangles?"** Another day, ask for the circles or the squares.
-
-- **Got it:** your child gives both triangles, big and small, on their own, and leaves the others.
-- **Not yet:** your child gives only the big one, or adds the square. Hunt only triangles for a week, counting corners together.
+- **Got it:** your child gives both sizes of the requested shape and leaves the other two. Record each set separately.
+- **Not yet:** your child gives only one size or adds a different shape. Hunt only triangles for a week, counting corners together.
 - **Format:** the cards count as hands-on; the app counts as app; naming a round plate at dinner counts as everyday.
 - **Next:** turned shapes are shown and talked about, not scored at Pre-K 3. Keep the skill in review at 1, 3, 7 and 14 days.
 

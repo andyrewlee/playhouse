@@ -138,11 +138,9 @@ Be a garden robot. Put bee in the pot and offer tree or worm. The robot picks wo
 
 ## Check for understanding
 
-On a review day, slip it into play, never as a test. Use 4 new sets, with rhyme cards or just your voice (car, star and egg have no card, so say them): car with star or egg; moon with spoon or duck; frog with log or cup; king with ring or duck. Move the rhyming picture to either side.
+On a review day, say each set aloud. **Say: Car. Star or egg? Which rhymes with car?** Then try moon (duck or spoon), frog (cup or log) and king (ring or duck). If you use pictures, place them in the order you say them.
 
-**Say: "Moon. Spoon or duck? Which one rhymes with moon?"**
-
-- **Got it:** your child picks the rhyming picture in 3 of 4 sets on their own, on either side.
+- **Got it:** your child says or points to at least 3 of the 4 rhymes without help. Listen for star, spoon, log and ring.
 - **Not yet:** your child picks one side every time or guesses. Play one-pair thumbs up or down for a week, then try again.
 - **Format:** cards count as hands-on; the app screens count as app; a rhyme on a walk counts as everyday.
 - **Next:** keep the skill in review on the schedule (1, 3, 7, then 14 days).

@@ -10,9 +10,9 @@
 
 ## Why this matters
 
-Making marks that "say" your child's name is how name writing begins, and it is the Pre-K 3 goal; writing their name nearly right waits for Pre-K 4. It grows toward the Common Core Kindergarten standards on naming letters (RF.K.1.d) and on printing letters (L.K.1.a), which comes much later. Name writing and letter knowledge grow together in preschoolers, so the marks come first and the naming comes after, from their name card.
+A child who makes a mark and tells you it means their name is already using writing to communicate. Let them sign first. Then bring out their name card to explore the letters. Keep the two steps separate so they can invent their own signature.
 
-Children copy letters better once they can copy the basic shapes, and at Pre-K 3 those are still lines and circles, so we don't ask for letter forms. Early writing should be meaningful and playful. Children know their own name letters best, which makes naming them an easy win.
+In Pre-K 4 they try writing more of their name. In Kindergarten they name letters (RF.K.1.d) and practice printing them (L.K.1.a).
 
 ## Materials
 
@@ -53,14 +53,14 @@ No screen? Make air name marks together, then name your child's first letter on 
 
 ### 4. Play it (5-8 min, off screen)
 
-**Session A, first round (3 min).** Right after the screen, your child makes their name marks in the air and in the tray, then signs the unsigned drawing from the hook. Stop while they still want more. **Session B** plays the whole game.
+**Session A, first round (3 min).** Make name marks in the air and tray. Sign the drawing from the hook.
 
-**Session B.** Steps 1 and 2 are the lesson. Do step 3 if your child is still happy, and keep the page and the letter hunt for Friday.
+**Session B.** Start with steps 1 and 2. Add Tile Knock if your child wants more. Save the printable and letter hunt for Friday.
 
-1. **Air and tray:** **Say: "Make your name in the air. Big as you can!"** *Your child swoops their arm.* Then their finger makes their name marks in the tray. Shake to erase and try again if they like.
-2. **Crayon:** **Say: "Make marks that say your name, your way."** Stay quiet and keep your hands in your lap. Then **Say: "Read it to me."** *"That says me!"*, or a tap on their own chest. Describe what you see: **Say: "You made a tall line and a round one."** Write the date in the corner.
-3. **Tile Knock:** now turn the name card over and lay your child's name tiles face down in a row under it. Take turns: knock on any tile you choose, flip it, and name it. If the flipper names it, they slide it under its twin on the card; if not, name it together and turn it back over for a later knock. **Say: "Knock knock! Who's there?"** *"E!"* On your turns, name one wrong ("This is a... pizza!") so they can fix you.
-4. The game ends when the whole name is lined up under the card. Your child runs their finger along the tiles and says their name as loud as they like.
+1. **Air and tray.** **Say: "Make your name in the air. Big as you can!"** Try the same movements with a finger in the tray. Shake to erase.
+2. **Crayon.** **Say: "Make marks that say your name, your way."** Wait with your hands in your lap. **Say: "Read it to me."** Accept words or a tap on their chest. Describe their marks and date the page.
+3. **Tile Knock.** Show the name card. Put one face-down tile below each letter, including repeats. Take turns knocking on a tile. **Say: "Knock knock! Who’s there?"** Flip it and name it. Slide it under a matching letter. If stuck, say it together and turn it back over to try again.
+4. Once every letter has a tile, your child traces the row and says their name.
 5. Printable: name marks in the big box, then, on the second page, write their name in big, spread-out capitals in the box; they name each letter and put a crayon dot under it.
 6. End with real things: hunt for your child's first letter on something in the house and name it.
 
@@ -117,9 +117,9 @@ Your child makes their name marks on two sticky notes and sticks them on their t
 
 ## Check for understanding
 
-On a review day, give your child paper and a crayon. **Say: "Make your name marks. Then tell me the letters on your name card."**
+Keep the name card hidden. Offer paper and a crayon. **Say: Sign your picture your way.** Then ask, **What does it say?** Show the card. **Say: What is the first letter?** If the name has more letters, ask for one more.
 
-- **Got it:** your child makes marks on their own and calls them their name, then names their first letter and at least one more on the card.
+- **Got it:** your child makes marks and shows they mean their name by speaking or pointing to themselves. They name the first letter and one more if present. Repeats count.
 - **A little help:** they make marks after you make yours, or point to the letters as you name them.
 - **Not yet:** your child won't make marks for their name, or neither names nor finds a letter on the card.
 - **Format:** hands-on (the app counts as app, signing a drawing as everyday).

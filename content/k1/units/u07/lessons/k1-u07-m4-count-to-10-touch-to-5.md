@@ -10,9 +10,9 @@
 
 ## Why this matters
 
-{{child_name}} can say the counting words and touch-count small rows. This week they firm up two things: saying 1 to 10 in order every time, and touching each object once as they count up to 5 or 6. Counting 7 to 10 objects happens with your finger on theirs, so the bigger numbers start to mean "this many." This builds toward two Common Core Kindergarten standards: counting to 100 by ones (K.CC.A.1) and counting to answer "how many?" (K.CC.B.5). In Pre-K 4 they count 10 objects on their own, including scattered ones; in Kindergarten they count to 100.
+Listen to {{child_name}} count aloud, then watch their finger. A child can say the numbers in order while touching the same toy twice. If the words get ahead of their hands, have them move each toy to a new spot as they count.
 
-Typical 3-year-olds say the counting words to 10 and count small rows one to one; counting 5 objects and knowing the last number tells how many comes at about 4. Three-year-olds often skip or double-count even when they recite well, which is why touch-counting stays at 5 or 6. Your child should succeed most of the time; that is what makes practice work at this age. Counting real things they can see and saying the total is the number talk most linked to knowing what numbers mean.
+Practice saying 1 to 10 and touching five objects once each. Count larger groups together. In Pre-K 4 your child counts ten objects independently, even when scattered. In Kindergarten they work toward counting to 100 (K.CC.A.1) and counting objects to answer “how many?” (K.CC.B.5).
 
 ## Materials
 
@@ -142,14 +142,12 @@ Put 5 apples on the 5-mat. Be a counting robot: "Repeat: touch one apple, say th
 
 ## Check for understanding
 
-On a review day, ask in the middle of toy play. Line up 5 small toys.
+**Say: Can you count out loud to 10?** Wait. Line up five toys. **Say: Count these. Touch each one.** Then ask, **How many?** Record one result for both parts.
 
-**Say: "Can you count these for me? Touch each one."** Then: **"How many?"** Another time, ask your child to count out loud to 10.
-
-- **Got it:** on their own, they touch each of the 5 once, say the words in order and answer "five" without recounting. Or they say 1 to 10 in order, with at most one slip they fix themselves.
-- **Not yet:** your child skips, double-touches, recounts to answer, or loses the order after 5. Play "pick up and plant" with rows of 3 to 5 and sing to 10 for a week.
+- **Got it:** your child says 1 to 10 in order with at most one slip they fix themselves, then touches each toy once while counting to five. Note separately if they can say how many without recounting. A little help means they finish both after you start the count or guide the first touch.
+- **Not yet:** your child skips or repeats a toy or loses the number order. Play "pick up and plant" with rows of 3 to 5 and sing to 10 for a week.
 - **Format:** toys count as hands-on; the app counts as app; counting stairs or crackers counts as everyday.
-- **Next:** score each skill on its own. Counting 7 to 10 objects is not scored. Keep both in review at 1, 3, 7 and 14 days.
+- **Next:** score both parts together. Note which part needs practice. Counting 7 to 10 objects is not scored. Keep both in review at 1, 3, 7 and 14 days.
 
 Record each try as on their own, a little help, or not yet. A skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 

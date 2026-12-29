@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-Knowing letter names and hearing sounds in words are the two early skills that best predict later reading. Today your child's letters come out mixed up, so they pull each name from memory. In Pre-K 4 every letter gets its sound as a real skill, and by the end of Kindergarten they name all 26 capital and small letters, the Common Core standard for naming letters (RF.K.1.d).
+Mixing the cards lets your child recall the name of each letter without relying on alphabet order. Start with the letters in their name. When your child answers, say the letter, sound and keyword together, like "M, /mmm/, moon." Score just the name.
 
-Children learn their own name letters earliest, so those lead and give easy wins. Saying a letter's name and sound together helps children learn both, so you say "M, /mmm/, moon," but only the name is checked. Remembering helps young children learn when they mostly succeed, so we mix only practiced letters and keep two-card choices ready.
+Keep two choices ready for anyone who needs help. In Pre-K 4 your child practices letter sounds too. In Kindergarten they work toward naming all the capital and small letters (RF.K.1.d).
 
 ## Materials
 
@@ -24,7 +24,7 @@ Children learn their own name letters earliest, so those lead and give easy wins
 
 ## Before you start
 
-- Shuffle so no letter comes twice in a row. A name letter that is also M, S, A, T, P or I gets one card.
+- Start with up to three different letters from your child’s name, including the first. Fill the pile to six with unused letters from M, S, A, T, P, I. For Sam, use S, A, M, T, P, I. Shuffle.
 - Keywords: M moon, S sun, A apple, T tiger, P pig, I itch.
 - Hide your child's first name letter inside the float, sticking up a little so it peeks out.
 
@@ -56,7 +56,7 @@ No screen? Do the same with 2 cards on the table: **Say: "Which one is S?"**
 
 **Session B. Parade Stop.** Take turns: one drums, one marches.
 
-1. Tape 6 cards low on the wall down the hall like a parade route (4 if your child is tired): 3 name letters and 3 of M, S, A, T, P, I. Loose cards on the floor slide under marching feet. The float waits at the end.
+1. Tape the six cards low on the wall along the parade route. Use four for a shorter practice game. Loose cards on the floor slide under marching feet. The float waits at the end.
 2. The drummer bangs the pot while the marcher marches. When the drum stops, the marcher names the card beside them. **Say: "Stop! Who's next to you?"** *"A!"* **Say: "A, /a/, apple. Climb on the float!"** On their turns they may step to any card they like; the ones they pick first are their sure letters.
 3. On your turns, name one wrong with full confidence: **Say: "This is... banana!"** *Your child giggles: "No, it's P!"* **Say: "You fixed me. P, /p/, pig."**
 4. Missed one? Name it, your child echoes it, and it rests in your pocket until the next round.
@@ -118,7 +118,7 @@ After the parade, the float holds the letters your child named and your pocket h
 
 ## Check for understanding
 
-During a hall parade on a review day, hold up 6 mixed cards: 3 name letters, 3 of M, S, A, T, P, I. **Say: "Who's marching now?"**
+Start with the first letter of your child’s name and up to two other distinct name letters. Add unused letters from M, S, A, T, P, I until you have six. Shuffle. Show one at a time. **Say: "Who’s marching now?"**
 
 - **Got it:** your child names at least 5 of 6 with no choices.
 - **A little help:** your child finds the letters you call, or names them from two choices.

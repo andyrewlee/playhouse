@@ -139,11 +139,9 @@ Stand the two letter cards up as labels. Your child hunts the first box for both
 
 ## Check for understanding
 
-On a review day, make it part of a box hunt. Give your child a box and one card at a time: their first initial, then another Pre-K 3 letter.
+Find large capitals on a box or book. Check that it shows your child’s initial and a different familiar letter. If either is missing, make a pretend shop sign with both letters and two others. Show one matching card at a time. **Say: Can you find this letter?**
 
-**Say: "Can you find this letter on the box?"**
-
-- **Got it:** your child finds both letters on their own, without your finger leading.
+- **Got it:** your child finds both letters without you pointing to the right place.
 - **Not yet:** your child points at random or needs you to show them. Hunt only their first initial, card beside the print, for a week.
 - **Format:** a box hunt counts as hands-on; the app counts as app; spotting a letter on a sign while out counts as everyday.
 - **Next:** keep the letters in review on the schedule (1, 3, 7, then 14 days).

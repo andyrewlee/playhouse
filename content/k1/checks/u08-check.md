@@ -137,10 +137,10 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 1. **Say: "Artists sign their pictures. Can you put your name on yours, your way?"** Any marks are right.
 2. **Say: "Tell me what it says."** *They say their name.*
-3. Then show your child's name card. **Say: "Let's say the letters in your name."** They name them, pointing.
+3. Then show your child's name card. **Say: "Can you tell me the letters in your name?"** They name them, pointing.
 4. **Say: "You signed your picture, and you know the letters in your name!"**
 
-- **On their own:** makes marks and says they are their name, and names most of the letters on their name card. Any marks count: writing their name correctly is a Pre-K 4 goal (Scope and sequence in the level guide, "Not in Pre-K 3").
+- **On their own:** makes marks, shows they mean their name by speaking or pointing to themselves, and names more than half the letters on the card. For a one-letter name, naming that letter is enough. Any marks count: writing their name correctly is a Pre-K 4 goal (Scope and sequence in the level guide, "Not in Pre-K 3").
 - **A little help:** makes marks after you say "Any lines or circles you like", or names most letters after you start the first one, or points to each letter as you name it.
 - **Not yet:** doesn't want to make marks for their name, or names few letters on their card even with a start. Note which letters they knew.
 - **Formats:** App: say the letters in your name. Hands-on: Sign your work. Everyday: "writes" their name on a card or drawing on their own.

@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-{{child_name}} has answered who and where questions and acted stories out with toys. Today they tell you something that happened, in their own words, or show it with toys. This builds toward three Common Core Kindergarten standards: retelling familiar stories (RL.K.2), naming characters and major events (RL.K.3), and answering questions about a read-aloud (SL.K.2). At Pre-K 3 the goal is one or two key events or acting it out; telling 2 or 3 events in order comes in Pre-K 4.
+{{child_name}} has answered questions about who was there and where a story happened. Now let them show one or two events. Leave the pictures open or put the characters within reach. Moving a toy across a bridge can tell you as much as an answer in words.
 
-Reading together and getting your child talking grows vocabulary more than reading aloud alone, and the gain is biggest at ages 2 to 4. Pure recall questions fit better from age 4, so the pictures and toys do the remembering and they do the telling. Hearing the same story several times helped 3-year-olds keep new words, which is why this is the book of the week. The unit's "How does she feel?" pause is in this story too: understanding feelings at 3 to 4 predicts getting along with others later.
+Read the story again this week. Pause to ask how a character feels and give your child time to respond. In Pre-K 4 they try putting events in order. In Kindergarten they retell stories (RL.K.2), identify characters, settings and events (RL.K.3), and answer questions about what they hear (SL.K.2).
 
 ## Materials
 
