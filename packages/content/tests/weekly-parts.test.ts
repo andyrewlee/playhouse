@@ -48,10 +48,15 @@ describe.each(LEVELS)("%s", (level) => {
 
 	test("on four or five school days a week, the mix follows every lesson it asks about", () => {
 		const mix = read(MixSchema, "mix", level)!
-		for (const days of [4, 5]) {
+		// Starting on Friday leaves Thursday as the last teaching day.
+		for (const [days, start] of [
+			[4, "2026-09-07"],
+			[5, "2026-09-07"],
+			[5, "2027-06-25"],
+		] as const) {
 			const log: LogEntry[] = []
 			const finished = new Set(lastYear)
-			let today = "2026-09-07"
+			let today: string = start
 			let week = 0
 			for (let i = 0; i < 180 && week < mix.weeks.length; i++, today = nextSchoolDay(today)) {
 				if (days === 4 && i % 5 === 2) continue
@@ -62,12 +67,15 @@ describe.each(LEVELS)("%s", (level) => {
 					} else if (b.key === "mix:" + level) {
 						const early = mix.weeks[week++]!.problems.filter((p) => !finished.has(p.from))
 						expect(early).toEqual([])
-					} else continue
+					}
 					log.push({ day: today, key: b.key, minutes: 10 })
 				}
 			}
-			if (days === 5) expect(week).toBe(36)
-			else expect(week).toBeGreaterThanOrEqual(28)
+			if (days === 5) {
+				expect(week, start).toBe(36)
+				const next = planDay({ level, tracks: [math], today, log })
+				expect(next.blocks.some((b) => b.key === "mix:" + level)).toBe(false)
+			} else expect(week).toBeGreaterThanOrEqual(28)
 		}
 	}, 15000)
 

@@ -1209,7 +1209,13 @@ export function planDay(input: PlanInput): DayPlan {
 	const inGrade = !catching || !mathNow || levelOfId(mathNow.unitId) === level
 	const mixLevel = catching ? level : (input.math ?? level)
 	const mixDay =
-		inGrade && hasMix(mixLevel) && (weekday === 4 || (weekday <= 2 && missed(7, "mix")))
+		inGrade &&
+		hasMix(mixLevel) &&
+		(weekday === 4 ||
+			(weekday <= 2 && missed(7, "mix")) ||
+			// A Friday start ends on Thursday. Offer the final page on the last
+			// teaching day, still subject to the lesson prerequisites in mixTiming.
+			(days === YEAR_DAYS - 1 && pagesDone(log, mixKey(mixLevel), today) === YEAR_WEEKS - 1))
 	const mathPlan = selections.find((s) => s.track === math)
 	const mix =
 		mixDay && mathPlan
