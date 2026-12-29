@@ -39,8 +39,8 @@
   "checks": [
     {
       "id": "k2-u01-l02-check",
-      "prompt": "Lay out M, m, S, s mixed up. Say: \"Point to little s.\" \"What's this letter's name?\" (point to M) \"What sound does it make?\" Then hold up two pictures: \"Which one starts with sss? Sun or moon?\"",
-      "lookFor": "names all 4 cards, says /m/ and /s/ with a pure sound, and picks the right picture, on 2 different days.",
+      "prompt": "Shuffle M, m, S and s. Show each card. Say: \"What letter is this?\" Show m and s again, one at a time. Say: \"What sound does it make?\" Show sun and moon. Ask which starts with /s/. Swap the pictures on another day and repeat the game.",
+      "lookFor": "on both days, names all four cards, gives /m/ and /s/ without adding “uh” and picks sun.",
       "ifNotYet": "Almost: knows the names and one sound, or needs you to stretch the word before choosing the picture.\nNot yet: names big M or S but not the sounds yet.",
       "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.2.d"],
       "ifEasy": "Ending sounds for fun: \"Listen: drum. Do you hear mmm at the end? Bus. Do you hear sss at the end?\" (Exposure only; first sounds are the goal.)",

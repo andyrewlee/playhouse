@@ -29,8 +29,8 @@
   "checks": [
     {
       "id": "k2-u01-l06-check",
-      "prompt": "During a daily quick look, flash 5 cards (or cups of beans): 1, 2, 3, 4 and one scattered 3 or 4. Say: \"Quick look! How many?\"",
-      "lookFor": "says the right number for 4 or 5 of 5 flashes, quickly, without pointing or counting, including a scattered group; on 2 different days.",
+      "prompt": "Show five dot cards for about two seconds each. Try 2, 4, 1, a scattered 3 and a regular 3. Hide each before asking \"How many?\" Shuffle and repeat another day.",
+      "lookFor": "on both days, sees at least 4 of 5 groups at a glance, including the scattered dots, without counting.",
       "ifNotYet": "Almost: right for 1 to 3 every time, but counts or guesses for 4; or right with dice patterns but not scattered dots.\nNot yet: counts one by one even for 2, or guesses. Practice with 1 to 3 and a longer look.",
       "standards": ["K.CC.B.4.b", "K.CC.B.5"],
       "ifEasy": "Quick look 5. Add the dice 5 card: \"It's like 4 with one in the middle!\"",

@@ -44,8 +44,8 @@
   "checks": [
     {
       "id": "k2-u01-l03-check",
-      "prompt": "Lay out A, a, T, t mixed with M and S. Say: \"Point to little a.\" Then point to T: \"What's this letter? What does it say?\"",
-      "lookFor": "names A, a, T and t; says /a/ (not \"ay\") and /t/ (no \"uh\"); picks the right picture; still names and sounds M and S; on 2 different days.",
+      "prompt": "Shuffle A, a, T, t, M and S. Ask for each name. For a, t, M and S, ask \"What sound does it make?\" Show two pictures at a time. Say: \"Which starts with /a/, tent or apple? Which starts with /t/, turtle or sun?\" Repeat on another day.",
+      "lookFor": "on both days, names all six cards, says all four sounds (short a as in apple and a quick t without “uh”) and chooses apple and turtle.",
       "ifNotYet": "Almost: knows the names but gives \"ay\" for A's sound, or needs you to stretch the word before choosing.\nNot yet: names big A and T but not their sounds yet.",
       "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b", "RF.K.2.d"],
       "ifEasy": "Sound sort with all four letters: put m, s, a and t cards in a row and sort 8 pictures under them.",

@@ -30,8 +30,8 @@
   "checks": [
     {
       "id": "k2-u01-l07-check",
-      "prompt": "During play, your child counts 6 to 10 objects. Say: \"So how many?\" Then cover them: \"How many are under the towel?\" Then spread out another group your child has counted: \"Are there more now, or the same?\"",
-      "lookFor": "answers with the last number without counting again, even when hidden; says it's the same when spread out (or counts to check and says \"same\"); on 2 different days.",
+      "prompt": "Have your child count seven toys. Say: \"How many?\" Cover them. Say: \"How many are hiding?\" Uncover and spread the same toys apart. Say: \"More, fewer or the same?\" Repeat with eight toys another day.",
+      "lookFor": "gives the total without recounting, even when hidden, and says the amount stays the same after spreading. Counting to check after spreading is fine. Look for both skills on both days.",
       "ifNotYet": "Almost: answers with the last number for groups up to 5, but recounts for bigger groups; or thinks spread-out groups are \"more.\"\nNot yet: counts again every time, or answers with a random number.",
       "standards": ["K.CC.B.4.b"],
       "ifEasy": "Give me some. \"Can you give me 6 cars?\" Your child counts out exactly 6 from a bigger pile and stops. (This is Unit 2's lesson; try it as a game.)",

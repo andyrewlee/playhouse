@@ -82,7 +82,7 @@ In Kindergarten, children count to 100 (K.CC.1) and count objects by saying one 
 4. **Count other things.** Your child claps 6 times, hops 8 times, or climbs the stairs, counting each one. Even sounds and jumps can be counted.
 5. Sing the stomp-and-clap song once more, all the way to 20.
 
-**Listen for:** One counter per box with the right number, and the song to 20 without skips. This is the second format for the unit check.
+**Listen for:** One counter per box with the right number, and the song to 20 without skips. If they recite well but miss a box, practice moving counters slowly.
 
 **Day 3:** play "Freeze Dance Count" from the unit's Activities.
 
@@ -126,9 +126,9 @@ Say the loop together with a hand motion for each part: "Touch one. Move one. Sa
 
 ## Check for understanding
 
-**What to ask:** During snack or play, **Say:** "Can you count to 20 for me? Let's stomp it." Then put out 10 objects in a line. **Say:** "Count these for me."
+**What to ask:** **Say:** "Can you count to 20? You lead the stomps." Listen without joining in. Line up ten objects. **Say:** "Count these. Slide each one over as you count." Repeat with new objects on another day.
 
-- **Got it:** says 1 to 20 in order with no skips or repeats; counts 10 objects in a line, touching and moving each once; on 2 different days.
+- **Got it:** on both days, says 1 to 20 in order and moves all ten objects once each, saying one number per object.
 - **Almost:** counts to 20 with help on 1 or 2 teen numbers; counts up to 7 or 8 correctly but loses track with 10.
 - **Not yet:** counts to 10 but not past it, or says numbers without matching them to objects.
 

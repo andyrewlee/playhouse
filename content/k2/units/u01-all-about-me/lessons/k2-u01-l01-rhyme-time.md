@@ -2,7 +2,7 @@
 
 ## At a glance
 
-Your child heard lots of rhymes last year. Today Rhyme Bear, a hungry stuffed animal, only eats pairs of words that sound the same at the end. Your child listens, gives a thumb up for cat and hat and a thumb down for cat and cup, and feeds the bear only the real rhymes.
+Rhyme Bear only eats words that sound alike at the end. Give a thumbs-up for cat and hat and feed the bear. For cat and cup, give a thumbs-down.
 
 **The one thing:** mix in pairs that only start the same, like cat and cup, and show your thumb after your child's, not before. If every thumb goes up, that's a guess, not an answer.
 
@@ -13,7 +13,9 @@ Your child heard lots of rhymes last year. Today Rhyme Bear, a hungry stuffed an
 
 ## Why it matters
 
-In Kindergarten, the Common Core asks children to recognize and make rhyming words (RF.K.2a). Rhyme is the biggest, easiest sound chunk a child can hear inside a word, and children grow from big chunks like rhymes and syllables toward single sounds [Anthony et al. 2003]. Rhyming, clapping syllables and first-sound games all build one listening skill [Anthony & Lonigan 2004], and that skill is one of the strongest early predictors of later reading [NELP 2008]. Pre-K 4 starts with rhyme on purpose: most children mostly have it, so the year opens with a win, and success is what makes practice work at this age.
+Rhyme draws attention to the ends of words. A child who hears the matching start of cap and cup may think they rhyme. Stretch the endings so they can hear the difference.
+
+Listening for rhymes helps prepare children to hear smaller parts of words [Anthony et al. 2003, Anthony & Lonigan 2004]. In Kindergarten they recognize and make rhymes (RF.K.2a).
 
 ## Materials
 
@@ -91,7 +93,7 @@ In Kindergarten, the Common Core asks children to recognize and make rhyming wor
 4. A hop on a "no" pair? Both of you wobble like jelly while you say the two ends again. Nobody goes back.
 5. At the pillow, switch: your child says the pairs and you hop or freeze. Silly made-up words count ("toes ... zoes!"). Finish with the whole "This Is Me" poem; at "say ... hooray," your child shouts "Hooray!"
 
-**Listen for:** At least 4 of 5 right hops and freezes, including the same-start pairs. This is the second format for the unit check.
+**Listen for:** At least 4 of 5 right hops and freezes, including the same-start pairs. Compare their hops with the answers they gave using pictures.
 
 **Day 3:** play "Rhyme Basket" from the unit's Activities.
 
@@ -133,9 +135,9 @@ You play a rhyme machine that learns from examples. Show it only rhyming pairs, 
 
 ## Check for understanding
 
-**What to ask:** During the hop game or the card game, say 5 pairs: 3 that rhyme and 2 that don't, with at least one same-start pair (cap ... cup). **Say:** "Do these rhyme? ___ ... ___."
+**What to ask:** Without pictures, ask **"Do these rhyme?"** after each pair. Try cat and hat, cap and cup, bee and tree, fox and sun, goat and boat. On another day, mix up the order. Let your child hop for yes and freeze for no.
 
-- **Got it:** 4 or 5 of 5 right, without pictures, including the same-start pair, on 2 different days.
+- **Got it:** at least 4 of 5 right each day, including cap and cup. Cat and hat, bee and tree, and goat and boat rhyme.
 - **Almost:** right with picture cards but not yet with spoken words only, or fooled by same-start pairs.
 - **Not yet:** mostly guessing (thumb up for everything) even with pictures.
 

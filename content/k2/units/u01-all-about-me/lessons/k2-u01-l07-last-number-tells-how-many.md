@@ -13,7 +13,7 @@ This is the big idea behind counting: when you count a group, the last number yo
 
 ## Why it matters
 
-In Kindergarten, children understand that the last number said tells how many objects there are, and that the amount stays the same however the objects are arranged or whichever order they're counted in (K.CC.4b). This is the "cardinal principle," one of the basic counting principles [Gelman & Gallistel 1978]. Many children can recite numbers, and even repeat the last number, before they really understand that it names the whole group [Sarnecka & Carey 2008], so this lesson asks your child to use the last number in new ways: when the group is hidden, spread out, or counted from the other end. This is what turns counting into a tool for real problems, and kindergarten number sense like this predicts later math learning [Jordan et al. 2009].
+The last number names the whole group. Moving the objects or starting at the other end leaves the total unchanged (K.CC.4b) [Gelman & Gallistel 1978]. A child may repeat the last number before they understand it [Sarnecka & Carey 2008]. Hide the group, then rearrange it, to see how they use the total.
 
 ## Materials
 
@@ -84,7 +84,7 @@ In Kindergarten, children understand that the last number said tells how many ob
 5. **Hide it.** Put a napkin over the plate. **Say:** "How many crackers are under my napkin?" Your child answers without lifting it.
 6. Play 3 or 4 rounds with amounts up to 10. The shopper gets to eat one cracker from each right order.
 
-**Listen for:** The last number given as the answer, the same answer when counted from the other end, and "still the same" when spread out. This is the second format for the unit check.
+**Listen for:** The last number given as the answer, the same answer when counted from the other end, and "still the same" when spread out. Compare their answer before and after moving the objects.
 
 **Day 3:** play "Number Race 1 to 10" from the unit's Activities.
 
@@ -128,9 +128,9 @@ Your child counts 6 toys and you cover them with the towel. Your child tells you
 
 ## Check for understanding
 
-**What to ask:** During play, your child counts 6 to 10 objects. **Say:** "So how many?" Then cover them: "How many are under the towel?" Then spread out another group your child has counted: "Are there more now, or the same?"
+**What to ask:** Have your child count seven toys. **Say:** "How many?" Cover them. **Say:** "How many are hiding?" Uncover and spread the same toys apart. **Say:** "More, fewer or the same?" Repeat with eight toys another day.
 
-- **Got it:** answers with the last number without counting again, even when hidden; says it's the same when spread out (or counts to check and says "same"); on 2 different days.
+- **Got it:** gives the total without recounting, even when hidden, and says the amount stays the same after spreading. Counting to check after spreading is fine. Look for both skills on both days.
 - **Almost:** answers with the last number for groups up to 5, but recounts for bigger groups; or thinks spread-out groups are "more."
 - **Not yet:** counts again every time, or answers with a random number.
 

@@ -34,8 +34,8 @@
   "checks": [
     {
       "id": "k2-u01-l05-check",
-      "prompt": "During snack or play, Say: \"Can you count to 20 for me? Let's stomp it.\" Then put out 10 objects in a line. Say: \"Count these for me.\"",
-      "lookFor": "says 1 to 20 in order with no skips or repeats; counts 10 objects in a line touching and moving each once; on 2 different days.",
+      "prompt": "Say: \"Can you count to 20? You lead the stomps.\" Listen without joining in. Line up ten objects. Say: \"Count these. Slide each one over as you count.\" Repeat with new objects on another day.",
+      "lookFor": "on both days, says 1 to 20 in order and moves all ten objects once each, saying one number per object.",
       "ifNotYet": "Almost: counts to 20 with help on 1 or 2 teen numbers; counts up to 7 or 8 correctly but loses track with 10.\nNot yet: counts to 10 but not past it; or says numbers without matching them to objects.",
       "standards": ["K.CC.A.1", "K.CC.B.4.a"],
       "ifEasy": "Count a pile, not a line. Mix up 8 objects in a pile. Your child must find a way to keep track (moving them works best).",

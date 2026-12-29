@@ -27,14 +27,14 @@ This is a check for you, not a test for your child. You watch your child play th
 ### k2-u01-c02: Names uppercase and lowercase M, S, A, T
 **Lessons:** k2-u01-l02, k2-u01-l03 · **Builds toward:** RF.K.1d
 **Day A game (Letter Grab):** spread out M, m, S, s, A, a, T, t. Point to each card in a mixed order. **Say:** "What's this letter's name?"
-**Day B game (Letter Hop):** cards on the floor. Your child hops beside a card, not on it, because cards slide. **Say:** "Hop to little t." "Hop to big S." "Hop to little a." "Hop to big M." Then point to each of the other 4 (T, s, A, m): "What's this one?"
-- **Got it:** names all 8 cards (7 of 8 is fine) on both days. **Next:** keep them in the daily "letter of the day"; Unit 2 adds p, i, n and c.
+**Day B game (Letter Hop):** cards on the floor. Your child hops beside a card, not on it, because cards slide. Point to a card. **Say:** "Hop beside this one. What is its name?" Visit each of the 8 cards once in a new order.
+- **Got it:** names at least 7 of 8 cards on each day. **Next:** keep them in the daily "letter of the day"; Unit 2 adds p, i, n and c.
 - **Almost:** names the uppercase letters but mixes up one or two lowercase letters. **Next:** match big to little: lay each little letter on its big partner, saying the name. Playdough letters.
 - **Not yet:** names fewer than 4 of the 8. **Next:** one letter a day as the "letter of the day"; Letter Hop with 2 letters at a time.
 
 ### k2-u01-c03: Says the sounds /m/, /s/, /a/, /t/ and hears them at the start of words
 **Lessons:** k2-u01-l02, k2-u01-l03 · **Builds toward:** RF.K.3a, RF.K.3b, RF.K.2d
-**Day A game (sound cards):** on the little letter cards, fold the picture under so it can't be seen. Hold up m, s, a, t in a mixed order. **Say:** "What does this letter say?" Then hold up 2 pictures at a time: "Which one starts with /m/: moon or sun?" "Which starts with /a/: apple or tiger?" "Which starts with /t/: tent or seal?" "Which starts with /s/: sock or map?"
+**Day A game (sound cards):** on the little letter cards, fold the picture under so it can't be seen. Hold up m, s, a, t in a mixed order. **Say:** "What does this letter say?" Then hold up 2 pictures at a time: "Which one starts with /m/: moon or sun?" "Which starts with /a/: tiger or apple?" "Which starts with /t/: tent or seal?" "Which starts with /s/: map or sock?"
 **Day B game (Letter Mailbox or I Spy):** your child mails 6 picture cards into the m, s, a and t slots, saying the first sound of each. Or play I Spy: "I spy something that starts with /s/." Then point to each letter: "What does it say?"
 - **Got it:** gives all 4 sounds as pure sounds (/a/ as in apple, not "ay"; /t/ with no "uh") on both days, and picks the right picture for 4 of 4 on Day A. **Next:** Unit 3's "First Sounds" builds on this; ask "What sound does ___ start with?" in daily life.
 - **Almost:** gives 2 or 3 sounds, or says "ay" for A, or needs you to stretch the word to choose the picture. **Next:** keep the mouth cues (lips together for /m/, open wide for /a/, tongue tap for /t/, snake for /s/). Play Hum or Hiss House Hunt.
@@ -44,7 +44,7 @@ This is a check for you, not a test for your child. You watch your child play th
 **Lessons:** k2-u01-l04 · **Builds toward:** RF.K.1b, L.K.1a
 **Day A game (Name Puzzle Parade):** lay out 3 name strips (your child's and two others). **Say:** "Find your name." Then mix up the name puzzle letters. **Say:** "Build your name." Then: "Write your name on your picture."
 **Day B game (sign your work):** after a drawing or the All About Me book cover, **Say:** "Every author writes their name. Write yours." Then: "How do you know this is your name?"
-- **Got it:** finds own name, builds it in order (with or without the strip), and writes it with most letters in the right order (backwards letters and mixed sizes are fine), on both days. **Next:** start writing the name without the model to look at; Unit 5 works on capital-then-small letters.
+- **Got it:** finds and builds their name on Day A, with the strip if needed. Writes most letters in order on both days. Backwards letters and mixed sizes are fine. **Next:** start writing the name without the model to look at; Unit 5 works on capital-then-small letters.
 - **Almost:** finds and builds the name with the strip; writes the first letter and some other letters or letter-like marks. **Next:** name puzzle twice a week; sign every drawing; write the name in playdough or salt.
 - **Not yet:** doesn't pick out own name, or scribbles for writing. **Next:** name card on the door, cup and chair; point to it daily: "Whose name? Yours! It starts with ___." Scribbles are a normal step [Puranik & Lonigan 2011].
 
@@ -59,8 +59,8 @@ This is a check for you, not a test for your child. You watch your child play th
 ### k2-u01-c11: Links a book to their own life and to another book (l09)
 **Lessons:** k2-u01-l09 · **Builds toward:** RL.K.9, RI.K.9
 **Day A game (Me Too at read-aloud):** after any picture book, **Say:** "Is anything in this book like you? Me too, or not yet?" Then: "When did you do that?"
-**Day B game (Story Twins):** put out 2 books about the same thing and 1 that is different. **Say:** "Which two books are twins? What are both books about? What is one thing that is different?"
-- **Got it:** tells a true me too from the book after one question, and names what two books share and one difference, on both days. **Next:** ask "Which character is most like you? Why?" at read-alouds; Unit 2's "Pictures Go with the Words" keeps the book talk going.
+**Day B game (Story Twins):** Use the two rain stories from Me Too! Books and Me and a third page showing a meal. Read “I stir the soup. We sit down to eat.” Or use three books, two on one topic. **Say:** "Which two go together? What are they both about? What is one thing that is different?"
+- **Got it:** makes a personal connection on Day A. On Day B, picks the matching pair, names the shared topic and gives one difference. **Next:** ask "Which character is most like you? Why?" at read-alouds; Unit 2's "Pictures Go with the Words" keeps the book talk going.
 - **Almost:** makes a link or finds the twins, but needs a choice of two ("Rain or snow?") or your own me too first. **Next:** one distancing question at each read-aloud this week, with your own me too as a model.
 - **Not yet:** no link to their own life, or a link that has nothing to do with the book, even with a choice of two. **Next:** repeat Me Too! Books and Me (k2-u01-l09) Day 1, holding up the real boots and umbrella, and read Kit's Rainy Day again on a rainy day.
 
@@ -102,10 +102,10 @@ This is a check for you, not a test for your child. You watch your child play th
 
 ### k2-u01-c10: Sorts by one rule and counts each group
 **Lessons:** k2-u01-l08 · **Builds toward:** K.MD.3, K.CC.6
-**Day A game (Clean-Up Sort and Count):** pour out 10 to 12 toys of 2 or 3 kinds. **Say:** "Can you sort these? What's your rule?" Then: "How many in this group? And this one?" "Which group has more?"
-**Day B game (Laundry Helper or Shoe Sort):** **Say:** "Let's sort the socks and shirts. How many socks? How many shirts? Which has more?"
-- **Got it:** sorts by one rule without mixing, says the rule, counts each group (up to 10) correctly, and tells which has more, on both days. **Next:** sort the same things two different ways; Unit 8 makes picture graphs.
-- **Almost:** sorts correctly but can't say the rule, or needs to line up groups to tell which has more, or counts groups with help. **Next:** give the words ("Your rule is red!"); line groups up in rows to compare.
+**Day A game (Clean-Up Sort and Count):** mix 5 cars, 4 blocks and 3 toy animals or similar groups. **Say:** "Can you sort these? What's your rule?" Then: "How many in this group? And this one?" Point to two groups your child made. **Say:** "Which has more, or are they equal?"
+**Day B game (Laundry Helper):** Mix 6 socks and 4 shirts. **Say:** "Let's sort the socks and shirts. How many socks? How many shirts? Which has more?"
+- **Got it:** sorts by one rule without mixing, says the rule, counts each group (up to 10) correctly, and compares two groups correctly on both days. Accept a tie for equal groups. **Next:** sort the same things two different ways; Unit 8 makes picture graphs.
+- **Almost:** sorts correctly but can't say the rule, or needs you to line up the groups to compare them, or counts groups with help. **Next:** give the words ("Your rule is red!"); line groups up in rows to compare.
 - **Not yet:** mixes rules or puts things anywhere. **Next:** sort very different things (spoons and socks) with one example of each set out first.
 
 ---

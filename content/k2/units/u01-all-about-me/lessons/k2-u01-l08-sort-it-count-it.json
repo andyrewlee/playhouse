@@ -31,9 +31,9 @@
   "checks": [
     {
       "id": "k2-u01-l08-check",
-      "prompt": "During clean-up or play, pour out 10 to 12 mixed things. Say: \"Can you sort these? What's your rule?\" Then: \"How many are in this group? And this one?\" \"Which group has more?\"",
-      "lookFor": "sorts by one rule without mixing, says the rule, counts each group correctly (up to 10), and tells which has more; on 2 different days.",
-      "ifNotYet": "Almost: sorts correctly but can't yet say the rule, or counts each group with help, or needs to line up groups to tell which has more.\nNot yet: mixes rules, or puts things in groups without a reason. Keep sorting with very different things and give the rule.",
+      "prompt": "Mix six spoons and four cups. Say: \"Can you sort these? What’s your rule? How many in each group? Which has more, or are they equal?\" Accept any consistent rule. Repeat with seven socks and three shirts another day.",
+      "lookFor": "on both days, explains and follows one rule, counts each group and compares correctly. By kind, there are more spoons, then more socks. Check their actual groups if they sort differently.",
+      "ifNotYet": "Almost: sorts correctly but can't yet say the rule, or counts each group with help, or needs you to line up the groups to compare them.\nNot yet: mixes rules, or puts things in groups without a reason. Keep sorting with very different things and give the rule.",
       "standards": ["K.MD.B.3", "K.CC.C.6"],
       "ifEasy": "Three groups and switching rules. Sort by color, then mix and sort by size, then by kind.",
       "milestone": "Sorts up to 12 objects into 2 or 3 groups by one rule, says the rule, counts each group (up to 10) and tells which group has more, on 2 different days, in 2 formats (toys on the sort mat, and the Day 2 laundry or shoe sort)."

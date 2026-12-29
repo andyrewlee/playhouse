@@ -13,7 +13,7 @@ A messy basket of socks and mittens needs sorting before a cold-day walk! Your c
 
 ## Why it matters
 
-In Kindergarten, children sort objects into groups, count how many are in each group, and order the groups by count (K.MD.3); this is the beginning of data and graphs. Your child sorted by one feature last year; now each group gets counted, using this unit's counting skills. Deciding what makes things "alike" is how children build categories and words for them (ELOF P-LC 7). Switching the sorting rule ("now sort by color") is good practice for flexible thinking, one of the self-control and attention skills that grow fast at this age [Diamond & Lee 2011]. Setting up the materials and asking questions while your child does the sorting is guided play, which works well for young children [Weisberg et al. 2016].
+When your child chooses a rule, ask how they decided what goes together. Try a second rule after counting. Switching rules gives them practice thinking flexibly [Diamond & Lee 2011]. In Kindergarten they sort objects, count each group and order the groups by size (K.MD.3).
 
 ## Materials
 
@@ -86,7 +86,7 @@ In Kindergarten, children sort objects into groups, count how many are in each g
 5. **Or Shoe Sort.** Sort all the family's shoes by whose they are, or by kind (sneakers, boots, sandals). Count each group. "Who has the most shoes?" The winner of "most shoes" gets to carry them back to the door.
 6. **Switch the rule.** Mix it back up and sort a second way.
 
-**Listen for:** Your child choosing and saying a rule, counting each group correctly, and telling which has more. This is the second format for the unit check.
+**Listen for:** Your child choosing and saying a rule, counting each group correctly, and telling which has more. Try the same questions while putting away laundry.
 
 **Day 3:** play "Clean-Up Sort and Count" from the unit's Activities.
 
@@ -130,10 +130,10 @@ Way one: your child sorts the toys into the two circles and counts each group. W
 
 ## Check for understanding
 
-**What to ask:** During clean-up or play, pour out 10 to 12 mixed things. **Say:** "Can you sort these? What's your rule?" Then: "How many are in this group? And this one?" "Which group has more?"
+**What to ask:** Mix six spoons and four cups. **Say:** "Can you sort these? What’s your rule? How many in each group? Which has more, or are they equal?" Accept any consistent rule. Repeat with seven socks and three shirts another day.
 
-- **Got it:** sorts by one rule without mixing, says the rule, counts each group correctly (up to 10), and tells which has more; on 2 different days.
-- **Almost:** sorts correctly but can't yet say the rule, or counts each group with help, or needs to line up groups to tell which has more.
+- **Got it:** on both days, explains and follows one rule, counts each group and compares correctly. By kind, there are more spoons, then more socks. Check their actual groups if they sort differently.
+- **Almost:** sorts correctly but can't yet say the rule, or counts each group with help, or needs you to line up the groups to compare them.
 - **Not yet:** mixes rules, or puts things in groups without a reason. Keep sorting with very different things and give the rule.
 
 Record it in the unit check sheet. Observe during play, never as a test.

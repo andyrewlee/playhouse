@@ -89,7 +89,7 @@ In Kindergarten, children name all upper- and lowercase letters (RF.K.1d), give 
 4. When all the mail is in, open the box together and check each one: "A, /a/, ant." Any card in the wrong slot gets "returned to sender" and mailed again.
 5. Add the m and s cards and two more slots if your child wants more.
 
-**Listen for:** Your child saying the word and the sound before mailing it, and getting most of them right. This is the second format for the unit check.
+**Listen for:** Your child saying the word and the sound before mailing it, and getting most of them right. Try a missed sound with two new pictures before the next mailbox game.
 
 **Day 3:** play "Letter Hop" from the unit's Activities.
 
@@ -132,9 +132,9 @@ Your child secretly picks one letter card as the password and hides it under the
 
 ## Check for understanding
 
-**What to ask:** Lay out A, a, T, t mixed with M and S. **Say:** "Point to little a." Then point to T: "What's this letter? What does it say?" Then hold up two pictures at a time. **Say:** "Which one starts with /a/? Apple or tent?" "Which starts with /t/? Turtle or sun?"
+**What to ask:** Shuffle A, a, T, t, M and S. Ask for each name. For a, t, M and S, ask **"What sound does it make?"** Show two pictures at a time. **Say:** "Which starts with /a/, tent or apple? Which starts with /t/, turtle or sun?" Repeat on another day.
 
-- **Got it:** names A, a, T and t; says /a/ (not "ay") and /t/ (no "uh"); picks the right picture; still names and sounds M and S; on 2 different days.
+- **Got it:** on both days, names all six cards, says all four sounds (short a as in apple and a quick t without “uh”) and chooses apple and turtle.
 - **Almost:** knows the names but gives "ay" for A's sound, or needs you to stretch the word before choosing.
 - **Not yet:** names big A and T but not their sounds yet.
 

@@ -19,7 +19,7 @@ Kindergarten readers, with prompting and support, compare the adventures and exp
 
 - The two short stories below, **Kit's Rainy Day** and **Duck Likes Rain**. No book to buy.
 - Rain boots or any shoes, and an umbrella if you have one.
-- For Day 2: 4 to 6 picture books, including 2 about the same thing. This unit's books work: *Ten Black Dots* and *The Very Hungry Caterpillar* are both counting books; *Llama Llama Red Pajama* and any other bedtime book are both about bedtime.
+- For Day 2, use three books or make story pages as shown below.
 - Paper and crayons.
 - `story-cards`: any 2 cards, held up as "book 1" and "book 2". Optional.
 
@@ -82,9 +82,9 @@ Kindergarten readers, with prompting and support, compare the adventures and exp
 ## Day 2: practice in a new format
 
 **Book Twins.**
-1. Lay 4 to 6 picture books face up on the floor. Two of them are about the same thing (two counting books, two bedtime books, two animal books).
-2. **Say:** "Two of these books are twins: they are about the same thing. Can you find them?" Your child looks at the covers. Flip through the pages if you need to.
-3. **Say:** "What are both books about?" **Listen for:** "Counting!" or "Bedtime!" **Say:** "What is one thing that is different?" (One has a caterpillar, one has dots.)
+1. Draw Kit and Duck on separate pages. Read each rain story with its picture. Draw a bowl on a third page and read “I stir the soup. We sit down to eat.” Mix the pages. Or use three books, two on the same topic.
+2. **Say:** "Two stories are twins. They are about the same thing. Can you find them?" Let your child look again.
+3. **Say:** "What are both stories about?" **Listen for:** "Rain!" **Say:** "What is one thing that is different?" (Only Kit has an umbrella.)
 4. Your child picks one of the twins for you to read. Pause once for a me too: "Have you ever done this?"
 5. Your child draws their me too. You write their words underneath: "Me too! I ___."
 
@@ -130,7 +130,7 @@ You are a talking computer that answers every line with "Me too!" Read "Kit put 
 
 ## Check for understanding
 
-**What to do:** After any read-aloud, ask: "Is anything in this book like you?" Another day, hold up two books about the same thing and ask: "What are both books about? What is different?"
+**What to do:** After any read-aloud, ask: "Is anything in this book like you?" Another day, hold up two books or story pages about the same thing and ask: "What are both books about? What is different?"
 - **Got it:** Tells a true me too from the book after one question, and says one thing two books on the same topic share and one thing that is different.
 - **Almost:** Makes a link or names the shared topic, but needs a choice of two or your own example first.
 - **Not yet:** Doesn't link the book to their own life, or names a link that has nothing to do with the book, even with a choice of two.

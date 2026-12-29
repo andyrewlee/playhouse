@@ -85,7 +85,7 @@ In Kindergarten, the Common Core asks children to name all upper- and lowercase 
 4. **Make the letters by hand.** Roll playdough into a long snake and bend it into an s. Make little m with two humps. Or draw big M, little m, big S and little s with one finger in a tray of salt. Show your child once, then let your child make them any way they can. Wobbly is fine; making the letter freehand is what helps it stick [James & Engelhardt 2012].
 5. **Say each time:** "S, sss" or "M, mmm."
 
-**Listen for:** Your child humming or hissing at most m and s words, and saying the name and sound for each letter they make. This is the second format for the unit check.
+**Listen for:** Your child humming or hissing at most m and s words, and saying the name and sound for each letter they make. Note which sound they recognize by ear and which they can say from a card.
 
 **Day 3:** play "Hum or Hiss House Hunt" from the unit's Activities.
 
@@ -128,9 +128,9 @@ Put the m and s cards in front of your child. Make the mouth shape for /m/ (lips
 
 ## Check for understanding
 
-**What to ask:** Lay out M, m, S, s mixed up. **Say:** "Point to little s." "What's this letter's name?" (point to M) "What sound does it make?" Then hold up two pictures: "Which one starts with sss? Sun or moon?"
+**What to ask:** Shuffle M, m, S and s. Show each card. **Say:** "What letter is this?" Show m and s again, one at a time. **Say:** "What sound does it make?" Show sun and moon. Ask which starts with /s/. Swap the pictures on another day and repeat the game.
 
-- **Got it:** names all 4 cards, says /m/ and /s/ with a pure sound, and picks the right picture, on 2 different days.
+- **Got it:** on both days, names all four cards, gives /m/ and /s/ without adding “uh” and picks sun.
 - **Almost:** knows the names and one sound, or needs you to stretch the word before choosing the picture.
 - **Not yet:** names big M or S but not the sounds yet.
 

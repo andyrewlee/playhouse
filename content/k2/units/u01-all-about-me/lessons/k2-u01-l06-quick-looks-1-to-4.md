@@ -78,7 +78,7 @@ Seeing a small amount instantly, without counting, is called subitizing, and chi
 3. **Party Plates.** Draw 2, 3, 3 and 4 dots (or put stickers) on 4 paper plates. Put one 3 in a line and the other 3 in a triangle. Flash each plate like a dot card.
 4. **Your child makes a plate.** Turn one plate over. **Say:** "Make a plate with 3 dots. Put them any way you like. Then flash it to me!" If you get it right, your child makes a trickier one.
 
-**Listen for:** Quick, sure answers for 1 to 4 with beans and plates, without pointing and counting. This is the second format for the unit check.
+**Listen for:** Quick, sure answers for 1 to 4 with beans and plates, without pointing and counting. Note whether the same quantities are easier to spot on plates or on cards.
 
 **Day 3:** play "Quick Look Peekaboo" from the unit's Activities.
 
@@ -123,9 +123,9 @@ Your child makes a camera by curling their hands around their eyes. Flash a dot 
 
 ## Check for understanding
 
-**What to ask:** During a daily quick look, flash 5 cards (or cups of beans): 1, 2, 3, 4 and one scattered 3 or 4. **Say:** "Quick look! How many?"
+**What to ask:** Show five dot cards for about two seconds each. Try 2, 4, 1, a scattered 3 and a regular 3. Hide each before asking **"How many?"** Shuffle and repeat another day.
 
-- **Got it:** says the right number for 4 or 5 of 5 flashes, quickly, without pointing or counting, including a scattered group; on 2 different days.
+- **Got it:** on both days, sees at least 4 of 5 groups at a glance, including the scattered dots, without counting.
 - **Almost:** right for 1 to 3 every time, but counts or guesses for 4; or right with dice patterns but not scattered dots.
 - **Not yet:** counts one by one even for 2, or guesses. Practice with 1 to 3 and a longer look.
 

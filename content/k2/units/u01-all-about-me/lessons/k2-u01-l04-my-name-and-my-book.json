@@ -21,7 +21,7 @@
     "name card with your child's name written on it",
     "a second name card cut into a letter puzzle",
     "2 name cards for family members",
-    "a picture book with clear print",
+    "a picture book with clear English print or a folded paper book",
     "the \"This Is Me\" poem written large on paper",
     "crayons or markers",
     "handwriting paper",
@@ -40,9 +40,9 @@
   "checks": [
     {
       "id": "k2-u01-l04-check",
-      "prompt": "During play, lay out 3 name cards. Say: \"Find your name.\" Then: \"Build your name with these letters.\" Later: \"Write your name for our book.\"",
-      "lookFor": "finds own name, builds it in order, writes it with most letters (backwards letters are fine), and shows the front cover, the first word and the left-to-right direction, on 2 different days.",
-      "ifNotYet": "Almost: finds and builds the name with the card as a model; writes the first letter and some letter-like marks; knows the front of the book but not yet where to start reading.\nNot yet: does not yet pick out own name, or scribbles only for writing. That is a normal step. Keep the name card everywhere and build the puzzle often.",
+      "prompt": "Offer three different name cards. Say: \"Find your name. Build it with these letters. Write it on your picture.\" Leave the card in view. Hand over a book with English print. Say: \"Show me the front. Where do I start reading? Which way do I go?\" Repeat with a new drawing and book another day.",
+      "lookFor": "on both days, finds and builds their name, writes most letters in order (reversed letters are fine), shows the cover and first word and tracks left to right.",
+      "ifNotYet": "Almost: needs you to place a letter, or writes the first letter and some letter-like marks; knows the front of the book but not yet where to start reading.\nNot yet: does not yet pick out own name, or scribbles only for writing. That is a normal step. Keep the name card everywhere and build the puzzle often.",
       "standards": ["RF.K.1.a", "RF.K.1.b", "L.K.1.a", "RI.K.5"],
       "ifEasy": "Last name or a family name. Build and write another name in the family, or your child's last name.",
       "milestone": "Finds own name among 3 cards, builds it from letter pieces in order, writes it close to correctly or with most letters (any try is celebrated), and shows the front of a book, where to start reading and which way to go, on 2 different days, in 2 formats (name card and puzzle, and the Day 2 book)."
