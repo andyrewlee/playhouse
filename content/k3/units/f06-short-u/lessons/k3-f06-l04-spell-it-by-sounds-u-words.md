@@ -82,7 +82,7 @@ On a strip of paper, write a shopping list with the vowels left out, one word pe
 
 ## Day 2: Practice
 
-On day 2, warm up with three rubber-band stretches (hug, sun, tub). Play Grab Bag Words, then the printable page and the app screens, where your child drags a letter into place for each sound, just like the tiles on the sound mat.
+On day 2, warm up with three rubber-band stretches (hug, sun, tub). Play Grab Bag Words, then the printable page and the app screens, where your child taps a letter for each sound in order, just like the tiles on the sound mat.
 
 ### Worksheet: Spell It by Sounds
 

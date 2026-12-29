@@ -83,7 +83,7 @@ Three minutes. Put the tiles s, a and t in an envelope and seal it. Lay out only
 
 ## Day 2: Practice
 
-On day 2, play Swap Shop (below), starting from cat this time. Then your child does the worksheet. In the app they drag letters into boxes to build words and fix a robot's wrong tile, the same build-then-read check as the word train.
+On day 2, play Swap Shop (below), starting from cat this time. Then your child does the worksheet. In the app they tap letters in order to build words and fix a robot's wrong tile, the same build-then-read check as the word train.
 
 ### Worksheet: Build It, Write It
 

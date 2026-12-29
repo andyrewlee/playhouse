@@ -85,7 +85,7 @@ Ten minutes. Make three flip-strips: write at on the right end of one paper stri
 
 ## Day 2: Practice
 
-On day 2, play Move-In Day (below), then do the worksheet. In the app your child builds words and drags them into family houses, like the bowls. Finish by rereading The Fat Cat and hunting for its at words.
+On day 2, play Move-In Day (below), then do the worksheet. In the app your child taps letters to build words, then sorts the words into families. Finish by rereading The Fat Cat and hunting for its at words.
 
 ### Worksheet: Word Families: -at, -an, -ap
 
