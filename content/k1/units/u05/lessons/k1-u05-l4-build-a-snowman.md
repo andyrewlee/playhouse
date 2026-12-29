@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-This is drawing to share an idea, the first form of writing. Today your child puts circles and lines together to make something that means something, and they "write" by telling you about it while you print their words. In Pre-K 4 they draw and tell two facts about a topic, and in Kindergarten they meet the Common Core standard to use drawing, dictating and writing to name a topic and tell about it (W.K.2), and to add drawings to descriptions (SL.K.5).
+When you write down what your child tells you about a drawing, they see how marks on a page carry a message. Start with big arm movements, then a finger, then a crayon on plain paper. Leave room for shapes 5 to 8 cm across or bigger. Draw on your own sheet so your child can watch and try.
 
-Pre-writing shapes come in a typical order (vertical, horizontal, circle, cross), and children who can copy the basic shapes copy letters better. Most 3-year-olds draw a circle when shown how. The Pre-K 3 way is big movement first, then a finger, then a crayon on big paper with shapes at least 5 to 8 cm and no lines, then copying from a model. Early writing should be meaningful, with adults modeling and supporting your child's tries, which is why you write down their words.
+In Pre-K 4 they draw and tell two facts. In Kindergarten they combine drawing, dictation and writing to explain a topic (W.K.2) and add detail to descriptions (SL.K.5).
 
 ## Materials
 
@@ -37,7 +37,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 Sing "Five Green and Speckled Frogs" with motions, at your child's current level (see the unit guide). Then hold up the feelings card.
 
-**Say: How do you feel right now?** *Your child points or says.* Every answer is fine. If they pick sad or mad, **Say: Thanks for telling me. Want to take a turtle breath together?**
+**Say: How are you feeling?** Accept a point, a word or silence. When your child is ready, make a big circle in the air.
 
 ### 2. Hook (2 min, off screen), session A
 
@@ -125,13 +125,13 @@ You are Draw-bot. You can only draw what your child tells you, one step at a tim
 
 ## Check for understanding
 
-On another day, during drawing time, give your child big paper and crayons. **Say: Can you draw a snowman, or anything you like with circles and lines? Then tell me about it.**
+On another day, offer big paper and crayons. **Say: Draw a snowman or anything you like with circles and lines.** Wait. **Say: What did you draw? Tell me one thing about it.** Write down their words.
 
-- **Got it:** your child's picture has at least one roundish shape (open is fine) and at least one line on purpose, and they tell you what it is plus one thing about it.
-- **A little help:** the circles and lines are there, and your child tells about it by pointing or by choosing ("Happy or sleepy?").
-- **Not yet:** no circles or lines yet. Their marks still count as writing.
-- **Format:** hands-on (big paper). The app's "tell about it" screen and chalk outside count as other formats.
-- **Record:** each drawing try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
+- **Got it:** your child draws a round shape (an open circle is fine) and a line on purpose, names the picture and adds one detail.
+- **A little help:** they do this after you model the shapes or offer a choice like “Happy or sleepy?”
+- **Not yet:** a shape, line or description is still missing. Keep their marks as a sample.
+- **Format:** hands-on (paper). During everyday play, ask about a picture they draw on their own.
+- **Record:** the drawing and description together as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Next:** if not yet, keep up arm circles, playdough snowballs and daily free drawing, then try again in a few days.
 
 ## Everyday moments

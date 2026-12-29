@@ -127,13 +127,13 @@ Close your eyes and be a robot whose camera is off. Your child crunches the pape
 
 ## Check for understanding
 
-A day or two later, without the book, play and listen. **Say: Show me how you make tracks.** Then: **Say: What sound did our paper make?** Then: **Say: Can you make the cloth slide?**
+A day or two later, set out paper, crayons and a cloth. **Say: Show me how you make tracks.** Then ask, **Can you make the paper crunch? Can you make the cloth slide?** Wait after each question.
 
-- **Got it:** your child shows or tells the meaning of at least 2 of the 3 words, and during the week you hear them use one on their own.
-- **Hardly talks yet?** Acting out or pointing to all 3 is a "got it" too. Children understand a word long before they say it.
-- **Not yet:** your child looks unsure, or acts out only one.
-- **Format:** hands-on (act it out). Hearing your child use a word on their own counts as everyday; the app counts as a third format.
-- **Record:** each word try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
+- **Got it:** your child shows all three meanings by acting, pointing or explaining. Note any word they use on their own this week separately.
+- **A little help:** they show all three after you repeat the meanings.
+- **Not yet:** one or more words still puzzle them.
+- **Format:** hands-on (act it out). Ask them to point out the same words in the story pictures.
+- **Record:** one result for the three words as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Next:** if not yet, reread the book, act the words out and use them daily. Reading before a nap or bedtime helps your child keep them.
 
 ## Everyday moments

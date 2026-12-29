@@ -31,9 +31,9 @@
   "checks": [
     {
       "id": "k1-u05-l1-check",
-      "prompt": "During a book or song time on another day, pause at the end of 4 familiar rhyming lines.",
-      "lookFor": "your child fills in a rhyming word for at least 3 of the 4 lines.",
-      "ifNotYet": "Not yet looks like: your child stays quiet even with two cards to choose from, or gives a word that makes sense but does not rhyme. If not yet, sing the same rhymes daily with the two-card choice and try again in a few days.",
+      "prompt": "On another day, repeat four lines your child knows. Pause before each last word. Try the three umbrella lines (hat, house, tree) and the rain song (day). Keep the pictures hidden at first.",
+      "lookFor": "your child supplies a fitting rhyme for at least 3 of 4 lines independently. A little help: they complete at least 3 with a first sound or by pointing to one of two pictures.",
+      "ifNotYet": "Not yet looks like: they finish fewer than 3 even with choices. If not yet, sing the same rhymes daily with the two-card choice and try again in a few days.",
       "standards": ["RF.K.2.a", "PK.CS"]
     }
   ],

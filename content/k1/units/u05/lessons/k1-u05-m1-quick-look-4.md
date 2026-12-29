@@ -9,13 +9,13 @@
 
 ## Why this matters
 
-This is subitizing: seeing how many in a small group instantly, without counting. In Unit 3 your child saw 1, 2 and 3 at a glance. Seeing 4 usually comes a little later, so today 4 is a new friend, not a test. In Pre-K 4 they see 5 on dice and fingers, and in Kindergarten bigger amounts in groups, like 4 and 4 on a ten-frame. That builds toward the Common Core Kindergarten standards on connecting counting to how many (K.CC.B.4) and counting to answer "how many?" (K.CC.B.5).
+Seeing how many dots there are at a glance is called subitizing. Your child practiced 1 to 3 in Unit 3. Keep those familiar amounts in the game as you introduce 4. Start with dots in lines or dice patterns. A peek of 1 to 2 seconds gives your child time to see the group before they start counting.
 
-Math skills at school entry were the strongest single predictor of later achievement in a large study, and children's math grows in a predictable order, so each step is pitched at the next one. That order matters here: use dice and line arrangements before scattered ones, and flash for only 1 to 2 seconds, so your child looks instead of counts. Recalling something helps young children remember it, as long as they mostly succeed, which is why 1 to 3 stay the success base.
+In Pre-K 4 they look for 5 on dice and fingers. In Kindergarten they see groups within larger amounts, like two rows of 4. This supports understanding how many objects a count represents (K.CC.B.4) and counting to answer “how many?” (K.CC.B.5).
 
 ## Materials
 
-- Dot cards (to print). Use only 1 to 4 in the dice and line arrangements. Put the 5s and the scattered cards away for now.
+- Dot cards 1 to 4 in dice and line arrangements.
 - 4 cotton balls or crumpled paper "snowballs", and a dish towel to hide them. Stay close and put them away after: cotton balls aren't for mouths. If your child still mouths things, use 4 balled-up socks.
 - Snowflake Windows pages (to print), with a folded sheet of paper to cover each window.
 - Crayons. Substitute for dot cards: big dots on sticky notes, in a square or a row.
@@ -23,8 +23,8 @@ Math skills at school entry were the strongest single predictor of later achieve
 
 ## Before you start
 
-- Make a game pile of 8 cards: 1, 2, 3 and 4 as dice dots, and 1, 2, 3 and 4 in a line. Put a small number after each 4, so an easy one always comes next.
-- Practice the flash: show a card for 1 to 2 seconds ("one-Mississippi"), then flip it down. Too short to count one by one.
+- Mix the eight cards. Follow each 4 with a smaller group.
+- Practice showing a card for 1 to 2 seconds, then flipping it over.
 
 ## Teach it
 
@@ -34,7 +34,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 Sing "Five Green and Speckled Frogs" with motions, at your child's current level (see the unit guide). It counts down from 5, a nice match for today. Then hold up the feelings card.
 
-**Say: How do you feel right now?** *Your child points or says.* Every answer is fine. If they pick sad or mad, **Say: Thanks for telling me. Want to take a turtle breath together?**
+**Say: How are you feeling?** A word, a point or a quiet moment is fine. Wait until your child is ready for a quick peek.
 
 ### 2. Hook (2 min, off screen), session A
 
@@ -129,12 +129,13 @@ Be a slow robot. Flash 4 snowballs in a square, and have the robot count them on
 
 ## Check for understanding
 
-On a calm day, during Snow Cloud Swap, flash 6 cards for 1 to 2 seconds each, dice and line only: 1, 3, 4, 2, 4, 3.
+On another day, show dot cards in this order: 1, 3, 4, 2, 4, 3. Use lines or dice patterns. Hide each card after 1 to 2 seconds. **Say: How many?** Wait for an answer before the next card.
 
-- **Got it:** your child names all four of the 1 to 3 cards, or shows them on fingers, right away without counting out loud. Naming one or both 4s shows 4 is emerging, a bonus.
-- **Not yet:** your child counts out loud or misses some of the 1 to 3 cards.
-- **Format:** hands-on (cards). The app flashes and a peas-on-the-plate peek count as other formats.
-- **Record:** each flash try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
+- **Got it:** your child says or shows 1, 3, 2 and 3 on fingers at a glance. Note how they saw each 4 separately. Neither 4 changes the result.
+- **A little help:** they get all four smaller groups after a second peek where needed.
+- **Not yet:** they still count aloud or miss a smaller group.
+- **Format:** hands-on (cards). Try quick peeks at groups of peas at dinner.
+- **Record:** one result for all six peeks as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Next:** if not yet, play Snow Cloud Swap with only 1 to 3 for a few days, then check again.
 
 ## Everyday moments

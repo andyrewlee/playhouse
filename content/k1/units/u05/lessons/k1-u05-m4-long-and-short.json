@@ -37,9 +37,9 @@
   "checks": [
     {
       "id": "k1-u05-m4-check",
-      "prompt": "During scarf shop on another day, put two strips on the table, not lined up, with the shorter one pushed ahead. Say: Which one is longer? Show me how you know.",
-      "lookFor": "your child lines them up at one end (on their own or after \"Is that fair?\") and then picks the longer one.",
-      "ifNotYet": "Not yet looks like: your child picks the one that sticks out farther without lining them up. If not yet, play scarf shop with the snow line for a few days, then check again.",
+      "prompt": "On another day, set out two strips with the shorter one pushed ahead. Say: Line them up at one end. Which is longer? Switch to a new pair. Say: Line them up. Which is shorter?",
+      "lookFor": "your child lines up each pair and answers both questions correctly. The spoken directions are part of the game. A little help: they answer both after you line up the strips for them.",
+      "ifNotYet": "Not yet looks like: they still miss one or both with the ends lined up. If not yet, play Scarf Shop with the snow line for a few days, then check again.",
       "standards": ["K.MD.A.1", "K.MD.A.2"]
     }
   ],

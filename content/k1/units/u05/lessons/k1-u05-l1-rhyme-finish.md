@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-This is rhyme, the fourth rung on the sound ladder that runs from listening, to words, to syllables, to rhyme. Filling in the last word of a line your child knows is the gentlest kind of rhyme work, because the beat and their memory both help. In Unit 2 they joined in nursery rhymes and in Unit 4 they gave a thumbs up or down for "rhyme or not". Today they finish the line. In Pre-K 4 they make their own rhymes ("What rhymes with log?"), and by the end of Kindergarten they meet the Common Core standard to recognize and produce rhyming words (RF.K.2.a).
+In Unit 2 your child joined in rhymes. In Unit 4 they listened for matching endings. Now they fill in a missing word. Try a familiar line so the beat and the story help them hear the rhyme. Pause long enough for a reply.
 
-Hearing the sounds inside words is one of the two early skills that best predict later reading. Pausing for your child to finish a line is a completion prompt, one of the dialogic reading prompts that suit age 3, and reading that gets a child talking grows vocabulary most at ages 2 to 4. Hearing the same rhymes again and again helps 3-year-olds keep them.
+In Pre-K 4 they try making up rhymes. Both games build toward recognizing and producing rhyming words in Kindergarten (RF.K.2.a).
 
 ## Materials
 
@@ -37,7 +37,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 Sing "Five Green and Speckled Frogs" with motions, at your child's current level (see the unit guide). Then hold up the feelings card.
 
-**Say: How do you feel right now?** *Your child points or says.* Every answer is fine. If they pick sad or mad, **Say: Thanks for telling me. Want to take a turtle breath together?**
+**Say: How do you feel today?** Listen or let your child point. They can pass. Take a slow breath together before the rhyme.
 
 ### 2. Hook (2 min, off screen), session A
 
@@ -132,12 +132,13 @@ Be a talking computer with a beepy voice. Say a weather line and stop, then offe
 
 ## Check for understanding
 
-During a book or song time on another day, pause at the end of 4 familiar rhyming lines.
+On another day, repeat four lines your child knows. Pause before each last word. Try the three umbrella lines (hat, house, tree) and the rain song (day). Keep the pictures hidden at first.
 
-- **Got it:** your child fills in a rhyming word for at least 3 of the 4 lines.
-- **Not yet:** your child stays quiet even with two cards to choose from, or gives a word that makes sense but does not rhyme.
-- **Format:** everyday (songs and books). The app pause screens count as a second format.
-- **Record:** each rhyme try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
+- **Got it:** your child supplies a fitting rhyme for at least 3 of 4 lines independently.
+- **A little help:** they complete at least 3 with a first sound or by pointing to one of two pictures.
+- **Not yet:** they finish fewer than 3 even with choices.
+- **Format:** everyday (songs). Try the same pauses during a picture book.
+- **Record:** one result for four lines as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Hardly talks yet?** Hold up two rhyme cards as you pause. Pointing to the one that rhymes is real rhyme listening: record it as a little help.
 - **Next:** if not yet, sing the same rhymes daily with the two-card choice and try again in a few days.
 

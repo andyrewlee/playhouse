@@ -36,7 +36,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 Sing "Five Green and Speckled Frogs" with motions, at your child's current level (see the unit guide). Then hold up the feelings card.
 
-**Say: How do you feel right now?** *Your child points or says.* Every answer is fine. If they pick sad or mad, **Say: Thanks for telling me. Want to take a turtle breath together?**
+**Say: How are you feeling today?** Wait for a word or a point. It is fine to pass. Let your child choose a toy to count first.
 
 ### 2. Hook (2 min, off screen), session A
 
@@ -125,12 +125,13 @@ Hold up a numeral card with the dot side hidden. The code says how many raindrop
 
 ## Check for understanding
 
-During play on another day, put out three groups of toys: 1, 2 and 3. Give your child the numeral cards in a mixed order. **Say: Can you put each number with its group?**
+On another day, set out groups of 1, 2 and 3 toys. Shuffle the 1, 2 and 3 cards. **Say: Put each number with its group.** Collect the cards, move the groups to new places and shuffle the cards. Ask again. Let your child count aloud.
 
-- **Got it:** your child matches all three, then does it again after you shuffle the groups.
-- **Not yet:** your child matches 1 but mixes 2 and 3, or puts cards down at random.
-- **Format:** hands-on (cards and toys). The app screens and "This says 2, take 2 crackers" at snack count as other formats.
-- **Record:** each matching try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
+- **Got it:** your child matches all three cards in both rounds on their own.
+- **A little help:** they complete both rounds after you count a group with them.
+- **Not yet:** some cards still land with the wrong groups.
+- **Format:** hands-on (cards and toys). At snack time, match the same cards to three groups of crackers.
+- **Record:** one result for both rounds as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Next:** if not yet, play Fill the Clouds with only the 1 and 3 clouds for a few days, then add 2 back.
 
 ## Everyday moments

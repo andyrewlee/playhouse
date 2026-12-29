@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-This is patterning: noticing what repeats and using it to predict what comes next. An AB pattern, like sun, cloud, sun, cloud, is the simplest kind. Filling a missing piece and extending an AB pattern are the next steps after copying. In Pre-K 4 your child copies patterns in new places and tries ABB patterns, and in Kindergarten they name the part that repeats and turn a color pattern into a clap pattern. Patterns have no Kindergarten content standard of their own; they build the Common Core habit of looking for structure (Mathematical Practice 7), which later helps with counting by tens and number patterns.
+In sun, cloud, sun, cloud, the part that repeats is sun, cloud. That makes it an AB pattern. Now that your child can copy a pattern, see if they can keep it going and fill a gap. Wait before you join in the chant so they have time to work it out.
 
-Early pattern skill predicts later math. Play with a light adult nudge beat direct teaching for early math, and the grown-up's job is to set up the play and ask questions without taking over. So you set up the patterns and chant them, and your child does the fixing.
+In Pre-K 4 they try patterns like sun, cloud, cloud (ABB). In Kindergarten they name the repeating part and turn a color pattern into claps. This builds the habit of looking for structure (Mathematical Practice 7).
 
 ## Materials
 
@@ -35,7 +35,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 Sing "Five Green and Speckled Frogs" with motions, at your child's current level (see the unit guide). Then hold up the feelings card.
 
-**Say: How do you feel right now?** *Your child points or says.* Every answer is fine. If they pick sad or mad, **Say: Thanks for telling me. Want to take a turtle breath together?**
+**Say: How do you feel?** Let your child point, tell you or pass. Listen. When they are ready, blow a soft puff of wind together.
 
 ### 2. Hook (2 min, off screen), session A
 
@@ -126,12 +126,13 @@ On the card, put one red and one blue counter (or draw a red and a blue mitten),
 
 ## Check for understanding
 
-During Wind Blew It on another day, lay out sun, cloud, sun, cloud, sun, then an empty space. Give your child a sun and a cloud. **Say: What comes next?** Then lay out a strip with one middle piece missing. **Say: Can you fix it?**
+On another day, draw sun, cloud, sun, cloud, sun with two spaces at the end. Offer two paper suns and two paper clouds. **Say: What comes next?** Wait. **Say: And after that?** Now draw sun, cloud, gap, cloud, sun. Leave the gap blank. Offer a sun and a cloud. **Say: What goes in the gap?**
 
-- **Got it:** your child adds 2 correct pieces to keep the pattern going, and fills the missing middle piece.
-- **Not yet:** your child adds random pieces, or fills the end but not the middle.
-- **Format:** hands-on (strips). The app screens and a mitten or snack pattern count as other formats.
-- **Record:** each pattern try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
+- **Got it:** your child adds a cloud, then a sun, and puts a sun in the gap. They can chant to themselves.
+- **A little help:** they finish both rows after you chant the pattern with them.
+- **Not yet:** they still miss an end piece or the gap.
+- **Format:** hands-on (paper). Try the same two tasks with socks or blocks during play.
+- **Record:** both rows together as one try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Next:** if not yet, do the weather dance and the wind game with gaps at the end only for a few days, then try again.
 
 ## Everyday moments

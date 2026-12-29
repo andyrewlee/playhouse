@@ -54,10 +54,10 @@ The cards named like `this` are on the unit page, under the cards to print.
 - **Materials:** `letter-cards`: A, T, M, S.
 - **One try:** 2 finds ("Show me A", "Show me T", 2 cards each time) and 2 names. Sounds are played, never noted.
 
-**Game: Letter friends, new friends.** Say each letter as name, sound and keyword: "A, /a/, apple." "T, /t/, tiger." Then mix in M and S as old friends.
+**Game: Letter friends, new friends.** Save sounds and keywords until after the answers.
 
-1. **Say: "Show me A."** Then **"Show me T."** Shuffle between.
-2. Hold up A, then T. For each, **say: "What's this letter called?"**
+1. Put A beside M. **Say: "Show me A."** Put S beside T. **Say: "Show me T."**
+2. Shuffle. Hold up T, then A. For each, **say: "What's this letter called?"**
 3. **Say: "You know T! T, /t/, tiger."**
 
 - **On their own:** 2 of 2 finds and names both letters.
@@ -75,30 +75,30 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 **Game: Find the number's family.** Each numeral card looks for its dot card.
 
-1. **Say: "This is 3. Which dots go with 3?"** *Your child puts the 3 dots with it.*
-2. Do all three.
+1. Show a numeral without naming it. **Say: "Which dots go with this number?"**
+2. Repeat with the other two numerals. Leave all three dot cards in view each time.
 3. **Say: "You matched 3 with three dots!"**
 
 - **On their own:** 3 of 3 matches. Counting the dots to match is fine. No numeral writing is part of Pre-K 3.
 - **A little help:** 3 of 3 after you count the dots on one card with your child.
 - **Not yet:** matches at random, even with counting together.
-- **Formats:** App: drag the number to its group. Hands-on: number families. Everyday: points to a 1, 2 or 3 on a door or a clock and names it.
+- **Formats:** App: drag the number to its group. Hands-on: number families. Everyday: matches numerals to groups of crackers.
 - **What next:** Secure: spot numerals on walks. Not yet twice: use 1 and 2 only for a few days.
 
 ## 5. Wonderful Words (`k1-u05-l3`, week 19)
 
 - **Skill:** Learns and uses 2 to 3 new words from a read-aloud book.
 - **Builds toward:** L.K.5.c, L.K.6, RL.K.4 · **Skill ids:** lv-vocabulary-growth, rc-unknown-words, lv-real-life-words
-- **Materials:** the book of the week, with its 2 to 3 target words (see the unit guide). Use the same book: 3-year-olds kept new words best when they heard the same story again.
+- **Materials:** the week’s book or the boot, tracks, hill and mitten pictures from Wonderful Words.
 - **One try:** a "show me" for each target word during a normal reading.
 
 **Game: Word finder.**
 
-1. On the right page: **Say: "Where are the tracks in this picture? Show me."** *Your child points.*
+1. **Say: "Show me the tracks."** Wait. **Say: "Where would you hear a crunch?"** Wait. **Say: "What could slide down the hill?"** Accept pointing or acting.
 2. **Say: "Tell me about this picture."** Listen for a target word.
 3. **Say: "You remembered tracks! You learned a new word."**
 
-- **On their own:** points to the right picture for every target word. If they also use one themselves in talk or play, write it in the notes: that is an everyday try. Understanding a word comes before saying it, so pointing is real evidence.
+- **On their own:** shows all three meanings. If they also use one themselves in talk or play, write it in the notes: that is an everyday try. Understanding a word comes before saying it, so pointing is real evidence.
 - **A little help:** points to all of them after you give the kid-friendly meaning again.
 - **Not yet:** points to the wrong pictures, even with the meaning.
 - **Formats:** App: tap the word's picture. Hands-on: Word finder. Everyday: uses the word in their own talk ("Look, tracks!").
@@ -113,11 +113,11 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 **Game: Pattern train.**
 
-1. Make red, blue, red, blue. **Say: "The train goes red, blue, red, blue. What comes next?"** *Red!* Then the next one.
-2. Make a strip with a gap. **Say: "Oops, a car fell off. Which one goes here?"**
+1. Make red, blue, red, blue. Offer two red and two blue counters. **Say: "What comes next?"** Wait. **Say: "And after that?"** Look for red, then blue.
+2. Reset to red, blue, gap, blue, red. Offer both colors. **Say: "Oops, a car fell off. Which one goes here?"** Look for red.
 3. **Say: "You kept the pattern going!"**
 
-- **On their own:** both right. Saying the pattern out loud while they work is a good strategy: let them.
+- **On their own:** adds red then blue and fills the gap with red. Your child can chant on their own.
 - **A little help:** both right after you chant the pattern with your child.
 - **Not yet:** adds any piece, even with the chant.
 - **Formats:** App: tap what comes next. Hands-on: Pattern train. Everyday: keeps a clap-stomp pattern going.
@@ -132,14 +132,14 @@ The cards named like `this` are on the unit page, under the cards to print.
 
 **Game: Draw and tell.** Don't draw on your child's paper.
 
-1. **Say: "Let's draw a snowman. What shapes do we need?"** *Circles!* A sun or a face with circles and lines is just as good.
-2. **Say: "Tell me about your picture."** Write your child's words on it exactly as they say them.
+1. **Say: "Draw a snowman or anything you like with circles and lines."**
+2. **Say: "What did you draw? Tell me one thing about it."** Write your child's words on it exactly as they say them.
 3. **Say: "You used circles and lines, and you told me all about it!"**
 
-- **On their own:** at least 1 round shape (closed or nearly) and 1 line on purpose, and they tell you one thing about it. Neatness does not matter.
+- **On their own:** draws a round shape (an open circle is fine) and a line on purpose, names the picture and adds one detail.
 - **A little help:** draws after you build the snowman with `shape-pieces` first, or tells after a choice question ("Is it a snowman or a sun?").
 - **Not yet:** only scribbles, or no telling even with a choice.
-- **Formats:** App: stack the snowballs, then tell. Hands-on: drawing. Everyday: tells you about a drawing your child made on their own.
+- **Formats:** Hands-on: drawing. Stacking snowballs in the app is practice only. Everyday: tells you about a drawing your child made on their own.
 - **What next:** Secure: offer drawing with "tell me about it" every week. Not yet twice: build with shape pieces first, then draw side by side.
 
 ## 8. Long and Short (`k1-u05-m4`, week 20)
@@ -152,7 +152,7 @@ The cards named like `this` are on the unit page, under the cards to print.
 **Game: Snake race.**
 
 1. **Say: "Line the snakes up at the start. Which snake is longer?"**
-2. **Say: "Which one is shorter?"**
+2. Offer a new pair. **Say: "Line them up. Which one is shorter?"**
 3. **Say: "You lined them up to check!"**
 
 - **On their own:** 2 of 2 right. With your reminder to line them up, that is the Pre-K 3 skill; lining them up without being told is a Pre-K 4 step, so note it if they do.

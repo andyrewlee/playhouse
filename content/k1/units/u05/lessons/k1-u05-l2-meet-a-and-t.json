@@ -35,9 +35,9 @@
   "checks": [
     {
       "id": "k1-u05-l2-check",
-      "prompt": "During the snow dig on a later day, hold up A, T, M and S one at a time in a mixed order. Say: What letter is this?",
-      "lookFor": "your child names A and T when they are mixed with M and S. Sounds are not counted.",
-      "ifNotYet": "Not yet looks like: your child mixes A and T up with each other or with M and S. Pointing to them when you say the name, without saying it yet, is a little help and a real step forward. If not yet, play snow dig with just A, T and one name letter for a few days, then check again.",
+      "prompt": "On another day, show A beside M. Say: Show me A. Put S beside T. Say: Show me T. Shuffle the cards. Hold up T and A separately. Say: What letter is this?",
+      "lookFor": "your child finds and names both letters. Leave sounds out of the score. A little help: they find both but need a keyword to name one, or can only point when you say the names.",
+      "ifNotYet": "Not yet looks like: they still mix up the letters after a clue. If not yet, play snow dig with just A, T and one name letter for a few days, then check again.",
       "standards": ["RF.K.1.d"]
     }
   ],

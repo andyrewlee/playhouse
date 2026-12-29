@@ -34,9 +34,9 @@
   "checks": [
     {
       "id": "k1-u05-m3-check",
-      "prompt": "During the wind game on another day, lay out sun, cloud, sun, cloud, sun, then an empty space. Give your child a sun and a cloud. Say: What comes next? Then lay out a strip with one middle piece missing. Say: Can you fix it?",
-      "lookFor": "your child adds 2 correct pieces to keep the pattern going, and fills the missing middle piece.",
-      "ifNotYet": "Not yet looks like: your child adds random pieces, or fills the end but not the middle. If not yet, do the weather dance and the wind game with gaps at the end only for a few days, then try again.",
+      "prompt": "On another day, draw sun, cloud, sun, cloud, sun with two spaces at the end. Offer two paper suns and two paper clouds. Say: What comes next? Wait. Say: And after that? Now draw sun, cloud, gap, cloud, sun. Leave the gap blank. Offer a sun and a cloud. Say: What goes in the gap?",
+      "lookFor": "your child adds a cloud, then a sun, and puts a sun in the gap. They can chant to themselves. A little help: they finish both rows after you chant the pattern with them.",
+      "ifNotYet": "Not yet looks like: they still miss an end piece or the gap. If not yet, do the weather dance and the wind game with gaps at the end only for a few days, then try again.",
       "standards": ["MP7", "PK.CS"]
     }
   ],

@@ -37,7 +37,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 Sing "Five Green and Speckled Frogs" with motions, at your child's current level (see the unit guide). Then hold up the feelings card.
 
-**Say: How do you feel right now?** *Your child points or says.* Every answer is fine. If they pick sad or mad, **Say: Thanks for telling me. Want to take a turtle breath together?**
+**Say: How do you feel?** Accept a word, a point or a pause. When your child is ready, let them pick the first scarf.
 
 ### 2. Hook (2 min, off screen), session A
 
@@ -125,12 +125,13 @@ Say the robot's measuring steps out loud: "Step 1: put both things down. Step 2:
 
 ## Check for understanding
 
-During Scarf Shop on another day, put two strips on the table, not lined up, with the shorter one pushed ahead. **Say: Which one is longer? Show me how you know.**
+On another day, set out two strips with the shorter one pushed ahead. **Say: Line them up at one end. Which is longer?** Switch to a new pair. **Say: Line them up. Which is shorter?**
 
-- **Got it:** your child lines them up at one end (on their own or after "Is that fair?") and then picks the longer one.
-- **Not yet:** your child picks the one that sticks out farther without lining them up.
-- **Format:** hands-on (strips). The app screens and comparing shoes or carrots at home count as other formats.
-- **Record:** each lining-up try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
+- **Got it:** your child lines up each pair and answers both questions correctly. The spoken directions are part of the game.
+- **A little help:** they answer both after you line up the strips for them.
+- **Not yet:** they still miss one or both with the ends lined up.
+- **Format:** hands-on (strips). Try pairs of spoons or crayons at home.
+- **Record:** one result for both pairs as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Next:** if not yet, play Scarf Shop with the snow line for a few days, then check again.
 
 ## Everyday moments

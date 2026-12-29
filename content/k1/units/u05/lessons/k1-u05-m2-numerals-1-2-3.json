@@ -37,9 +37,9 @@
   "checks": [
     {
       "id": "k1-u05-m2-check",
-      "prompt": "During play on another day, put out three groups of toys: 1, 2 and 3. Give your child the numeral cards in a mixed order. Say: Can you put each number with its group?",
-      "lookFor": "your child matches all three, then does it again after you shuffle the groups.",
-      "ifNotYet": "Not yet looks like: your child matches 1 but mixes 2 and 3, or puts cards down at random. If not yet, play Fill the Clouds with only the 1 and 3 clouds for a few days, then add 2 back.",
+      "prompt": "On another day, set out groups of 1, 2 and 3 toys. Shuffle the 1, 2 and 3 cards. Say: Put each number with its group. Collect the cards, move the groups to new places and shuffle the cards. Ask again. Let your child count aloud.",
+      "lookFor": "your child matches all three cards in both rounds on their own. A little help: they complete both rounds after you count a group with them.",
+      "ifNotYet": "Not yet looks like: some cards still land with the wrong groups. If not yet, play Fill the Clouds with only the 1 and 3 clouds for a few days, then add 2 back.",
       "standards": ["K.CC.A.3", "K.CC.B.4.a"]
     }
   ],

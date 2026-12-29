@@ -9,9 +9,9 @@
 
 ## Why this matters
 
-This is alphabet knowledge: knowing letters by name. Knowing letters is one of the two early skills that best predict later reading. At Pre-K 3 the names are the skill, uppercase first. Every letter is said the same three-part way, name, sound, keyword ("A, /a/, apple"), because teaching a letter's name and sound together helps children learn both. The sound is exposure only. You never score it. In Pre-K 4 their sounds are taught on purpose, and by the end of Kindergarten your child meets the Common Core standard to recognize and name all upper- and lowercase letters (RF.K.1.d).
+Listen to the start of T's name. You can hear its sound. A is trickier because its name sounds different from the first sound in apple. Say the name, sound and word together each time ("A, /a/, apple"). Mix in M and S so your child keeps those familiar letters fresh.
 
-T's sound is right at the start of its name, and letters like that are learned more readily. A's name is not its sound, so say both every time. Brief lessons with spread-out review of earlier letters help alphabet learning, so M and S join today's games.
+Score only the uppercase names. In Pre-K 4 your child works on the sounds too. In Kindergarten they learn to name upper- and lowercase letters (RF.K.1.d).
 
 ## Materials
 
@@ -37,7 +37,7 @@ Session A (day 1): parts 1, 2, 3, a 3-minute first round of 4, and 5. Session B 
 
 Sing "Five Green and Speckled Frogs" with motions, at your child's current level (see the unit guide). Then hold up the feelings card.
 
-**Say: How do you feel right now?** *Your child points or says.* Every answer is fine. If they pick sad or mad, **Say: Thanks for telling me. Want to take a turtle breath together?**
+**Say: How do you feel?** Your child can point, say a word or pass. Listen before you start digging for letters.
 
 ### 2. Hook (2 min, off screen), session A
 
@@ -126,13 +126,13 @@ Make a snow fort with pillows or a towel and put the toy at the door as the guar
 
 ## Check for understanding
 
-During the snow dig on a later day, hold up A, T, M and S one at a time in a mixed order. **Say: What letter is this?**
+On another day, show A beside M. **Say: Show me A.** Put S beside T. **Say: Show me T.** Shuffle the cards. Hold up T and A separately. **Say: What letter is this?**
 
-- **Got it:** your child names A and T when they are mixed with M and S. Sounds are not counted.
-- **A little help:** your child points to A and T when you say the name but doesn't say it yet. That is a real step forward.
-- **Not yet:** your child mixes A and T up with each other or with M and S.
-- **Format:** hands-on (cards). The app's "What letter is this?" screen and spotting A or T on a sign count as other formats.
-- **Record:** each letter try as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
+- **Got it:** your child finds and names both letters. Leave sounds out of the score.
+- **A little help:** they find both but need a keyword to name one, or can only point when you say the names.
+- **Not yet:** they still mix up the letters after a clue.
+- **Format:** hands-on (cards). Look for A and T on boxes and ask for their names too.
+- **Record:** one result for two finds and two names as on their own / a little help / not yet. The skill is secure only when 4 of their last 5 tries were on their own, across at least 3 days spanning a week or more, in at least 2 formats, including one success a week or more after the try before.
 - **Next:** if not yet, play snow dig with just A, T and one name letter for a few days, then check again.
 
 ## Everyday moments
