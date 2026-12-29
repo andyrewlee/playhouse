@@ -43,7 +43,7 @@ About 5 minutes.
 
 **Do:** Pull the mug out of the bag and set it by the sound boxes. Say mug slowly and slide the coin into the first box on /m/, the middle box on /u/, the last box on /g/. Then let your child slide the coin for lid, pen and cup as they come out of the bag.
 
-**Say:** "Every word has a first sound, a middle sound and a last sound. Lid. You slide, I'll listen."
+**Say:** "Listen for three sounds in this word. Lid. You slide, I'll listen."
 
 **Your child:** "/l/, /i/, /d/." Many children rush the middle and slide two boxes at once. Say, "Wait, the coin skipped a box. Say it slowly: liiiid. What's in the middle?"
 
@@ -88,7 +88,7 @@ Read each one aloud. Your child says the sound out loud, and you tick Done. No l
 
 **Answer key:** 1. /m/ 2. /p/ 3. /l/ 4. /e/ 5. /k/ 6. /o/ 7. /sh/ 8. /th/ 9. pan 10. bud
 
-The app game asks the same three questions with pictures. Before your child taps, have them say the picture's name out loud, the way they did with the bag.
+In each of eight rounds, your child picks the picture whose name has the target sound at the beginning, in the middle or at the end. Before your child taps, have them say the picture's name out loud, the way they did with the bag.
 
 ## If your child needs more support
 

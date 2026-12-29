@@ -2,7 +2,7 @@
 
 ## Purpose
 
-Your child will learn that a fraction a/b is a parts of size 1/b: 3/4 is 3 pieces that are each 1/4, and 5/6 is 5 pieces that are each 1/6. They count by unit fractions, say what the top number (numerator) and bottom number (denominator) each mean, and name the fraction for part of a strip, a shape or a set.
+Your child will learn that in a fraction a/b, the bottom number b tells how many equal parts make one whole. The top number a tells how many of those parts to count. For example, 3/4 is 3 pieces that are each 1/4, and 5/6 is 5 pieces that are each 1/6. They count by unit fractions, say what the top number (numerator) and bottom number (denominator) each mean, and name the fraction for part of a strip, a shape or a set.
 
 ## Why it matters
 
