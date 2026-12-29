@@ -34,7 +34,7 @@ About 10 minutes.
 
 ### Step 1. Hook: the pizza bill that won't split (3 min)
 
-**Do:** Tell the story and write 10 ÷ 3 = 3.333333333, the way a calculator shows it.
+**Do:** Tell the story and show a calculator display for 10 ÷ 3, such as 3.333333333. Ask whether the display has room for every digit.
 
 **Say:** "Three of you split a $10 pizza and each pays $3.33. Does the pizza shop get its $10? Where did the money go?"
 

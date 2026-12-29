@@ -56,9 +56,9 @@ Allow 11 minutes with printed cards. Allow 15 with handwritten cards.
 
 ### Step 3. Zoom: a line from 3.1 to 3.2 (9 min)
 
-**Do:** Lay the zoomed-in strip on the table with 3.1 at one end and 3.2 at the other. Your child writes 3.1, π, 22/7, 3.15 and √10 as decimals to the thousandths, one under the other, then places them.
+**Do:** Lay the zoomed-in strip on the table with 3.1 at one end and 3.2 at the other. Your child writes 3.1, π, 22/7, 3.15 and √10 one under the other. Use a calculator to see at least four decimal places, then round to the nearest thousandth and place each number on the strip.
 
-**Your child:** "3.1 is 3.100. π is 3.141. 22/7 is 3.142, because 22 ÷ 7 = 3.142857.... 3.15 is 3.150. √10 is 3.162, from 3.16² = 9.9856 and 3.17² = 10.0489."
+**Your child:** "3.1 is 3.100. π starts with 3.14159 and rounds to 3.142. The decimal for 22/7 starts with 3.142857 and rounds to 3.143. Then comes 3.150. The square root of 10 starts with 3.16227 and rounds to 3.162."
 
 **Say:** "How many decimal places did you need?"
 
@@ -124,7 +124,7 @@ The app game (about 10 minutes) has a number line to mark too. Keep the bounds c
 ## If your child is ready for more
 
 - Ask "Find a fraction between 22/7 and π." (For example 3.142 = 1571/500 or 3.1416 = 3927/1250: both are more than π = 3.14159... and less than 22/7 = 3.142857....)
-- Ask "How many decimal places of π do you need to be sure whether π² is more or less than 9.87?" (π² = 9.8696..., so with 3.141 and 3.142 the bounds are 9.8659 and 9.8722, which still straddle 9.87; with 3.1415 and 3.1416 they are 9.86902 and 9.86965, both below 9.87.)
+- Ask "How many decimal places of π do you need to be sure whether π² is more or less than 9.87?" (With three places, 3.141 < π < 3.142. Squaring gives 9.865881 < π² < 9.872164, which still leaves 9.87 inside the interval. Four places are enough. Since 3.1415 < π < 3.1416, we have 9.86902225 < π² < 9.86965056. Even the upper bound is below 9.87.)
 - Ask "Is (√2 + √3)² a rational number? Estimate it, then find out." (It is about 9.9 and equals 5 + 2√6, which is irrational.)
 
 ## Computer science twist
@@ -143,7 +143,7 @@ Describe the program: Compare(a, b) rounds a and b to 2 decimal places, then say
 
 ## Common mistakes and fixes
 
-- **Comparing with too few decimal places (calling π and 22/7 equal).** Write both to one more place each time, one under the other, until a column differs: 3.141 and 3.142.
+- **Comparing with too few decimal places (calling π and 22/7 equal).** Compare the digits before rounding. The decimal for π starts with 3.141 and the decimal for 22/7 starts with 3.142. The first difference is in the thousandths place.
 - **Rounding each part before combining (√2 + √3 = 1.4 + 1.7 = 3.1).** Work out both ends: the low bounds added and the high bounds added. Round only the final answer.
 - **Adding under the square root (√2 + √3 = √5).** Estimate both sides: about 3.15 against about 2.24. They aren't even close.
 - **Flipping the order of negatives wrongly (saying −√5 is greater than −2.2 because √5 is greater).** Hang both on the clothesline. The one farther left of 0 is less.

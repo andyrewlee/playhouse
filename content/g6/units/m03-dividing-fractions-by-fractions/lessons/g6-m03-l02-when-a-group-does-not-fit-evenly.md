@@ -114,7 +114,7 @@ The app game (about 9 minutes) asks about leftovers like Step 3's, so keep a str
 
 **You need:** index cards, a pencil, a calculator if you have one
 
-Make four cards labeled top1, bottom1, top2 and bottom2. For (2/3) ÷ (3/4), your child writes 2, 3, 3 and 4 on them, then follows two steps, each on a new card: "answer_top = top1 × bottom2; answer_bottom = top2 × bottom1." They get 8 and 9, so 8/9. Run it again for the sugar canister, 2 ÷ (3/4), with bottom1 = 1 (8/3). Then compare decimals: 1 ÷ 3 = 0.333, and 0.333 × 3 = 0.999, not 1.
+Make four cards labeled top1, bottom1, top2 and bottom2. For (2/3) ÷ (3/4), your child writes 2, 3, 3 and 4 on them, then follows two steps, each on a new card: "answer_top = top1 × bottom2; answer_bottom = top2 × bottom1." They get 8 and 9, so 8/9. Run it again for the sugar canister, 2 ÷ (3/4), with bottom1 = 1 (8/3). Now round 1 ÷ 3 to the nearest thousandth. Compare 0.333 × 3 = 0.999 with (1/3) × 3 = 1. Where did the missing thousandth go?
 
 > **Say:** "Why would a program keep a fraction as two whole numbers instead of one decimal? What does each variable stand for, and why did we give it that name?"
 

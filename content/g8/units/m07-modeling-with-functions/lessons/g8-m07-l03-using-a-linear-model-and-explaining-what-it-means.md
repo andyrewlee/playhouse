@@ -60,7 +60,7 @@ Allow 3 minutes with printed cards. Allow 11 with handwritten cards.
 
 **Say:** "Without stacking, how tall would 20 cups be? And how many cups would reach the top of the table?"
 
-**Your child:** "1.5 × 20 = 30, plus 10 is 40 cm." For the table, measure it, say 74 cm: "74 − 10 = 64, and 64 ÷ 1.5 = 42.7. So 43 cups, because 42 is just short."
+**Your child:** "1.5 × 20 = 30, plus 10 is 40 cm." For the table, measure it, say 74 cm: "74 − 10 = 64, and 64 ÷ 1.5 is about 42.7. With 42 cups the stack is 73 cm tall. With 43 it is 74.5 cm tall, so 43 is the fewest whole cups that reach the top."
 
 **Do:** Write the backward steps as an equation: 1.5n + 10 = 74, so 1.5n = 64 and n ≈ 42.7. Then test one you can build: "How tall will all 6 cups be?" Your child predicts 19 cm, then stacks all 6 and measures.
 
