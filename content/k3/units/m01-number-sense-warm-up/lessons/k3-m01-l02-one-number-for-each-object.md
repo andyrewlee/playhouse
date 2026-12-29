@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Three minutes. Sit Teddy (any stuffed animal) at the table with 5 small toys in a row in front of him. Put 10 more toys in a messy pile beside a plate. Find a metal pot or tin can (the loudest plunk) and dried beans or two-color counters. Have paper and a crayon. For the game, set out two egg cartons and a die.
+Three minutes. Sit Teddy (any stuffed animal) at the table with 5 small toys in a row in front of him. Put 10 more toys in a messy pile beside a plate. Find a metal pot or tin can (the loudest plunk) and dried beans or two-color counters. Have paper and a crayon. For the game, set out two 12-cup egg cartons and a die. You can draw two rows of 6 circles on each of two sheets instead. Use each circle like a cup.
 
 ## Questions to ask
 
@@ -135,19 +135,21 @@ Your child draws the counting rule as pictures: a hand (touch), a mouth (say the
 
 ## Quick check
 
+Use these questions separately from the day 2 activity. Record the score for these questions only.
+
 1. Line up 6 blocks. 'Count these.' **Answer:** 6, touching each once
 2. Scatter 8 small toys. 'Count these.' **Answer:** 8, moving or tracking each one so none is counted twice
-3. Put out 5 plates. 'Put one cracker on each plate.' **Answer:** One cracker on each plate, none left out
+3. Draw 5 plates on paper. 'Put one toy on each plate.' **Answer:** One toy on each plate, none left out
 4. You count 4 blocks but touch one twice and say 5. 'Did I count right?' **Answer:** No; you touched one twice. There are 4.
-5. Count 4 toys like a robot: '1, 2, 4, 5.' Ask: 'Which step is wrong? Fix it.' **Answer:** Your child points to 4 and says the robot should say 3, then counts the toys correctly.
+5. Touch 4 toys in turn and say '1, 2, 4, 5.' Ask 'Where did I go wrong? Can you count them?' **Answer:** Your child says 3 comes after 2 and counts all 4 toys in order.
 
-**Mastery:** 5 of 5 correct, or 4 of 5 with a quick self-correction.
+**Mastery:** Counts each object once. Look for 5 of 5 correct, allowing one self-correction.
 
 ## Hands-on activities
 
 ### Egg Cup Fill-Up (6 min)
 
-**You need:** two empty egg cartons (12 cups each), 24 beans or counters, a die
+**You need:** two empty egg cartons (12 cups each) or two sheets with 12 circles each, 24 beans or counters, a die
 
 Two players, each with an empty carton. On your turn, roll the die and put one bean in each of that many empty cups, saying a number for each bean. The other player watches: if two beans land in one cup, or a number gets said with no bean, you take that turn's beans back out. When you have only a few empty cups left, you may choose to skip rolling and drop in just 1 bean instead. The first to fill all 12 cups exactly wins; a roll bigger than your empty cups means you miss that turn.
 

@@ -13,7 +13,7 @@
   "materials": [
     "4 sticky notes",
     "A marker",
-    "Dot cards 1 to 10 (use 1 to 5, and 6 to 10 to stretch)",
+    "Dot cards or scraps of paper for two patterns each of 3, 4 and 5, plus 1 and 2",
     "A cereal bowl",
     "5 two-color counters or coins",
     "A regular die",
@@ -30,19 +30,19 @@
   "checks": [
     {
       "id": "k3-m01-l04-c1",
-      "prompt": "Flash the 4 dice card for 2 seconds. 'How many?'",
+      "prompt": "Show 4 dots in a square for 2 seconds. 'How many?'",
       "lookFor": "4, without counting",
       "ifNotYet": "Add a 2-minute dot flash to the start of every math session for the next two weeks, starting with 1 to 4. If your child got 7 or 8 of 8 peeks right on day 1, skip the day 2 practice page and try ten-frame flashes for 6 to 10 instead.",
       "standards": ["K.CC.B.4.b", "K.CC.B.5"],
-      "milestone": "4 of 4 correct without counting aloud, or 3 of 4 with the fourth fixed by a quick re-look."
+      "milestone": "Recognizes small groups at a glance. Look for 4 of 4 without counting, allowing one quick second look."
     },
     {
       "id": "k3-m01-l04-c2",
-      "prompt": "Flash a scattered 3 card. 'How many?'",
-      "lookFor": "3",
+      "prompt": "Show 3 dots in a triangle for 2 seconds. 'How many?'",
+      "lookFor": "3, without counting",
       "ifNotYet": "Add a 2-minute dot flash to the start of every math session for the next two weeks, starting with 1 to 4. If your child got 7 or 8 of 8 peeks right on day 1, skip the day 2 practice page and try ten-frame flashes for 6 to 10 instead.",
       "standards": ["K.CC.B.4.b", "K.CC.B.5"],
-      "milestone": "4 of 4 correct without counting aloud, or 3 of 4 with the fourth fixed by a quick re-look."
+      "milestone": "Recognizes small groups at a glance. Look for 4 of 4 without counting, allowing one quick second look."
     },
     {
       "id": "k3-m01-l04-c3",
@@ -50,7 +50,7 @@
       "lookFor": "Your child shows 5 without counting",
       "ifNotYet": "Add a 2-minute dot flash to the start of every math session for the next two weeks, starting with 1 to 4. If your child got 7 or 8 of 8 peeks right on day 1, skip the day 2 practice page and try ten-frame flashes for 6 to 10 instead.",
       "standards": ["K.CC.B.4.b", "K.CC.B.5"],
-      "milestone": "4 of 4 correct without counting aloud, or 3 of 4 with the fourth fixed by a quick re-look."
+      "milestone": "Recognizes small groups at a glance. Look for 4 of 4 without counting, allowing one quick second look."
     },
     {
       "id": "k3-m01-l04-c4",
@@ -58,7 +58,7 @@
       "lookFor": "5; the frame is full",
       "ifNotYet": "Add a 2-minute dot flash to the start of every math session for the next two weeks, starting with 1 to 4. If your child got 7 or 8 of 8 peeks right on day 1, skip the day 2 practice page and try ten-frame flashes for 6 to 10 instead.",
       "standards": ["K.CC.B.4.b", "K.CC.B.5"],
-      "milestone": "4 of 4 correct without counting aloud, or 3 of 4 with the fourth fixed by a quick re-look."
+      "milestone": "Recognizes small groups at a glance. Look for 4 of 4 without counting, allowing one quick second look."
     }
   ],
   "printablePdfs": ["printables/lessons/k3-m01-l04.pdf"],

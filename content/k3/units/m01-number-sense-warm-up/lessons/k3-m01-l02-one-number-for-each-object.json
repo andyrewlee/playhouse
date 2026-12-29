@@ -18,7 +18,7 @@
     "24 dried beans or two-color counters",
     "Paper",
     "A crayon",
-    "Two empty egg cartons",
+    "Two 12-cup egg cartons or two sheets with 12 circles each",
     "A die",
     "Ten frame mat",
     "4 to 6 containers with their lids"
@@ -38,7 +38,7 @@
       "lookFor": "6, touching each once",
       "ifNotYet": "Give 2 to 3 more days of the bean plunk and Egg Cup Fill-Up with 3 to 6 objects before the next lesson. If your child was already exact and careful on day 1, skip the day 2 extras and move on.",
       "standards": ["K.CC.B.4.a"],
-      "milestone": "Both counts exactly right, with a tracking strategy your child uses on their own."
+      "milestone": "Counts each object once. Look for 5 of 5 correct, allowing one self-correction."
     },
     {
       "id": "k3-m01-l02-c2",
@@ -46,15 +46,15 @@
       "lookFor": "8, moving or tracking each one so none is counted twice",
       "ifNotYet": "Give 2 to 3 more days of the bean plunk and Egg Cup Fill-Up with 3 to 6 objects before the next lesson. If your child was already exact and careful on day 1, skip the day 2 extras and move on.",
       "standards": ["K.CC.B.4.a"],
-      "milestone": "Both counts exactly right, with a tracking strategy your child uses on their own."
+      "milestone": "Counts each object once. Look for 5 of 5 correct, allowing one self-correction."
     },
     {
       "id": "k3-m01-l02-c3",
-      "prompt": "Put out 5 plates. 'Put one cracker on each plate.'",
-      "lookFor": "One cracker on each plate, none left out",
+      "prompt": "Draw 5 plates on paper. 'Put one toy on each plate.'",
+      "lookFor": "One toy on each plate, none left out",
       "ifNotYet": "Give 2 to 3 more days of the bean plunk and Egg Cup Fill-Up with 3 to 6 objects before the next lesson. If your child was already exact and careful on day 1, skip the day 2 extras and move on.",
       "standards": ["K.CC.B.4.a"],
-      "milestone": "Both counts exactly right, with a tracking strategy your child uses on their own."
+      "milestone": "Counts each object once. Look for 5 of 5 correct, allowing one self-correction."
     },
     {
       "id": "k3-m01-l02-c4",
@@ -62,15 +62,15 @@
       "lookFor": "No; you touched one twice. There are 4.",
       "ifNotYet": "Give 2 to 3 more days of the bean plunk and Egg Cup Fill-Up with 3 to 6 objects before the next lesson. If your child was already exact and careful on day 1, skip the day 2 extras and move on.",
       "standards": ["K.CC.B.4.a"],
-      "milestone": "Both counts exactly right, with a tracking strategy your child uses on their own."
+      "milestone": "Counts each object once. Look for 5 of 5 correct, allowing one self-correction."
     },
     {
       "id": "k3-m01-l02-c5",
-      "prompt": "Count 4 toys like a robot: '1, 2, 4, 5.' Ask: 'Which step is wrong? Fix it.'",
-      "lookFor": "Your child points to 4 and says the robot should say 3, then counts the toys correctly.",
+      "prompt": "Touch 4 toys in turn and say '1, 2, 4, 5.' Ask 'Where did I go wrong? Can you count them?'",
+      "lookFor": "Your child says 3 comes after 2 and counts all 4 toys in order.",
       "ifNotYet": "Give 2 to 3 more days of the bean plunk and Egg Cup Fill-Up with 3 to 6 objects before the next lesson. If your child was already exact and careful on day 1, skip the day 2 extras and move on.",
       "standards": ["PK.CS", "K.CC.B.4.a"],
-      "milestone": "Both counts exactly right, with a tracking strategy your child uses on their own."
+      "milestone": "Counts each object once. Look for 5 of 5 correct, allowing one self-correction."
     }
   ],
   "printablePdfs": ["printables/lessons/k3-m01-l02.pdf"],

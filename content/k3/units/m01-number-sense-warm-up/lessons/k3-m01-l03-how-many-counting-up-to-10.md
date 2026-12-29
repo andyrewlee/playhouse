@@ -125,12 +125,14 @@ Your child closes their eyes. Clap slowly while they count in their head, then s
 
 ## Quick check
 
-1. Line up 7 blocks. Your child counts. 'How many blocks?' **Answer:** 7, without recounting
-2. Scatter 10 buttons. 'How many buttons?' **Answer:** 10, counted with tracking
-3. Arrange 8 toys in a circle. 'How many toys?' **Answer:** 8, stopping where your child started
+Use these questions separately from the day 2 activity. Record the score for these questions only.
+
+1. Line up 7 toys. After your child counts, ask 'How many toys?' **Answer:** 7, without recounting
+2. Scatter 10 toys. After your child counts, ask 'How many toys?' **Answer:** 10, without recounting
+3. Arrange 8 toys in a circle. After your child counts, ask 'How many toys?' **Answer:** 8, without recounting
 4. 'I counted 1, 2, 3, 4, 5, 6. How many are there?' **Answer:** 6
 
-**Mastery:** 4 of 4 correct, or 3 of 4 with a quick self-correction.
+**Mastery:** Gives the total after counting. Look for 4 of 4 correct, allowing one self-correction.
 
 ## Hands-on activities
 

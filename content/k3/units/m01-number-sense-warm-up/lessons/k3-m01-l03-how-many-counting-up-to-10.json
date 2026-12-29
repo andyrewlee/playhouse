@@ -29,27 +29,27 @@
   "checks": [
     {
       "id": "k3-m01-l03-c1",
-      "prompt": "Line up 7 blocks. Your child counts. 'How many blocks?'",
+      "prompt": "Line up 7 toys. After your child counts, ask 'How many toys?'",
       "lookFor": "7, without recounting",
       "ifNotYet": "Move on (this idea comes back in the 'Numbers 0 to 10' unit), but use the count-sweep-say routine every day. If your child was solid on day 1, skip the extra day 2 practice and go on to quick looks.",
       "standards": ["K.CC.B.4.b", "K.CC.B.5"],
-      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+      "milestone": "Gives the total after counting. Look for 4 of 4 correct, allowing one self-correction."
     },
     {
       "id": "k3-m01-l03-c2",
-      "prompt": "Scatter 10 buttons. 'How many buttons?'",
-      "lookFor": "10, counted with tracking",
+      "prompt": "Scatter 10 toys. After your child counts, ask 'How many toys?'",
+      "lookFor": "10, without recounting",
       "ifNotYet": "Move on (this idea comes back in the 'Numbers 0 to 10' unit), but use the count-sweep-say routine every day. If your child was solid on day 1, skip the extra day 2 practice and go on to quick looks.",
       "standards": ["K.CC.B.4.b", "K.CC.B.5"],
-      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+      "milestone": "Gives the total after counting. Look for 4 of 4 correct, allowing one self-correction."
     },
     {
       "id": "k3-m01-l03-c3",
-      "prompt": "Arrange 8 toys in a circle. 'How many toys?'",
-      "lookFor": "8, stopping where your child started",
+      "prompt": "Arrange 8 toys in a circle. After your child counts, ask 'How many toys?'",
+      "lookFor": "8, without recounting",
       "ifNotYet": "Move on (this idea comes back in the 'Numbers 0 to 10' unit), but use the count-sweep-say routine every day. If your child was solid on day 1, skip the extra day 2 practice and go on to quick looks.",
       "standards": ["K.CC.B.4.b", "K.CC.B.5"],
-      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+      "milestone": "Gives the total after counting. Look for 4 of 4 correct, allowing one self-correction."
     },
     {
       "id": "k3-m01-l03-c4",
@@ -57,7 +57,7 @@
       "lookFor": "6",
       "ifNotYet": "Move on (this idea comes back in the 'Numbers 0 to 10' unit), but use the count-sweep-say routine every day. If your child was solid on day 1, skip the extra day 2 practice and go on to quick looks.",
       "standards": ["K.CC.B.4.b", "K.CC.B.5"],
-      "milestone": "4 of 4 correct, or 3 of 4 with a quick self-correction."
+      "milestone": "Gives the total after counting. Look for 4 of 4 correct, allowing one self-correction."
     }
   ],
   "printablePdfs": ["printables/lessons/k3-m01-l03.pdf"],

@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. On four sticky notes, draw: 4 dots in a square like a die, 4 dots scattered, 4 dots in a five frame (one box empty), and 3 dots in a row. Cut out the dot cards for 1 to 5 and keep 6 to 10 aside. Set out a cereal bowl, 5 counters or coins, a regular die, the ten frame mat and a pencil for a tally.
+Five minutes. On four sticky notes, draw: 4 dots in a square like a die, 4 dots scattered, 4 dots in a five frame (one box empty), and 3 dots in a row. Use dot cards or draw your own on scraps of paper. For the six peeks on day 2, make two cards for each amount. Draw 3 in a row and a triangle, 4 in a square and a scattered group, and 5 like a die and in a full row of five boxes. Shuffle these six cards. Make a single dot and a pair for practice. Save 6 to 10 for later. Set out a cereal bowl, 5 counters or coins, a regular die, the ten frame mat and a pencil for a tally.
 
 ## Questions to ask
 
@@ -43,7 +43,7 @@ Five minutes. On four sticky notes, draw: 4 dots in a square like a die, 4 dots 
 
 ### Step 2. Peek: counters under the bowl (4 min)
 
-**Do:** Hide 1 to 5 counters under the upside-down bowl. Lift it for about 2 seconds, then cover again. Your child says how many. Then lift it so they can check by counting. Do about 8 peeks in mixed order, and keep a quiet tally of quick, right answers.
+**Do:** Hide 1 to 5 counters under the upside-down bowl. Lift it for about 2 seconds, then cover again. Your child says how many. Then lift it so they can check by counting. Do exactly 8 peeks in mixed order, and keep a quiet tally of quick, right answers.
 
 > **Say:** "Peek! Don't count, just look. How many were there?"
 
@@ -134,12 +134,14 @@ Say you are a machine that has seen only one example of 5: the dice pattern. Fla
 
 ## Quick check
 
-1. Flash the 4 dice card for 2 seconds. 'How many?' **Answer:** 4, without counting
-2. Flash a scattered 3 card. 'How many?' **Answer:** 3
+Use these questions separately from the day 2 activity. Record the score for these questions only.
+
+1. Show 4 dots in a square for 2 seconds. 'How many?' **Answer:** 4, without counting
+2. Show 3 dots in a triangle for 2 seconds. 'How many?' **Answer:** 3, without counting
 3. Flash 5 fingers. 'Show me with your fingers.' **Answer:** Your child shows 5 without counting
 4. Flash 5 on a five frame. 'How many? How do you know?' **Answer:** 5; the frame is full
 
-**Mastery:** 4 of 4 correct without counting aloud, or 3 of 4 with the fourth fixed by a quick re-look.
+**Mastery:** Recognizes small groups at a glance. Look for 4 of 4 without counting, allowing one quick second look.
 
 ## Hands-on activities
 

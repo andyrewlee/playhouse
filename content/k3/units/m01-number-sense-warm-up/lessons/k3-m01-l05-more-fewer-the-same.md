@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Three minutes. On one plate, spread 5 big crackers wide apart. On a second plate, push 7 small cereal pieces into a tight little clump. Have 10 more cereal pieces, paper and a crayon. For the game, set out dot cards 1 to 10 and 20 two-color counters. For the check, find 4 big toys and some small blocks.
+Three minutes. On one plate, spread 5 big crackers wide apart. On a second plate, push 7 small cereal pieces into a tight little clump. Have 10 more cereal pieces, paper and a crayon. For the game, set out dot cards 1 to 10 and 20 two-color counters. For the check, find 4 big toys, 6 counters and 4 spoons with 2 forks or blocks. Draw one dot card for each number from 1 to 10 if you need a deck.
 
 ## Questions to ask
 
@@ -129,19 +129,21 @@ Your child colors one box in the top row per cracker and one in the bottom row p
 
 ## Check for understanding
 
-- **How:** At the end of day 2, show 4 big toys spread out and 6 small counters close together. Ask which has more and how your child knows. Then show 5 and 5 with one row spread out and ask again.
+- **How:** At the end of day 2, show 4 big toys spread out and 6 small counters close together. Ask which has more and how your child knows. Then make two rows of 5 counters each. Spread one row out and ask again.
 - **Look for:** Your child matches or counts instead of judging by looks, says the counters have more, and says the 5 and 5 groups are the same.
 - **Mastery:** Both comparisons right, with a checking strategy your child can show you.
 - **If not yet:** Pair up snacks at the table for 1 or 2 more days, then go on; the 'Comparing Numbers to 10' unit teaches comparing step by step. If your child saw through the snack problem on day 1, skip the practice page and move on to the 'Numbers 0 to 10' unit.
 
 ## Quick check
 
+Use these questions separately from the day 2 activity. Record the score for these questions only.
+
 1. Show 3 big toys and 5 small blocks. 'Which has more?' **Answer:** The blocks (5)
 2. Show 6 counters in a long row and 6 in a short row. 'More, fewer, or the same?' **Answer:** The same
-3. Show 4 spoons and 2 forks. 'Which has fewer?' **Answer:** The forks
+3. Show 4 spoons and 2 forks or blocks. 'Which group has fewer?' **Answer:** The group of 2 forks or blocks
 4. 'How did you know?' **Answer:** Your child matched them up or counted
 
-**Mastery:** 4 of 4 correct, or 3 of 4 with a quick self-correction.
+**Mastery:** Compares groups by matching or counting. Look for 4 of 4 correct, allowing one self-correction.
 
 ## Hands-on activities
 
@@ -149,7 +151,7 @@ Your child colors one box in the top row per cracker and one in the bottom row p
 
 **You need:** dot cards 1 to 10, 20 two-color counters (one color for each player)
 
-Shuffle the cards and deal 3 to each player. Each round, both players choose a card from their hand and lay it face up at the same time. Each builds a row of counters to match their card, one row right above the other, so every counter has a buddy. Whoever has spares (counters with no buddy) wins both cards. If nobody has spares, say "Same!" and leave both cards in the middle; the next winner takes them too. Draw back up to 3 cards. When the pile is gone, most cards wins. The choice: play your big card now, or save it?
+Use one card for each number from 1 to 10. Shuffle and deal 3 to each player. Choose a card each and turn them over together. Build two rows of counters, one above the other. Pair the counters. Whoever has counters left over says how many more and keeps both cards in a score pile. Clear the rows and draw one new card each while the deck lasts. Keep playing until both hands are empty. After 5 rounds, whoever has more cards in their score pile wins.
 
 ### Drawer Detective (5 min)
 
