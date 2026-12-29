@@ -152,7 +152,7 @@ Help your child write the rule: "IF every group has the same number, THEN put th
 
 **You need:** two dice, paper, a pencil, cups and beans for checking
 
-Take turns being the teller. The teller rolls both dice (say 4 and 3) and secretly decides: tell a true times story for 4 × 3, or tell a trick story that uses the same numbers but isn't equal groups ("4 frogs and 3 ducks sat on a log"). The listener calls "times" and writes the fact and the product, or calls "trick!" A right call with the right product scores 1 point for the listener. If the listener is fooled, the teller scores. If the teller's "times" story doesn't really match the dice, the listener scores. First to 7 points wins. The choice: when to trick, and how sneaky to make it (a trick story with the word "each" in it is allowed).
+Take turns being the teller. The teller rolls both dice (say 4 and 3) and secretly decides: tell a true times story for 4 × 3, or tell a trick story that uses the same numbers but isn't equal groups ("4 frogs and 3 ducks sat on a log"). The listener calls "times" and writes the fact and the product, or calls "trick!" For a trick, earn 1 point as the listener by explaining why the story has no equal groups. For a times story, earn 1 point by writing the matching fact and product. Otherwise the teller earns 1 point. If the teller meant to tell a times story but it does not match the dice, give the listener the point and fix the story together. First to 7 points wins. The choice: when to trick, and how sneaky to make it (a trick story with the word "each" in it is allowed).
 
 ### Times Story Comic (12 min)
 

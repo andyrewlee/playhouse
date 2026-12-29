@@ -143,7 +143,7 @@ Write three programs the robot ran. Program 1, for 2 × 7 × 5: "Step 1: 2 × 5 
 
 **You need:** three dice, paper, a pencil, a small pile of beans for points
 
-The target is 30. On your turn, roll all three dice. You may pick up any one die and roll it again, once. Then multiply all three, saying which pair you did first ("I saw 2 × 5 is 10, then 10 × 3 is 30"). After both players have a product, whoever is closer to 30 takes a bean, and hitting exactly 30 takes two. First to 5 beans wins. The choice: keep a roll that's close, or gamble on a reroll? A 5 and a 2 together make a 10, so ask "Which die would you change to get one?"
+Try to get close to 30. Roll three dice. Keep the first die as rolled. On the other two, roll again until each shows 1 to 4. You may reroll one die once, using the same rule for that die. Multiply the three numbers and explain which pair you used first: "2 × 5 is 10, then 10 × 3 is 30." After both turns, compare distances from 30. For example, 24 and 36 are each 6 away. The closer player gets 1 bean, or 2 for exactly 30. If tied, both earn the same reward. Play five rounds and compare totals.
 
 ### Case of Cases (10 min)
 

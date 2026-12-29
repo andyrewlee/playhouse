@@ -136,7 +136,7 @@ In a flat robot voice, answer five divisions your child asks: 42 ÷ 7 = 6, 36 ÷
 
 **You need:** the 22 fact cards
 
-Shuffle and deal 5 cards to each player. The rest go face down in a pond. On your turn, ask the other player for a fact that belongs with a card in your hand: if you hold 42 ÷ 6 = 7, you might ask "Do you have 6 × 7 = 42?" If they have it, they hand it over and you ask again. If not, they say "Go fish" and you draw from the pond. When you hold a whole family (four facts, or two for 5, 5, 25), lay it down and say its three numbers. When all the cards are down, the player with more families wins. The choice is which fact to ask for: you have to work out what's missing from your family before you ask.
+Shuffle and deal 5 cards each to two players. Put the rest face down in a pond. Lay down complete families whenever you have them, including in your starting hand. A family has four facts except for 5, 5, 25, which has two. Say the three numbers as you lay it down. On your turn, ask for a missing fact from a family you hold. For 42 ÷ 6 = 7 you might ask, "Do you have 6 × 7 = 42?" If your partner has it, take it and keep asking for missing facts from that same family until you finish it or hear "Go fish." On "Go fish," draw one card and end your turn. If you start empty-handed, draw one instead of asking. Set down any finished family and switch turns. When the pond is empty, every missing fact is in the other hand. Play until all six families are down. Compare totals.
 
 ### Wrong Answer Round-Up (8 min)
 

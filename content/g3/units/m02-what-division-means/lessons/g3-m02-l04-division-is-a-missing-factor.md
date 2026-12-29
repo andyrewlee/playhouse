@@ -137,7 +137,7 @@ Write the robot's steps on the card: "1. Start at 0. 2. Count by the second numb
 
 **You need:** the 2 to 9 cards, a die, paper and a pencil for each player
 
-Deal 4 cards to each player, held so the other can't see. On your turn, choose one of your cards to be the secret, roll the die (roll again on a 1), multiply the two in your head and announce only the die and the product: "5 times my secret card is 40." The other player writes 5 × ? = 40 and 40 ÷ 5 = ? and names the card. If they're right, they win your card. If they're wrong, you keep it face up in your own pile. Either way, draw back up to 4. When the deck runs out, the player with more cards in their pile wins. The choice: hide an easy 2, or risk a 7 or 8 that might stump the other player?
+Shuffle the 32 cards. Deal 4 to each player and keep hands hidden. Choose a secret card from your hand and roll a die (roll again on a 1). Announce the roll and the product: "5 times my secret card is 40." Your partner writes 5 × ? = 40 and 40 ÷ 5 = ? and guesses your card. Reveal the card and check the product. If the product was wrong, practice the fact together and replay the turn with a new secret card. Otherwise, a right guess wins the card for your partner and a miss wins it for you. Keep won cards in separate piles. Draw back up to 4, then switch turns. After four turns each, count only the cards won. Equal counts tie.
 
 ### The Corner Store (10 min)
 

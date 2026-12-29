@@ -139,7 +139,7 @@ Write two algorithms. A: "Count by the second number, once for each group." B: "
 
 **You need:** the 24 Flip Fish cards from Prep
 
-Shuffle and deal 5 cards to each player; the rest are the pond, face down. A pair is a fact and its turn-around (3 × 8 and 8 × 3). On your turn, ask the other player for the turn-around of a card in your hand: "Do you have 8 × 3?" If they do, they hand it over, and you lay the pair down saying "3 × 8 and 8 × 3 are both 24." If they don't, draw from the pond. Watch out: 3 × 8 and 4 × 6 are both 24, but they are not turn-arounds. If someone lays down a wrong pair, the other player can say "Not a flip!" and keep both cards. If your hand runs out, draw 2 from the pond. When the pond is empty and someone has no cards left, the player with more pairs wins. The choice: which card to ask for, and remembering what your rival asked for last time.
+Shuffle and deal 5 cards each to two players. The rest go face down in the pond. Set down any turn-around pairs already in your hands. Say both facts and the product for each pair. On your turn, pick a card you hold, such as 3 × 8, and ask for its turn-around, 8 × 3. Your partner gives it to you if they have it. Otherwise, draw one card. If you start a turn empty-handed, draw one instead of asking. Lay down any new pair, then switch turns. Check that the factors switch places. Both 3 × 8 and 4 × 6 make 24, but they do not make a pair. Return mistaken pairs to the same hand. Once the pond is empty, every remaining match is in the other hand. Play until all 12 pairs are down, then compare totals.
 
 ### Mirror Chart (12 min)
 

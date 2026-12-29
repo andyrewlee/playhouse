@@ -138,7 +138,7 @@ Draw two boxes labeled LEFT and BAGS. Write 24 in LEFT and 0 in BAGS. The steps:
 
 **You need:** the 13 total cards, the 14 group-size cards, counters and cups (or fingers for skip counting), paper for scores
 
-Shuffle each set face down. Deal 3 group-size cards to each player and keep the rest as a draw pile. On your turn, flip a total. If one of your group sizes packs it exactly, with nothing left over, play it, prove it (pack the counters or count by that number) and say "28 in groups of 7 makes 4 groups". You score the number of groups. Then draw a new group-size card. If none of your cards fits, draw one and pass. When the totals run out, the higher score wins. The choice: 24 with a 3, a 4 and an 8 in your hand scores 8, 6 or 3. Do you take the 8 now or keep your 3 for 27?
+Shuffle the totals. Set one aside face down for a final puzzle. Deal each player one set of group sizes from 3 to 9, face up. Take six turns each. Flip a total and choose a size that packs it exactly. Use counters or count by that number to check. Say, "28 in groups of 7 makes 4 groups." Score the number of groups and set the used size aside. If none fits, score 0 and keep your sizes. With 24, a 3 scores 8, a 4 scores 6 and an 8 scores 3. Would you save the 3 for 27? Compare scores after 12 turns. For the final puzzle, put all the sizes back and find every size that packs the last total exactly.
 
 ### Groups-Of Hunt (8 min)
 

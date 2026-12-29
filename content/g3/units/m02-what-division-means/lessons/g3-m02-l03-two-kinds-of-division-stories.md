@@ -136,7 +136,7 @@ Write a robot rule from the sorted cards, such as "If the story says 'shared' or
 
 **You need:** the 10 division cards, an S card and a G card for each player, 40 counters, bowls or cups, paper for scores
 
-Shuffle the division cards face down. On your turn, flip one and secretly choose your S or G card. Tell a story for that division of the kind you chose, without saying which kind. The other player acts it out with counters, then guesses "sharing" or "grouping" and says what the answer counts. A right guess scores 1 point for the guesser. If the story really fits the division, the storyteller scores 1 point too. If the story has no equal groups ("24 pencils and 6 get lost"), the guesser scores 2. First to 8 points wins. The choice: tell a clear story so you both score, or a sneaky one that's still a fair division.
+Shuffle the 10 division cards. Take turns flipping one and secretly choosing S for sharing or G for grouping. Tell a story for the division. Your partner acts it out, names the kind of story and says what the answer counts. Reveal your letter. For 12 ÷ 3, sharing among 3 children gives 4 items each. Grouping 3 items per bag gives 4 bags. Earn 1 point together for a matching story and 1 for identifying the kind and explaining the answer. If the story has no equal groups, fix it together before moving on. After 10 cards, count your points out of 20.
 
 ### Pantry Twin Stories (8 min)
 

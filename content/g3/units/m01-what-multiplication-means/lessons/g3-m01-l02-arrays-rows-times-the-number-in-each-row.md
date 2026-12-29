@@ -142,7 +142,7 @@ Write 4 on ROWS and 6 on IN EACH ROW. The program is one line: "Make an array wi
 
 **You need:** two dice, a sheet of grid paper with a 10 by 10 square outlined, a different crayon for each player
 
-Take turns. On your turn, roll both dice: one number is the rows, the other is how many in each row. You may color your array standing up or lying down (3 rows of 5 or 5 rows of 3), anywhere inside the big square, as long as it doesn't cover another array. Write its times fact inside it. If it can't fit either way, you lose the turn. When both players miss a turn in a row, the game ends. Count your squares by rows: the player who colored more squares wins. The choice: where to put each array so a big one still fits later, and where to leave your rival no room.
+Take turns. On your turn, roll both dice: one number is the rows, the other is how many in each row. You may color your array standing up or lying down (3 rows of 5 or 5 rows of 3), anywhere inside the big square, as long as it doesn't cover another array. Write its times fact beside the grid in your color, even for a tiny array like 1 × 1. If it can't fit either way, you lose the turn. When both players miss a turn in a row, the game ends. Count your squares by rows: the player who colored more squares wins. The choice: where to put each array so a big one still fits later, and where to leave your rival no room.
 
 ### Array Spotting Walk (10 min)
 

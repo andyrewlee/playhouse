@@ -138,13 +138,13 @@ Draw an array of 8 rows of 9. The job is "find 8 × 9", and each helper can only
 
 **You need:** 24 known-fact cards (write each of these twice, with its product: 6 × 1, 6 × 2, 6 × 3, 6 × 5, 7 × 1, 7 × 2, 7 × 3, 7 × 5, 8 × 1, 8 × 2, 8 × 3, 8 × 5) and 9 hard-fact cards (6 × 6, 6 × 7, 6 × 8, 7 × 6, 7 × 7, 7 × 8, 8 × 6, 8 × 7, 8 × 8)
 
-Deal 5 known-fact cards to each player and flip one hard fact face up. On your turn, build the hard fact from your hand: cards with the same first number whose second numbers add up to its second number. For 7 × 8, play 7 × 5 and 7 × 3, say "35 + 21 = 56", and win the hard card; flip a new one. If you can't build it, draw a known-fact card instead. The first to win 3 hard cards wins. The choice: use your 7 × 5 now, or save it for a bigger hard fact coming up?
+Spread all the known facts face up. Shuffle the nine hard facts and flip one. Take turns building it with two known facts. Match the first factor and add the second factors. For 7 × 8, pick 7 × 5 and 7 × 3 and say, "35 + 21 = 56." Your partner checks. If you get stuck, start with the card that ends in × 5. How much more do you need? Return both known facts to the table so every hard fact stays possible. Keep the solved cards in a shared pile. Can you solve all nine together?
 
 ### Calendar Split (8 min)
 
 **You need:** a wall calendar or a printed month
 
-Point to 3 full weeks on the calendar. Each week is a row of 7 days. Your child lays a pencil on each side of the Monday to Friday columns (on most calendars Sunday is first and Saturday last). The middle part is 3 × 5 = 15 weekdays, and the two outside columns are 3 × 1 and 3 × 1, 6 weekend days. So 3 × 7 = 15 + 6 = 21 days. Then ask: "Summer camp lasts 6 weeks. How many days, and how many are weekend days?" (6 × 7 = 30 + 12 = 42; 12 weekend days.)
+Find 3 full weeks on a calendar. Each row has 7 days. Ask your child to point to Saturday and Sunday in each row. Depending on where the week starts, these columns may be together or apart. Count those two days separately from the other five. That gives 3 × 2 = 6 days and 3 × 5 = 15 days. Together, 3 × 7 = 15 + 6 = 21 days. Ask, "Camp lasts 6 full weeks. How many days is that? How many are Saturdays or Sundays?" (6 × 7 = 30 + 12 = 42 days, including 12 Saturdays and Sundays altogether.)
 
 ## Connect to life
 

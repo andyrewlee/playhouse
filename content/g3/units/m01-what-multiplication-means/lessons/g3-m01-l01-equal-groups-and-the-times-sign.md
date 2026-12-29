@@ -144,7 +144,7 @@ Write on the card: "Repeat 4 times: take a cup, put 6 beans in it." You are the 
 
 **You need:** 8 cups, a bowl of 60 beans, the 10 order cards
 
-The bowl is the shop's stock, and the beans you earn are your money. Shuffle the order cards face down. On your turn, flip two cards and choose one order to fill. Build it from the bowl with cups and beans and read it aloud ("4 groups of 6 is 24"), and the other player, the customer, checks it. If the order is right, pour the beans into your own pile and keep them; if it's wrong (a short cup, the wrong number of cups, a wrong total), the beans go back. Put both cards at the bottom of the pile. When the bowl can't fill either card you flip, you pass. The game ends when both players pass in a row, and whoever earned more beans wins. The choice: grab the big order now, or take the small one and leave the big one for your rival?
+Shuffle the cards and take turns running the shop. Flip two orders. Count how many beans remain in the bowl, then work out which orders you can fill. If both fit, pick one. If neither fits, pass. For 4 × 6, fill 4 cups with 6 beans each and say, "4 groups of 6 is 24." Your customer checks. Keep the beans you earned in a separate pile. If you made a mistake, fix the order together and return those beans to the bowl. After every turn, even a pass, slide both cards under the deck. Stop after two passes in a row or five turns each. Count your earnings. More beans wins, and equal piles tie.
 
 ### Pairs and Packs Hunt (8 min)
 
