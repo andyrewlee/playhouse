@@ -145,7 +145,7 @@ Write three checking algorithms. A: "Round every number to the nearest hundred, 
 
 **You need:** six index cards, about 30 beans, a clock or timer that shows seconds
 
-Each player secretly writes three two-step problems on cards, with an answer under each. At least one answer must be wrong, and sneaky is allowed. Each player starts with 5 beans; the rest are the bank. On your turn, take the top card from your partner's pile. You have 10 seconds to estimate, call "reasonable" or "not reasonable", and bet 1, 2 or 3 beans. Then solve it together. A right call wins your bet from the bank; a wrong call loses it to the bank. After all six cards, the most beans wins. Bet big only when the answer is far from your estimate or right on top of it.
+Each player writes three two-step problems with a proposed answer under each. Include a correct answer, one close miss and one far-off answer. Mix up your three cards. Take turns reading one of your partner's cards. Try a quick estimate in 10 seconds, or take more time if needed. Explain whether the proposed answer seems reasonable. Then solve exactly. For example, 512 - 196 - 103 is about 200. A guess of 223 seems reasonable, but the exact answer is 213. Collect 1 bean for explaining an estimate and 1 for finding and checking the exact answer. Can you earn all 12 beans together across the six cards?
 
 ### Grocery Guess (6 min)
 

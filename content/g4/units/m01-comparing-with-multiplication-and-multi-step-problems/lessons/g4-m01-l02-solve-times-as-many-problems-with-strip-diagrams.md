@@ -142,7 +142,7 @@ You play a computer homework helper with a flat, very sure voice. Answer the sun
 
 **You need:** the ace to 9 deck, the 12 giant number cards, paper and a pencil
 
-Deal 5 playing cards to each player. Shuffle the giant cards face down and turn one up, say 42. On your turn you may claim it: play one card as the "times" and say a giant problem with a letter. With a 6: "The giant's bag holds 42 apples, 6 times as many as mine. 42 ÷ 6 = m, m = 7." That scores 1 point. If you also hold the answer card (a 7), play it too for 2 points. The times card can't be an ace and must divide the giant number evenly, and your partner checks. If you can't claim, or would rather wait for a better pair, draw a card and pass. Refill to 5 cards after a claim, and turn up a new giant card. The most points when the giant cards run out wins. The choice: grab 1 point now, or wait for 2 and risk your partner taking it.
+Shuffle and deal 5 playing cards each. Shuffle the 12 giant cards. Take six turns each, flipping a fresh giant card every turn. Choose a card from your hand other than an ace that divides the giant number evenly. For 42 and a 6, say, "The giant has 42 apples, 6 times as many as I have. How many apples do I have?" Write 42 ÷ 6 = m, m = 7. Your partner checks. Score 1 point for a correct story and equation or 2 points total if you can also play the answer from your hand. For 36 with a 6, you need a second 6 for the bonus. If no card fits, trade one card and find a factor together for practice. After each turn, put used playing cards under the deck, draw back up to 5 and set the giant card aside. Compare scores after all 12 giants.
 
 ### Big Pack, Small Pack (6 min)
 

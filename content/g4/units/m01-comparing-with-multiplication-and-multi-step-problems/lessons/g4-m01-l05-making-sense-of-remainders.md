@@ -142,7 +142,7 @@ Write the robot's program: "Step 1: divide. Step 2: say the quotient. Step 3: th
 
 **You need:** about 50 beans, two dice, paper and a pencil
 
-On your turn, grab a big handful of beans and count them (put some back if you have more than 50). Roll both dice and choose one of them as the group size (a 1 can't be chosen; if both are 1, roll again). Divide your beans into groups of that size, write the division with R, and keep the remainder as your points. Take turns. First to 15 points wins. The choice matters: with 23 beans and a roll of 4 and 6, 23 ÷ 4 = 5 R3 but 23 ÷ 6 = 3 R5. Which die would you pick?
+Take turns counting out a handful of up to 50 beans. Roll two dice and pick one as your group size. You cannot choose 1, so roll again if both show 1. Make groups and write the division with R. Score 1 point for each leftover bean, then return all the beans to the bowl. With 23 beans, 23 ÷ 4 = 5 R3 but 23 ÷ 6 = 3 R5. Which die would you pick? After five turns each, compare scores. Ties are fine.
 
 ### Camp-Out Planner (8 min)
 

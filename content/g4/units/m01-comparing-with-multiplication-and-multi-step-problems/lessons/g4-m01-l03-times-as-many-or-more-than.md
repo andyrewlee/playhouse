@@ -147,7 +147,7 @@ Help your child write a first program: "IF the problem says times, THEN multiply
 
 **You need:** the eight phrase cards, one die, paper and a pencil
 
-Each round the target is 20. On your turn, roll the die for your starting number, then draw two phrase cards and choose one to use. Say the result: with a 5 and "4 times as heavy", "4 times as much as 5 is 20." Your partner checks with a quick sketch of the bars. If a card would take you below zero, you must use the other one. After both players have gone, whoever is closest to 20 without going over scores a point. Put the cards back, shuffle, and play again. First to 5 points wins. The choice is the heart of it: with a 6, "3 times as many" makes 18 and "10 more than" makes 16. Which gets closer?
+Shuffle the phrases. Each player rolls a starting number, draws two phrases and picks one. With a 5 and "4 times as heavy," say, "4 times 5 is 20." Check the result together with a bar drawing. If one phrase would take you below 0, choose the other. Try to get close to 20 without going over. With a 6, would you choose "3 times as many" or "10 more than"? After both turns, the closer result at or below 20 scores 1 point. Equal eligible results score 1 each. If both go over, neither scores. Shuffle all the phrases back together. Compare totals after five rounds.
 
 ### Family Comparisons (6 min)
 

@@ -138,7 +138,7 @@ Pick three counts that compare by times, such as 3 lamps, 9 chairs and 27 books 
 
 **You need:** the 4 by 4 number grid from Prep, the deck of ace to 9 cards, beans for one player and coins for the other
 
-Deal 4 cards to each player. On your turn, choose two of your cards and claim the box whose number is their product by saying both sentences: with a 6 and a 4, "24 is 6 times as many as 4, and 24 is 4 times as many as 6." Get both right and put your marker on 24. Slide the two cards under the deck and draw two new ones. If you can't claim anything, swap one card instead. The first player with 3 markers in a row (across, down or corner to corner) wins; if the grid fills first, the most markers wins. The choice is real: 24 can come from 4 and 6 or from 3 and 8, and sometimes the best move is blocking your partner's row.
+Shuffle and deal 4 cards each. Choose two whose product is an empty space. To claim 24 with a 6 and a 4, say, "24 is 6 times as many as 4, and 24 is 4 times as many as 6." Get both right and cover 24 with your marker. If you slip, correct the comparison together and leave the space open. Put both cards under the deck and draw two. If you have no move, put one card under the deck and draw one. Three markers in a straight line across, down or diagonally wins. If the grid fills or four turns in a row pass without a claim, compare marker counts. Equal counts tie. Ask, "Can you block my row by making 24 a different way?"
 
 ### Two-Way Hop (5 min)
 
