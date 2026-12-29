@@ -6,7 +6,7 @@ Your child will read two-syllable words whose first syllable is open, ending wit
 
 ## Why it matters
 
-Open syllables are in many everyday words: baby, zero, open, music, paper, robot, tiger, begin. They are also where long and short vowels get mixed up most, because the spelling alone doesn't always tell you (robot has a long o, robin a short one). Flexing, trying one way and then the other, is what skilled readers do in a split second. It ties the whole unit together: telling long from short, vowel teams, and splitting long words.
+Open syllables are in many everyday words: baby, zero, open, music, paper, robot, tiger, bonus. They are also where long and short vowels get mixed up most, because the spelling alone doesn't always tell you (robot has a long o, robin a short one). Flexing, trying one way and then the other, is what skilled readers do in a split second. It ties the whole unit together: telling long from short, vowel teams, and splitting long words.
 
 ## Prep
 
@@ -14,7 +14,7 @@ Allow 9 minutes with printed cards. Allow 10 with handwritten cards.
 
 - [Print and cut cards](/printables/g2/printables/lessons/g2-f01-l06-cards-to-cut.pdf) or handwrite them.
 - The sticky note door from lesson 1, or a fresh sticky note.
-- Word cards in big letters: robot, tiger, paper, music, pilot, tulip, hotel, zero, open, silent, begin, baby, camel, lemon, seven, robin, cabin, wagon, planet, visit.
+- Word cards in big letters: robot, tiger, paper, music, pilot, tulip, hotel, zero, open, silent, bonus, baby, camel, lemon, seven, robin, cabin, wagon, planet, visit.
 - A lemon from the kitchen, if you have one.
 - The story The Paper Robot (below), copied in large print or read from this page.
 - Paper, a pencil, a crayon and child-safe scissors.
@@ -112,14 +112,14 @@ Your child draws the split line, reads the word and writes L or S for the first 
 2. zero
 3. Yusuf's family sleeps at a **hotel**.
 4. Rosa pulls the red **wagon**.
-5. begin
+5. bonus
 6. Saturn is Yusuf's favorite **planet**.
 7. silent
 8. visit
 9. Spell: robot (what Yusuf built out of a box)
 10. Spell: paper (what Rosa folds into a plane)
 
-**Answer key:** 1. ba | by, L 2. ze | ro, L 3. ho | tel, L 4. wag | on, S 5. be | gin, L 6. plan | et, S 7. si | lent, L 8. vis | it, S 9. robot 10. paper
+**Answer key:** 1. ba | by, L 2. ze | ro, L 3. ho | tel, L 4. wag | on, S 5. bo | nus, L 6. plan | et, S 7. si | lent, L 8. vis | it, S 9. robot 10. paper
 
 Afterward, reread The Paper Robot aloud. In the app game, your child says the first part of each word out loud before tapping, door open first.
 
@@ -176,7 +176,7 @@ On your turn, flip a card. Before reading, you may call it: say "open" or "flex"
 
 ### Robot parts race (8 min)
 
-**You need:** two sheets of paper, crayons, the word cards robot, music, tiger, zero, paper, hotel, pilot, tulip, open, silent, begin and baby face down in a pile, 2 players
+**You need:** two sheets of paper, crayons, the word cards robot, music, tiger, zero, paper, hotel, pilot, tulip, open, silent, bonus and baby face down in a pile, 2 players
 
 Each player builds a robot on paper, one part at a time: head, body, two arms, two legs. On your turn, flip a card, split it and read it. Read it right and you draw one robot part, writing the word inside it. If the other player misreads, you may say "Fix!" and read it correctly to draw a part yourself instead of waiting for your turn. If the pile runs out, shuffle the read cards and use them again. The first robot with all six parts wins. Then the winner reads every word on their robot, like Nora and Leo telling Robo about the rainbow.
 

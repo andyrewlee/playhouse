@@ -144,7 +144,7 @@ Each player has a pile. Both players flip their top card at the same time and re
 
 **You need:** cards with saw, paw, draw, straw, claw, yawn, lawn, hawk, haul, sauce and launch, paper, crayons, a pencil, 2 players
 
-Put the cards face down. On your turn, pick up two cards, keep one and put the other back. Draw a picture of your word with no letters, and the other player guesses it and writes it down. A right word spelled with the right team (au or aw) scores 2 points for the guesser and 1 for the artist. A right word with the wrong team scores 1 for the artist only. First to 8 points wins. Choose your card wisely: lawn is easy to draw, haul is not.
+Put the cards face down. Take turns drawing two cards. Pick one to sketch without letters and put the other back. Your partner guesses the word and writes it. Reveal the card. A correct guess earns the artist 1 point. If the spelling is also right, the guesser earns 2 points. Compare the au or aw spelling together, then set the used card aside. Play five turns each and compare scores. Read the last card together and draw it as a team.
 
 ## Connect to life
 

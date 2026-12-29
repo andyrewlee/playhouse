@@ -136,13 +136,13 @@ Your child writes the loop on the card: "Repeat: take 2 buttons, say the next nu
 
 **You need:** the colored number path, the number cards 1 to 20 shuffled face down, the bowl of buttons
 
-Each player starts with 5 buttons; the rest of the bowl is the bank. On your turn, flip a card and call "even" or "odd". Then say how sure you are: "not sure" plays for 1 button, "sure" plays for 2. Check together by counting by 2s on the path from 0. A right call takes that many from the bank, and a wrong call gives that many back. If you run out, borrow 1 button from the bank and play on. The first player to 12 buttons wins. Your child will soon notice that you can be sure every time if you count by 2s in your head before calling.
+Two players start with 5 buttons each. Leave 15 in the bank. Flip a card and call "even" or "odd". Play for 1 button if you're unsure or 2 if you're confident. Check by counting by 2s from 0 on the path. A right call earns that many buttons from the bank. For a wrong call, return that many, or just what you have left. You can still play with 0 buttons. The first to reach 12 or more wins. If the cards run out first, compare totals. Equal totals tie.
 
 ### Doorstep Detective (10 min, on a walk)
 
 **You need:** a scrap of paper and a pencil
 
-On a walk or a drive down your street, your child reads five house numbers on one side and five on the other, writing each one down. At home, they count by 2s to sort each number into odd or even. Ask "What do you notice about each side of the street?" Many streets put the odd numbers on one side and the even numbers on the other. Does yours?
+On a walk, look for a few house numbers on each side of the street. You can also draw a street with 11, 13 and 15 on one side and 12, 14 and 16 on the other. Sort the numbers by counting by 2s from 0. For numbers above 20, check just the last digit. Show why with 14 buttons. Pair up the first ten. Only the last four can leave a button without a partner. Every ten makes five pairs, so even for 314 you only need to check the 4. Ask, "What do you notice about each side of the street? Does every street work that way?"
 
 ## Connect to life
 

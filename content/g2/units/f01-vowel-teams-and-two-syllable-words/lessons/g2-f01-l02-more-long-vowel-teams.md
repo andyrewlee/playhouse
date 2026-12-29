@@ -138,7 +138,7 @@ Draw a chart with three rows, oa, ow and oe, and two columns, "in the middle" an
 
 **You need:** the igh, ie, ow, oe, ue and ew cards, two of each, paper and a pencil for each player
 
-Shuffle the 12 team cards face down. On your turn, flip a card, say a word spelled with that team and write it on your paper. Then choose: stop and bank 1 point for each word you wrote this turn, or flip again. If you flip a team and can't think of a word before the other player counts to 10, or your word turns out to use a different team (glue written with ew), you lose this turn's words. Put the cards back and shuffle after each turn. The first player to 10 points wins. Hint for the brave: oe is the hard one to flip (toe, hoe, goes, foe).
+Shuffle the 12 cards face down. Flip a card, say a word with that team and write it. Use the sounds from the lesson, like ow in snow. Use each word only once per turn. Each correct word is worth 1 point. Choose whether to keep your points and stop or risk them by flipping again. If you get stuck or use a different team, check the word together and end the turn without scoring. Keep your points automatically after 12 correct words. Shuffle all cards back in after each turn. Play three turns each and compare totals. For the tricky oe team, try toe or foe.
 
 ### Pick-two page race (6 min)
 

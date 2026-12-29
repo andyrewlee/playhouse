@@ -139,13 +139,13 @@ Make a code key: a star stands for ou, a heart for ow, a circle for oi and a squ
 
 **You need:** the cow and boy plates, the word cards shuffled face down (snow, grow and show included), 2 players
 
-Deal 4 cards to each player. On your turn, choose one card from your hand, read it and play it on the cow plate or the boy plate. Score 1 point if it has the plate's sound, or 2 points if its team matches the team on top of that plate exactly (loud on cloud). An ow card that says long o can't go on either plate: read it, put it aside and score nothing. Then draw a card. When the cards run out, most points wins. Think before you play: holding an ou card until someone plays ou on the cow plate is worth an extra point.
+Deal 4 cards to each player. Take turns choosing a card to read. Say which plate it belongs on before placing it. Score 1 point for the right sound or 2 points total if the top card already has the same team (loud on cloud). If the plate is wrong, move the card to the right one for practice and score 0. Set snow, grow and show aside for 0 points. They have long o, even though they share the spelling ow with cow. Draw a replacement while there are cards left. Play until both hands are empty. Compare scores.
 
 ### Coin drop four (6 min)
 
 **You need:** a sheet of paper split into four squares labeled ou, ow, oi and oy, a coin, paper and a pencil for each player, 2 players
 
-Put the sheet on the floor. On your turn, stand back and drop the coin onto the sheet. Say a word with the team it lands on and write it. A real word spelled right, with the team in its usual place, scores 1 point. No repeats: a word anyone already wrote doesn't count. If you can't think of one, you may pass it to the other player; if they can't either, you score 2. First to 6 points wins.
+Drop the coin onto the sheet. If it misses or touches a line, drop again. Say and write a word with that team and the sound in cow (ou in cloud or ow in town) or boy (oi in coin or oy in toy). A correct spelling earns 1 point. Use each word only once. If you get stuck, let the other player try for the point. If neither of you finds a word, pick an example from the word cards and read it together for practice. Take five turns each, then compare scores.
 
 ## Connect to life
 

@@ -138,13 +138,13 @@ Write the robot's rule on the strip: "If the word ends in e, read the vowel long
 
 **You need:** cards with go, she, hi, no, me, we, be and so; six sticky notes with t, d, m, b, p and n; 2 players
 
-Shuffle the word cards face down. Each player takes three letter notes. On your turn, flip a word and read it with its long, open vowel. Then choose one of your letters to stick after it and close the door: go and t make got, she and d make shed, hi and m make him. Read the new word with its short vowel. If it's a real word, keep the card. You keep your letters too. If none of your letters makes a real word, put the card at the bottom of the pile and swap one letter with the other player. The first player to win 4 cards wins. The choice is which letter to give away: t fits go, no, me and hi, but p fits hardly any.
+Shuffle the word cards face down. Put all six letters where both players can reach them. Take turns flipping a word and reading it with its long vowel. Add one letter to make a real word with a short vowel. Read it aloud, then put the letter back for the next turn. If you get stuck, work together. Try go + t = got, she + d = shed, hi + m = him, no + t = not, me + t = met, we + b = web, be + d = bed and so + b = sob. Other answers work too. Can you close all eight doors?
 
 ### Long and short plates (6 min)
 
 **You need:** the long and short plates, the 24 word cards, buttons for points, 2 players
 
-Turn the cards face down. On your turn, flip one, read it, say its clue (closed, silent e, open or team) and put it on a plate. A right word, clue and plate earns a button. If your card's partner is already on a plate (plane when plan is there), read both and earn 2 buttons. If the other player names a wrong clue, you can say "Check!" and name the right one to take their button. Most buttons when the cards run out wins.
+Turn the cards face down. Take turns flipping a card, reading it, saying its clue (closed, silent e, open or team) and putting it on the long or short plate. A correct word, clue and plate earns a button. Earn one extra button by reading both words when you complete a pair. Use these pairs: hop/hope, plan/plane, cut/cute, kit/kite, got/go, shed/she, him/hi, ran/rain, bat/boat, strip/stripe and grin/grain. Shelf and black score on their own. Help each other correct any mistakes. When all cards are sorted, count the buttons. Most wins, and ties are fine.
 
 ## Connect to life
 

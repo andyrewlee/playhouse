@@ -136,7 +136,7 @@ Tell the story: "A theater has 4 rows of 5 seats. How many seats?" Your child dr
 
 **You need:** the six order cards, a die, paper and a pencil for each player
 
-Shuffle the order cards and give each player one: that's how many cookies your customer wants. On your turn, roll the die for the number of rows on your tray (re-roll a 6). Then you choose how many cookies go in each row, from 1 to 5. Draw the tray as dots, write its sum and tell its story: "3 rows of 4 cookies, 4 + 4 + 4 = 12." Add the tray to your cookies so far. If you hit your order exactly, the order is filled: keep the card and take a new one. If a tray would go over, it "burns" and you bake nothing that turn. The first baker to fill two orders wins. Choosing how many per row so you land exactly is where the thinking happens.
+Shuffle and give each player one order. Start with 0 cookies. Take turns rolling for the number of rows (roll a 6 again). Choose 1 to 5 cookies per row. Draw the tray as dots and write its sum: "3 rows of 4 cookies, 4 + 4 + 4 = 12." Add the tray to your order. If even one cookie per row would be too many, turn the die to 1 and make a single row instead. If you go over, try fewer cookies per row until the tray fits. When you reach the exact order, keep the card, draw a new one and start again at 0. First to fill two orders wins.
 
 ### Party Table Plan (10 min)
 

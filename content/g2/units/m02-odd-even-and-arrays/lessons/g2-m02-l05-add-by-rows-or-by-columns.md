@@ -135,7 +135,7 @@ You play a pretend computer helper with a robot voice. Your child builds an arra
 
 **You need:** the 12 array cards
 
-Every card has a twin: the same array turned a quarter turn (3 rows of 4 and 4 rows of 3 are twins). Shuffle and deal 4 cards to each player; the rest are a face-down pile. On your turn, pick a card from your hand and ask for its twin by saying that card's columns sum: "Do you have 3 + 3 + 3 + 3?" The other player looks for a card whose rows add to that. If they have it, they hand it over. If not, draw from the pile. Lay down each twin pair and say both sums and the total. When the cards run out, more pairs wins. Saying the columns sum right is the whole trick.
+Every array has a twin turned a quarter turn. Shuffle and deal four cards each to two players. Stack the other four face down. First lay down any twins already in your hands. For each pair, say both row sums and the total. On your turn, ask for a card by adding down the columns of one you hold. For 3 rows of 4, ask, "Do you have 3 + 3 + 3 + 3?" Your partner hands over 4 rows of 3 if they have it. If they don't, draw one card if possible. If your hand is empty, draw instead of asking. Lay down any new twins, then switch turns. Once the pile is empty, every remaining twin is in the other hand. Find all six pairs and compare totals.
 
 ### Both Ways Hunt (8 min)
 

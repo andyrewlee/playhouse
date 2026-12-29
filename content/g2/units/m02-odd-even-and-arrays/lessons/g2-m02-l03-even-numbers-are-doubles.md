@@ -137,7 +137,7 @@ Your child writes the machine's steps: "1. Count out the number. 2. Deal one to 
 
 **You need:** the number cards 1 to 20 shuffled face down, two plates, buttons, paper and a pencil for each player
 
-On your turn, flip two cards and keep one. Put the other at the bottom of the pile. If your card is even, write it as a double (18 = 9 + 9) and score one addend: 9 points. If it's odd, write it as a double plus 1 (13 = 6 + 6 + 1) and score just 1 point. The other player can make you prove any double by dealing buttons onto the plates. First to 30 points wins. Big even cards are the prize, so the choice between, say, 19 and 12 is worth talking about.
+Take five turns each. Flip two cards, choose one to score and set both aside after the turn. For an even number, write the double (18 = 9 + 9) and score one addend, here 9 points. For an odd number, write a double plus 1 (13 = 6 + 6 + 1) and score 1 point. Even 1 works: 0 + 0 + 1. Check any double by dealing buttons onto the plates. Ask, "Would you keep 19 or 12? Why?" When all 20 cards are used, compare totals. Equal scores tie.
 
 ### Snack Split Check (5 min)
 

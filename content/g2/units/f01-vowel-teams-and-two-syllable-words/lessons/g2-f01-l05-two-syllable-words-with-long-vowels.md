@@ -137,13 +137,13 @@ Your child writes, or tells you to write, numbered steps for reading a long word
 
 **You need:** 16 small cards with word parts: rain, bow, mail, box, high, way, in, side, mis, take, ex, plain, sun, shine, rep, tile; 2 players
 
-Mix the cards and lay them face down in rows. On your turn, flip two. If they make a real word in either order (side and in make inside), read it with the right vowel in each part and keep the pair. Each card has just one partner, so if you find a different real word, such as intake or wayside, cheer and turn it back over. If not, read each part aloud and turn them back over. Watch closely: remembering where take was is how you win. When all pairs are found, most pairs wins. A pair read with the wrong vowel ("in-sid") goes back face down.
+Keep this answer list handy: rainbow, mailbox, highway, inside, mistake, explain, sunshine and reptile. Mix the cards face down in rows. Take turns flipping two. If they make a word on the list in either order, read it and keep the pair. For example, move in before side to make inside. If you spot another real word like intake or wayside, cheer and turn the cards back over so all eight target words are still possible. For any other miss, read the parts together and turn them back over. When all pairs are found, compare totals.
 
 ### Long word ladder (6 min)
 
 **You need:** paper with two ladders of 5 rungs side by side, two buttons as climbers, an easy pile of word cards (snowman, mailbox, sunshine, bedtime, raincoat, daydream) and a hard pile (mistake, complete, explain, escape, reptile, fifteen), 2 players
 
-On your turn, choose a pile and draw a card. Split the word with a pencil line and read it. Right from the easy pile climbs 1 rung; right from the hard pile climbs 2. A wrong read climbs nothing, and the card goes to the bottom of its pile. The first climber to the top rung wins, then writes a new long word for the other player to read.
+Start both buttons below the first rung. On your turn, draw from either pile. Show the split with your finger and read the word. A correct read climbs 1 rung for an easy word or 2 for a hard one. Stop at the top even if you have a step left. If you miss, read the parts together, stay put and return the card to the bottom of its pile. Set correct cards aside. The first to reach the top wins and writes a new long word for the other player to read.
 
 ## Connect to life
 

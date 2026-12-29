@@ -136,7 +136,7 @@ Write the robot's steps: "1. Make pairs. 2. Count the pairs. 3. If the number of
 
 **You need:** the bowl of 20 buttons, a scrap of paper for each player to keep score
 
-On your turn, grab a handful of buttons and spread them out. Look but don't touch. Now decide: add one button from the bowl, take one away, or leave it. Then pair them up in two rows. If there is no leftover, your handful is even and you score 2 points. If one is left over, you score nothing. Put the buttons back for the next player. The first to 10 points wins. The choice is the game: a child who can tell "that looks like one extra" before pairing will start winning, so talk about how they decided.
+On your turn, spread out a handful of buttons. Leave at least one in the bowl. Look first. Would you add one button, take one away or leave the group alone to make an even number? Make your move, then pair the buttons in two rows. Score 2 points if none is left over. If one is left, show how to fix it together. Put all the buttons back. After five turns each, compare scores. Ask how your child decided what to do.
 
 ### Partner Patrol (6 min)
 
