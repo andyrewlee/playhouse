@@ -139,7 +139,7 @@ You play a robot that learns from examples. Your child puts just two cards on th
 
 **You need:** the smiley plate, the dot plate and the basket of small things
 
-A bluffing game for 2 or more players. On your turn, take one thing from the basket, say its name out loud, and put it on a plate: smiley for long, dot for short. You can put it on the wrong plate on purpose to fool the other player. The other player says "I believe you" or "Prove it!" On "Prove it!", stretch the word together. If the thing was on the right plate, the player who placed it keeps it. If it was on the wrong plate, the challenger keeps it. If nobody challenges a wrong placement, the bluffer keeps it. When the basket is empty, the player with the most things wins.
+A bluffing game for two players. On your turn, take one thing from the basket, say its name out loud, and put it on a plate: smiley for long, dot for short. You can put it on the wrong plate on purpose to fool the other player. The other player says "I believe you" or "Prove it!" On "Prove it!", stretch the word together. If the thing was on the right plate, the player who placed it keeps it. If it was on the wrong plate, the challenger keeps it. If the other player says “I believe you,” the player who placed the object keeps it. Before the next turn, reveal whether the placement was right and say the vowel together. Swap roles after each object. When the basket is empty, the player with the most things wins. Five each is a tie.
 
 ### Kitchen vowel hunt (5 min)
 

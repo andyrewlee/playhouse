@@ -179,7 +179,7 @@ Each player secretly writes 4 short sentences on strips. Make some "sick" (missi
 
 **You need:** 4 envelopes, paper strips cut into words, a timer
 
-Before you play, cut sentences from the story into words: "Chad has a net.", "The fish is red.", "Then a frog hops up on a log." and "Beth and Chad get wet." Put each sentence's words in its own envelope. Each player takes an envelope from the pile without peeking. Start the timer. Build your sentence using the capital and the end mark as clues, then read it aloud. The first to build and read their sentence correctly scores a point for every word in it, so the long frog sentence is worth 8. Play until the envelopes run out; most points wins.
+Before you play, cut sentences from the story into words: "Chad has a net.", "The fish is red.", "Then a frog hops up on a log." and "Beth and Chad get wet." Put each sentence's words in its own envelope. Each player takes an envelope from the pile without peeking. Give both players two minutes to build their sentences. Look for the capital and the end mark. Read the sentences aloud and check them against the originals. Each player earns one point for the words in order and one for reading the sentence accurately. Help each other fix any mistakes. Use the last two envelopes for a second round. The higher score wins, and equal scores tie.
 
 ## Connect to life
 

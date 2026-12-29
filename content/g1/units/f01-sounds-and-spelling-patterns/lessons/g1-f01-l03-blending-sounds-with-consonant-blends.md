@@ -137,7 +137,7 @@ Write the steps for frog on paper, one sound per line: /f/, /r/, /o/, /g/. Then 
 
 **You need:** the two cups of action slips, a bowl of buttons for points
 
-Take turns being the robot. Before each turn, the listener chooses: easy cup or hard cup. The robot pulls a slip from that cup and says the word one sound at a time, "/s/ /t/ /o/ /m/ /p/." The listener blends it and does the action. An easy word done right scores 1 button; a hard word with a blend scores 2. A wrong action scores nothing, and the slip goes back in its cup. The first player to 8 buttons wins. If your child can't read a slip yet, they think up an action word instead: swim, crawl, flop.
+Take turns being the robot. Before each turn, the listener chooses: easy cup or hard cup. The robot pulls a slip from that cup and says the word one sound at a time, "/s/ /t/ /o/ /m/ /p/." The listener blends it and does the action. An easy word done right scores 1 button; a hard word with a blend scores 2. A wrong action scores nothing. Return the slip to its cup after every turn, even after a correct answer. Mix the slips and swap jobs. The first player to reach 8 or more buttons wins. If your child can't read a slip yet, they think up an action word instead: swim, crawl, flop.
 
 ### Fetch it fast (5 min)
 

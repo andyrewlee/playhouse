@@ -139,7 +139,7 @@ Show a weak password first: "cat". Ask if it would be easy to guess. Then your c
 
 **You need:** the four team cards and the four word cards (ship, chin, bath, when)
 
-A memory game. Shuffle all 8 cards and lay them face down in two rows. On your turn, flip two cards. Every time you flip a team card, say its sound and do its move. If you flip a team and a word that has that team (sh and ship), read the word, keep the pair and go again. If not, turn both back over, and it's the next player's turn. The player with the most pairs wins. For a longer game, add more word cards: shop, chop, moth, whip.
+A memory game. Shuffle all 8 cards and lay them face down in two rows. On your turn, flip two cards. Every time you flip a team card, say its sound and do its move. If you flip a team and a word that has that team (sh and ship), read the word, keep the pair and go again. If not, turn both back over, and it's the next player's turn. The player with the most pairs wins. For a longer game, make a second set of the four team cards and add four more word cards (shop, chop, moth, whip). Shuffle all 16 cards together. Each team now has two matching words. Equal scores tie.
 
 ### Letter team hunt (6 min)
 
