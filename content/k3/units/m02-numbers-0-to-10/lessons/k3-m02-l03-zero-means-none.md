@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Three minutes. Find a cookie jar or any jar with a lid, and put 3 crackers or cookies in it. Set out 4 small bowls, 6 small toys, number cards 0 to 5, the 0 to 10 number line, sticky notes and a pencil.
+Three minutes. Find a cookie jar or any jar with a lid, and put 3 crackers or cookies in it. Set out 4 small bowls, 8 small toys, number cards 0 to 5, the 0 to 10 number line, sticky notes and a pencil.
 
 ## Questions to ask
 
@@ -124,7 +124,7 @@ Put 0 or 1 toy in each bowl. Your child writes 0 or 1 below each, so the row rea
 
 ## Check for understanding
 
-- **How:** On day 2, show 3 bowls with 0, 3 and 5 things. Your child labels each with a written numeral. Then they count a line of 5 toys.
+- **How:** On day 2, show 3 bowls with 0, 3 and 5 things. Your child labels each with a written numeral. Tip the toys out and line up 5 for your child to count.
 - **Look for:** Your child writes 0 for the empty bowl, 3 and 5 for the others, and starts counting the toys at one.
 - **Mastery:** All three bowls labeled correctly and the count starts at one.
 - **If not yet:** Spend one more day eating crackers down to zero and asking silly zero questions before the next lesson.

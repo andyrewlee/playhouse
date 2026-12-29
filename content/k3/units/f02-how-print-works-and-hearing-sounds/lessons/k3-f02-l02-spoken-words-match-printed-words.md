@@ -69,17 +69,19 @@ Five minutes. On a paper strip, write "I like my dog." in big letters with wide 
 
 **Do:** Show the rhyme. Say it together once. Then your child taps one word at a time as you both say it slowly.
 
-> **Say:** "You know this one. Tap each word as we say it. Did we finish on hill?"
+> **Say:** "Listen once, then join me. Tap each word as we say it. Did we finish on hill?"
 
 **Your child says or does:** They tap 7 words. If they run out of words early or have words left over, stop: "Let's check. Start at the first word and go slowly."
 
 ### Step 6. Quick check: which one is my name? (2 min)
 
-**Do:** Write your child's name three times, once with two letters swapped. They find the wrong one. Then they tap the "I like my dog." strip on their own while you read.
+**Do:** Write your child's name three times, once with two different letters swapped. If the name has only one distinct letter, change one letter instead. They find the wrong one. Then they tap the "I like my dog." strip on their own while you read.
 
 > **Say:** "Which one isn't your name? How do you know? ... Now tap our strip while I read."
 
-**Your child says or does:** They point to the swapped letters, then tap 4 words, landing on dog as you say it.
+**Your child says or does:** They point to the changed letters, then tap 4 words, landing on dog as you say it.
+
+**Day 1 check:** Use the seven taps from Step 5. Then write “I like my cupcake.” Read it slowly and let your child tap without your help. Listen for four taps, just one on cupcake. Use these two observations to decide whether to move on.
 
 ## Day 2: Practice
 
@@ -141,6 +143,8 @@ Read the lines to your child once, pointing. Then they are the search tool: they
 - **If not yet:** Needs more time: practice pointing during one short book or rhyme each day, using only 3 to 4 word sentences with one-syllable words, and recheck during lesson 3. This skill grows naturally as your child starts reading in the 'Short a' unit, so keep pointing during every read-aloud.
 
 ## Quick check
+
+Keep this score separate from the seven taps in the rhyme.
 
 1. Say 'I see the sun.' 'How many words?' **Answer:** 4
 2. Show 'I like my dog.' Read it once, then your child taps each word as you read together. **Answer:** One tap per word, ending on 'dog'.

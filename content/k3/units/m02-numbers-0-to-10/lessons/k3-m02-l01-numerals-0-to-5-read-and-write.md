@@ -137,10 +137,12 @@ You are a drawing robot. Your child tells you how to write 4, one stroke at a ti
 
 ## Quick check
 
+Count the six cards together as one question. Give that point when your child names all six. Score each writing task separately.
+
 1. Show cards in this order: 4, 0, 2, 5, 1, 3. "What number is this?" **Answer:** Four, zero, two, five, one, three
 2. "Write the number 3." **Answer:** A recognizable 3, started at the top
 3. "Write the number 5." **Answer:** A recognizable 5
-4. Show 4 spoons. "Write how many spoons." **Answer:** 4
+4. Show 4 counters. "Write how many counters." **Answer:** 4
 
 **Mastery:** 4 of 4 correct; a reversed numeral counts if your child fixes it when they compare it with the card.
 
@@ -150,7 +152,7 @@ You are a drawing robot. Your child tells you how to write 4, one stroke at a ti
 
 **You need:** number cards 0 to 5, a pile of about 15 small toys or counters
 
-Two players. Lay the cards in a row, face up. On your turn, choose any card nobody has filled, read it aloud and put that many toys under it. Zero gets an empty spot, but you must say "zero, none" to claim it. Your partner counts to check: right, and you win that card at the end; wrong, and the toys go back. When every card is filled, the player who won more cards wins. The choice: take the easy cards early, or save them.
+Lay cards 0 to 5 face up. Take turns choosing a card, reading it aloud and placing that many toys under it. For zero, leave the spot empty and say “Zero, none.” Your partner checks. If you are right, keep the card in your score pile. Otherwise leave it face up for another turn. Return the toys after each turn. When all six cards are claimed, count your cards. Most cards wins. Three each is a tie.
 
 ### Back Mail (4 min)
 

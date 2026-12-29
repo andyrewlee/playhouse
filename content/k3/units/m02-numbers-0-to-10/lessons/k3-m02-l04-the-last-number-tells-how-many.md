@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Three minutes. Gather 10 toy cars of different colors (or 10 different small toys) and a shoebox to be the garage. Find a teddy bear or any stuffed animal to be Teddy. Have number cards 1 to 10, a dish towel and 12 buttons or coins for the game.
+Three minutes. Gather 12 different small toys (use 10 for the garage and all 12 for Two paths, one answer) and a shoebox to be the garage. Find a teddy bear or any stuffed animal to be Teddy. Have number cards 1 to 10, a dish towel and 12 buttons or coins for the game.
 
 ## Questions to ask
 
@@ -133,8 +133,8 @@ Your child picks where to start and counts all 12, telling you their path out lo
 
 ## Quick check
 
-1. Your child counts 6 blocks. "How many blocks?" **Answer:** 6, without recounting
-2. Spread the 6 blocks out wide. "How many now?" (before counting) **Answer:** 6; nothing was added or taken away
+1. Your child counts 6 toys. "How many toys?" **Answer:** 6, without recounting
+2. Spread the 6 toys out wide. "How many now?" (before counting) **Answer:** 6; nothing was added or taken away
 3. "If you count them from the other end, how many will there be?" **Answer:** 6
 4. Put 9 toys in a circle. "How many?" **Answer:** 9
 

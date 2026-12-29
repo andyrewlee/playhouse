@@ -79,6 +79,8 @@ Five minutes. Pull picture cards for cat, hat, bat, rat, dog, log, frog, sun, so
 
 **Your child says or does:** They point and shout each word. Their own name in two parts usually gets a big grin.
 
+**Day 1 check:** Put the pictures away. Pause between the first sound and the rest. Try /s/ … it, /m/ … ap, /r/ … un and /f/ … an. Listen for sit, map, run and fan. Then ask your child to split lip and bed. Listen for /l/ … ip and /b/ … ed. Record blends out of 4 and splits out of 2.
+
 ## Day 2: Practice
 
 On day 2, play Snail Says, then do the Snail Talk page together. In the app your child hears two parts and taps the picture they make, then talks like Slow Snail, the same two moves as their two fists.
@@ -132,11 +134,13 @@ Say the loop together: "Repeat: turn over a card, say its sound, put it with -at
 ## Check for understanding
 
 - **How:** At the end of day 2, say 4 words in two parts (/m/...op, /b/...ug, /p/...ig, /h/...en) for your child to blend without pictures. Then give 2 words for them to split (cat, sun).
-- **Look for:** Your child blends all four into real words quickly and splits at the right spot.
+- **Look for:** Listen for mop, bug, pig and hen, then /k/ … at and /s/ … un.
 - **Mastery:** Already has it (move faster): 4 of 4 blends and 2 of 2 splits on day 1. Skip day 2 and start lesson 5. On track: 3 of 4 blends and 1 of 2 splits by the end of day 2.
 - **If not yet:** Needs more time: blending is the must-have skill. If your child blends 2 or fewer, add 3 minutes of 'Snail says' every day with -at words only and pictures to choose from, and recheck in a few days before lesson 6. Splitting may lag behind blending; that's fine as long as they are improving.
 
 ## Quick check
+
+Use the day 2 answers below without asking twice. Count bug only in the four-blend score.
 
 1. '/m/ ... op. What word?' **Answer:** mop
 2. '/p/ ... ig. What word?' **Answer:** pig

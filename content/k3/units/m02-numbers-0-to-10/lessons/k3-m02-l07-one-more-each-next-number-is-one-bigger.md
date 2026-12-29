@@ -130,11 +130,13 @@ Sit behind the box. Your child pushes in a number card from 1 to 9 (the input), 
 
 ## Quick check
 
+Reuse the blocks between questions. For question 4, build towers of 1, 2, 3, 4 and 5 blocks. Take them apart before question 5.
+
 1. Show a tower of 6. "If I add one more block, how many?" **Answer:** 7, without counting from 1
 2. "What is one more than 3?" **Answer:** 4
 3. "What is one more than 9?" **Answer:** 10
 4. Point to the staircase. "What's the same about every step?" **Answer:** Each one is one more (one block higher)
-5. Show towers of 2, 3, 5 and 6 blocks. Ask: "Each tower should be one more. Which one is wrong?" **Answer:** Your child finds that a 4 is missing (5 is two more than 3) and fixes it.
+5. Build towers of 1, 2, 3 and 5 blocks. Ask: "Each tower should be one more. Can you fix the last tower?" **Answer:** Your child takes one block off the last tower to make 4.
 
 **Mastery:** 5 of 5 correct, or 4 of 5 with a quick self-correction.
 
@@ -144,7 +146,7 @@ Sit behind the box. Your child pushes in a number card from 1 to 9 (the input), 
 
 **You need:** 10 counters, a cloth, number cards 1 to 9
 
-Two players: a hider and a guesser. The hider draws two cards, chooses one, and hides that many counters under the cloth: "There are 6 under here." Then the hider slides in one more while the guesser watches. The guesser says the one-more sentence, "One more than 6 is 7," without lifting the cloth. Lift to check: right, and the guesser keeps the card. Swap jobs each turn; the first to collect 4 cards wins. The choice: which of your two cards will be hardest for your partner?
+Two players: a hider and a guesser. The hider draws two cards, chooses one, and hides that many counters under the cloth: "There are 6 under here." Then the hider slides in one more while the guesser watches. The guesser says the one-more sentence, "One more than 6 is 7," without lifting the cloth. Lift to check. The guesser keeps the chosen card for a correct answer. Put the unused card and any missed card back under the deck and clear the counters. Swap jobs each turn, and the first to collect 4 cards wins. The choice: which of your two cards will be hardest for your partner?
 
 ### Robot staircase (4 min)
 

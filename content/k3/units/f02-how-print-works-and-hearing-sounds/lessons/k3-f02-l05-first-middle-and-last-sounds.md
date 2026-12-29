@@ -79,6 +79,8 @@ Five minutes. Line up three cups, blocks or toy train cars and name them: engine
 
 **Your child says or does:** "/p/ ... /m/ ... /a/!" If they answer in order every time, they're reciting; mix the order again.
 
+**Day 1 check:** Say one word at a time without showing letters. Ask for the first sound in lip and sock (/l/, /s/), the last sound in jam and fin (/m/, /n/), then the middle sound in bag and hot (the vowel in each word as your family says it). Count one point for each sound, for a total of 6.
+
 ## Day 2: Practice
 
 On day 2, load the sound train with 6 new picture cards, then play Roll the Train and do the Sound Train page together. In the app your child sorts pictures by their middle sound, the job of the middle car. If a and o feel easy, add u and e to the middle car.
@@ -132,12 +134,14 @@ Store cat: c in the engine, a in the middle, t in the caboose. Then give storage
 
 ## Check for understanding
 
-- **How:** At the end of day 2, use 6 words your child hasn't practiced: for 2 words ask the first sound (net, gum), for 2 the last sound (cup, bed), and for 2 the middle sound (hat, top).
-- **Look for:** Your child says each as a pure sound and gets the position right.
+- **How:** At the end of day 2, use these 6 words: for 2 words ask the first sound (net, gum), for 2 the last sound (cup, bed), and for 2 the middle sound (hat, top).
+- **Look for:** Listen for /n/ and /g/, then /p/ and /d/, then the vowels in hat and top. Accept the sounds in your child’s usual pronunciation.
 - **Mastery:** Already has it (move faster): 6 of 6 on day 1, so skip day 2 and go to lesson 6. On track: 5 of 6 by the end of day 2, with first and last sounds all correct.
 - **If not yet:** Needs more time: if first and last sounds are secure but the middle isn't, go on to lesson 6 and keep 2 minutes of middle-sound practice (a and o only) every day; the 'Short a' unit needs short a in the middle. If first or last sounds are shaky too, repeat day 2 of this lesson and recheck.
 
 ## Quick check
+
+Use the day 2 answers below without asking twice. Count gum only in the six-sound score. Accept the vowel your child uses when saying the word naturally.
 
 1. 'What is the first sound in net?' **Answer:** /n/
 2. 'What is the last sound in cup?' **Answer:** /p/

@@ -17,7 +17,7 @@ What research says, in plain words, and where it comes from:
 
 ## Prep
 
-Five minutes. Choose a picture book with 2 or 3 lines of large print per page, and put a green dot at the start of the top line and a red dot after the last word on two facing pages. On the floor, lay three arm-long strips of masking tape one above the other (or draw three lines on a big sheet of paper): green dot at the left end of the top road, red dot at the right end of the bottom one. Find a toy car and the m, s and t letter cards.
+Five minutes. For this lesson, use an English book that reads from left to right. Choose a picture book with 2 or 3 lines of large print per page, and put a green dot at the start of the top line and a red dot after the last word on two facing pages. On the floor, lay three arm-long strips of masking tape one above the other (or draw three lines on a big sheet of paper): green dot at the left end of the top road, red dot at the right end of the bottom one. Find a toy car and the m, s and t letter cards.
 
 ## Questions to ask
 
@@ -79,6 +79,8 @@ Five minutes. Choose a picture book with 2 or 3 lines of large print per page, a
 
 **Your child says or does:** Note any part they skip; play with that part on Day 2.
 
+**Day 1 check:** Use two pages without colored dots. Count one point for each action your child shows without help. They find the front cover, point to the top left word, move right, return to the left of the next line and turn to the next page. Ask “What comes next?” at the bottom of the page. Leave the title out of the score.
+
 ## Day 2: Practice
 
 On day 2, play Star Road Race, then do the Left to Right page together. In the app your child picks the arrow for each way a reader goes, the same path their car drove. At bedtime, they show you where to start on one page.
@@ -133,12 +135,14 @@ Line the toys up in two rows of three, with a green dot at the top left. Your ch
 
 ## Check for understanding
 
-- **How:** At the end of day 2, hand your child a book they haven't seen, closed and upside down. They show the front cover, where to start on the first page, which way to go, where to go at the end of a line, and how to get to the next page.
+- **How:** At the end of day 2, hand your child a different book or a folded sheet with a title on the cover and two lines inside (“A dog ran.” above “It ran home.”), closed and upside down. They show the front cover, where to start on the first page, which way to go, where to go at the end of a line, and how to get to the next page.
 - **Look for:** All five without help.
 - **Mastery:** Already has it: all five on day 1, so skip day 2 and start lesson 2. On track: 4 of 5 by the end of day 2.
 - **If not yet:** Keep the green and red dots in your read-aloud books and let your child drive one book every day this week. Go on to lesson 2, which gives more practice with direction, and recheck in a week.
 
 ## Quick check
+
+Use the first four actions from the book check. The page turn counts only toward the five-action score.
 
 1. Hand your child a closed book upside down. 'Show me the front of the book.' **Answer:** They turn it right way up and show the front cover.
 2. Open to a page. 'Where do I start reading?' **Answer:** Top line, at the left.

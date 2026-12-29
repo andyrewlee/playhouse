@@ -108,7 +108,7 @@ On day 2, play Toy Shop and Freeze on the Number (below), then do the page. In t
 
 ### The take-one loop (6 min)
 
-**You need:** the big pile of pasta or beans, red and yellow counters, a bowl, number cards 1 to 20
+**You need:** the big pile of pasta or beans, 4 red and 3 yellow counters or colored paper squares, a bowl, number cards 1 to 20
 
 Say the loop together: "Repeat: take one, say the next number. Stop when you say the number on the card." Your child runs it for the 13 card. Then give a two-part order, "4 red and 3 yellow," and they run the loop two times in a row, starting at 1 again for the yellow. Last, you are the robot: run the loop for 6 but skip the stop rule, "7, 8...", until they stop you and point to the step you skipped.
 
@@ -136,7 +136,7 @@ Say the loop together: "Repeat: take one, say the next number. Stop when you say
 
 1. From a big pile: "Give me 5." **Answer:** Exactly 5, counted one at a time
 2. "Give me 8." **Answer:** Exactly 8, stopping on 8
-3. Show the 11 card. "Put this many on the frame." **Answer:** Exactly 11 (a full ten and 1 more)
+3. Show the 11 card and two empty ten frames. "Put this many on the frames." **Answer:** Exactly 11 (a full ten and 1 more)
 4. "Clap 6 times." **Answer:** 6 claps, then stop
 
 **Mastery:** 4 of 4 exact, or 3 of 4 with the other fixed when your child checks.
@@ -147,7 +147,7 @@ Say the loop together: "Repeat: take one, say the next number. Stop when you say
 
 **You need:** dry pasta or beans as "food", a bowl, number cards 1 to 20, the double ten frame mat, 12 buttons as shop coins
 
-One player is the customer and one is the shopkeeper. The customer holds out two number cards, and the shopkeeper chooses which order to fill: a card from 1 to 10 is worth 1 coin, a card from 11 to 20 is worth 2. The shopkeeper counts the order into the bowl and says "Stop!" The customer checks on the ten frames. Exact means the shopkeeper earns the coins; too many or too few means the customer gets a coin instead. Swap jobs each turn. The first to 6 coins wins.
+One player is the customer and one is the shopkeeper. The customer holds out two number cards, and the shopkeeper chooses which order to fill: a card from 1 to 10 is worth 1 coin, a card from 11 to 20 is worth 2. The shopkeeper counts the order into the bowl and says "Stop!" The customer checks on the ten frames. Exact means the shopkeeper earns the coins; too many or too few means the customer gets a coin instead. Return the order to the pile and put both cards back before switching jobs. The first to 6 coins wins.
 
 ### Freeze on the Number (3 min)
 

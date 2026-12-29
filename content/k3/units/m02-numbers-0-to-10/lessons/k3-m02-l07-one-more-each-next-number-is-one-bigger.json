@@ -61,8 +61,8 @@
     },
     {
       "id": "k3-m02-l07-c5",
-      "prompt": "Show towers of 2, 3, 5 and 6 blocks. Ask: 'Each tower should be one more. Which one is wrong?'",
-      "lookFor": "Your child finds that a 4 is missing (5 is two more than 3) and fixes it.",
+      "prompt": "Build towers of 1, 2, 3 and 5 blocks. Ask: 'Each tower should be one more. Can you fix the last tower?'",
+      "lookFor": "Your child takes one block off the last tower to make 4.",
       "ifNotYet": "Play the hidden one-more game and the staircase for 2 more days, using 1 to 5, before moving on to the 'Comparing Numbers to 10' unit.",
       "standards": ["PK.CS", "K.CC.B.4.c"],
       "milestone": "3 of 4 answered quickly without recounting from 1."

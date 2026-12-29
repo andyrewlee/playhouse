@@ -136,6 +136,8 @@ Your child counts four groups, such as 6 spoons, 7 grapes, 9 pieces of pasta and
 
 ## Quick check
 
+Count the five cards together as one question. Give that point when your child names all five. Score each writing task separately.
+
 1. Show cards in this order: 9, 6, 10, 7, 8. "What number is this?" **Answer:** Nine, six, ten, seven, eight
 2. "Write the number 9." **Answer:** A recognizable 9 (not a 6)
 3. "Write the number 10." **Answer:** 1 then 0, side by side
@@ -149,7 +151,7 @@ Your child counts four groups, such as 6 spoons, 7 grapes, 9 pieces of pasta and
 
 **You need:** number cards 0 to 10, the egg carton frame and the paper ten frame mat (one each), 20 grapes or counters
 
-Two players. Shuffle the cards and deal 2 to each player. On each turn, both players choose one card from their hand, lay it down, and build it on their own frame, saying 6 and up as "5 and some more" ("5 and 3 more, 8!"). Check each other's frames. The bigger number takes both cards; on a tie, each keeps their own. Draw back up to 2 and go again. When the pile runs out, the player with more cards wins. The choice: play your 10 now, or save it for a turn when you need it.
+Two players. Use the 0 card to show an empty frame, then set it aside. Shuffle cards 1 to 10 and deal 2 to each player. On each turn, both players choose one card from their hand, lay it down, and build it on their own frame, saying 6 and up as "5 and some more" ("5 and 3 more, 8!"). Check each other's frames. Whoever shows the bigger number puts both cards in a score pile. Empty the frames and each draw one card while the deck lasts. Play the cards left in your hands too. After five rounds, whoever has more cards in their score pile wins. The choice: play your 10 now, or save it for a turn when you need it.
 
 ### Number line-up (4 min)
 

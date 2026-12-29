@@ -11,7 +11,7 @@
   "durationMin": 15,
   "sessions": 2,
   "materials": [
-    "10 toy cars of different colors (or 10 different small toys)",
+    "12 different small toys, including 10 cars if available",
     "A shoebox to be the garage",
     "A teddy bear or other stuffed animal",
     "Number cards 0 to 20 (use 1 to 10)",
@@ -27,7 +27,7 @@
   "checks": [
     {
       "id": "k3-m02-l04-c1",
-      "prompt": "Your child counts 6 blocks. 'How many blocks?'",
+      "prompt": "Your child counts 6 toys. 'How many toys?'",
       "lookFor": "6, without recounting",
       "ifNotYet": "Play Count and Cover each day for 2 to 3 more days with 5 to 7 objects; then go on. This idea gets practice in every later counting lesson.",
       "standards": ["K.CC.B.4.b"],
@@ -35,7 +35,7 @@
     },
     {
       "id": "k3-m02-l04-c2",
-      "prompt": "Spread the 6 blocks out wide. 'How many now?' (before counting)",
+      "prompt": "Spread the 6 toys out wide. 'How many now?' (before counting)",
       "lookFor": "6; nothing was added or taken away",
       "ifNotYet": "Play Count and Cover each day for 2 to 3 more days with 5 to 7 objects; then go on. This idea gets practice in every later counting lesson.",
       "standards": ["K.CC.B.4.b"],

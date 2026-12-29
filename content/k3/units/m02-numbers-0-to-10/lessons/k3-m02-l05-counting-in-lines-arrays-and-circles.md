@@ -133,16 +133,18 @@ Your child turns the pile into rows of 4, one row at a time, saying "That's a ro
 
 ## Check for understanding
 
-- **How:** On day 2, set up a line of 14, a circle of 9 and a scattered pile of 10. Your child counts each and tells you how they kept track.
+- **How:** On day 2, set up one group at a time. Make a line of 14, a circle of 9 and a scattered pile of 10. Your child counts each and tells you how they kept track.
 - **Look for:** Correct totals, each counted with a sensible plan (left to right, a start mark, moving or crossing off).
 - **Mastery:** All three correct, or two correct with the third fixed when your child uses a plan.
 - **If not yet:** Spend 2 more days on whichever arrangement was hard, using objects your child can move. Keep lines to 10 until teen counting is steady.
 
 ## Quick check
 
-1. Line up 16 blocks. "How many?" **Answer:** 16
-2. Make 3 rows of 3 buttons. "How many?" **Answer:** 9, counted row by row
-3. Put 10 toys in a circle. "How many?" **Answer:** 10, with a start mark or a remembered start
+Use the same pile of crackers, cereal pieces or buttons for all four questions. Clear the table between arrangements.
+
+1. Line up 16 objects. "How many?" **Answer:** 16
+2. Make 3 rows of 3 objects. "How many?" **Answer:** 9, counted row by row
+3. Put 10 objects in a circle. "How many?" **Answer:** 10, with a start mark or a remembered start
 4. Scatter 8 objects. "How many? How did you keep track?" **Answer:** 8; your child moved them or marked them
 
 **Mastery:** 4 of 4 correct, or 3 of 4 with a quick self-correction.

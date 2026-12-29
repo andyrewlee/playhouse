@@ -79,6 +79,8 @@ Five minutes. Set out the 3-box sound box mat with 3 counters above it. Pull pic
 
 **Your child says or does:** "Bed!" If they can robot-talk a word for you, they can segment.
 
+**Day 1 check:** Without pictures, say the sounds separately and ask for the whole word. Try /s/ /i/ /t/, /r/ /u/ /n/, /t/ /a/ /p/, /l/ /e/ /g/ and /h/ /o/ /p/. Listen for sit, run, tap, leg and hop. Then say each of these whole words and have your child push one counter per sound while saying the sounds. Listen for lip (/l/ /i/ /p/), mud (/m/ /u/ /d/), bag (/b/ /a/ /g/), ten (/t/ /e/ /n/) and pot (/p/ /o/ /t/). Score blending and splitting separately, each out of 5.
+
 ## Day 2: Practice
 
 On day 2, play robot riddles at breakfast, then sound boxes with 5 new pictures and a round of Sound Steps Race. Do the Robot Sounds page together. In the app you are the robot: say the sounds on the screen one at a time, and your child taps the word, the same job they did with the lost-words robot. This unit ends here: look over all six of this unit's checks before starting the 'Short a' unit.
@@ -133,11 +135,13 @@ Your child picks a word (frog, stop, nest, jump) and gives you, the robot, one s
 ## Check for understanding
 
 - **How:** At the end of day 2, with no pictures, robot-talk 5 words for your child to blend (/f/ /a/ /n/, /d/ /o/ /g/, /b/ /u/ /s/, /h/ /e/ /n/, /p/ /i/ /n/). Then they segment 5 words with counters in sound boxes (cat, sun, map, bed, pig).
-- **Look for:** Blending without pictures, and three counters pushed with three separate, correct sounds.
+- **Look for:** Listen for fan, dog, bus, hen and pin. For the counters, listen for /k/ /a/ /t/, /s/ /u/ /n/, /m/ /a/ /p/, /b/ /e/ /d/ and /p/ /i/ /g/. Give a point for a word when all three sounds match the three pushes. Accept local vowel sounds.
 - **Mastery:** Already has it (move faster): 4 of 5 blends and 4 of 5 segments on day 1. Skip day 2 and start the 'Short a' unit. On track: the same by the end of day 2, meaning your child is ready to read words with letters in the 'Short a' unit.
 - **If not yet:** Needs more time: blending is required for the 'Short a' unit. If your child blends 3 or fewer, spend 3 to 5 more days on robot talk with pictures, starting with stretchy sounds, before starting 'Short a', lesson 1. If blending is secure but segmenting is shaky, start the 'Short a' unit and keep sound boxes as a daily 3-minute warm-up; they'll practice segmenting again in 'Short a', lessons 2 and 4. Also check the notes from 'Letters and Sounds Warm-Up': they need about 8 to 10 consonant sounds plus short a, including m, s, t, p, n and c, to start the 'Short a' unit.
 
 ## Quick check
+
+Use the matching day 2 answers for these five questions. Keep the two scores out of 5 above for deciding when to move on.
 
 1. '/f/ /a/ /n/. What word?' (no pictures) **Answer:** fan
 2. '/d/ /o/ /g/. What word?' **Answer:** dog

@@ -81,6 +81,8 @@ Four minutes if you print the cards, five if you write them. On a scrap of paper
 
 **Your child says or does:** They tap three words as you read "\[Name\] can jump." If the gap is tiny, say "Can your finger fit? Then it's a space."
 
+**Day 1 check:** Put the space stick away. Write “We can go.” and “I see my dog.” on separate slips. Ask how many words are on each slip and what the gaps do. Listen for 3 words, 4 words and an explanation such as “A gap shows where the next word starts.”
+
 ## Day 2: Practice
 
 On day 2, open a favorite picture book and your child counts the words on one page by finding the spaces. Do the Space Detective page together. In the app they pick the sentence that has spaces and count words, as the space stick did. Finish with block sentences: one brick for each word of a sentence they make up.
@@ -133,12 +135,14 @@ You are a reading machine with one rule: every group of letters between spaces i
 
 ## Check for understanding
 
-- **How:** At the end of day 2, show your child two printed sentences they haven't seen: 'I can hop.' and 'My cat is big.' They count the words in each. Then show a sentence with no spaces and ask what's wrong.
+- **How:** At the end of day 2, show your child two printed sentences they haven't seen: 'I can hop.' and 'My cat is big.' They count the words in each. Then show “Icanhop.” with no spaces and ask what's wrong.
 - **Look for:** Correct word counts using spaces (3 and 4), and your child says the jumbled one needs spaces.
 - **Mastery:** Already has it (move faster): your child counts both sentences correctly on day 1 and explains spaces in their own words ('it shows where words stop'). Skip day 2 and start lesson 4. On track: both counts correct by the end of day 2.
 - **If not yet:** Needs more time: keep 3-word sentences and block sentences daily for a few more days, color-coding words. Your child can start lesson 4 at the same time, since onset and rime is listening work. Recheck spaces when they build words in the 'Short a' unit.
 
 ## Quick check
+
+Use the counts and missing spaces you just checked on day 2 for questions 1 to 3. Ask question 4 on the same slip.
 
 1. Show 'I can hop.' 'How many words?' **Answer:** 3
 2. Show 'My cat is big.' 'How many words?' **Answer:** 4

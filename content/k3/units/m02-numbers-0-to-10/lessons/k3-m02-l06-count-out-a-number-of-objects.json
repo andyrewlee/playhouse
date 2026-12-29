@@ -18,7 +18,7 @@
     "Number cards 0 to 20",
     "Ten frame mat",
     "Double ten frame mat",
-    "Paper and a pencil",
+    "Paper, a pencil and 4 red and 3 yellow counters or colored paper squares",
     "12 buttons as shop coins"
   ],
   "manipulatives": ["k3-pr-number-cards-0-20", "k3-pr-ten-frame", "k3-pr-double-ten-frame"],
@@ -46,7 +46,7 @@
     },
     {
       "id": "k3-m02-l06-c3",
-      "prompt": "Show the 11 card. 'Put this many on the frame.'",
+      "prompt": "Show the 11 card and two empty ten frames. 'Put this many on the frames.'",
       "lookFor": "Exactly 11 (a full ten and 1 more)",
       "ifNotYet": "Play Toy Shop for 2 more days with numbers to 10 using a ten frame; add teens when 1 to 10 are steady.",
       "standards": ["K.CC.B.5"],

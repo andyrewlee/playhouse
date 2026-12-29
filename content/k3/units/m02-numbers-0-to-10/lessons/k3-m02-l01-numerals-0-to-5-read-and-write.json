@@ -52,7 +52,7 @@
     },
     {
       "id": "k3-m02-l01-c4",
-      "prompt": "Show 4 spoons. 'Write how many spoons.'",
+      "prompt": "Show 4 counters. 'Write how many counters.'",
       "lookFor": "4",
       "ifNotYet": "Keep a 2-minute salt-tray or whiteboard warm-up for 0 to 5 at the start of each math lesson this week. Move on to 6 to 10 anyway, since practice continues there.",
       "standards": ["K.CC.A.3"],
