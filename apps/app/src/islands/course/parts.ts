@@ -309,7 +309,11 @@ export const Sections = <M>(
 	h: Html.H<M>,
 	sections: ReadonlyArray<{ heading: string; markdown: string }>,
 	name: string,
-	{ open = false, level = 3 }: { open?: boolean; level?: number } = {},
+	{
+		open = false,
+		level = 3,
+		anchor,
+	}: { open?: boolean; level?: number; anchor?: (index: number) => string } = {},
 ) =>
 	sections.length === 0
 		? null
@@ -317,7 +321,10 @@ export const Sections = <M>(
 				sections.map((s, i) =>
 					sx(h.details, undefined, ps.card, styles.section)
 						.key(String(i))
-						.attrs({ id: sectionId(s.heading), open: open || i === 0 ? "" : undefined })
+						.attrs({
+							id: anchor?.(i) ?? sectionId(s.heading),
+							open: open || i === 0 ? "" : undefined,
+						})
 						.children(
 							sx(h.summary, undefined, styles.summary).children(s.heading),
 							SectionBody(h, fillText(s.markdown, name), level),

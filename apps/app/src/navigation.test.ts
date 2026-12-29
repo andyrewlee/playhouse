@@ -262,6 +262,33 @@ describe("Today", () => {
 })
 
 describe("search and lessons", () => {
+	test("search keeps selected library filters and opens the chosen activity", async () => {
+		saveSettings("k1")
+		await mount("library?grade=g7&subject=math&kind=activities")
+		const input = document.querySelector<HTMLInputElement>("#library-search")!
+		await act(async () => {
+			Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, "value")!.set!.call(
+				input,
+				"Receipt Detective",
+			)
+			input.dispatchEvent(new Event("input", { bubbles: true }))
+		})
+		await act(async () => {
+			input.form!.dispatchEvent(new Event("submit", { bubbles: true, cancelable: true }))
+			await sleep(60)
+		})
+		const query = new URLSearchParams(window.location.hash.split("?")[1])
+		expect(Object.fromEntries(query)).toEqual({
+			grade: "g7",
+			subject: "math",
+			kind: "activities",
+			q: "Receipt Detective",
+		})
+		expect(document.querySelector("#main")?.textContent).toContain("1 activity")
+		expect(document.querySelector(".library-list a")?.getAttribute("href")).toBe(
+			"#/unit/g7-m02?at=activity-2",
+		)
+	})
 	test("the sidebar search finds lessons by standard code", async () => {
 		saveSettings("k1")
 		await mount("library")

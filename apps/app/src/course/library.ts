@@ -2,12 +2,18 @@
  * What the Library page lists: the course's lessons, games, activities, worksheets and checks, by
  * grade, subject and words or standard. Pure: the page draws what `listing` returns.
  */
-import type { CourseLesson, CourseUnit, LevelId } from "@playhouse/curriculum"
-import type { LibraryIndex } from "@playhouse/content/library"
+import {
+	editSections,
+	type CourseLesson,
+	type CourseUnit,
+	type LevelId,
+} from "@playhouse/curriculum"
+import type { LibraryActivity, LibraryIndex } from "@playhouse/content/library"
 import { kidPagesHref } from "../account/Account"
 import { searchLessons } from "../parent/search"
 import { COURSE, repoHref } from "./data"
-import { lessonPath } from "./paths"
+import { FAMILY } from "./family"
+import { activityAnchor, lessonPath } from "./paths"
 
 export const KINDS = ["lessons", "games", "activities", "worksheets", "checks"] as const
 export type Kind = (typeof KINDS)[number]
@@ -101,7 +107,7 @@ const lessonItem = (lesson: CourseLesson, kind: Kind, index: LibraryIndex): Item
 				? {
 						...base,
 						href: `${page}/play`,
-						note: extra.games.slice(0, 3).map(gameLabel).join(", "),
+						note: extra.games.map(gameLabel).join(", "),
 					}
 				: null
 		case "worksheets":
@@ -121,18 +127,42 @@ const lessonItem = (lesson: CourseLesson, kind: Kind, index: LibraryIndex): Item
 	}
 }
 
+/** Keep the same order as the unit page, even when a family removes or adds a section. */
+export function familyActivities(
+	activities: readonly LibraryActivity[],
+	edits?: Record<string, string | null>,
+): readonly LibraryActivity[] {
+	if (!edits) return activities
+	const sections = activities.map(({ title, minutes }) => ({
+		heading: title,
+		markdown: "",
+		minutes,
+	}))
+	return editSections(sections, edits).map((section) => ({
+		title: section.heading,
+		minutes: "minutes" in section && typeof section.minutes === "number" ? section.minutes : null,
+	}))
+}
+
 const unitItems = (unit: CourseUnit, kind: Kind, index: LibraryIndex): ReadonlyArray<Item> => {
 	const extra = index.units[unit.id]
 	const page = `#/unit/${encodeURIComponent(unit.id)}`
 	const base = { file: false, standards: [], lesson: null }
 	if (kind === "activities")
-		return (extra?.activities ?? []).map((activity, i) => ({
-			...base,
-			id: `activity:${unit.id}:${i}`,
-			title: activity.title,
-			href: `${page}?at=activities-title`,
-			note: minutes(activity.minutes),
-		}))
+		return familyActivities(extra?.activities ?? [], FAMILY?.units[unit.id]?.activities).flatMap(
+			(activity, i) =>
+				activity.title === "About these activities"
+					? []
+					: [
+							{
+								...base,
+								id: `activity:${unit.id}:${i}`,
+								title: activity.title,
+								href: `${page}?at=${activityAnchor(i)}`,
+								note: minutes(activity.minutes),
+							},
+						],
+		)
 	if (kind === "checks" && extra && extra.checks > 0)
 		return [
 			{
@@ -155,6 +185,12 @@ export const listing = (ask: Ask, index: LibraryIndex): ReadonlyArray<Group> => 
 		? new Map(searchLessons(q, undefined, every).map((hit, rank) => [hit.lesson.id, rank]))
 		: null
 	const words = q.toLowerCase()
+	// A parent can search for a game by the same words shown beneath its title.
+	if (matches && ask.kind === "games") {
+		for (const [id, lesson] of Object.entries(index.lessons)) {
+			if (lesson.games.some((type) => gameLabel(type).toLowerCase() === words)) matches.set(id, -1)
+		}
+	}
 	const groups: Array<{ group: Group; rank: number }> = []
 	for (const level of COURSE.course.levels) {
 		if (ask.grade !== null && level.id !== ask.grade) continue

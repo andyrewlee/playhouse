@@ -199,6 +199,7 @@ export const Sidebar = Html.component({
 		head: Schema.String,
 		/** The address's search text, the box's text when the sidebar opens. */
 		query: Schema.String,
+		filters: Schema.String,
 	}),
 	model: Schema.Struct({
 		q: Schema.String,
@@ -215,9 +216,11 @@ export const Sidebar = Html.component({
 			ChangedQuery: ($, { text }) => ({ ...$.model, q: text }),
 			SubmittedSearch: ($) => {
 				const text = $.model.q.trim()
+				const params = new URLSearchParams($.props.filters)
+				if (text) params.set("q", text)
 				return $.emit(
 					SidebarEvents.RequestedPage({
-						path: text ? `library?q=${encodeURIComponent(text)}` : "library",
+						path: params.size ? `library?${params}` : "library",
 					}),
 				)
 			},

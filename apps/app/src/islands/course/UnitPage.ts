@@ -14,6 +14,7 @@ import type { View } from "effect/ui"
 import { Html } from "effect/ui/html"
 import { ps } from "../../components/parentStyles"
 import { courseLevel, courseUnit } from "../../course/data"
+import { activityAnchor } from "../../course/paths"
 import { missedInGame, reviewState } from "../../engine/mastery"
 import { warmupGame, warmupSummary, type WarmupRecord } from "../../engine/warmup"
 import { isExtra, isExtraUnit } from "../../parent/extras"
@@ -200,7 +201,11 @@ export const UnitPage = Html.component({
 			),
 			unit.guide.length > 0 && titled("Unit guide", Sections(h, unit.guide, name), "guide"),
 			unit.activities.length > 0 &&
-				titled("Activities", Sections(h, unit.activities, name), "activities"),
+				titled(
+					"Activities",
+					Sections(h, unit.activities, name, { anchor: activityAnchor }),
+					"activities",
+				),
 			hasCrossword(unit) &&
 				titled(
 					"Words",

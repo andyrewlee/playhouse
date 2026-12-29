@@ -165,7 +165,10 @@ const styles = stylex.create({
 	},
 	link: {
 		display: "grid",
-		gridTemplateColumns: { default: "minmax(0, 1fr) auto auto", [NARROW]: "minmax(0, 1fr) auto" },
+		gridTemplateColumns: {
+			default: "minmax(0, 1fr) auto fit-content(35%)",
+			[NARROW]: "minmax(0, 1fr)",
+		},
 		alignItems: "center",
 		columnGap: space.lg,
 		rowGap: space.xxs,
@@ -185,6 +188,7 @@ const styles = stylex.create({
 	codes: {
 		display: "flex",
 		gap: space.xs,
+		flexWrap: "wrap",
 		justifyContent: { default: "flex-end", [NARROW]: "flex-start" },
 		gridColumn: { default: null, [NARROW]: "1 / -1" },
 		gridRow: { default: null, [NARROW]: 2 },
@@ -192,9 +196,9 @@ const styles = stylex.create({
 	note: {
 		fontSize: font.meta,
 		color: color.muted,
-		textAlign: "end",
+		textAlign: { default: "end", [NARROW]: "start" },
 		minInlineSize: { default: 64, [NARROW]: 0 },
-		whiteSpace: "nowrap",
+		overflowWrap: "anywhere",
 	},
 	more: { display: "flex", justifyContent: "center", marginBlockStart: space.xl },
 })
@@ -334,6 +338,14 @@ interface Reader {
 	readonly name: string
 }
 
+const singular: Record<Kind, string> = {
+	lessons: "lesson",
+	games: "game",
+	activities: "activity",
+	worksheets: "worksheet",
+	checks: "check",
+}
+
 function Results(h: H, ask: Ask, index: LibraryIndex, shown: number, reader: Reader) {
 	if (ask.grade === null && !ask.q) return h.div.key("grades").children(Grades(h, ask, index))
 	const groups = listing(ask, index)
@@ -351,7 +363,7 @@ function Results(h: H, ask: Ask, index: LibraryIndex, shown: number, reader: Rea
 		sx(h.p, undefined, styles.said)
 			.attr("aria-live", "polite")
 			.children(
-				`${total.toLocaleString()} ${KIND_LABEL[ask.kind].toLowerCase().replace(/s$/, total === 1 ? "" : "s")}`,
+				`${total.toLocaleString()} ${total === 1 ? singular[ask.kind] : KIND_LABEL[ask.kind].toLowerCase()}`,
 			),
 		// here a row opens the PDF itself
 		ask.kind === "worksheets" && PrintNote(h),

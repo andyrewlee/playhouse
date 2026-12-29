@@ -30,7 +30,7 @@ import { Attempts, Log, Played, Settings } from "../islands/atoms"
 import { BreakReminder } from "./BreakReminder"
 import { LevelGate } from "./LevelGate"
 import { RoutePage } from "./RoutePage"
-import { AppRoute, pathOf, queryOf } from "./routes"
+import { AppRoute, libraryOf, pathOf, queryOf } from "./routes"
 import { Brand, PageRef, Sidebar } from "./Sidebar"
 
 /** Child play routes: full screen, no grown-up chrome. */
@@ -146,6 +146,12 @@ export const App = Html.component({
 		const playing = PLAY_HEADS.has(p[0] ?? "") || coursePlay
 		const child = playing || p[0] === "child" || p[0] === "child-games"
 		const query = queryOf(route)
+		const filters = new URLSearchParams()
+		const library = libraryOf(route)
+		for (const key of ["grade", "subject", "kind"] as const) {
+			const value = library?.[key]
+			if (value) filters.set(key, value)
+		}
 		const requested = {
 			RequestedPage: (e: { readonly path: string }) => AppMessage.RequestedPage({ path: e.path }),
 		}
@@ -201,7 +207,7 @@ export const App = Html.component({
 				.children(page)
 		return AppShell(h, {
 			key: "shell",
-			props: { label: "Playhouse", title: "Playhouse", storageKey: "playhouse-shell" },
+			props: { label: "Playhouse menu", title: "Playhouse", storageKey: "playhouse-shell" },
 			onEmit: only({}),
 			slots: {
 				sidebarHeader: Brand(h),
@@ -211,6 +217,7 @@ export const App = Html.component({
 						// the bare address opens Today (RoutePage.ts)
 						head: p[0] ?? "today",
 						query,
+						filters: filters.toString(),
 					},
 					onEmit: requested,
 				}),

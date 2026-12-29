@@ -98,6 +98,13 @@ const ShellDuties = Layer.effectDiscard(
 		// Where each page of this visit was left, by its place in the history: a page is left by a
 		// press on it, or by the browser's own back and forward buttons.
 		const places = new Map<number, number>()
+		// The shell closes its drawer for links. A search submitted with Enter has no link.
+		const submitted = (event: Event) => {
+			if (!(event.target instanceof HTMLElement) || !event.target.matches('form[role="search"]'))
+				return
+			const drawer = event.target.closest<HTMLElement>('[data-shell-region="sidebar"][popover]')
+			if (drawer?.hidePopover && drawer.matches(":popover-open")) drawer.hidePopover()
+		}
 		const leaving = () => {
 			const box = scroller()
 			if (box) places.set(router.location().index, box.scrollTop)
@@ -105,11 +112,13 @@ const ShellDuties = Layer.effectDiscard(
 		yield* Effect.acquireRelease(
 			Effect.sync(() => {
 				document.addEventListener("click", leaving, true)
+				document.addEventListener("submit", submitted, true)
 				window.addEventListener("popstate", leaving, true)
 			}),
 			() =>
 				Effect.sync(() => {
 					document.removeEventListener("click", leaving, true)
+					document.removeEventListener("submit", submitted, true)
 					window.removeEventListener("popstate", leaving, true)
 				}),
 		)

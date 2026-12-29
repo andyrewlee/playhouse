@@ -4,3 +4,6 @@
 export function lessonPath(id: string): string {
 	return `lesson/${encodeURIComponent(id)}`
 }
+
+/** Use the section's original position, including any introductory note. */
+export const activityAnchor = (index: number): string => `activity-${index}`

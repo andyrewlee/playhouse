@@ -2,7 +2,15 @@
 import { describe, expect, test } from "bun:test"
 import { LEVEL_IDS } from "@playhouse/curriculum"
 import { COURSE } from "./data"
-import { countOf, gameLabel, KINDS, listing, loadLibrary, type Ask } from "./library"
+import {
+	familyActivities,
+	countOf,
+	gameLabel,
+	KINDS,
+	listing,
+	loadLibrary,
+	type Ask,
+} from "./library"
 
 const index = await loadLibrary()
 const ask = (change: Partial<Ask> = {}): Ask => ({
@@ -34,6 +42,36 @@ describe("the library", () => {
 		for (const game of games) expect(game.href).toMatch(/^#\/lesson\/.+\/play$/)
 	})
 
+	test("activities skip introductions and point to their own original sections", () => {
+		const groups = listing(ask({ kind: "activities" }), index)
+		for (const { unit, items } of groups) {
+			const sections = index.units[unit.id]!.activities
+			expect(items.map((i) => [i.title, i.href])).toEqual(
+				sections.flatMap(({ title }, i) =>
+					title === "About these activities" ? [] : [[title, `#/unit/${unit.id}?at=activity-${i}`]],
+				),
+			)
+		}
+	})
+	test("personalized activity order matches the unit page", () => {
+		const original = [
+			{ title: "One", minutes: 5 },
+			{ title: "Two", minutes: 10 },
+		]
+		expect(familyActivities(original, { One: null, Three: "Our new activity" })).toEqual([
+			{ title: "Two", minutes: 10 },
+			{ title: "Three", minutes: null },
+		])
+	})
+	test("game labels find games even beyond the first three screen types", () => {
+		const found = listing(ask({ q: "Find THE bug", kind: "games" }), index).flatMap((g) => g.items)
+		const expected = Object.entries(index.lessons)
+			.filter(([, l]) => l.games.includes("debug"))
+			.map(([id]) => id)
+		expect(expected.length).toBeGreaterThan(0)
+		const visible = found.filter((i) => i.note.includes("Find the bug")).map((i) => i.lesson)
+		expect(new Set(visible)).toEqual(new Set(expected))
+	})
 	test("a subject narrows it, and nothing matching is an empty list", () => {
 		const math = listing(ask({ grade: "g2", subject: "math" }), index).flatMap((g) => g.items)
 		for (const item of math) expect(COURSE.lessons.get(item.lesson!)!.strand).toBe("math")
