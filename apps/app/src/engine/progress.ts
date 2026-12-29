@@ -1,3 +1,4 @@
+import { milestoneRatings } from "@playhouse/family/work"
 import { jsonText, storedText } from "@playhouse/family/storage"
 import type { CheckItem, LevelId, StandardCode } from "@playhouse/curriculum"
 import { noteCleared } from "./cleared"
@@ -61,13 +62,14 @@ export function loadProgress(): Progress {
 		const raw = store()?.getItem(KEY)
 		if (!raw) return emptyProgress()
 		const p = JSON.parse(jsonText(raw)) as Partial<Progress>
+		const entries = Array.isArray(p.entries)
+			? p.entries.filter((e) => e && typeof e.date === "string")
+			: []
 		return {
 			...emptyProgress(p.level ?? "k1"),
 			...p,
-			entries: Array.isArray(p.entries)
-				? p.entries.filter((e) => e && typeof e.date === "string")
-				: [],
-			milestones: p.milestones ?? {},
+			entries,
+			milestones: { ...p.milestones, ...milestoneRatings(entries) },
 			checks: p.checks ?? {},
 		}
 	} catch {
@@ -108,12 +110,6 @@ export function checkKey(place: CheckPlace, itemId: string): string {
 	return `${place.level}/${place.unit}/${place.week}/${itemId}`
 }
 
-/** Never downgrade a milestone that was "got-it" because of one off day (log-progress rule). */
-function mergeMilestone(prev: Status | undefined, next: Status): Status {
-	if (prev === "got-it") return "got-it"
-	return next
-}
-
 export function recordCheck(
 	p: Progress,
 	place: CheckPlace,
@@ -123,9 +119,6 @@ export function recordCheck(
 	at?: string,
 ): Progress {
 	const key = checkKey(place, item.id)
-	const milestones = { ...p.milestones }
-	if (item.milestone)
-		milestones[item.milestone] = mergeMilestone(milestones[item.milestone], status)
 	const entry: ProgressEntry = {
 		date,
 		level: place.level,
@@ -140,12 +133,13 @@ export function recordCheck(
 	}
 	// Replace today's entry for the same check rather than piling up repeats.
 	const entries = p.entries.filter((e) => !(e.source === entry.source && e.date === date))
+	entries.push(entry)
 	return {
 		...p,
 		...where(place),
-		milestones,
+		milestones: { ...p.milestones, ...milestoneRatings(entries) },
 		checks: { ...p.checks, [key]: status },
-		entries: [...entries, entry],
+		entries,
 	}
 }
 

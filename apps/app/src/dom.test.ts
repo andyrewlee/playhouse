@@ -195,6 +195,14 @@ describe("lessons in a simulated browser", () => {
 		expect(saved.checks[`${level.id}/${unit.number}/${week.inUnit}/${item.id}`]).toBe("got-it")
 		if (item.milestone) expect(saved.milestones[item.milestone]).toBe("got-it")
 		expect(saved.entries.at(-1).standards).toEqual(item.standards)
+		const correction = [
+			...document.querySelectorAll<HTMLButtonElement>("[role=group] button"),
+		].find((b) => b.textContent === "Not yet")!
+		await act(async () => correction.click())
+		const updated = JSON.parse(localStorage.getItem("playhouse-progress-v1") ?? "{}")
+		expect(updated.entries).toHaveLength(saved.entries.length)
+		expect(updated.entries.at(-1).status).toBe("not-yet")
+		if (item.milestone) expect(updated.milestones[item.milestone]).toBe("not-yet")
 	})
 
 	test("a quick check runs 3 rounds with no hints and records the score", async () => {

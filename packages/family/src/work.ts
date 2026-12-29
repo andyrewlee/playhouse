@@ -55,6 +55,27 @@ const playedMore = (a: unknown, b: unknown): unknown =>
 const moment = (entry: Rec | undefined) => `${text(entry?.date)} ${text(entry?.at)}`
 const isCheck = (entry: Rec) => text(entry.source).startsWith("check:")
 
+type Rating = "got-it" | "emerging" | "not-yet"
+
+/** Use only retained notes. A correction replaces a rating, but a later day cannot erase a success. */
+export function milestoneRatings(entries: readonly unknown[]): Record<string, Rating> {
+	const ratings = new Map<string, Rating>()
+	const when = new Map<string, string>()
+	for (const entry of entries) {
+		if (!isRec(entry) || !Array.isArray(entry.milestones)) continue
+		const { status } = entry
+		if (status !== "got-it" && status !== "emerging" && status !== "not-yet") continue
+		for (const key of entry.milestones as unknown[]) {
+			if (typeof key !== "string" || ratings.get(key) === "got-it") continue
+			const time = moment(entry)
+			if (status !== "got-it" && time < (when.get(key) ?? "")) continue
+			ratings.set(key, status)
+			when.set(key, time)
+		}
+	}
+	return Object.fromEntries(ratings)
+}
+
 /** Notes of both, each once; for a check, the latest answer. */
 const mergeProgress = (there: unknown, here: unknown): unknown => {
 	if (!isRec(there) || !isRec(here)) return here
@@ -77,6 +98,9 @@ const mergeProgress = (there: unknown, here: unknown): unknown => {
 	const all = [...entries.values()].sort((a, b) => compare(moment(a), moment(b)))
 	const latest = new Map(all.filter(isCheck).map((e) => [text(e.source), e.status]))
 	const checks = byKey(there.checks ?? {}, here.checks ?? {}, (_, b) => b) as Rec
+	const saved = byKey(there.milestones ?? {}, here.milestones ?? {}, (a, b) =>
+		a === "got-it" ? a : b,
+	)
 	const last = (copy: Rec) =>
 		(copy.entries as Rec[])
 			.filter(isRec)
@@ -85,9 +109,7 @@ const mergeProgress = (there: unknown, here: unknown): unknown => {
 		// where the family is: as the copy with the latest note has it
 		...(compare(last(there), last(here)) > 0 ? { ...here, ...there } : { ...there, ...here }),
 		entries: all,
-		milestones: byKey(there.milestones ?? {}, here.milestones ?? {}, (a, b) =>
-			a === "got-it" ? a : b,
-		),
+		milestones: isRec(saved) ? { ...saved, ...milestoneRatings(all) } : saved,
 		checks: Object.fromEntries(
 			Object.entries(checks).map(([key, status]) => [key, latest.get(`check:${key}`) ?? status]),
 		),

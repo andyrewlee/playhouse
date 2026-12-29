@@ -71,3 +71,42 @@ describe("two copies of a child's settings", () => {
 		expect(stampSettings(start, { ...start }, 9)).toEqual(start)
 	})
 })
+
+describe("milestones after a check correction", () => {
+	const notes = (date: string, hour: string, status: string) => ({
+		entries: [
+			{
+				source: "check:x",
+				date,
+				at: date + "T" + hour + ":00:00.000Z",
+				status,
+				milestones: ["count"],
+			},
+		],
+		checks: { x: status },
+		milestones: { count: status, unrelated: "got-it" },
+	})
+	const early = notes("2026-11-30", "09", "got-it")
+	const later = notes("2026-11-30", "10", "not-yet")
+
+	test("an old tablet cannot bring back a corrected same-day rating", () => {
+		for (const result of [
+			mergeWork("progress", early, later),
+			mergeWork("progress", later, early),
+		]) {
+			expect(result).toEqual(later)
+			expect(mergeWork("progress", result, early)).toEqual(later)
+		}
+	})
+
+	test("a retained success on a prior day still counts", () => {
+		const prior = notes("2026-11-29", "08", "got-it")
+		const result = mergeWork("progress", mergeWork("progress", prior, early), later)
+		expect(result).toMatchObject({ milestones: { count: "got-it" }, checks: { x: "not-yet" } })
+	})
+
+	test("a newer rating wins between two incomplete attempts", () => {
+		const partial = notes("2026-11-30", "09", "emerging")
+		expect(mergeWork("progress", later, partial)).toEqual(later)
+	})
+})

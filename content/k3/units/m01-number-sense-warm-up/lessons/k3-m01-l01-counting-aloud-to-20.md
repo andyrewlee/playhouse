@@ -127,7 +127,7 @@ Write the loop as two lines: "Repeat: say twenty and the next small number, then
 
 ## Check for understanding
 
-- **How:** At the end of day 2, away from the door frame, your child counts to 20 alone. Then you start at 11 ("eleven, twelve, you go on").
+- **How:** At the end of each day, ask your child to count from 1 to 20 away from the numbered door frame. Record each day separately. Then you start at 11 ("eleven, twelve, you go on").
 - **Look for:** 1 to 20 in order, including 13 and 15, and going on from 12 without restarting.
 - **Mastery:** 1 to 20 in order with at most one slip that your child fixes themselves, on both days.
 - **If not yet:** Move on anyway (the next lesson counts objects only to 10) and keep the floors up for a daily 2-minute ride until your child reaches 20 two days running.
@@ -138,9 +138,9 @@ Write the loop as two lines: "Repeat: say twenty and the next small number, then
 2. 'I'll start, you finish: 9, 10...' **Answer:** 11, 12, 13, 14, 15, 16, 17, 18, 19, 20
 3. 'What number comes after 14?' (your child may count up to it) **Answer:** 15
 4. 'Start at 11 and count to 20.' **Answer:** 11 to 20 in order without starting at 1
-5. Say: 'One, two, buckle my...' and wait. Then ask: 'Can a talking computer get the next word wrong?' **Answer:** Your child says 'shoe' and says that a computer can guess wrong, so we check.
+5. Bonus, not counted in the mastery rule: Say: 'One, two, buckle my...' and wait. Then ask: 'Can a talking computer get the next word wrong?' **Answer:** Your child says 'shoe' and says that a computer can guess wrong, so we check.
 
-**Mastery:** 5 of 5 correct, or 4 of 5 with a quick self-correction. Look for the same result on two different days before calling it secure.
+**Mastery:** Look for all four counting answers on two days. Allow one slip your child immediately fixes. Discuss the computer’s guess separately. An unfamiliar rhyme tells you nothing about counting.
 
 ## Hands-on activities
 

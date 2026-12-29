@@ -43,7 +43,27 @@ describe("progress (local only)", () => {
 		expect(p.entries[0]!.status).toBe("emerging")
 	})
 
-	test("a milestone at Got it is never downgraded", () => {
+	test("correcting today's only success also corrects its milestone", () => {
+		const first = recordCheck(emptyProgress(), place, item, "got-it", "2026-11-30")
+		for (const status of ["emerging", "not-yet"] as const) {
+			const corrected = recordCheck(first, place, item, status, "2026-11-30")
+			expect(corrected.entries).toHaveLength(1)
+			expect(corrected.milestones["k1-m-count"]).toBe(status)
+			expect(corrected.checks[checkKey(place, item.id)]).toBe(status)
+		}
+	})
+
+	test("a correction keeps a success on another check of the same skill", () => {
+		const day = "2026-11-30"
+		const other = { ...item, id: "k1-u01-a2" }
+		const first = recordCheck(emptyProgress(), place, other, "got-it", day)
+		const second = recordCheck(first, place, item, "got-it", day)
+		const corrected = recordCheck(second, place, item, "not-yet", day)
+		expect(corrected.milestones["k1-m-count"]).toBe("got-it")
+		expect(corrected.entries).toHaveLength(2)
+	})
+
+	test("a later off day keeps a previous day's success", () => {
 		let p = recordCheck(emptyProgress(), place, item, "got-it", "2026-11-29")
 		p = recordCheck(p, place, item, "not-yet", "2026-11-30")
 		expect(p.milestones["k1-m-count"]).toBe("got-it")

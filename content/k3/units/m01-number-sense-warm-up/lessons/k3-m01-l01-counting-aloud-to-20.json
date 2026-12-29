@@ -88,14 +88,13 @@
     },
     {
       "id": "k3-m01-l01-c5",
-      "prompt": "Say: 'One, two, buckle my...' and wait. Then ask: 'Can a talking computer get the next word wrong?'",
+      "prompt": "Bonus, not counted in the mastery rule: Say: 'One, two, buckle my...' and wait. Then ask: 'Can a talking computer get the next word wrong?'",
       "lookFor": "Your child says 'shoe' and says that a computer can guess wrong, so we check.",
-      "ifNotYet": "Move on to the next lesson anyway (it counts objects only to 10), and add a daily 2-minute teen counting game until your child reaches 20 on two days in a row. If they already counted to 20 easily on day 1, you can skip the day 2 practice page and go straight on.",
+      "ifNotYet": "Supply the missing word if the rhyme is new. Ask whether a computer could guess a different word and how you could check.",
       "standards": [
         "PK.CS",
         "K.CC.A.1"
-      ],
-      "milestone": "1 to 20 in order with at most one slip that your child fixes themselves, on both days."
+      ]
     }
   ],
   "printablePdfs": [
