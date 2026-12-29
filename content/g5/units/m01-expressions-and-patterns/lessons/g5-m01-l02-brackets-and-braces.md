@@ -133,7 +133,7 @@ Your child writes {100 - [5 × (2 + 6)]} ÷ 6 as job cards, one operation per ca
 
 **You need:** a die for each player, paper and a pencil
 
-Each player copies the same frame: ___ × [ ___ + ( ___ - ___ ) ]. On your turn, roll your die and write the number in any empty box on your frame. Once a number is written, it can't move. After four turns each, both players evaluate their own frame one line per step, and the other player checks every line. If the part in parentheses would go below zero, that frame scores 0. The bigger value wins the round; play five rounds. The choice is real: a 6 in the first box multiplies everything, but a 6 in the last box shrinks the parentheses. Next time, play for the smallest value that is still above zero.
+Copy this frame for each player: A × [ B + ( C - D ) ]. Roll one die each and put the number in place of any one letter on your own frame. Repeat until all four letters are filled. You cannot move a number once placed. Evaluate one step per line and check each other's work. If C is smaller than D, score 0 for that frame. Otherwise, the larger value wins the round. Equal results tie. Keep a tally and compare wins after five rounds. Where would you put a 6? What happens if you put it in A instead of D?
 
 ### Fridge Puzzle Post (5 min a day)
 

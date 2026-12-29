@@ -135,13 +135,22 @@ Write the program "total = 8 + 7" and "answer = 2 × total". Your child writes 1
 
 **You need:** the 12 calculation cards from Prep, sorted face down into three piles by points, paper and a pencil for each player
 
-On your turn, choose a pile: 1, 2 or 3 points. The other player draws the top card from that pile and reads it aloud once. You write the expression without working it out. The reader checks it by doing the calculation from the words and then evaluating your expression; if the two match and you used no equal sign, you score the card's points. If it's wrong, the reader can steal the points by fixing your expression. First to 12 points wins. If the cards run out first, the higher score wins. Choosing the 3-point pile when you're behind is a real gamble.
+Choose a pile that still has cards. Your partner reads the top card aloud. Ask to hear it again if needed. Write the expression without solving it. Point to the operation for each instruction and explain what happens first. Your partner checks the steps, including grouping. For "add 6 and 4, then multiply by 3," accept (6 + 4) × 3 or 3 × (6 + 4). Writing 10 × 3 gives the same value but hides the addition. Earn the points if your expression shows every step and has no equal sign. Otherwise, fix it together. Set each card aside. After six turns each, compare totals.
 
 ### Look-Alike Memory (6 min)
 
-**You need:** 12 index cards, a marker
+**You need:** the 12 star cards or 12 index cards and a marker
 
-Make six pairs: a card with words ("add 6 and 4, then multiply by 3") and its partner with the expression (3 × (6 + 4)). Mix in look-alikes so the wrong card is tempting: put 3 × 6 + 4 on a card with "multiply 6 by 3, then add 4", and 10 - 4 with "subtract 4 from 10". Lay all 12 face down. Take turns flipping two. A match only counts if you say why the words and the expression go together. Most pairs wins.
+Use the 12 star cards or make these pairs. Write the words on one card and the expression on another.
+
+- Add 6 and 4, then multiply by 3. Match with 3 × (6 + 4).
+- Multiply 6 by 3, then add 4. Match with 3 × 6 + 4.
+- Subtract 4 from 10. Match with 10 - 4.
+- Subtract 2 from 8, then divide by 3. Match with (8 - 2) ÷ 3.
+- Divide 8 by 2, then subtract 3. Match with 8 ÷ 2 - 3.
+- Add 2 and 5, then multiply by 6. Match with 6 × (2 + 5).
+
+Mix the cards face down. Take turns flipping two. Keep a pair if you can explain how the words match each step. Otherwise turn both back over. Compare totals once all six pairs are found.
 
 ## Connect to life
 

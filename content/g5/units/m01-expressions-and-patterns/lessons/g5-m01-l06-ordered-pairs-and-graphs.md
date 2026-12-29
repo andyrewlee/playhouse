@@ -140,7 +140,7 @@ Play a pretend homework helper and sound very sure: "For Rule A: add 1 and Rule 
 
 **You need:** two sheets of graph paper with grids 0 to 12 across and 0 to 30 up, a pencil for each player, a book to hide your paper behind
 
-The hider secretly picks two rules from 0, Rule A adding 1, 2 or 3 and Rule B adding 2 to 5 times as much, and plots the points behind a book. Each turn the guesser calls one ordered pair, such as "(4, 10)", and the hider checks the line at that across number: "on a point", "on the line, but between points", "too high" or "too low". (For add 2 and add 6 the line is at 12 above 4, so (4, 10) is too low.) When the guesser names both rules, count the turns; a wrong guess adds 2. Swap. Fewest turns wins. A smart first guess tells you how steep the line is.
+Start at (0, 0). The hider picks an across step of 1, 2 or 3 and an up step 2 to 5 times as large. Plot the pairs in secret until the next one would go off the grid. Draw a straight line through them to the edge. The guesser calls a point with an across number from 1 to 6 and an up number from 0 to 30. That keeps the matching line height on the grid. Answer "on a point," "on the line between points," "too high" or "too low." For steps of 2 and 6, (4, 10) is too low, (4, 12) is a point and (3, 9) is between points. Count each call as one turn. A wrong guess at both rules costs two extra turns. Reveal the grid after six calls or a correct guess. Swap roles. Compare how many turns it took to find both steps.
 
 ### Pancake Graph (10 min)
 

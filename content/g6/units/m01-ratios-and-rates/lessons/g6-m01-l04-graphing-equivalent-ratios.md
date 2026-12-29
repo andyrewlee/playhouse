@@ -150,7 +150,7 @@ A cooking app learned how much water to use from five cooks, who reported (cups 
 
 **You need:** grid paper numbered 0 to 12 on both axes, a ruler, a pencil for each player, index cards with the ratios 1:2, 1:3, 2:3, 3:2, 2:5, 1:4, 3:4 and 5:2
 
-Circle ten target points on a shared grid: (2, 6), (4, 12), (2, 3), (4, 6), (6, 9), (3, 2), (6, 4), (5, 10), (4, 10) and (1, 4). Lay the ratio cards face up; each is x to y, so 2:3 means "2 across for every 3 up". On your turn, choose a card, draw its line from (0, 0), and write your initial in every unclaimed target it passes through. To keep them, say the line's unit rate at x = 1 ("1 1/2 up for each 1 across"). Each card is used once. When no target is left, the player with more wins. The choice is the order: 2:3 grabs three targets, and some cards grab nothing.
+Circle ten target points on a shared grid: (2, 6), (4, 12), (2, 3), (4, 6), (6, 9), (3, 2), (6, 4), (5, 10), (4, 10) and (1, 4). Lay the ratio cards face up; each is x to y, so 2:3 means "2 across for every 3 up". Choose an unused card and draw its line with a ruler through (0, 0) and the point on the card. Extend it to the grid edge. Name the unit rate to claim each target on the line. For 2:3, say "1 1/2 up for each 1 across" and mark (2, 3), (4, 6) and (6, 9). If the rate is wrong, find it together and leave those targets unscored. Set the card aside and switch turns. Some lines have no targets. After all eight cards, compare points. For a final check, find a ratio card for each missed target.
 
 ### Staircase Graph (12 min)
 

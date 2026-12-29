@@ -152,9 +152,9 @@ Tell the story: a student wrote a program that decides whether a table is propor
 
 ### Origin Lines (10 min)
 
-**You need:** grid paper with both axes numbered 0 to 6, two dice, two colored pencils
+**You need:** grid paper with both axes numbered 0 to 6, two dice, two colored pencils, a ruler
 
-Players take turns rolling both dice. You choose which number is x and which is y, then plot your point in your color: a roll of 2 and 6 can be (2, 6) or (6, 2). If the point has the same y ÷ x as one of your earlier points, it sits on a proportional line through (0, 0) with it: prove it by dividing, draw the line from (0, 0) with the ruler and score 1 point. If that spot is already taken, you lose the turn. The first to 5 points wins. The choice matters: with (1, 3) already on your grid, a roll of 2 and 6 should become (2, 6), not (6, 2).
+Take ten turns each. Roll both dice and choose which is x and which is y. Use an empty spot if possible. If both choices are taken, pick any empty point with whole-number coordinates from 1 to 6. Plot your point in your color. If it shares a line through (0, 0) with one of your earlier points, show that the y ÷ x values match. Draw the line and score 1 point for this turn. With (1, 3) already marked, a roll of 2 and 6 can give you (2, 6), another point with a rate of 3. Compare scores after 20 turns.
 
 ### Hidden Fee Hunt (15 min)
 

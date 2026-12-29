@@ -139,7 +139,7 @@ Write the program: "A = 0, B = 0. Repeat 5 times: A = A + 3, B = B + 6. If B is 
 
 **You need:** paper and a pencil for each player
 
-Each player secretly writes two rules, both starting at 0: Rule A adds a number from 1 to 5, and Rule B adds 2, 3, 4 or 5 times that number (add 3 and add 12, for example). On your turn, ask the other player for one term number's matching terms: "Term 4?" They answer "9 and 36." After any answer you may guess both rules and the link ("A adds 3, B adds 12, B is 4 times A"). A right guess scores 5 points minus the number of terms you asked about, but never less than 1. A wrong guess scores 0 and you keep asking next time. Then swap who guesses. First to 10 points wins. Asking for term 1 wastes a question, because it's always 0 and 0. Guessing early is the gamble.
+Start both patterns at 0. The writer secretly chooses a step from 1 to 5 for A and a step 2, 3, 4 or 5 times as large for B. Write the first five pairs. Show just one pair after the starting pair, keeping its position hidden. For example, (9, 36) tells you B is 4 times A. Could A be adding 1? That would take nine steps, so it cannot be one of the first five pairs. If the pair is (4, 12), A might add 1, 2 or 4. The guesser names the link, then asks for another clue if needed, such as the pair's position. Reveal the table and check both steps together. Switch roles. Can you make a clue that fits three different rules?
 
 ### Grow-Together Hunt (10 min)
 

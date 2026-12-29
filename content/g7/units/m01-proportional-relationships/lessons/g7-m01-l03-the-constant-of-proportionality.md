@@ -151,7 +151,7 @@ Together, draw a flowchart that starts with "Look at the relationship" and ends 
 
 **You need:** 20 index cards, a marker
 
-Make four cards for each of five constants, each card a different disguise. For k = 3: "y = 3x", a table "x 2, 4 and y 6, 12", a tiny graph through (0, 0) and (1, 3), and "3 laps every minute". Do the same for k = 2, 1/2, 1.5 and 5. Shuffle, deal 4 cards to each player and put the rest face down with one card turned up beside it. On your turn, take the top card of the pile or the face-up card, then put one card face up. The first player to hold three cards with the same constant lays them down, says the k for each one with its units, and wins. If one card in the three is wrong, play goes on. The choice is which cards to chase: a 1/2 card is no help if you are collecting 5s.
+Make four cards for each of five constants, each card a different disguise. For k = 3: "y = 3x", a table "x 2, 4 and y 6, 12", a tiny graph through (0, 0) and (1, 3), and "3 laps every minute". Do the same for k = 2, 1/2, 1.5 and 5. For each graph, draw a line through (0, 0) and (1, k). Shuffle and deal four cards each. Look for three cards with the same constant, even in the starting hands. To claim a set, explain how each card shows the same k. Give units when a story supplies them. For a graph or table, compare y divided by x at a point where x is not zero. If neither player has a set, take turns drawing one card from the stack and discarding one face up. The first verified set wins. If the stack runs out, pool all 20 cards and find the five complete families together.
 
 ### Kitchen Constants (8 min)
 

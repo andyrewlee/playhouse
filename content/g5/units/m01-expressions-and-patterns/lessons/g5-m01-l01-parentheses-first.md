@@ -137,7 +137,7 @@ You are the cheap calculator. Your child types 3 × 5 + 2 and you say "15, plus 
 
 **You need:** the deck of cards (aces to nines), paper and a pencil for each player
 
-Flip two cards and put them together as a two-digit target, such as 3 and 6 for 36. Then flip three more cards and lay them in a row, such as 5, 2, 6. Each player secretly writes one expression that uses the three numbers in that order, any two signs from +, -, × and ÷, and one pair of parentheses. Every step must come out to a whole number, 0 or more. Reveal, and check each other's steps line by line. Closest to the target scores 1 point, an exact hit scores 3, and a mistake in the steps scores 0. For 5, 2, 6 and a target of 36, 5 × (2 + 6) = 40 is 4 away and beats (5 + 2) × 6 = 42. First to 7 points wins. The choice that matters: where the cup goes changes the value more than which signs you pick.
+Shuffle the deck. Flip two cards to make a two-digit target in order, such as 3 then 6 for 36. Flip three more, such as 5, 2, 6. Each player secretly writes one expression using all three in order, two signs from +, -, × and ÷, and one pair of parentheses. You may repeat a sign. Every step must give a whole number, 0 or more. Check each other's work. With a target of 36, 5 × (2 + 6) = 40 is 4 away and beats (5 + 2) × 6 = 42. Now try (5 × 2) + 6. What changed when only the parentheses moved? The closest valid expression earns 1 point, or 3 for an exact hit. Tied players both score. An invalid expression scores 0. Set all five cards aside each round. Compare totals after six rounds.
 
 ### Receipt Detectives (5 min)
 

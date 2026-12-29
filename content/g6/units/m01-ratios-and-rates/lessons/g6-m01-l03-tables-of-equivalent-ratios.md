@@ -155,7 +155,7 @@ Write version 1 on a card: "Set drops to 2. Set water to 3. While water is less 
 
 **You need:** index cards with the ratios 2:3, 3:5, 5:2, 3:2, 5:6 and 1:3, two dice, paper and a pencil
 
-Pick a target number, such as 30. Each player draws a ratio card and writes it as the first row of their table: 1 batch. On your turn, roll both dice and choose one. Add that many batches to your table, or take that many away, and write the new row: with 2:3 at 1 batch, choosing a 4 makes 5 batches, the row 10:15. The other player checks it; a wrong row means you go back. The first to write a row with the target in either column wins: with 2:3, that's 10 batches (20:30) or 15 batches (30:45). The choice is which die, and whether to add or take away, to land exactly on a winning batch count. Play again with 24 or 60.
+Pick a target of 30. Each player draws one ratio card and writes the first row of a table for 1 batch. Roll both dice on your turn. Choose one die and add or subtract that many batches. Keep at least 1 batch. Record the batch count and both totals. With 2:3 at 1 batch, adding 4 makes 5 batches, or 10:15. Your partner checks. If the row is wrong, fix it together and stay at the last correct row. The first to hit the target in either column wins. For 2:3, both 20:30 and 30:45 win. If neither player hits the target after five turns each, compare the distances from the target in your current rows. The closer column wins, and equal distances tie. Try 24 or 60 next.
 
 ### Taste Test Showdown (10 min)
 

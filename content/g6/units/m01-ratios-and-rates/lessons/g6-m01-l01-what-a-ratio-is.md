@@ -156,7 +156,7 @@ Write five codes on cards as (red, green, blue): (100, 0, 50), (200, 0, 100), (6
 
 **You need:** the bowl of beans in two colors, index cards, a marker, paper for the score
 
-Write clue cards such as "red to white is 1:2", "white to red is 3:1", "for every 3 white there are 2 red" and "red to all the beans is 2:5". Flip one clue face up for the round. On your turn, grab one handful from the bowl without looking and drop it on your plate. Then make up to 3 swaps: each swap puts one bean back or takes one more. If your plate fits the clue exactly, say the ratio with the color names first and score 1 point per bean on the plate; if it doesn't fit, score 0. The other player checks by splitting your plate into twins. That's the choice: a big handful scores more but may not be fixable in 3 swaps, so sometimes the smart move is to put beans back and settle for a small plate that fits. New clue each round. First to 30 points wins.
+Return all the beans to the bowl. Use a plate and these four clues: "red to white is 1:2", "white to red is 3:1", "for every 3 white there are 2 red" and "red to all the beans is 2:5". Play one round per clue. Each player takes a turn with the same clue. Grab a handful without looking. Make up to three moves, adding or returning one bean per move. Say the ratio with the labels in order. Your partner checks by making matching groups. For red to all of 2:5, each group needs 2 red and 3 white, so 4 red and 6 white works too. Score 1 point per bean on a correct plate, otherwise 0. Return all beans after each turn. Compare scores after four rounds.
 
 ### Ratio Hunt (6 min)
 

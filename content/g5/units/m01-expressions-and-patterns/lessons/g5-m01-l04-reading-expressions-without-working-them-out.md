@@ -135,9 +135,9 @@ Write "Which is greater, 7 × (2,348 + 1,519) or 5 × (2,348 + 1,519)?" Way 1: w
 
 ### Structure Duel (10 min)
 
-**You need:** 16 index cards, a marker
+**You need:** the 16 printed family cards or 16 index cards and a marker
 
-Make four families of four cards. Each family shares one part in parentheses: 2 × (46 + 28), 4 × (46 + 28), 8 × (46 + 28), (46 + 28) ÷ 2, and the same four shapes with (135 - 47), (608 + 95) and (1,200 - 350). Deal 4 cards each and stack the rest. On your turn, lay one card face up as a challenge. The other player must answer with a card from the same family that is greater, and say how many times as large it is, without working anything out. A correct answer takes both cards. No answer, or a wrong one, and the challenger keeps the card. Both players draw back up to 4. Most cards when the stack runs out wins. Leading with your 8 × card is safe, but then you can't use it to answer.
+Make four families of four cards. The first family is 2 × (46 + 28), 4 × (46 + 28), 8 × (46 + 28) and (46 + 28) ÷ 2. Make the same four cards for each of (135 - 47), (608 + 95) and (1,200 - 350). Shuffle, deal 4 cards each and stack the rest. Take turns laying one card face up as a challenge. Your partner can answer with a larger card from that family by explaining how many times as large it is. Compare just the multipliers. For example, 2 times the shared amount is 4 times as large as half of it. A correct response wins both cards. With no response or a mistake, the challenger wins the played card or cards. Keep won cards separate. Both players draw back up to 4, challenger first. When the last card is drawn, compare the cards won. Equal counts tie.
 
 ### Price Tag Puzzles (5 min)
 

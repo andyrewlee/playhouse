@@ -151,7 +151,7 @@ Tell the story: a lemonade stand's app uses the model "cost = 0.5 × cups" to pr
 
 **You need:** grid paper, a ruler, index cards, two colored pencils
 
-Draw a proportional line with a story, such as "pounds of grapes" across and "dollars" up through (0, 0) and (2, 6). Each player gets five cards. On your turn, write a point on a card and say its story out loud ("4 pounds of grapes cost $12"). Your story can be true (on the line) or a bluff (off it). The other player says "true" or "bluff" and checks with the equation. A wrong call gives the card's writer a point; a caught bluff gives the caller a point. The best bluffs are close, like (3, 8.5) when the line says $9. First to 5 points wins.
+Draw a line for grapes at $3 per pound through (0, 0) and (2, 6). Label pounds across and dollars up. Give each player five blank cards. Take turns writing a point and telling its story. Try a true statement like "4 pounds cost $12" or a bluff like "3 pounds cost $8.50." Your partner calls "true" or "bluff" and checks by multiplying pounds by 3. A correct call with a calculation earns your partner 1 point. Otherwise the writer gets 1 point. Plot the point where it belongs, even if it falls off the line. Compare scores when all ten cards are used.
 
 ### Rate Hunt at Home (10 min)
 
