@@ -2,11 +2,11 @@
 
 ## Purpose
 
-A syllable is a beat in a word. Clapping beats is the easiest way to show your child that a spoken word can be broken into parts and put back together. They may have clapped their name before; now they do it with any word, including long ones, and they blend parts back into words.
+Clap the beats in a word. Then put the parts back together.
 
 ## Why it matters
 
-Splitting words into parts and blending parts back together is exactly what reading and spelling ask your child to do, just with smaller pieces later. Next unit they work with first sounds and endings (c-at), then single sounds (c-a-t). In 1st grade they will read and spell longer words like rabbit (rab-bit) and sunset (sun-set) one chunk at a time.
+Each syllable has a beat. Breaking a word apart and blending it again prepares children to do the same with individual sounds.
 
 ## The evidence
 
@@ -73,15 +73,15 @@ Five minutes. Sort the syllable cards into 1, 2, 3 and 4 parts so you know the a
 
 ### Step 6. Quick check: the drum count (2 min)
 
-**Do:** Name 3 words your child hasn't clapped today: dinosaur, cup and pencil. They drum the pot once for each part, on their own. Then they pick a word for you, and you drum it wrong on purpose once.
+**Do:** Say cup, pencil, banana, dog and rabbit naturally. Have your child drum and count the beats. Then ask what words these parts make: sun...set, pic...nic, ba...na...na.
 
-> **Say:** “Drum dinosaur. ... Now give me a word, and I'll drum it. Check me!”
+> **Say:** “Drum cup. How many beats? ... Now put these parts together. Sun...set. What word?”
 
-**Your child says or does:** Di-no-saur: 3 beats. When you drum their word wrong, they should catch it: "No! It's four!" Catching your mistake shows they count on their own.
+**Your child says or does:** Listen for 1, 2, 3, 1, 2 beats, then sunset, picnic and banana. Count correct rhythms and blends separately.
 
 ## Day 2: Practice
 
-Play Syllable steps (below) first, then the worksheet. In the app your child hears a word, taps how many parts it has, and blends robot parts, the same as Step 3's snack order. End with a few robot words at dinner.
+Play Syllable steps and try the worksheet. Use the app to count parts and blend words. Try a few more at dinner.
 
 ### Worksheet: Clap the Parts
 
@@ -131,9 +131,9 @@ Use cat, tiger, banana, alligator, watermelon and hippopotamus. For each word yo
 
 ## Check for understanding
 
-- **How:** At the end of day 2, say 5 words (dog, monkey, banana, cat, caterpillar) and your child claps and tells you how many parts. Then say 3 words in robot parts (ta...ble, cook...ie, um...brel...la) and they blend them.
+- **How:** On day 2, clap dog, monkey, banana, cat and pencil (1, 2, 3, 1, 2). Ask what these parts make: ta...ble, cook...ie, um...brel...la. Listen for table, cookie and umbrella. Try caterpillar for fun afterward.
 - **Look for:** Correct clap count for 1- to 3-syllable words and quick blending without help.
-- **Mastery:** Already has it (move faster): 4 of 5 counts and 3 of 3 blends on day 1. Skip day 2 and move on to the 'How Print Works and Hearing Sounds' unit. On track: 4 of 5 and 2 of 3 by the end of day 2. Four-syllable words are a bonus, not required.
+- **Mastery:** With 4 of 5 counts and 3 of 3 blends in Step 6 on day 1, move on to How Print Works and Hearing Sounds. Otherwise try day 2. Look for 4 of 5 counts and 2 of 3 blends. Leave caterpillar out of both scores.
 - **If not yet:** Needs more time: if your child gets 3 or fewer counts right, keep clapping names and snack words for a few minutes daily in the first week of 'How Print Works and Hearing Sounds', and use the chin trick. Syllables are the largest sound parts; they can keep practicing them while starting the 'How Print Works and Hearing Sounds' unit. This is also the time to look back at all five of this unit's checks: if letter names, consonant sounds and short a are secure, they are ready for the 'How Print Works and Hearing Sounds' unit; if not, keep 5 minutes of letter and sound games each day alongside the 'How Print Works and Hearing Sounds' unit.
 
 ## Quick check

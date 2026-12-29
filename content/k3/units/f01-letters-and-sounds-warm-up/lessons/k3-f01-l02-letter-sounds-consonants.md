@@ -2,11 +2,11 @@
 
 ## Purpose
 
-Reading is turning letters into sounds and sounds into words. This lesson gives your child a clean, fast sound for each of the 21 consonants before blending starts in a few weeks.
+Listen for each consonant sound on its own. Keep track of which letters need another turn.
 
 ## Why it matters
 
-When your child reads 'cat' in the 'Short a' unit, they will say /k/ /a/ /t/ and blend them. If their sounds come out as 'kuh-a-tuh', the blend sounds like 'kuhatuh' and they can't hear the word. Pure, quick sounds make blending easy.
+Try blending /k/ /a/ /t/. An extra “uh” after k or t makes cat much harder to hear.
 
 ## The evidence
 
@@ -65,15 +65,15 @@ Five minutes. Put a cracker, a grape cut in quarters lengthwise and a banana sli
 
 ### Step 5. Read: sound flash (3 min)
 
-**Do:** Flash the consonant cards one at a time, mixing in your child's 4 or 5 "not yet" letters. A card they get right goes in their pile. On a miss, say the sound together and slide the card back in for another try. Stop after 3 minutes and count their pile.
+**Do:** Shuffle all 21 consonants. Show each once. Make a pile for quick, independent sounds and another for practice. Count the first pile before giving clues. Finish later if needed. Practice misses together after counting.
 
-> **Say:** “What sound does this letter make? Right ones go in your pile. Let's see how big it gets.”
+> **Say:** “What sound does this letter make? You can say pass.”
 
-**Your child says or does:** "/fff/, /b/, aitch." If they say a letter name ("aitch" for h), smile: "That's its name. What does it say?" Keywords for tricky ones: /h/ hat, /w/ web, /y/ yarn, /j/ jam. For c and g, the hard sounds first: cat, goat. Two letters make two sounds at once: q says /kw/ as in queen, and x says /ks/, as at the end of fox.
+**Your child says or does:** “/fff/, /b/, aitch.” Save h for practice. Use hat, web, yarn and jam as clues later. Use hard c and g as in cat and goat. Show q with u for /kw/ in queen and x for /ks/ at the end of fox.
 
 ### Step 6. Quick check: brave letter (2 min)
 
-**Do:** Flash 5 cards, 2 of them from your child's "not yet" pile, with no help. Then tape one "not yet" card to the fridge as their brave letter for the week.
+**Do:** Try five cards, including up to two missed sounds. Pick one to practice on the fridge. Keep this game separate from the 21-card count.
 
 > **Say:** “Last five, all by yourself. ... This one is your brave letter: /h/, like hat. Say it three times, then whisper it, then shout it!”
 
@@ -81,7 +81,7 @@ Five minutes. Put a cracker, a grape cut in quarters lengthwise and a banana sli
 
 ## Day 2: Practice
 
-Play What's in the bag? (below), then the worksheet. In the app your child teaches a robot to sort pictures by first sound; it makes one wrong guess by color or shape, the same mistake as the quick check's bonus item. End by flashing all 21 cards once.
+Play the bag game, then do the worksheet. In the app, help the robot sort by first sound. End with a fresh round of 21 cards.
 
 ### Worksheet: Sound Detective: Consonants
 
@@ -132,7 +132,7 @@ Lay a three-card message in a row, such as d, c, l. Your child reads it left to 
 
 - **How:** At the end of day 2, flash all 21 consonant cards in a shuffled order and have your child say each sound.
 - **Look for:** A clean sound within about 3 seconds, with no extra 'uh', and the sound, not the letter name.
-- **Mastery:** Already has it (move faster): 19 or more of 21 sounds correct on day 1 means your child can skip day 2 and go on to lesson 3; keep their 1 or 2 misses in 'I spy' games. On track: 15 or more of 21 by the end of day 2.
+- **Mastery:** Day 1, Step 5: with 19 or more of 21, go to lesson 3 and review misses in play. Otherwise try day 2. Look for 15 or more of 21 on the new round.
 - **If not yet:** Needs more time: if your child knows fewer than 15 consonant sounds, add a third day, and then keep 5 minutes of sound flash plus 'I spy' every day through this unit and the 'How Print Works and Hearing Sounds' unit, 3 to 5 new sounds at a time. They need about 8 to 10 solid sounds, including m, s, t, p, n and c, before blending in the 'Short a' unit feels good. Recheck at the end of this unit.
 
 ## Quick check
@@ -144,7 +144,7 @@ Lay a three-card message in a row, such as d, c, l. Your child reads it left to 
 5. Lay out cards b, p, t. 'Which letter does pig start with?' **Answer:** p
 6. Bonus, not counted in the mastery rule: 'The robot says muffin starts with /s/, because it is round and yellow like the sun.' Is the robot right? How do you know? **Answer:** No. Muffin starts with /m/. The robot looked at the color and shape, not the first sound.
 
-**Mastery:** 4 of 5 correct, said as sounds, not letter names. Use the full 21-card flash from day 2 to decide whether to move faster or spend more time.
+**Mastery:** 4 of 5 correct. For cards and fish, listen for sounds. For pig, accept pointing to p. Use the separate 21-card round for pacing.
 
 ## Hands-on activities
 

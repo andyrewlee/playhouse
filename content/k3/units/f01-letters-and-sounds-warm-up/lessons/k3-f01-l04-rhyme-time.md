@@ -2,11 +2,11 @@
 
 ## Purpose
 
-Rhyming trains your child's ear to notice the parts inside words. To rhyme, they have to pull the ending (-at) off one word and hear it in another. That listening is a first step toward hearing every sound in a word, which they need for reading and spelling.
+Listen for matching endings. Then let your child make a rhyme, even a silly one.
 
 ## Why it matters
 
-Rhyme is the on-ramp to word families. In the 'How Print Works and Hearing Sounds' unit your child will split words into a first sound and an ending (c-at), and in the 'Short a' unit they will read -at, -an and -ap families: if they can read cat, they can read hat, mat and sat. Rhyming is not the goal by itself; it leads to hearing individual sounds, which is the real target.
+Once your child hears the shared ending in cat and hat, they can try changing just the first sound to read mat.
 
 ## The evidence
 
@@ -73,15 +73,15 @@ Five minutes. Pick a stuffed animal or puppet to be Rhyme Bear. Put a pear (or a
 
 ### Step 6. Quick check: thumbs up, thumbs down (2 min)
 
-**Do:** Say 6 pairs, about half rhyming: bee-tree, sun-fish, boat-goat, ball-cup, pig-wig, hen-bus. Thumb up if they rhyme, down if not. Note any your child misses.
+**Do:** Say bee-tree, sun-fish, ball-cup, boat-goat, pig-wig, hen-bus. Look for up, down, down, up, up, down. Then ask for one rhyme each for sun, pig, bed and top. Record the two scores separately.
 
 > **Say:** “Listen: bee, tree. Do they rhyme? Thumbs up or down?”
 
-**Your child says or does:** Up for bee-tree, down for sun-fish. After each answer, say the endings: "bee, tree, both end with -ee." Watch hen-bus: some children say yes because both are short words. Say the endings: "-en, -us. Same?"
+**Your child says or does:** “Fun, wig, red, hop.” Any matching ending counts. If they get stuck, wait until the end to model a rhyme.
 
 ## Day 2: Practice
 
-Play Rhyme Memory (below) with the 5 pairs, then do the worksheet. In the app, a talking computer guesses the next word of a rhyme, and your child checks whether its guess fits, the same fill-in job as Step 5. During the day, try a rhyme of the day: "Today's word is cake. Tell me rhymes whenever you think of one."
+Play Rhyme Memory and try the worksheet. In the app, check the computer’s rhyme guesses. Choose a word like cake to rhyme with throughout the day.
 
 ### Worksheet: Rhyme Time
 
@@ -130,9 +130,9 @@ Your child whispers two rhyming words to you, such as goat and boat: the passwor
 
 ## Check for understanding
 
-- **How:** At the end of day 2, say 6 pairs and your child says 'rhyme' or 'no'. Then give 4 words (sun, pig, bed, top) and ask for a rhyme for each.
+- **How:** Day 2 pairs: dog-sun, cat-hat, log-frog, fish-cup, ball-pig, pen-hen. Look for no, yes, yes, no, no, yes. Ask for a rhyme each for bee, man, cake and log. Possible answers include tree, fan, make and frog.
 - **Look for:** Your child judges pairs correctly and makes rhymes on their own; made-up words are fine.
-- **Mastery:** Already has it (move faster): your child judges 5 of 6 pairs and makes 3 of 4 rhymes on day 1. Skip day 2 and go on to lesson 5. On track: the same score by the end of day 2.
+- **Mastery:** Look for 5 of 6 pairs and 3 of 4 original answers. If your child gets both in Step 6 on day 1, move on to lesson 5. Otherwise use fresh examples on day 2.
 - **If not yet:** Needs more time: if your child can hear rhymes but can't make them yet, that is common at this age; keep a 3-minute rhyme game every day and go on to lesson 5. If they can't hear whether two words rhyme, read rhyming books daily with pauses for them to fill in, play thumbs up/down for a week, and check again before 'How Print Works and Hearing Sounds', lesson 4 (onset and rime).
 
 ## Quick check

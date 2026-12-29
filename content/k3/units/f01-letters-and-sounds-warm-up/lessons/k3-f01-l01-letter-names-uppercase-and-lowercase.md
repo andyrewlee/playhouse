@@ -2,11 +2,11 @@
 
 ## Purpose
 
-This lesson reviews letter names, big and small, and gives you a friendly snapshot of which names and sounds your child knows today. That snapshot tells you how fast to move through the warm-up unit and which letters to sprinkle into games all year.
+Find out which letter names come quickly. Keep separate notes for capitals, lowercase letters and sounds.
 
 ## Why it matters
 
-Knowing letters quickly is one of the strongest early signs that reading will go well. Soon your child will read words like cat and map, and each one depends on knowing its letters instantly. Lowercase matters most, because almost all the print in books is lowercase.
+Most letters in books are lowercase. Matching each to its capital helps your child recognize the same letter in a name, a sign and a story.
 
 ## The evidence
 
@@ -81,7 +81,7 @@ Ten minutes, the night before. Cut the letter cards and shuffle them into an upp
 
 ## Day 2: Practice
 
-Start with Partner Memory (below), with 2 or 3 of your child's "not yet" letters in the pairs. Then the worksheet. The app's matching screens are the same job as the cards, so do them right after Memory, while the shapes are fresh.
+Play Partner Memory with two or three missed letters. Try the app matches and worksheet, then check the cards.
 
 ### Worksheet: Letter Partners
 
@@ -129,9 +129,9 @@ You are the machine. "Learn" a from three big A's: the card, one you write, one 
 
 ## Check for understanding
 
-- **How:** On day 2, shuffle the lowercase cards and have your child name them again. Then lay out 8 lowercase cards and hand them the 8 uppercase partners to match.
+- **How:** On day 2, shuffle and show all 26 capitals, then all 26 lowercase letters. Take a break between piles. Add the two name scores. Separately, lay out eight lowercase cards and hand over their capitals to match.
 - **Look for:** Your child names letters within about 3 seconds each, without singing the song to find them, and matches partners without help.
-- **Mastery:** Already has it (move faster): your child named 50 or more of the 52 letters quickly on day 1. Skip day 2 of this lesson and start lesson 2, and fold their few missed letters into later games. On track: they name at least 40 of 52 and match 7 of 8 partners on day 2.
+- **Mastery:** Day 1, Step 5: with 50 or more quick names out of 52, go to lesson 2 and review misses in play. Otherwise try day 2. Look for 40 of 52 names and 7 of 8 matches. Keep sound ticks separate.
 - **If not yet:** Needs more time: if your child named fewer than 40 letters, or many lowercase letters were missed, stay in this unit an extra week. Each day, play 5 minutes of Memory or a letter hunt with 3 to 5 unknown letters at a time, and keep going with the other lessons in this unit in between. Recheck the whole set in two weeks. Their letter-sound results from the check also tell you whether to spend longer on lessons 2 and 3.
 
 ## Quick check

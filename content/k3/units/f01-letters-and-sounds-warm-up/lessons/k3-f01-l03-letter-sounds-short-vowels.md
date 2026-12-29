@@ -130,9 +130,9 @@ Your child is a sensor that hears only the middle sound. Say bed, pig, hen, sit,
 
 ## Check for understanding
 
-- **How:** At the end of day 2, show the five vowel cards in a mixed order twice. Your child says each short sound. Then say three words (egg, up, apple) and ask for the first sound of each.
+- **How:** On day 2, shuffle the five vowel cards. Score the first sound your child gives for each. Repeat missed cards for practice only. Then ask for the first sound in egg, up and apple. Note these separately.
 - **Look for:** The short sound (not the name) within about 3 seconds, and clear differences between e and i.
-- **Mastery:** Already has it (move faster): all 5 short vowel sounds correct on day 1 means your child can skip day 2 and go on to lesson 4, and keep the vowel dance as a warm-up. On track: 4 of 5 short sounds by the end of day 2, with the miss usually e or i.
+- **Mastery:** If your child gives all five short sounds independently in Step 6 on day 1, go to lesson 4. Otherwise try day 2. Look for at least 4 of 5 on the first pass. Keep practicing short a before blending.
 - **If not yet:** Needs more time: if your child knows 3 or fewer, add the vowel dance and 'vowel freeze' every day for the rest of this unit and the 'How Print Works and Hearing Sounds' unit. Short a must be secure before the 'Short a' unit starts in week 7, because all the words in 'Short a' use it; the other vowels have until their own units ('Short i' to 'Short e').
 
 ## Quick check
