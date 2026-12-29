@@ -136,7 +136,7 @@ You play a pretend AI helper with one secret rule: hear "more", add; hear "fewer
 
 **You need:** about 40 pennies or LEGO bricks, number cards 1 to 9, paper for the score
 
-Each round, both players draw three cards, choose two of them to add, and build a tower that tall. Stand the towers side by side. The player with the taller tower says "I have __ more" and the other says "I have __ fewer". Lift off the extra pieces to check. The taller tower scores the difference in points. A tower over 15 topples and scores nothing, so choose your two cards with care. First to 20 points wins.
+Shuffle one set of cards 1 to 9. Deal three to each player. Each chooses two to add and builds a tower that tall. Try to get close to 15. A tower over 15 topples, so take it apart and count its height as 0. Stand the towers side by side. The player with the taller tower says "I have __ more" and the other says "I have __ fewer". Lift off the extra pieces to check. The taller tower scores the difference in points. Equal heights mean a difference of 0 and no points. Gather all nine cards and shuffle before each new round. After five rounds, the higher total wins. Equal totals tie.
 
 ### Family Age Gap Hunt (10 min)
 

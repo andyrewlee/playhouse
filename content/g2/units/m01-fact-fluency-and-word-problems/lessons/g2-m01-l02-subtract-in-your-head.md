@@ -140,13 +140,13 @@ You play a robot that writes its steps. For 14 - 6, write: "Step 1: 14 - 4 = 10.
 
 **You need:** 18 dried beans, a cup, paper for points
 
-Take turns as the hider. Before each round, the hider picks a total from 11 to 18 and counts that many beans out loud. The guesser closes their eyes while the hider hides some under the cup, choosing a number that will be hard to work out. The guesser looks at the beans still showing and says how many are hiding, with the adding fact: "15 in all, 8 showing, so 7, because 8 + 7 = 15." Lift the cup. Right with an adding fact scores 1 point for the guesser; wrong scores 1 for the hider. First to 5 points wins.
+Take turns as the hider. Before each round, the hider picks a total from 11 to 18 and counts that many beans out loud. The guesser closes their eyes while the hider hides some under the cup, choosing a number that will be hard to work out. The guesser looks at the beans still showing and says how many are hiding, with the adding fact: "15 in all, 8 showing, so 7, because 8 + 7 = 15." Lift the cup. A correct count earns the guesser a point. If the count is off, the hider scores a point. Say the adding fact together if needed. First to 5 points wins.
 
 ### Back to Ten Race (6 min)
 
 **You need:** a strip of paper numbered 0 to 20, a small toy for each player, number cards 1 to 9
 
-Both players start on 20. On your turn, draw two cards, choose one, and move back that many, saying the steps out loud when you pass 10: "13 take away 5: 3 back to 10, then 2 more, 8." You can't go below 0, so if neither card fits, you stay put. Put both cards at the bottom of the pile. The first to land exactly on 0 wins.
+Shuffle the cards. Both players start on 20. On your turn, draw two cards, choose one, and move back that many, saying the steps out loud when you pass 10: "13 take away 5: 3 back to 10, then 2 more, 8." You can't go below 0, so if neither card fits, you stay put. Put both cards at the bottom of the pile. The first to land exactly on 0 wins.
 
 ## Connect to life
 

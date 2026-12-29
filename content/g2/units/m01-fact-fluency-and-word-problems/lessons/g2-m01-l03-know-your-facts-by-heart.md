@@ -54,7 +54,7 @@ One-time prep. Allow 5 minutes with printed cards. Allow 10 with handwritten car
 
 ### Step 4. Helper: say the trick, then just the fact (4 min)
 
-**Do:** Take three cards from Learning. For each, your child says a helper out loud ("8 + 6: 8 needs 2 to make 10, 4 left, 14"), then you flash all three again.
+**Do:** Take up to three cards from Learning. If the box is empty, use three Know it cards for review. For each, your child says a helper out loud ("8 + 6: 8 needs 2 to make 10, 4 left, 14"), then you flash the same cards again.
 
 **Say:** "Helper first, then the fact. Now just the fact. Faster?"
 
@@ -144,13 +144,13 @@ Your child is the computer and the box is its memory. Take the real 7 + 6 card o
 
 **You need:** the 28 fact cards, two sheets of paper with a 3 by 3 grid, dried beans or coins for markers
 
-Each player writes nine different numbers from 6 to 18 in their grid. Choose carefully: 13 can be made by three cards (9 + 4, 8 + 5, 7 + 6), but 18 only by 9 + 9. Shuffle the cards. Take turns flipping one and saying the sum. Anyone with that sum covers it. The first to cover three in a row wins and reads back the three facts. Afterward, ask "Which numbers were lucky? Why?"
+Each player writes nine different numbers from 6 to 18 in their grid. Choose carefully: 13 can be made by three cards (9 + 4, 8 + 5, 7 + 6), but 18 only by 9 + 9. Keep the two piles separate so you can put the cards back in the right boxes. Shuffle each pile and play through one, then the other. Show the fact, say the sum and flip to check. Anyone with that sum covers it. Three across, down or diagonally wins. If both finish on the same card, both win. Afterward, ask "Which numbers were lucky? Why?"
 
 ### Fridge Fact Wall (2 min a day)
 
-**You need:** five cards from the Learning box, tape
+**You need:** up to five cards from the Learning box, tape
 
-Tape five Learning cards to the fridge, sum side hidden. Anyone in the family who opens the fridge reads one card aloud, and your child answers. When your child gets a card on three different days, they take it down, move it to Know it, color a box on the thermometer and tape up a new Learning card.
+Skip this game if Learning is empty. Tape up to five Learning cards to the fridge, sum side hidden. Anyone in the family who opens the fridge reads one card aloud, and your child answers. When your child recalls a sum correctly on three different days, they take it down, move it to Know it, color a box on the thermometer and tape up a new Learning card if one is left.
 
 ## Connect to life
 

@@ -138,13 +138,13 @@ Tell the story: "A shelf has 40 books. Kids take 10. Then they put 5 back. Then 
 
 **You need:** two shoeboxes or two rectangles drawn on paper, 80 beans or pennies, number cards 1 to 10
 
-Each player has a bus that starts with 20 riders. On your turn, draw two cards and choose which one is how many get off and which is how many get on. Before moving any beans, say how many will be on your bus after the stop and how you know: "20, 3 get off, that's 17, then 8 get on, 25." The other player checks by moving the beans. A bus holds 40. If your stop would put more than 40 on the bus, the driver says no and your bus stays as it was. The first bus to hold exactly 40 riders wins.
+Each player starts with 20 riders. Shuffle one set of cards 1 to 10. On your turn, draw two cards and choose which one is how many get off and which is how many get on. Before moving any beans, say how many will be on your bus after the stop and how you know: "20, 3 get off, that's 17, then 8 get on, 25." The other player checks by moving the beans. Check before moving. You can only let off riders who are aboard, and the bus holds 40. If your plan breaks either rule, try swapping the cards. If neither plan works, stay put. Shuffle both cards back in after each turn. The first bus to reach 40 wins. If neither is full after five turns each, compare the buses. More riders wins, and equal counts tie.
 
 ### Two-Step Treasure Trail (10 min)
 
 **You need:** 4 index cards, a pencil, a book with more than 30 pages, a sticker or a short note to hide in it
 
-Write one step on each of the first three cards: "Start with 25. Take away 5." "Add 12." "Take away 2." On the fourth write "Look in" and the name of the book, "on the page with your last number." Slip the sticker or note in at page 30, the trail's last answer. Hide the cards around the house, each saying where to find the next. Your child keeps the running total on paper as they go, so only the right total finds the treasure. Then your child writes a trail for you.
+Write one step on each of the first three cards: "Start with 25. Take away 5." "Add 12." "Take away 2." On the fourth write "Look in" and the name of the book, "on the page with your last number." Slip the sticker or note in at page 30, the trail's last answer. Hide cards 2 to 4. Write a clue on each of the first three cards telling where to find the next. Hand your child card 1. Your child keeps the running total on paper as they go, so only the right total finds the treasure. Then your child writes a trail for you.
 
 ## Connect to life
 

@@ -16,7 +16,7 @@ Allow 4 minutes with printed cards. Allow 5 with handwritten cards.
 - On a sheet of paper, draw two ten frames side by side: two boxes of 2 rows of 5 squares, each square big enough for a penny.
 - Gather 10 pennies and 10 dried beans. Two kinds matter: they show which number is which.
 - On a second sheet, write four facts, one in each corner: 8 + 8, 7 + 8, 9 + 6, 10 + 6.
-- Make number cards 1 to 9 on index cards, or pull the ace to 9 from a deck of playing cards.
+- Make two sets of number cards 1 to 9, or pull the ace through 9 in two suits. Use one set for practice and both for Double Trouble.
 
 ## Questions to ask
 
@@ -140,13 +140,13 @@ Write three rules in order: "1. Same numbers: double. 2. Numbers next to each ot
 
 **You need:** two sets of number cards 1 to 9 shuffled together (or ace to 9 in two suits), paper for the score
 
-The first to 60 points wins. On your turn, flip two cards. A match is a double: say the sum and score it. Cards one apart are a near double: say the double inside it and the sum ("7 + 8, that's 7 + 7 and 1 more, 15") and score it. If neither, you choose: keep one card and flip one more, hoping for a match or a neighbor, or stop and score nothing. If the third card doesn't fit, your turn scores 0. A wrong sum lets the other player say it right and take the points. Ask: "9 and 4. Which would you keep?"
+Play six rounds. Each player takes one turn per round. Flip two cards. A match is a double: say the sum and score it. Cards one apart are a near double: say the double inside it and the sum ("7 + 8, that's 7 + 7 and 1 more, 15") and score it. Otherwise, keep one card, set the other aside and flip one more to try for a match or a neighbor. If the third card doesn't fit, your turn scores 0. A wrong sum lets the other player say it right and take the points. Shuffle all the cards back in after each turn. The higher total wins. Equal totals tie. Ask: "9 and 4. Which would you keep? Which cards would help?"
 
 ### Ten Frame Flash (6 min)
 
 **You need:** the two ten frames, pennies and beans, number cards 4 to 9, a sheet of paper to cover the frames
 
-Take turns as the dealer. The dealer draws three cards, picks the two that will be hardest to see, builds them out of sight, uncovers them for 3 seconds and covers them again. The answerer says the total and how they saw it: "9 and 1 make 10, and 4 left, 14." Lift to check. A right answer with a trick scores 1 for the answerer; a wrong one scores 1 for the dealer. First to 5 wins.
+Take turns as the dealer. The dealer draws three cards, picks the two that will be hardest to see, builds them out of sight, uncovers them for 3 seconds and covers them again. The answerer says the total and how they saw it: "9 and 1 make 10, and 4 left, 14." Lift to check. Give the answerer a point for the right total. If they need help explaining, slide the counters to fill a ten together. If the total was off, the dealer shows the sum and scores a point. Shuffle all three cards back in. First to 5 wins.
 
 ## Connect to life
 
