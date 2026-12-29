@@ -13,7 +13,7 @@ You tell tiny stories about helpers: "2 firefighters sat on the truck. **And the
 
 ## Why it matters
 
-Kindergarten asks children to show adding and taking away with objects, fingers, drawings and acting out (K.OA.1), and to solve story problems by using objects (K.OA.2). The Common Core progressions describe "add to" stories, where some join a group, as one of the easiest problem types, which is why Pre-K 4 starts here [CCSS Progressions 2011]. At this age children solve story problems by acting them out and counting all, not by remembering facts [Clements & Sarama 2014], and early adding and subtracting is part of the number knowledge that predicts later math [Jordan et al. 2009]. Stories about helpers your child knows make the math mean something, and guided play, where you set the goal and your child does the doing, suits this age [Weisberg et al. 2016].
+As more objects arrive, let your child move them into the group and count the whole set. Acting out a change prepares them to represent addition (K.OA.1) and solve stories (K.OA.2).
 
 ## Materials
 
@@ -131,8 +131,9 @@ Lay out three spots in a row: "at the start," "and then," "how many now." Your c
 
 ## Check for understanding
 
-During play this week, tell 5 add-to stories with totals of 5 or less (for example 2 and 1, 1 and 3, 3 and 2, 4 and 1, 2 and 2). Let your child use counters or fingers.
-- **Got it:** acts out 4 of 5 stories, counts all, and answers "How many now?" correctly, without help.
+Use toys or fingers. Say, "Two friends are here. One more arrives. How many now?" Repeat with 1 and 3, 3 and 2, 4 and 1, then 2 and 2. Reset each time.
+
+- **Got it:** acts out and totals at least 4 of 5 stories independently. Answers in order are 3, 4, 5, 5 and 4.
 - **Almost:** gets the total when you prompt each step ("Put 2. Now 1 more. Count them all."), or gets 2 or 3 of 5.
 - **Not yet:** puts out counters but can't give the total, or gives a number from the story. Go back to "one more" stories with real toys and totals to 3.
 Record under item k2-u06-c09 on the unit check sheet, across 3 different days.

@@ -39,7 +39,7 @@
   "checks": [
     {
       "id": "k2-u07-l02-check",
-      "prompt": "During the sort or the Day 2 hunt, ask about 4 cards: \"What's this letter? What does it say?\" for Q (with U next to it) and X, then \"Which one ends with ksss: fox, cup, or bed?\"",
+      "prompt": "Show Q, q, X and x one at a time. Ask for each letter name. Put u after q and ask for the sound of qu in queen. Ask for the sound of x in fox. Then ask, \"Which ends in /ks/, cup, fox or bed?\"",
       "lookFor": "names Q, q, X and x; says /kw/ for qu and /ks/ for x; picks fox.",
       "ifNotYet": "Almost: names the letters but needs the picture (queen, fox) to remember the sounds.\nNot yet: mixes up the names. Keep the queen and fox cards out on the table and play the hunt again next week.",
       "standards": ["RF.K.1.d", "RF.K.3.a"],

@@ -42,7 +42,7 @@
   "checks": [
     {
       "id": "k2-u02-l04-check",
-      "prompt": "During the note, a read-aloud or the app, write or find a short sentence of 3 to 5 one-clap words and ask: \"Where do I start reading? Point to each word as I read. Show me a space.\"",
+      "prompt": "Write “We can” on one line and “play now.” below it. Ask, \"Where do I start? Point to each word as I read. Show me a space.\" Watch where the finger goes after can.",
       "lookFor": "starts at the left, points to each word as you read (one point per word), and shows a space. In a two-line sentence, goes back to the left on the next line.",
       "ifNotYet": "Almost: starts in the right place but slides the finger instead of pointing word by word, or needs the green dot reminder.\nNot yet: starts anywhere or points to letters. Keep doing short notes with the green dot and hand-over-hand pointing in read-alouds for another week.",
       "standards": ["RF.K.1.a", "RF.K.1.b", "RF.K.1.c"],

@@ -13,7 +13,7 @@ Your child becomes an author and illustrator. Together you make a little 4-page 
 
 ## Why it matters
 
-The Kindergarten writing standards ask children to use "a combination of drawing, dictating, and writing" to tell about events in order and give a reaction (CCSS W.K.3) and to tell facts about a topic (W.K.2); this book does both, exactly that way. It also uses what your child knows about print: covers, titles, authors, pages, spaces (RF.K.1). Name writing strongly predicts later literacy [NELP 2008], and wobbly letters and partial names are normal steps on the way [Puranik & Lonigan 2011]. When you write your child's words in front of them, they see their own talk become print [Justice & Ezell 2002].
+Reading a handmade book connects spoken words to print (RF.K.1). Putting pages in order helps your child tell a story (W.K.3) or explain a topic (W.K.2).
 
 ## Materials
 
@@ -127,7 +127,8 @@ Pick a topic for a second book, such as "My Day" or "How We Plant a Seed." Your 
 
 ## Check for understanding
 
-Look at the finished book and watch the Author's Chair.
+Ask your child to arrange the four pages, dictate a sentence for each and sign the cover. Ask them to write the first sound of a word on two pages. Invite them to read the book to you, turning the pages themselves.
+
 - **Got it:** 4 pages in order, a dictated sentence for each, the name on the cover written correctly or nearly, at least 2 first-sound letters that match, and reads it front to back while turning pages one at a time.
 - **Almost:** 2 to 3 pages, or the name is partly correct, or first-sound letters need help.
 - **Not yet:** draws but does not tell words for the pages, or does not yet write any letters of their name. Keep up name writing (k2-u05-l04) and "draw and tell" (k2-u03-l04), then try another small book.

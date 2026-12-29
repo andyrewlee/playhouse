@@ -36,7 +36,7 @@
   "checks": [
     {
       "id": "k2-u06-l04-check",
-      "prompt": "Over the week, ask your child to label 3 drawings. Then hold up a book and ask, \"Who wrote the words? Who drew the pictures?\"",
+      "prompt": "Ask for a label on each of three drawings. Have your child read each label to you. Show a picture book. Ask, \"What does the author do? What does the illustrator do?\"",
       "lookFor": "writes a letter that matches a sound in the word for 3 labels (the first sound most often), and says \"the author writes the words, the illustrator draws the pictures\" (with the words or with gestures).",
       "ifNotYet": "Almost: writes a matching letter when given a choice of 2 cards, or knows one of the two jobs.\nNot yet: writes letters that don't match sounds yet, or mixes up the jobs. Keep labeling during play and do Cover Detectives with every read-aloud.",
       "standards": ["W.K.2", "RI.K.6", "RL.K.6", "L.K.2.c"],

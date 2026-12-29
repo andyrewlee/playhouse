@@ -13,7 +13,7 @@ You whisper a secret so softly that your child says "Eh?", and that "eh" turns o
 
 ## Why it matters
 
-By the end of Kindergarten your child should name all upper- and lowercase letters (RF.K.1d), give the main sound for each consonant (RF.K.3a), and know the short sound of each vowel (RF.K.3b). Teaching a letter's name and sound together helps the sound stick [Piasta & Wagner 2010b]. E is harder than F or L: its name ("ee") is not the sound in *egg*, so we say that plainly every time. R's name ("ar") ends with its sound, a helpful hint [Treiman et al. 1998]. Watching the mouth (jaw drops for "eh," tongue pulls back for "rrr") links each sound to its letter [Ehri 2014].
+The name of E can lead a child to say “ee.” Use egg for short e and itch for short i. Pair each name with its sound [Piasta & Wagner 2010b]. These games prepare children to name letters (RF.K.1d) and say consonant and short vowel sounds (RF.K.3a, RF.K.3b).
 
 ## Materials
 
@@ -128,8 +128,9 @@ Lay 4 cards in a row, left to right, such as r, e, e, r. That's the code. Your c
 
 ## Check for understanding
 
-**What to do:** During the Letter Garden or any later game, point to E, e, R and r (mixed with i, a and n). **Say:** "What's this letter? What does it say?" Then: "Which one starts with /e/: egg or ring?" "Which one starts with /r/: rocket or elephant?" Then the vowel listen: "Say *egg*. Say *it*. Which one starts with /e/?"
-- **Got it:** Names all four and says /e/ and /r/. Picks the right pictures. Tells /e/ from /i/ most of the time.
+Show E, r, R and e without pictures. Ask for each name and sound. Ask, "Which starts with /e/, ring or egg? Which starts with /r/, rocket or elephant?" Put down e and i. Ask your child to point to the first letter for egg, itch and insect.
+
+- **Got it:** names all four cards, gives short /e/ and /r/, picks egg and rocket and gets at least two of three vowel choices (e, i, i).
 - **Almost:** Names the letters but gives "ee" for e's sound, or needs the key picture, or mixes /e/ and /i/.
 - **Not yet:** Names one or neither, even with a choice of two.
 

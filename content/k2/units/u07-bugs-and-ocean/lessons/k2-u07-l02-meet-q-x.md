@@ -123,7 +123,8 @@ Lay out three code cards: qu (holding hands), x and k. Say a word, and your chil
 
 ## Check for understanding
 
-During the sort or the Day 2 hunt, ask about 4 cards: "What's this letter? What does it say?" for Q (with U next to it) and X, then "Which one ends with ksss: fox, cup, or bed?"
+Show Q, q, X and x one at a time. Ask for each letter name. Put u after q and ask for the sound of qu in queen. Ask for the sound of x in fox. Then ask, "Which ends in /ks/, cup, fox or bed?"
+
 - **Got it:** names Q, q, X and x; says /kw/ for qu and /ks/ for x; picks fox.
 - **Almost:** names the letters but needs the picture (queen, fox) to remember the sounds.
 - **Not yet:** mixes up the names. Keep the queen and fox cards on the table and play the hunt again next week.

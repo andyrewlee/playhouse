@@ -13,7 +13,7 @@ The other half of story math. "At the start, the chef had 5 muffins. **And then*
 
 ## Why it matters
 
-Kindergarten asks children to show taking away with objects, fingers and acting out (K.OA.1) and to solve take-from story problems (K.OA.2). With add-to stories, these are the easiest story types, coming before "put together" and "compare" problems [CCSS Progressions 2011]. At 4 to 5, children solve these by acting them out and counting what is left, not by remembering facts [Clements & Sarama 2014]. Knowing that taking away makes a group smaller, and by exactly one when one leaves, is a key step toward the end of preschool [CA PLF 2008]. Practicing both kinds of story on different days, with different materials, helps your child use the idea in new settings [Vlach & Sandhofer 2012].
+When objects leave, hide the ones that went away. Ask your child to count what remains, even when the answer is zero. This makes subtraction visible (K.OA.1) and helps children solve stories (K.OA.2).
 
 ## Materials
 
@@ -136,8 +136,9 @@ You are an answer machine that answers in a flash, played in a beepy voice. Tell
 
 ## Check for understanding
 
-During play this week, tell 5 take-from stories starting with 5 or fewer (for example 5 take away 2, 4 take away 1, 3 take away 3, 5 take away 4, 2 take away 1). Let your child use counters or fingers.
-- **Got it:** acts out 4 of 5, removes the right number, counts what is left, and answers correctly, including zero.
+Say, "Five friends are here. Two go home. How many are left?" Use toys or fingers. Reset for each new story. Try 4 losing 1, 3 losing 3, 5 losing 4 and 2 losing 1.
+
+- **Got it:** removes the right amount and finds the remainder in at least 4 of 5 stories, including zero. Answers are 3, 3, 0, 1 and 1.
 - **Almost:** gets the answer when you prompt each step, or gets 2 or 3 of 5.
 - **Not yet:** adds instead of taking away, or can't give the number left. Go back to "1 goes away" stories with real toys and starting numbers of 3.
 Record under item k2-u06-c10 on the unit check sheet, across 3 different days.

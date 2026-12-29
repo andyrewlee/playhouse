@@ -46,8 +46,8 @@
   "checks": [
     {
       "id": "k2-u05-l07-check",
-      "prompt": "During the shape spy walk or the app, notice: does your child name the new shapes in different sizes and turns and give a reason? Do they describe real things with a shape and a position word?",
-      "lookFor": "names hexagon, oval and rhombus on cards in different turns, gives a reason for each, and says at least 2 sentences like \"an oval mirror above the sink.\"",
+      "prompt": "Show a hexagon, oval and rhombus. Ask, \"What shape? How do you know?\" Turn each and ask again. Put two cards in different places. Ask your child to tell you what and where each is.",
+      "lookFor": "names all three shapes after a turn and gives a reason for each. Describes both locations using shape and position words, like “The oval is under the chair.”",
       "ifNotYet": "Almost: names the shapes but can't say why, or mixes oval and circle. Keep playing detective.\nNot yet: names only circle, square and triangle. Go back to one new shape at a time with real objects.",
       "standards": ["K.G.A.1", "K.G.A.2", "K.G.B.4"],
       "ifEasy": "Build shapes. Use toothpicks or straws and play dough balls for corners: build a hexagon (6 sticks), a rhombus (4 sticks), a triangle (3 sticks).",

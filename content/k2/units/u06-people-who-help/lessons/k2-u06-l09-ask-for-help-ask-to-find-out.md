@@ -2,9 +2,9 @@
 
 ## At a glance
 
-Two kinds of asking: **for help** ("Can you help me open this, please?") and **to find out** ("Where does the mail go?"). Your child interviews a family helper with a pretend microphone, then plays **Who is talking?**: you read story lines in different voices, and they name the speaker.
+Practice asking for help, interviewing a family member and identifying who speaks in a story.
 
-**The one thing:** name the feeling, then give the words: "You're frustrated. You can say, Help me, please." Help as soon as the words come.
+**The one thing:** offer help promptly. Model the question as you help. "That lid is tight. Can you help me open it?"
 
 ## Objective
 
@@ -13,7 +13,7 @@ Two kinds of asking: **for help** ("Can you help me open this, please?") and **t
 
 ## Why it matters
 
-Kindergarten speakers "ask and answer questions in order to seek help, get information, or clarify something that is not understood" (SL.K.3), and use the question words who, what, where, when, why and how (L.K.1d). New York's pre-K standard comes first: the child "identifies the speaker" (PKSL.3). Preschoolers are expected to show curiosity by asking questions (ELOF P-ATL 11 and P-LC 4) [ELOF 2015], and asking is how a child gets help instead of melting down. Praising the question rather than the child is linked to children who keep trying.
+A child who asks a question can get help or learn something new. Pause long enough to let them ask before you give a hint (SL.K.3, L.K.1d).
 
 ## Materials
 
@@ -126,8 +126,9 @@ Hand your child the flashlight: it doesn't turn on. They call the help desk (you
 
 ## Check for understanding
 
-**What to do:** Set up one stuck moment (a tight lid or a toy out of reach) and watch. Then play reporter: "Ask me a question about my job." You ask: "Who helps us when we are sick? What does the mail carrier bring? Where do we buy food?" Last, read 2 story lines in two voices: "Who is talking?"
-- **Got it:** Asks for help as a question, asks at least 2 of their own who, what or where questions, answers all 3 of yours with the right kind of answer, and names who is talking in both lines.
+Offer a closed container and wait for a request. Help promptly. Say, "Ask me two questions about my work. Start each with who, what or where." Pause after each. Ask, "Who helps when we’re sick? What does a mail carrier bring? Where can we buy food?" Read two lines by different speakers in Busy Day on Maple Street. Ask who spoke after each. Accept a name or a point.
+
+- **Got it:** asks for help as a question, asks two who, what or where questions, answers all three of yours and names or points to both speakers.
 - **Almost:** Asks for help after a prompt ("What can you say?"), asks one question of their own, mixes up who and where, or names the speaker in one line.
 - **Not yet:** Gets help only by crying, grabbing or pointing, even with a prompt, asks no question of their own, or can't yet say who is talking.
 

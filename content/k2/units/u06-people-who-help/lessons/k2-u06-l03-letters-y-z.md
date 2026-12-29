@@ -13,7 +13,7 @@ Two more new letters. Y at the start of a word says /y/, as in yarn and yo-yo (s
 
 ## Why it matters
 
-Kindergarten asks children to name all upper- and lowercase letters (RF.K.1d) and give the main sound of each consonant (RF.K.3a); after today your child has met 24 of the 26 letters, and Q and X come next unit. Saying the name and the sound together each time helps the sound stick [Piasta & Wagner 2010b]. Z is an easy letter, because its name "zee" starts with its sound, while Y is one of the hardest, because "why" does not hold the /y/ sound [Treiman et al. 1998]. So Y gets a mouth cue, a key picture (yarn) and a "yes!" hook. Noticing how each sound feels in the mouth helps link sounds to letters later [Ehri 2014].
+The name of Y can suggest /w/. Compare yarn with web, then listen for the buzz at the start of zebra. Pair each letter name with its sound [Piasta & Wagner 2010b] as practice for RF.K.1d and RF.K.3a.
 
 ## Materials
 

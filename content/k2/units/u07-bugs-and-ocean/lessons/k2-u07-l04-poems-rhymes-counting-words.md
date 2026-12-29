@@ -138,9 +138,11 @@ Write three sentences in big print: "I see a fish" and "Ants dig" with wide spac
 
 ## Check for understanding
 
-On Day 2 or 3, during play:
-- **Poem and rhyme:** say a known line and pause for the rhyme: "Little fish, little fish, swimming in the sea, wiggle your tail and swim back to..." **Got it:** fills in "me" and joins in the actions. **Almost:** joins in with you but does not fill the pause alone. **Not yet:** does not join in yet; keep saying the poem daily for a week, it will come.
-- **Counting words:** "Push one counter for each word: The crab is red." **Got it:** 4, and 3 of 4 sentences right. **Almost:** right on 2-word and 3-word sentences, skips "the" or "a" in longer ones. **Not yet:** pushes counters without matching words; go back to stomping words with toys.
+Pause before the last rhyme of the familiar fish poem. Invite your child to move along. Then say, "Push one counter per word." Read one sentence at a time: "The crab is red." "Fish can swim." "A fish jumps." "We see the sea." Clear the counters each time. On another day, repeat with claps instead of counters.
+
+- **Got it:** joins the actions and supplies “me” at the rhyme. Counts at least 3 of 4 sentences on both days. The counts are 4, 3, 3 and 4.
+- **Almost:** joins in with you or skips a short word like “the”.
+- **Not yet:** try the poem together and stomp once per word in a short sentence.
 Record what you saw on the unit check sheet.
 
 ## Words to use

@@ -43,8 +43,8 @@
   "checks": [
     {
       "id": "k2-u02-l03-check",
-      "prompt": "During the letter bag, the sound jump or the app, show N, n, C, c mixed with p and i, and ask, \"What's this letter? What does it say?\"",
-      "lookFor": "names each letter and gives /n/ and /k/ (4 of 5 tries) without the cue, and does not say /s/ for C.",
+      "prompt": "Hide the pictures. Show N, c, n, C and c in turn. Ask for each name and sound. For C, ask for its sound in cat. Review p and i separately.",
+      "lookFor": "gives both name and sound on at least 4 of 5 turns without a cue, including /n/ and the /k/ sound of c in cat.",
       "ifNotYet": "Almost: names them but needs the nose or cookie cue for a sound, or says /s/ for C and fixes it with the cue.\nNot yet: mixes up the letters or has no sound yet. Go back to 2-choice pointing and the cookie bite every day for a week.",
       "standards": ["RF.K.1.d", "RF.K.3.a"],
       "ifEasy": "Case match. Mix N, n, C, c, P, p, I, i face up. Your child pairs big and little.",

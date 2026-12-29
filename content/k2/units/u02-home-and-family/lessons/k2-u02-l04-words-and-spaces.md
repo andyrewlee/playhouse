@@ -13,7 +13,7 @@ Three big ideas about print: written words say exactly what someone said, the sa
 
 ## Why it matters
 
-Three Kindergarten standards meet here: following print left to right and top to bottom (RF.K.1a), knowing that spoken words are written with specific letters (RF.K.1b), and knowing that spaces separate words (RF.K.1c). Your child needs these to match spoken words to printed ones when real reading starts in Kindergarten. Talking about print during read-alouds raised preschoolers' print knowledge [Justice & Ezell 2002], a larger classroom trial found gains in print and alphabet knowledge [Justice et al. 2009], and children whose teachers did it all year read and spelled better a year or two later [Piasta et al. 2012]. So a few seconds of print talk in many read-alouds matters more than one big lesson. Your child's own name, which children know earliest [Treiman & Broderick 1998], is the first proof that print uses the same letters in the same order every time.
+Run a finger under “We can play.” Three spoken words match three groups of letters. Pause at a space. Ask where the next word begins. This shows how English print moves across and down a page (RF.K.1a), how letters record speech (RF.K.1b) and how spaces separate words (RF.K.1c).
 
 ## Materials
 
@@ -124,7 +124,8 @@ The first note goes the long-ago way. Your child folds it into the envelope, dra
 
 ## Check for understanding
 
-During the note, a read-aloud or the app, write or find a short sentence of 3 to 5 one-clap words and ask: "Where do I start reading? Point to each word as I read. Show me a space."
+Write “We can” on one line and “play now.” below it. Ask, "Where do I start? Point to each word as I read. Show me a space." Watch where the finger goes after can.
+
 - **Got it:** starts at the left, points to each word as you read (one point per word), and shows a space. In a two-line sentence, goes back to the left on the next line.
 - **Almost:** starts in the right place but slides the finger instead of pointing word by word, or needs the green dot reminder.
 - **Not yet:** starts anywhere or points to letters. Keep doing short notes with the green dot and hand-over-hand pointing in read-alouds for another week.

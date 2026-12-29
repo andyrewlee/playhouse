@@ -13,7 +13,7 @@ It starts with a photo of a leaf full of holes and a fat caterpillar sitting on 
 
 ## Why it matters
 
-Kindergarten children "participate in shared research and writing projects" (W.K.7) and, with help, "gather information from provided sources to answer a question" (W.K.8); the team page also gives information about a topic (W.K.2). New York's pre-K standards ask the same at a smaller size (PKW.6, PKW.7). Asking questions and gathering information are Head Start science and curiosity goals (ELOF P-SCI 4, P-ATL 11) [ELOF 2015]. Talking about a book as you read (pausing, asking, adding words to your child's answer) is dialogic reading, which grew preschoolers' language [Whitehurst et al. 1988; Arnold et al. 1994]. You lead the steps and your child does the looking, saying and drawing: guided play [Weisberg et al. 2016].
+Research starts with a question. Ask your child to point to evidence in a book or describe what they saw. Write down their words beside their drawing. This builds toward shared research (W.K.7), gathering information (W.K.8) and explaining a topic (W.K.2).
 
 ## Materials
 

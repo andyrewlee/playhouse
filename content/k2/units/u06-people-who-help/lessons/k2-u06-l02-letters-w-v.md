@@ -13,7 +13,7 @@ Two new letters: W says /w/ (lips round, like blowing out a candle) and V says /
 
 ## Why it matters
 
-Kindergarten asks children to name every upper- and lowercase letter (RF.K.1d) and give the main sound for each consonant (RF.K.3a). Teaching a letter's name and sound together helps children learn the sound [Piasta & Wagner 2010b]. W is a hard letter: its name, "double-u," hides its sound, and children learn W, Y and H later than letters like B, D and V, whose names give the sound away [Treiman et al. 1998]. So W gets extra mouth cues, and V is a quick win [Ehri 2014].
+W hides its sound. Round your lips for web. Feel your teeth touch your lip for van (RF.K.1d, RF.K.3a) [Ehri 2014].
 
 ## Materials
 

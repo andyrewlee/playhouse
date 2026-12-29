@@ -13,7 +13,7 @@ Every letter has two shapes: a big one (uppercase) and a little one (lowercase),
 
 ## Why it matters
 
-Kindergarten expects children to recognize all upper- and lowercase letters (RF.K.1d) and print many of them (L.K.1a). Most print is lowercase, so knowing both shapes lets your child find known letters in real books and signs. Children know the letters of their own name, especially the first one, before other letters [Treiman & Broderick 1998], which makes the name the best place to practice. Writing one's name is one of the early skills linked to later reading and spelling [NELP 2008], and name writing grows step by step from scribbles to correct letters, so partly right is normal [Puranik & Lonigan 2011]. Writing freehand, not only tracing, is the practice that matters [James & Engelhardt 2012].
+Some partners look alike, like C and c. Others, like A and a, take practice. An ordinary signature gives your child a reason to use both cases. This builds toward naming letters (RF.K.1d) and printing them (L.K.1a).
 
 ## Materials
 
@@ -124,8 +124,9 @@ Put a small toy in a box. You are the lock, a machine that checks letters exactl
 
 ## Check for understanding
 
-During the clothesline or the app, notice: can your child find the lowercase partner of a big letter they know? Ask your child to write their name on a drawing they make.
-- **Got it:** matches 8 of 10 known pairs (including some that look different, like A a); writes their name with a capital first letter and mostly lowercase letters you can read.
+Set out lowercase c, o, s, u, p, m, t, a, b and e in mixed order. Hand over their capitals one at a time. Ask for each partner. Then ask your child to sign a drawing.
+
+- **Got it:** matches at least 8 of 10 and writes a readable name with a capital first letter and mostly lowercase letters after it. Follow the spelling on the family’s name card.
 - **Almost:** matches look-alike pairs but not different-looking ones; writes the name in all capitals, or with one or two letters missing or backwards.
 - **Not yet:** matches by guessing; writes a few letter-like marks. Keep the name card on the table at every drawing time, and play the name puzzle often.
 Record on the unit check sheet, items **k2-u05-c04** (upper/lower) and **k2-u05-c05** (name). Save a dated name sample each unit so you can see growth.

@@ -13,7 +13,7 @@ Two new letters. K says /k/ (kite, key) and J says /j/ (jar, jet). K makes the s
 
 ## Why it matters
 
-Kindergarten asks children to name all the letters (RF.K.1d) and give each consonant's most common sound (RF.K.3a). K and J both hold their sound at the start of their names ("kay," "jay"), which makes them easier sounds to learn [Treiman et al. 1998], and teaching name and sound together is what helps [Piasta & Wagner 2010b]. Saying plainly that c and k can make the same sound now prevents confusion in Kindergarten, when your child starts spelling (cat with c, kid with k). Letter knowledge and sound knowledge together are what reading is built on [Ehri 2014; NELP 2008]. We keep it simple: no spelling rules yet, only "both can say /k/."
+Kite and cat begin with the same sound. Put k and c beside each other so your child can see two ways to write /k/. Compare with jar. This builds toward naming letters (RF.K.1d) and giving consonant sounds (RF.K.3a).
 
 ## Materials
 
@@ -125,8 +125,9 @@ Make a code together: a letter that says /k/ means kick, a letter that says /j/ 
 
 ## Check for understanding
 
-During the kite tail or the app, notice: when you show K, k, J or j, does your child say the name and the sound? Can they tell which first sound a picture has?
-- **Got it:** names all four cards, gives /k/ and /j/, and puts 4 of 5 pictures in the right place; says "c" when asked which other letter says /k/.
+Ask for each name and sound in K, j, k, J without pictures. Set out k and j. Name five pictures: jar, kite, key, jeans, king. Ask your child to match each to its first letter. Ask, "What other letter can say /k/?"
+
+- **Got it:** names all four, gives /k/ and /j/, sorts at least 4 of 5 pictures (j, k, k, j, k) and names c.
 - **Almost:** knows one of the two letters well, or sounds but not names. Keep both in "letter of the day."
 - **Not yet:** guesses. Go back to one letter with real objects (key, jar).
 Record it on the unit check sheet, item **k2-u05-c03**.

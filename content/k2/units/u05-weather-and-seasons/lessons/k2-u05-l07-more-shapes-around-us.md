@@ -13,7 +13,7 @@ Your child meets three new flat shapes: the hexagon (6 sides, 6 corners), the ov
 
 ## Why it matters
 
-Kindergarten asks children to name shapes "regardless of their orientations or overall size" (K.G.2), to describe them by their parts, like sides and corners (K.G.4), and to describe things around them with shape names and position words (K.G.1). Children often think a shape is only "real" if it looks like the textbook picture, so seeing many sizes and turns matters [Clements & Sarama 2014]. When 4- and 5-year-olds were shape "detectives," discovering why a shape is a shape with an adult asking questions, they learned the shapes better than with free play or being told, and remembered them a week later [Fisher et al. 2013]. Spatial skill and early math are linked from the preschool years [Verdine et al. 2014].
+Turn a hexagon and count the six sides again. Its name stays the same. This builds toward naming shapes at any angle (K.G.2), comparing features (K.G.4) and describing where shapes are (K.G.1).
 
 ## Materials
 
@@ -123,8 +123,9 @@ Your child is a robot with a touch sensor and no camera: hands only, no peeking.
 
 ## Check for understanding
 
-During the shape spy walk or the app, notice: does your child name the new shapes in different sizes and turns and give a reason? Do they describe real things with a shape and a position word?
-- **Got it:** names hexagon, oval and rhombus on cards in different turns, gives a reason for each, and says at least 2 sentences like "an oval mirror above the sink."
+Show a hexagon, oval and rhombus. Ask, "What shape? How do you know?" Turn each and ask again. Put two cards in different places. Ask your child to tell you what and where each is.
+
+- **Got it:** names all three shapes after a turn and gives a reason for each. Describes both locations using shape and position words, like “The oval is under the chair.”
 - **Almost:** names the shapes but can't say why, or mixes oval and circle. Keep playing detective.
 - **Not yet:** names only circle, square and triangle. Go back to one new shape at a time with real objects.
 Record it on the unit check sheet, items **k2-u05-c09** (names new shapes) and **k2-u05-c10** (shapes in the world).

@@ -13,7 +13,7 @@ Three upside-down cups each hide some toy bugs, and nobody can tell how many wit
 
 ## Why it matters
 
-The Kindergarten standard asks children to write numbers and to show a count with a written numeral, with 0 for a count of nothing (CCSS K.CC.3). Pre-K 4 starts with 0 to 5; Kindergarten goes to 20. By age 5 many children recognize numerals and, with support, write some [ELOF 2015]. Freehand writing is worth more than tracing: in five-year-olds, printing freehand (not tracing or typing) switched on the brain's reading networks [James & Engelhardt 2012]. Reversals are common; model the correct form without drilling. Linking each numeral to a real count is what makes the symbol mean something [Frye et al. 2013].
+An empty group gives zero a job. Let your child count, then write a mark that tells someone else how many. In Kindergarten they use numerals to record amounts from 0 to 20 (K.CC.3).
 
 ## Materials
 

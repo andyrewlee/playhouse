@@ -13,7 +13,7 @@ Your child has now met all 26 letters. This lesson is a happy round-up: you go "
 
 ## Why it matters
 
-Knowing letter names and sounds is one of the strongest early predictors of later reading and spelling [NELP 2008]. The Kindergarten standards ask children to name all upper- and lowercase letters (CCSS RF.K.1d), to say the main sound for each consonant (RF.K.3a) and to link the vowels to their sounds (RF.K.3b); by the end of this lesson your child is at or near that finish line, a year early. Saying the name and the sound together ("M says mmm") helps the sounds stick [Piasta & Wagner 2010b]. Letters whose names do not hold their sound (h, w, y) often land in "still growing", and that is expected [Treiman et al. 1998].
+The name of W gives little help with its sound. Match it to web and say both the letter name and the sound [Piasta & Wagner 2010b]. Keep a short list of letters to revisit. The Kindergarten goals are to name both cases (RF.K.1d), give consonant sounds (RF.K.3a) and connect vowels to sounds (RF.K.3b).
 
 ## Materials
 
@@ -121,7 +121,8 @@ Your child fishes 3 cards without looking and lines them up left to right, say g
 
 ## Check for understanding
 
-Across the 2 days, every letter has come up once in each case.
+Over two days, show the 26 lowercase letters and then their capital partners in short batches. Ask for each name. With lowercase cards, ask for the sound too. Use c in cat, g in goat, qu in queen, x in fox and short vowels. Set aside any cards you model and try them again later.
+
 - **Got it:** names all 26 letters in both cases and gives each consonant's sound and each vowel's short sound (a slip or two that your child fixes is fine).
 - **Almost:** knows all names but 1 to 5 sounds are slow or need the picture, or misses a few lowercase names.
 - **Not yet:** 6 or more letters still growing. That is OK at age 4 to 5: the ELOF end-of-preschool goal is 18 uppercase and 15 lowercase letters [ELOF 2015]. Keep those letters as letters of the day and reuse their lesson games.

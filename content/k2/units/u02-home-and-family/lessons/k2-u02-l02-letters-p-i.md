@@ -13,7 +13,7 @@ Your child meets two new letters, each with its name and its sound together: "P 
 
 ## Why it matters
 
-By the end of Kindergarten, the Common Core expects children to name every upper- and lowercase letter (RF.K.1d), say the main sound of every consonant (RF.K.3a) and know the short sound of each vowel (RF.K.3b). Letter knowledge is one of the strongest early predictors of later reading [NELP 2008]. Teaching a letter's name and its sound together helps children learn the sound, especially for letters like P whose name begins with its sound ("pee" starts with /p/) [Piasta & Wagner 2010b] [Treiman et al. 1998]. I is a vowel, and its name ("eye") is not the sound we teach first, so it gets an action cue and extra practice. Noticing what the mouth does (lips pop for /p/) helps children link sounds to letters [Ehri 2014].
+Say P slowly. Its name begins with the sound in pig. The name of I gives less help with the short sound in itch. Pair each name with its sound and give i an extra turn [Piasta & Wagner 2010b]. This builds toward naming letters (RF.K.1d) and hearing consonants and short vowels (RF.K.3a, RF.K.3b).
 
 ## Materials
 
@@ -132,8 +132,9 @@ Your child holds the tissue in front of your mouth while you say each picture's 
 
 ## Check for understanding
 
-During the letter bag, the dough game or the app, show each card (P, p, I, i) mixed with two Unit 1 letters, and ask, "What's this letter? What does it say?"
-- **Got it:** names the letter and gives the sound for P, p and I, i (4 of 5 tries), without the action cue.
+Hide the pictures. Show p, I, P, i and p one at a time. Ask each time, "What letter is this? What sound does it make?" Review M and S separately.
+
+- **Got it:** gives both the name and sound on at least 4 of 5 turns without a cue, including both /p/ and short /i/ as in itch.
 - **Almost:** gives the names but needs the tissue or itch cue for one sound, or says "eye" for i and fixes it with the cue. Keep playing; check again in a few days.
 - **Not yet:** mixes up the letters or has no sound yet. Go back to 2-choice pointing ("Which one says /p/?") and play the dough game every day for a week.
 Record it on the unit check sheet, item **k2-u02-c02**. Look for it on two different days before you call it secure.

@@ -13,7 +13,7 @@ The toy fish and the toy bug are arguing about whose tank has more fish, and the
 
 ## Why it matters
 
-Two Kindergarten standards meet here: comparing two groups of up to 10 objects by matching or counting (CCSS K.CC.6), and comparing two written numerals between 1 and 10 (CCSS K.CC.7). The Common Core progressions describe the path: compare real objects by matching first, then use counting ("the number that comes later is more") [CCSS Progressions 2011]. Playing a straight number board game improved preschoolers' number comparison for weeks [Siegler & Ramani 2008], but only when the numbers ran in a straight line [Siegler & Ramani 2009], which is why we check on the straight number path. Number sense like this at school entry predicts later math [Jordan et al. 2009].
+A spread-out row may look bigger. Match objects one to one, then check by counting. In Kindergarten children compare groups (K.CC.6) and written numbers (K.CC.7).
 
 ## Materials
 
@@ -125,9 +125,11 @@ Say the steps together: "Step 1: turn over a card. That's the winner for now. St
 
 ## Check for understanding
 
-On Day 2 or 3, during play:
-- **Numerals:** show pairs 3 and 8, 9 and 6, 5 and 5, 2 and 10, 7 and 4. "Which is more? How do you know?" **Got it:** 4 of 5 right, with a way to check (path, counters or counting). **Almost:** right on far-apart pairs, unsure on close ones, or right but can't show how. **Not yet:** picks by guessing; go back to building groups to 5 and matching them up.
-- **Groups:** put 8 buttons in a long spread-out row and 9 buttons bunched up. "Which has more?" **Got it:** counts or matches to find 9. **Not yet:** picks the long row because it looks bigger; play the matching game for another week.
+Show 3 and 8, 9 and 6, 5 and 5, 2 and 10, then 7 and 4. Ask, "Which is more, or are they equal? Show me how you know." Next spread out eight blocks and bunch nine together. Ask which group has more. On another day, repeat with the pairs reversed and groups of toys.
+
+- **Got it:** on each day, compares at least 4 of 5 pairs and shows how with a path, counting or counters. Answers in the first order are 8, 9, equal, 10 and 7. Counts or matches to find the group of nine.
+- **Almost:** compares far-apart numbers but needs help to check.
+- **Not yet:** match small groups up to five before trying the rows again.
 Record what you saw on the unit check sheet.
 
 ## Words to use

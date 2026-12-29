@@ -49,8 +49,8 @@
   "checks": [
     {
       "id": "k2-u02-l02-check",
-      "prompt": "During the letter bag, the dough game or the app, show each card (P, p, I, i) mixed with two Unit 1 letters, and ask, \"What's this letter? What does it say?\"",
-      "lookFor": "names the letter and gives the sound for P, p and I, i (4 of 5 tries), without the action cue.",
+      "prompt": "Hide the pictures. Show p, I, P, i and p one at a time. Ask each time, \"What letter is this? What sound does it make?\" Review M and S separately.",
+      "lookFor": "gives both the name and sound on at least 4 of 5 turns without a cue, including both /p/ and short /i/ as in itch.",
       "ifNotYet": "Almost: gives the names but needs the tissue or itch cue for one sound, or says \"eye\" for i and fixes it with the cue. Keep playing; check again in a few days.\nNot yet: mixes up the letters or has no sound yet. Go back to 2-choice pointing (\"Which one says /p/?\") and play the dough game every day for a week.",
       "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
       "ifEasy": "Uppercase and lowercase match. Mix P, p, I, i, M, m, S, s face up. Your child matches big and little partners.",

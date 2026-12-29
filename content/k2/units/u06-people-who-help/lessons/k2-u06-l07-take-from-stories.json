@@ -39,8 +39,8 @@
   "checks": [
     {
       "id": "k2-u06-l07-check",
-      "prompt": "During play this week, tell 5 take-from stories starting with 5 or fewer (for example 5 take away 2, 4 take away 1, 3 take away 3, 5 take away 4, 2 take away 1). Let your child use counters or fingers.",
-      "lookFor": "acts out 4 of 5, removes the right number, counts what is left, and answers correctly, including zero.",
+      "prompt": "Say, \"Five friends are here. Two go home. How many are left?\" Use toys or fingers. Reset for each new story. Try 4 losing 1, 3 losing 3, 5 losing 4 and 2 losing 1.",
+      "lookFor": "removes the right amount and finds the remainder in at least 4 of 5 stories, including zero. Answers are 3, 3, 0, 1 and 1.",
       "ifNotYet": "Almost: gets the answer when you prompt each step, or gets 2 or 3 of 5.\nNot yet: adds instead of taking away, or can't give the number left. Go back to \"1 goes away\" stories with real toys and starting numbers of 3.",
       "standards": ["K.OA.A.1", "K.OA.A.2"],
       "ifEasy": "Ask the second question: \"How many went away?\" Your child counts the \"gone\" cup.",

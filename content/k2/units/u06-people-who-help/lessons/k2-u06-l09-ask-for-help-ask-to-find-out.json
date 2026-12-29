@@ -32,7 +32,7 @@
   "checks": [
     {
       "id": "k2-u06-l09-check",
-      "prompt": "Set up one stuck moment (a tight lid or a toy out of reach) and watch what your child does. Then play reporter: Say: \"Ask me a question about my job.\" Then you ask: \"Who helps us when we are sick? What does the mail carrier bring? Where do we buy food?\" Last, read 2 lines from \"Busy Day on Maple Street\" in two voices and ask after each: \"Who is talking?\"",
+      "prompt": "Offer a closed container and wait for a request. Help promptly. Say, \"Ask me two questions about my work. Start each with who, what or where.\" Pause after each. Ask, \"Who helps when we’re sick? What does a mail carrier bring? Where can we buy food?\" Read two lines by different speakers in Busy Day on Maple Street. Ask who spoke after each. Accept a name or a point.",
       "lookFor": "Asks for help in words as a question, asks at least 2 of their own who, what or where questions, answers all 3 of yours with the right kind of answer, and names or points to who is talking in both story lines.",
       "ifNotYet": "Almost: Asks for help after a prompt (\"What can you say?\"), asks one question of their own, mixes up who and where in answers, or names the speaker in one story line.\nNot yet: Gets help only by crying, grabbing or pointing, even with a prompt, doesn't yet ask a question of their own, or can't yet say who is talking.",
       "standards": ["SL.K.3", "L.K.1.d"],

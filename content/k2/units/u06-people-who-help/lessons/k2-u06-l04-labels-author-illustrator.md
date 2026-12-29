@@ -13,7 +13,7 @@ Your child learns two jobs: the **author** writes the words and the **illustrato
 
 ## Why it matters
 
-Kindergarten asks children to use drawing, dictating and writing to tell about a topic (W.K.2), and to name a book's author and illustrator and say what each one does (RL.K.6, RI.K.6). Early writing is one of the strongest predictors of later reading and spelling [NELP 2008]. Children move from scribbles to letter-like marks to letters that stand for sounds [Puranik & Lonigan 2011]; a first-sound label is the next step on that path, and writing the letter for a sound links the two in memory [Ehri 2014]. Pointing out the cover, the title and the author's name is "print talk," which builds print knowledge when it happens often [Justice & Ezell 2002; Piasta et al. 2012].
+A label connects speech to print. Ask what the drawing shows, then listen together for one sound your child can write (W.K.2). In a story or information book, look for the people who wrote the words and made the pictures (RL.K.6, RI.K.6).
 
 ## Materials
 
@@ -130,7 +130,8 @@ Make one page together with the jobs split: you draw a fire truck, your child dr
 
 ## Check for understanding
 
-Over the week, ask your child to label 3 drawings. Then hold up a book and ask, "Who wrote the words? Who drew the pictures?"
+Ask for a label on each of three drawings. Have your child read each label to you. Show a picture book. Ask, "What does the author do? What does the illustrator do?"
+
 - **Got it:** writes a letter that matches a sound in the word for 3 labels (the first sound most often), and says "the author writes the words, the illustrator draws the pictures" (with the words or with gestures).
 - **Almost:** writes a matching letter when given a choice of 2 cards, or knows one of the two jobs.
 - **Not yet:** letters don't match sounds yet, or mixes up the jobs. Keep labeling in play and do Cover Detectives at every read-aloud.

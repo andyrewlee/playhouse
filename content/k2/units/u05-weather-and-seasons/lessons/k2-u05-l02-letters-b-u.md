@@ -13,7 +13,7 @@ Your child meets two new letters. B says /b/, a quick lip pop, like in ball and 
 
 ## Why it matters
 
-By the end of Kindergarten, children name every upper- and lowercase letter (RF.K.1d), give each consonant's main sound (RF.K.3a), and know the short sound of each vowel (RF.K.3b). Teaching a letter's name and sound together helps children learn the sound, especially for letters like B whose name starts with its sound ("bee" holds /b/) [Piasta & Wagner 2010b], and B is one of the easiest sounds for that reason [Treiman et al. 1998]. Alphabet knowledge is one of the strongest early predictors of reading [NELP 2008]. Making the letters freehand, not only tracing, is the kind of writing practice linked to letter learning in the brain [James & Engelhardt 2012]. With U, your child has met all five short vowels (a, i, o, e and now u).
+B begins with the sound in ball [Treiman et al. 1998]. For U, use the start of up. Your child has now met all five short vowel sounds. This game reviews letter names (RF.K.1d), consonants (RF.K.3a) and short vowels (RF.K.3b).
 
 ## Materials
 
@@ -123,8 +123,9 @@ You are a robot that writes in the salt tray, and robots do only what they are t
 
 ## Check for understanding
 
-During the hunt or the app, notice: when you show B, b, U or u, does your child say the name and the sound? When you say a word, can your child tell if it starts with /b/ or /u/?
-- **Got it:** names all four cards and gives /b/ and /u/; sorts 4 of 5 pictures to the right letter.
+Hide picture cues. Ask for each name and sound in B, u, b, U. Put down b and u. Name five pictures one by one: bear, umbrella, bus, up, bee. Ask your child to match each to its first letter.
+
+- **Got it:** names all four cards, gives /b/ and short /u/ and sorts at least 4 of 5 pictures (b, u, b, u, b).
 - **Almost:** knows the names or the sounds but mixes them up sometimes, or knows uppercase but not lowercase. Keep them in the daily "letter of the day."
 - **Not yet:** guesses. Go back to one letter at a time and the mirror game.
 Record it on the unit check sheet, item **k2-u05-c02**. Look for it on two different days.

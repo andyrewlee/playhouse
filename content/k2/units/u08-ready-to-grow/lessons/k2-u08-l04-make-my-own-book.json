@@ -39,7 +39,7 @@
   "checks": [
     {
       "id": "k2-u08-l04-check",
-      "prompt": "Look at the finished book and watch the Author's Chair.",
+      "prompt": "Ask your child to arrange the four pages, dictate a sentence for each and sign the cover. Ask them to write the first sound of a word on two pages. Invite them to read the book to you, turning the pages themselves.",
       "lookFor": "4 pages that go in order, a dictated sentence for each, the name on the cover written correctly or nearly, at least 2 first-sound letters that match, and reads it front to back while turning pages one at a time.",
       "ifNotYet": "Almost: 2 to 3 pages, or the name is partly correct, or first-sound letters need help.\nNot yet: draws but does not tell words for the pages, or does not yet write any letters of their name. Keep up name writing (k2-u05-l04) and \"draw and tell\" (k2-u03-l04) and try another small book in a few weeks.",
       "standards": ["W.K.3", "W.K.2", "RF.K.1.a", "L.K.2.c", "L.K.1.a"],

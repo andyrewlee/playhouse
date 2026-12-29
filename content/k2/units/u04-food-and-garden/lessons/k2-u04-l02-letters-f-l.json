@@ -48,8 +48,8 @@
   "checks": [
     {
       "id": "k2-u04-l02-check",
-      "prompt": "During the Day 2 hunt or any later game, point to F, f, L and l (mixed with t, i and o). \"What's this letter? What does it say?\" Then show two pictures: \"Which one starts with /f/: fish or log?\" and \"Which one starts with /l/: fork or leaf?\"",
-      "lookFor": "Names all four and says /f/ and /l/ (an \"uh\" is okay for now). Picks the right picture for each sound.",
+      "prompt": "Cover the pictures. Ask for each name and sound in F, l, f, L. Show log and fish. Ask which starts with /f/. Then show leaf and fox. Ask which starts with /l/.",
+      "lookFor": "names all four, gives /f/ and /l/ and picks fish and leaf. Model a smooth sound if they add “uh”.",
       "ifNotYet": "Almost: Names the letters but needs the key picture for the sound, or mixes l with 1 or I.\nNot yet: Names one or neither, even with a choice of two.",
       "standards": ["RF.K.1.d", "RF.K.3.a"],
       "ifEasy": "Odd one out: \"Fish, fan, lemon. Which one starts with a different sound?\"",

@@ -13,7 +13,7 @@ Two new ways to compare. **Weight:** hold one thing in each hand, or hang them o
 
 ## Why it matters
 
-Kindergarten asks children to describe things that can be measured, like length and weight (K.MD.1), and to compare two objects directly to see which has "more of" something, then say how they differ (K.MD.2). Comparing two things side by side comes before units like inches or pounds [CA PLF 2008]. In Unit 4 your child compared length by lining up ends; today adds weight and capacity, in the order children learn to measure [Clements & Sarama 2014]. The "big but light" surprise (a big balloon and a small potato) teaches your child to test, not just look, and using exact words such as "heavier" and "holds more" in play is part of the learning [Frye et al. 2013].
+A tall container can hold less than a short, wide one. Ask for a guess first, then test it. Your child learns to name the property (K.MD.1) and compare two objects directly (K.MD.2).
 
 ## Materials
 

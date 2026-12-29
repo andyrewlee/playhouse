@@ -13,7 +13,7 @@ Two new letters: "N says /n/" (a hum through the nose) and "C says /k/" (a quick
 
 ## Why it matters
 
-The Kindergarten standards ask children to name all the letters (RF.K.1d) and give the main sound for each consonant (RF.K.3a). Knowing letters and their sounds is one of the strongest early predictors of reading [NELP 2008], and teaching the name and the sound together works better than teaching either alone [Piasta & Wagner 2010b]. Children learn a letter's sound more easily when the sound is in the letter's name [Treiman et al. 1998]. N's name ("en") ends with /n/, which helps. C's name ("see") starts with a different sound, /s/, so many children say /s/ for C; this lesson tackles that head on with a cookie cue. Linking each sound to what the mouth and nose do helps the letter and sound stick together [Ehri 2014].
+N ends with the sound in nose. The name of C starts with /s/, so use cat to remind your child of the sound in this game. Pair the name and sound as you play [Piasta & Wagner 2010b]. This prepares children to name letters (RF.K.1d) and give consonant sounds (RF.K.3a).
 
 ## Materials
 
@@ -130,8 +130,9 @@ Put n, c and s in a row. You are a sorting robot that makes mistakes, one at a t
 
 ## Check for understanding
 
-During the letter bag, the sound jump or the app, show N, n, C, c mixed with p and i, and ask, "What's this letter? What does it say?"
-- **Got it:** names each letter and gives /n/ and /k/ (4 of 5 tries) without the cue, and does not say /s/ for C.
+Hide the pictures. Show N, c, n, C and c in turn. Ask for each name and sound. For C, ask for its sound in cat. Review p and i separately.
+
+- **Got it:** gives both name and sound on at least 4 of 5 turns without a cue, including /n/ and the /k/ sound of c in cat.
 - **Almost:** names them but needs the nose or cookie cue for a sound, or says /s/ for C and fixes it with the cue.
 - **Not yet:** mixes up the letters or has no sound yet. Go back to 2-choice pointing and the cookie bite every day for a week.
 Record it on the unit check sheet, item **k2-u02-c03**. Look for it on two different days before you call it secure.

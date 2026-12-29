@@ -13,7 +13,7 @@ Two counting goals. **Say the numbers to 50**, with special attention to the tri
 
 ## Why it matters
 
-Kindergarten asks children to count to 100 (K.CC.1) and to count up to 20 things in a line, rows or a circle (K.CC.5). Saying the numbers in order usually runs ahead of counting objects correctly, and both run ahead of knowing that the last number tells how many [Sarnecka & Carey 2008], so this lesson practices all three. Counting well rests on one number for each object, the numbers always in the same order, and the last number telling the total [Gelman & Gallistel 1978]. Early number skills strongly predict later math [Jordan et al. 2009] and grow through daily play [Frye et al. 2013]. Counting to 50 is a little ahead of preschool goals on purpose; a steady count to 30 is on track [CA PLF 2008].
+A child may recite a long string of numbers but count the same object twice. Listen for the number order first (K.CC.1), then watch for one touch per object (K.CC.5).
 
 ## Materials
 
@@ -128,10 +128,11 @@ First the long-ago way: your child counts the 20 cookies into the trays and you 
 
 ## Check for understanding
 
-During the We do or the egg hunt, ask your child to count aloud as high as they can. Then put 20 things in a line and ask, "How many?" On another day ask, "Give me 15."
-- **Got it:** counts to 50 with no more than one slip (or to 30 steadily, which is on track), and counts 20 in a line, touching each once, and says "20."
+Ask your child to count aloud to 50. Note where they stop. Line up 20 objects. Ask, "Touch each one as you count. How many?" Another day ask for 15 as extra practice.
+
+- **Got it:** counts to 50 with at most one slip and touches each object once to find 20. A steady count to 30 is progress. Practice the next ten together.
 - **Almost:** counts to 30 to 40 with help at a change-over, or counts 20 things with one or two slips that your child fixes when you point.
-- **Not yet:** stops before 20 when saying numbers, or loses track past 10 things. Go back to 10 to 15 things on one ten frame, and sing the numbers to 30 daily.
+- **Not yet:** stops before 20 when saying numbers, or loses track past 10 things. Go back to 10 things on one ten frame, then add up to five more on a second frame. Sing the numbers to 30 daily.
 Record under items k2-u06-c07 and k2-u06-c08 on the unit check sheet, across 3 different days.
 
 ## Words to use

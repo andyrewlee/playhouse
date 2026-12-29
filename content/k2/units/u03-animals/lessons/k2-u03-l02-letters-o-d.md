@@ -134,8 +134,9 @@ You are a drawing robot that only draws the steps it hears. Your child tells you
 
 ## Check for understanding
 
-**What to do:** During the Day 2 safari or any later game, point to O, o, D and d (mixed with c and a). **Say:** "What's this letter? What does it say?"
-- **Got it:** Names all four and says /o/ and /d/ (an "uh" is fine for now). Can pick the /o/ or /d/ picture from two.
+Cover the pictures. Show o, D, O and d in turn. Ask, "What letter is this? What does it say?" Show dog and octopus. Ask which begins with short /o/. Swap the pictures and ask which begins with /d/.
+
+- **Got it:** names all four and gives short /o/ and /d/. Picks octopus for /o/ and dog for /d/. Model a quick /d/ if they add an “uh”.
 - **Almost:** Names the letters but needs the picture on the card for the sound, or mixes up o and a.
 - **Not yet:** Names one or neither, even with a choice of two.
 

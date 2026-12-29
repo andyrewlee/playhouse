@@ -53,8 +53,8 @@
   "checks": [
     {
       "id": "k2-u04-l03-check",
-      "prompt": "During the Letter Garden or any later game, point to E, e, R and r (mixed with i, a and n). \"What's this letter? What does it say?\" Then: \"Which one starts with /e/: egg or ring?\" \"Which one starts with /r/: rocket or elephant?\" Then the vowel listen: \"Say *egg*.\" \"Say *it*. Which one starts with /e/?\"",
-      "lookFor": "Names all four and says /e/ and /r/. Picks the right pictures. Tells /e/ from /i/ most of the time.",
+      "prompt": "Show E, r, R and e without pictures. Ask for each name and sound. Ask, \"Which starts with /e/, ring or egg? Which starts with /r/, rocket or elephant?\" Put down e and i. Ask your child to point to the first letter for egg, itch and insect.",
+      "lookFor": "names all four cards, gives short /e/ and /r/, picks egg and rocket and gets at least two of three vowel choices (e, i, i).",
       "ifNotYet": "Almost: Names the letters but gives \"ee\" for e's sound, or needs the key picture, or mixes /e/ and /i/.\nNot yet: Names one or neither, even with a choice of two.",
       "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b", "RF.K.2.d"],
       "ifEasy": "Sound in the middle: \"Listen: *hen*. Hhh-eh-nnn. Where is the /e/?\" Try *red*, *ten*, *bed*, *net*, *web*. (Middle sounds are just a listening peek in Pre-K 4, not a goal.)",

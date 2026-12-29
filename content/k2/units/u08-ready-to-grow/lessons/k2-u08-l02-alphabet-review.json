@@ -116,7 +116,7 @@
   "checks": [
     {
       "id": "k2-u08-l02-check",
-      "prompt": "Across the 2 days, every letter has come up once in each case.",
+      "prompt": "Over two days, show the 26 lowercase letters and then their capital partners in short batches. Ask for each name. With lowercase cards, ask for the sound too. Use c in cat, g in goat, qu in queen, x in fox and short vowels. Set aside any cards you model and try them again later.",
       "lookFor": "names all 26 letters in both cases and gives each consonant's sound and each vowel's short sound (a slip or two that your child fixes is fine).",
       "ifNotYet": "Almost: knows all names but 1 to 5 sounds are slow or need the picture, or misses a few lowercase names.\nNot yet: 6 or more letters still growing. That is OK at age 4 to 5: the ELOF end-of-preschool goal is 18 uppercase and 15 lowercase letters [ELOF 2015]. Keep those letters as letters of the day and reuse their lesson games.",
       "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],

@@ -44,8 +44,8 @@
   "checks": [
     {
       "id": "k2-u05-l03-check",
-      "prompt": "During the kite tail or the app, notice: when you show K, k, J or j, does your child say the name and the sound? Can they tell which first sound a picture has?",
-      "lookFor": "names all four cards, gives /k/ and /j/, and puts 4 of 5 pictures in the right place; says \"c\" when asked which other letter says /k/.",
+      "prompt": "Ask for each name and sound in K, j, k, J without pictures. Set out k and j. Name five pictures: jar, kite, key, jeans, king. Ask your child to match each to its first letter. Ask, \"What other letter can say /k/?\"",
+      "lookFor": "names all four, gives /k/ and /j/, sorts at least 4 of 5 pictures (j, k, k, j, k) and names c.",
       "ifNotYet": "Almost: knows one of the two letters well, or sounds but not names. Keep both in \"letter of the day.\"\nNot yet: guesses. Go back to one letter with real objects (key, jar).",
       "standards": ["RF.K.1.d", "RF.K.3.a"],
       "ifEasy": "Three-way sort: /b/, /k/ and /j/ pictures (ball, bear, kite, key, jar, jet).",

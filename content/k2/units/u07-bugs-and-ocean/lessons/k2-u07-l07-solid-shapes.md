@@ -13,7 +13,7 @@ A ball, an orange, a can and a paper circle: which one doesn't belong? Your chil
 
 ## Why it matters
 
-The Kindergarten standards ask children to name shapes whatever their size or turn (CCSS K.G.2), to tell flat shapes from solid ones (K.G.3), and to describe and compare shapes using everyday words about their parts (K.G.4). Children learned shapes best through guided play, discovering why a shape is what it is with an adult asking questions [Fisher et al. 2013]. Shape knowledge grows step by step along a learning path [Clements & Sarama 2014]; your role is to set up the play and ask good questions [Weisberg et al. 2016].
+A can rolls on its curved side and stacks on a flat end. Let your child test both. In Kindergarten they name shapes (K.G.2), distinguish flat and solid shapes (K.G.3) and compare features (K.G.4).
 
 ## Materials
 

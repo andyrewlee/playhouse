@@ -52,8 +52,8 @@
   "checks": [
     {
       "id": "k2-u05-l02-check",
-      "prompt": "During the hunt or the app, notice: when you show B, b, U or u, does your child say the name and the sound? When you say a word, can your child tell if it starts with /b/ or /u/?",
-      "lookFor": "names all four cards and gives /b/ and /u/; sorts 4 of 5 pictures to the right letter.",
+      "prompt": "Hide picture cues. Ask for each name and sound in B, u, b, U. Put down b and u. Name five pictures one by one: bear, umbrella, bus, up, bee. Ask your child to match each to its first letter.",
+      "lookFor": "names all four cards, gives /b/ and short /u/ and sorts at least 4 of 5 pictures (b, u, b, u, b).",
       "ifNotYet": "Almost: knows the names or the sounds but mixes them up sometimes, or knows uppercase but not lowercase. Keep them in the daily \"letter of the day.\"\nNot yet: guesses. Go back to one letter at a time and the mirror game.",
       "standards": ["RF.K.1.d", "RF.K.3.a", "RF.K.3.b"],
       "ifEasy": "Sound sort with three letters. Add a known letter (m or s) and sort pictures into three piles: /b/, /u/, /m/.",

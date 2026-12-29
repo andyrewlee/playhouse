@@ -13,7 +13,7 @@ A toy frog wants to climb a block staircase, but the steps are jumbled and one i
 
 ## Why it matters
 
-The Kindergarten standards ask children to count forward from any number instead of starting at 1 (CCSS K.CC.2) and to understand that each next number in the count means one more, so the number before means one less (K.CC.4c). Counting on is the doorway to adding without counting everything, and "one less" is the doorway to taking away. Children often recite numbers long before they understand that moving one number forward means adding exactly one [Sarnecka & Carey 2008]. A straight number path helps children see numbers in order, and straight number games boost number knowledge where circle-shaped ones do not [Siegler & Ramani 2009]. The "one more, one less" pattern in the counting list is a key step before adding and subtracting [CCSS Progressions 2011].
+Starting at five helps your child enter the count without going back to one (K.CC.2). Remove one block and listen for the number just before seven. Try adding it back to see how the next number represents one more (K.CC.4c).
 
 ## Materials
 

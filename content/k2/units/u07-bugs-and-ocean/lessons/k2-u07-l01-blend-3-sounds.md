@@ -13,7 +13,7 @@ Robot Bug's voice box is broken: it can only say words in slow, separate sounds 
 
 ## Why it matters
 
-Reading "sun" means saying s, u, n and blending them into one word; this lesson practices that blending out loud, before letters. The Kindergarten standard asks children to work with the single sounds in three-sound words (CCSS RF.K.2d), and children learn to put sounds together before they can take words apart [Anthony et al. 2003]. Hearing sounds inside words strongly predicts later reading [NELP 2008] and works best when soon linked to letters [Foorman et al. 2016], hence Day 2's letter preview. Pictures to choose from are normal support at this age [CA PLF 2008].
+Pause briefly between sounds. Then bring them closer until your child hears one word. Blending helps children notice the individual sounds they will identify in Kindergarten (RF.K.2d).
 
 ## Materials
 

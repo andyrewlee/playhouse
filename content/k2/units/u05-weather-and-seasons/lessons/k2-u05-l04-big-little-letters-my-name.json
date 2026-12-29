@@ -38,8 +38,8 @@
   "checks": [
     {
       "id": "k2-u05-l04-check",
-      "prompt": "During the clothesline or the app, notice: can your child find the lowercase partner of a big letter they know? Ask your child to write their name on a drawing they make.",
-      "lookFor": "matches 8 of 10 known pairs (including some that look different, like A a); writes their name with a capital first letter and mostly lowercase letters you can read.",
+      "prompt": "Set out lowercase c, o, s, u, p, m, t, a, b and e in mixed order. Hand over their capitals one at a time. Ask for each partner. Then ask your child to sign a drawing.",
+      "lookFor": "matches at least 8 of 10 and writes a readable name with a capital first letter and mostly lowercase letters after it. Follow the spelling on the family’s name card.",
       "ifNotYet": "Almost: matches look-alike pairs but not different-looking ones; writes the name in all capitals, or with one or two letters missing or backwards.\nNot yet: matches by guessing; writes a few letter-like marks. Keep the name card on the table at every drawing time, and play the name puzzle often.",
       "standards": ["RF.K.1.d", "L.K.1.a"],
       "ifEasy": "Different-looking pairs: E e, R r, G g, D d, H h, N n.",

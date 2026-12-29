@@ -13,7 +13,7 @@ A tissue that dances only for the /f/ sound opens the lesson on **F** (/f/, "fff
 
 ## Why it matters
 
-By the end of Kindergarten your child should name all upper- and lowercase letters (RF.K.1d) and give the main sound for each consonant (RF.K.3a). Letter knowledge strongly predicts later reading [NELP 2008], and name and sound are learned best together [Piasta & Wagner 2010b]. Sounds hidden in the letter's name, like these two, come more easily [Treiman et al. 1998], and noticing the mouth (teeth on lip, tongue up) helps the link stick [Ehri 2014].
+Feel the air move past your teeth for f. For l, notice where your tongue touches. Pair each sound with its letter name [Ehri 2014]. This supports letter naming (RF.K.1d) and consonant sounds (RF.K.3a).
 
 ## Materials
 
@@ -129,8 +129,9 @@ You are a sorting robot with a bug. In a robot voice, stretch the end of each wo
 
 ## Check for understanding
 
-**What to do:** During the Day 2 hunt or any later game, point to F, f, L and l (mixed with t, i and o). **Say:** "What's this letter? What does it say?" Then show two pictures: "Which one starts with /f/: fish or log?" and "Which one starts with /l/: fork or leaf?"
-- **Got it:** Names all four and says /f/ and /l/ (an "uh" is okay for now). Picks the right picture for each sound.
+Cover the pictures. Ask for each name and sound in F, l, f, L. Show log and fish. Ask which starts with /f/. Then show leaf and fox. Ask which starts with /l/.
+
+- **Got it:** names all four, gives /f/ and /l/ and picks fish and leaf. Model a smooth sound if they add “uh”.
 - **Almost:** Names the letters but needs the key picture for the sound, or mixes l with 1 or I.
 - **Not yet:** Names one or neither, even with a choice of two.
 
