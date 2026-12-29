@@ -67,7 +67,7 @@ Allow 8 minutes with printed cards. Allow 10 with handwritten cards.
 
 **Say:** "Numbers like that are called irrational: not a ratio. Rational and irrational numbers together make the real numbers, every point on the number line. Can you write a decimal of your own that never ends and never repeats?"
 
-**Your child:** Often 0.123123123..., which repeats. Ask "Does a block come back?" Then show 0.1010010001...: one more 0 each time, so no block can ever come back.
+**Your child:** Often 0.123123123..., with 123 repeating forever. Ask, "Can you make a pattern that never settles into a fixed repeat?" Try 0.1010010001..., adding one more 0 between each pair of 1s. The block 10 keeps showing up, but the gaps between 1s grow without limit. No fixed block can generate the whole tail by repeating forever.
 
 ### Step 4. Wrap: string around a lid (8 min)
 
@@ -120,7 +120,7 @@ The app game (about 9 minutes) is a fast sort like Step 5. Have your child say t
 
 - Ask "Is √2 + 1 rational or irrational? What about √2 × √2?" (√2 + 1 = 2.41421356... is irrational; √2 × √2 = 2 is rational. So two irrationals can multiply to a rational number.) Use the paper square: √2 × √2 is its area.
 - Ask "Between 0 and 1, are there more rational numbers or more irrational numbers?" Let your child argue it: for every rational decimal you can make many irrational ones by changing the tail. (Mathematicians have shown there are, in a precise sense, far more irrational numbers.)
-- Ask "Is there an irrational number between 3.14 and 3.15 other than π? Make one." (For example, 3.141141114....)
+- Ask "Is there an irrational number between 3.14 and 3.15 other than π? Make one." Try 3.141141114..., with one more 1 before each 4. The growing gaps prevent a fixed repeat. Its fourth decimal digit is 1, while π has 5 there.
 
 ## Computer science twist
 
@@ -138,7 +138,7 @@ Write these values on cards: 3.25, 1/3, −7, 22/7, √2, π, 0.454545.... For e
 
 ## Common mistakes and fixes
 
-- **Thinking every decimal that never ends is irrational.** Write 1/3 = 0.333... and 0.1010010001... one above the other and ask which one has a block that comes back. Irrational means never ends and never repeats.
+- **Thinking every decimal that never ends is irrational.** Compare 1/3 = 0.333... with 0.1010010001..., where the gaps between 1s grow by one zero each time. Ask which decimal eventually repeats the same fixed block forever. A few displayed digits alone cannot settle this. You need the rule for how they continue.
 - **Thinking 22/7 or 3.14 is π.** Line up the digits on the π card and have your child circle the first place where they differ.
 - **Calling every square root irrational.** Have your child look for the number under the root in the perfect squares list first: √16 = 4 and √(4/9) = 2/3 are rational.
 - **Trusting a calculator display.** Square the screen's √5 and look: 4.999999998 or 5.000000002, not 5. The screen shows a rounded rational number.
@@ -147,11 +147,11 @@ Write these values on cards: 3.25, 1/3, −7, 22/7, √2, π, 0.454545.... For e
 
 1. "Is √64 rational or irrational? Why?" **Answer:** Rational: √64 = 8
 2. "Is √60 rational or irrational? Why?" **Answer:** Irrational: 60 is not a perfect square (it is between 49 and 64)
-3. "Is 0.5656... (56 repeats) rational? What about 0.565665666...?" **Answer:** 0.5656... is rational (56/99); 0.565665666... is irrational, because the strings of 6s grow and no block repeats
+3. "Is 0.5656... (56 repeats) rational? What about 0.565665666..., with one more 6 after each 5?" **Answer:** The first is rational (56/99). The second is irrational because the gaps between 5s grow without limit, so no fixed block can repeat forever.
 4. "Is 3.14 equal to π? Explain." **Answer:** No: 3.14 = 314/100 is rational, while π = 3.14159... never ends or repeats
 5. Bonus: "Is √2 + 1 rational or irrational?" **Answer:** Irrational: 2.41421356... has the same never-repeating tail as √2
 
-**Mastery:** 3 of 4 correct, with a reason given for each. If not yet, write 0.5656... above 0.565665666... and ask, "Which one has a block that comes back?" For roots, check the perfect squares first. Play Prove It or Lose It and ask again.
+**Mastery:** 3 of 4 correct, with a reason given for each. If not yet, write the two decimals from item 3 with their rules and ask, "Which one repeats a fixed block forever?" For roots, check the perfect squares first. Play Prove It or Lose It and ask again.
 
 ## Hands-on activities
 
@@ -159,7 +159,11 @@ Write these values on cards: 3.25, 1/3, −7, 22/7, √2, π, 0.454545.... For e
 
 **You need:** 16 index cards, paper for keeping score
 
-Make number cards such as √25, √26, 0.3737..., 0.37337333..., 1.6, π/2, √(1/9), −√7, 41/29, 7.0, √121, 2 + √3, 0.999..., √0.5, 8/11 and 3π. Shuffle them face down. On your turn, flip a card and call "rational" or "irrational" with a reason. The other player decides: accept it, and you keep the card; or challenge it, and you both work it out. If your call and reason hold up, you keep the card and take one card from the challenger's pile. If not, the challenger takes it. The choice to challenge is the game: challenge too often and you feed your opponent cards. When the deck runs out, the bigger pile wins.
+Use the 16 star cards or write these numbers: √25, √26, 0.3737..., 0.37337333..., 1.6, π/2, √(1/9), −√7, 41/29, 7.0, √121, 2 + √3, 0.999..., √0.5, 8/11 and 3π. Agree on what the dots mean. In 0.3737... the block 37 repeats forever. In 0.37337333... there is one more 3 before each 7. In 0.999... the 9 repeats forever.
+
+Shuffle and take turns flipping a card. Say "rational" or "irrational" and explain. Keep the card for a correct explanation. Otherwise check it together and set it aside. Compare scores after eight turns each.
+
+**Check together:** The rational cards are √25, 0.3737..., 1.6, √(1/9), 41/29, 7.0, √121, 0.999... (equal to 1) and 8/11. The other seven are irrational. For √0.5, notice that it equals √2 divided by 2.
 
 ### Squares With Strange Sides (8 min)
 

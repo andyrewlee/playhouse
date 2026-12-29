@@ -164,7 +164,7 @@ Describe the program: Compare(a, b) rounds a and b to 2 decimal places, then say
 
 **You need:** 18 index cards, paper, a calculator for squaring only
 
-Write one number or expression on each card: π², 2π, √2 + √3, √50 − √2, π − √5, √10, 22/7, 3.15, 3π/2, √30, 5.5, √20, 4.5, π + √2, √26, √40, 9.9 and 6.3. Shuffle and deal 5 cards to each player. Each round, both players choose a card and lay it face down, then flip together. The bigger value wins both cards, but only if its player proves it with bounds or squares ("√30 against 5.5: 5.5² = 30.25, so 5.5 is bigger"). A claim nobody can prove gives both cards to the other player. Saving a strong card for later, or spending it now, is the choice that matters. When the hands are empty, the most cards won wins.
+Write one number or expression on each card: π², 2π, √2 + √3, √50 − √2, π − √5, √10, 22/7, 3.15, 3π/2, √30, 5.5, √20, 4.5, π + √2, √26, √40, 9.9 and 6.3. Shuffle and deal 5 cards to each player. Put the remaining 8 aside for another game. Each round, both players choose a card and lay it face down, then flip together. The bigger value wins both cards, but only if its player proves it with bounds or squares ("√30 against 5.5: 5.5² = 30.25, so 5.5 is bigger"). If neither player can justify the comparison, set both cards aside. After the game, refine your bounds together until you can decide. Saving a strong card for later, or spending it now, is the choice that matters. When the hands are empty, the most cards won wins.
 
 ### Closest to π (8 min)
 

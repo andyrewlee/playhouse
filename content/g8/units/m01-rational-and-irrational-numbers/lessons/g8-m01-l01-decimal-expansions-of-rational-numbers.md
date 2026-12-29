@@ -168,7 +168,7 @@ Your child draws a flowchart that starts with "Get a fraction" and ends in one o
 
 **You need:** the aces through 10s from a deck of playing cards (ace = 1), paper, a calculator for checking
 
-Shuffle. On your turn, draw cards until you hold three. Pick two to make a fraction less than 1 and keep the third for your next turn. Before dividing, simplify, factor the denominator and call "ends" or "repeats". Then divide. Your score is how many digits it takes to show the whole pattern: every digit of a decimal that ends, or the digits up to the end of the first repeating block. So 3/8 = 0.375 scores 3, 1/6 = 0.1666... scores 2 (the 1 and one 6), and 2/7 = 0.285714... scores 6. A wrong call scores 0, and the other player checks every division. The choice is real: sevenths score big, but 6/8 is only 3/4 (2 points), so simplifying can cost you. First to 25 points wins.
+Shuffle and deal three cards each. Choose two different values and put the smaller over the larger. If all three are equal, exchange cards until you have two different values. Keep the unused card. Simplify, factor the denominator and predict whether the decimal ends or repeats. Divide to check. Count digits after the decimal point up to the end or through the first full repeat, using the shortest repeating block. A correct call scores that count. A miss scores 0. For example, 3/8 = 0.375 scores 3, 1/6 = 0.1666... scores 2 and 2/7 = 0.285714... scores 6. Simplifying never changes the decimal. Both 6/8 and 3/4 give 0.75 and score 2. Set both played cards aside, draw two more and switch turns. Shuffle the used cards into a fresh deck if needed. Compare scores after six turns each.
 
 ### Split the Bill Hunt (8 min)
 

@@ -21,7 +21,7 @@
     "Paper and a pencil"
   ],
   "vocabulary": [
-    {"word": "irrational number", "meaning": "A number that can't be written as a fraction of two integers. Its decimal expansion never ends and never repeats. Examples: √2 and π."},
+    {"word": "irrational number", "meaning": "A number that can't be written as a fraction of two integers. Its decimal expansion never ends or settles into a fixed block that repeats forever. Examples: √2 and π."},
     {"word": "square root", "meaning": "A number whose square is the given number. Both 3 and −3 square to 9. The symbol √ gives the nonnegative root. √9 = 3 and √0 = 0."},
     {"word": "perfect square", "meaning": "A number that is a whole number times itself, such as 1, 4, 9, 16 and 25. Its square root is a whole number."},
     {"word": "pi (π)", "meaning": "The distance around any circle divided by the distance across it. π = 3.14159265..., and its decimal never ends or repeats."},
@@ -31,8 +31,8 @@
   "checks": [
     {
       "id": "g8-m01-l03-c1",
-      "prompt": "Write √25, √26, 0.454545..., 0.454554555... and −13/4. Say: 'Sort these into rational and irrational, and give a reason for each.'",
-      "lookFor": "Rational: √25 = 5, 0.454545... (the block 45 repeats, so it is 5/11) and −13/4 (already a fraction). Irrational: √26 (26 is not a perfect square) and 0.454554555... (the strings of 5s keep growing, so no block repeats).",
+      "prompt": "Write √25, √26, 0.454545... (45 repeats), 0.454554555... (one more 5 after each 4) and −13/4. Say: 'Sort these into rational and irrational, and give a reason for each.'",
+      "lookFor": "Rational: √25 = 5, 0.454545... (the block 45 repeats, so it is 5/11) and −13/4 (already a fraction). Irrational: √26 (26 is not a perfect square) and 0.454554555... (the strings of 5s keep growing, so no fixed block repeats forever).",
       "ifNotYet": "Make a two-column card, 'Ends or repeats: rational' and 'Never ends, never repeats: irrational'. For each number, first ask 'Can I write it as a fraction?' and then 'What does its decimal do?' Sort five new numbers a day for a week.",
       "standards": ["8.NS.A.1", "MP3"],
       "milestone": "All checks right on one day, with a reason given for each answer."
@@ -101,9 +101,9 @@
       },
       {
         "type": "choose",
-        "say": "Why is 0.1010010001... irrational, even though it follows a pattern?",
+        "say": "In 0.1010010001..., each gap between 1s has one more 0. Why is this number irrational?",
         "options": [
-          {"text": "The strings of 0s keep growing, so no block ever repeats."},
+          {"text": "The strings of 0s keep growing, so no fixed block can repeat forever."},
           {"text": "It never ends, and any decimal that never ends is irrational."},
           {"text": "It has a pattern, so it is really rational."},
           {"text": "Its only digits are 0 and 1."}
@@ -111,7 +111,7 @@
         "answer": 0,
         "hints": [
           "1/3 = 0.333... never ends either, and it is rational. So never ending isn't enough. What else does an irrational number need?",
-          "Look for a block that repeats exactly: 10, then 100, then 1000. Is it ever the same block again?"
+          "The block 10 appears many times. Could a fixed repeating block leave longer and longer gaps between 1s?"
         ]
       },
       {
@@ -148,7 +148,7 @@
       {
         "type": "choose",
         "say": "Which number is rational?",
-        "options": [{"text": "√49"}, {"text": "π"}, {"text": "√3"}, {"text": "0.2020020002..."}],
+        "options": [{"text": "√49"}, {"text": "π"}, {"text": "√3"}, {"text": "0.2020020002... (one more 0 between 2s each time)"}],
         "answer": 0,
         "hints": [
           "Which of these can be written as a fraction of two integers?",

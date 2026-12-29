@@ -166,7 +166,7 @@ Your child says each step aloud: answer starts at 1; in the tenths loop 1.7² = 
 
 **You need:** 15 index cards, each with a whole number from 2 to 99 that isn't a perfect square, a calculator for squaring only, paper
 
-Flip a target card, such as 61. Each player secretly writes a guess for its square root to the tenths. Reveal, then square both guesses on the calculator. A guess whose square goes over the target busts. Of the guesses that don't bust, the one whose square lands closest to the target wins the card (if both bust, the smaller guess wins). For 61, 7.8² = 60.84 beats 7.9² = 62.41, which busts. The choice is how close to aim: one tenth too greedy and you bust. First to 5 cards wins.
+Flip a target such as 61. Each player secretly writes a positive guess to one decimal place. Reveal the guesses and square both on a calculator. Try to get as close as you can from below. The larger guess whose square stays below the target wins. If both squares go over, try again on that card with smaller guesses. If your guesses match, set the card aside as a tie. For 61, 7.8² = 60.84 beats 7.9² = 62.41, which goes over. Explain why these two squares locate √61 between 7.8 and 7.9. First to 5 cards wins. If the deck runs out, compare scores.
 
 ### Floor Square Challenge (10 min)
 

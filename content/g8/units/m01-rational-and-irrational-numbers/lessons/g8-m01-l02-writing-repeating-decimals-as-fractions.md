@@ -173,7 +173,7 @@ Your child writes a procedure on a card called FractionMachine(block, length), w
 
 **You need:** index cards, a calculator, a timer
 
-One player is the vault maker. In secret, they choose three fractions, divide them on the calculator, and write only the decimals on cards as locks: a 1-point lock (one digit repeats right away, like 4/9), a 2-point lock (a two-digit block, like 7/33) and a 3-point lock (the repeat starts late, like 7/30). The cracker gets 5 minutes and picks which locks to try and in what order. A lock opens only with the fraction in lowest terms. Opened locks score for the cracker; locks still shut score for the maker. But if the maker wrote a decimal wrong (check by dividing), the cracker gets that lock's points doubled. Swap roles. Highest total after two rounds wins.
+The vault maker secretly picks three fractions and uses long division to check where the remainders repeat. Make one decimal card per fraction. Underline just the shortest repeating block. A calculator may round the last digit, so check the remainders before writing. For a first round, use these locks. For 1 point, 4/9 = 0.444... (underline one 4). For 2 points, 7/33 = 0.212121... (underline 21). For 3 points, 7/30 = 0.2333... (underline only the 3). Show only the decimal cards. The solver has five minutes to turn as many as possible back into fractions in lowest terms. Check each answer together. Award solved points to the solver and unsolved points to the maker. Correct a faulty card together and give its points to the solver. Swap roles with fresh fractions and compare totals.
 
 ### Nines Snap (8 min)
 
