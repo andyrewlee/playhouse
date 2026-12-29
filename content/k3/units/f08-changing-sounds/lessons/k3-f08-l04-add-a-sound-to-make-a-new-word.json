@@ -186,6 +186,7 @@
       {
         "type": "build-word",
         "say": "Add one letter to the front. Make the picture's word. Make the word cat.",
+        "look": {"picture": "cat"},
         "word": "cat",
         "letters": ["c", "a", "t", "h"],
         "hints": [

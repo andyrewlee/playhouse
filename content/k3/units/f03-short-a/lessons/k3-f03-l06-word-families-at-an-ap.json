@@ -133,6 +133,7 @@
       {
         "type": "build-word",
         "say": "Say the picture name. Build the word. Which family is it in? Make the word bat.",
+        "look": {"picture": "bat"},
         "word": "bat",
         "letters": ["b", "a", "t", "n"],
         "hints": [

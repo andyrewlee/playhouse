@@ -146,6 +146,14 @@ describe("a wrong answer key is caught on every real screen", () => {
 describe("hand-made screens", () => {
 	const screen = (s: object) => s as Screen
 	const rules = (s: object) => auditScreen(screen(s)).map((f) => f.rule)
+	test("spelling prompts use the controls and pictures on the screen", () => {
+		const tiles = { type: "build-word", word: "cat", letters: ["c", "a", "t"] }
+		const say = "Spell the name of this picture."
+		expect(rules({ ...tiles, say })).toContain("build-word-picture")
+		expect(rules({ ...tiles, say, look: { picture: "cat" } })).toEqual([])
+		expect(rules({ ...tiles, say: "Drag a letter for each sound." })).toContain("build-word-drag")
+		expect(rules({ ...tiles, say: "Tap the letters in order." })).toEqual([])
+	})
 
 	test("count: the answer must match the picture count", () => {
 		expect(

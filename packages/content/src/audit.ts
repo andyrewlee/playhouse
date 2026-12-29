@@ -1178,6 +1178,10 @@ function checkBlend(s: Extract<Screen, { type: "blend" }>): Finding[] {
 
 function checkBuildWord(s: Extract<Screen, { type: "build-word" }>): Finding[] {
 	const out: Finding[] = []
+	if (/\bdrag (?:a |the |each |one )?(?:letter|tile)s?\b/i.test(s.say))
+		out.push(err("build-word-drag", "letter tiles are tapped in order"))
+	if (/\b(?:the|this) picture\b/i.test(s.say) && !s.look?.picture)
+		out.push(err("build-word-picture", "the prompt asks about a picture but no picture is shown"))
 	const need = s.word.toLowerCase().replace(/[^a-z]/g, "")
 	if (
 		!spellable(
