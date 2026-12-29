@@ -36,7 +36,9 @@ export function onPageShown(moved: boolean, place = 0, first = false): void {
 	// "#/unit/g3-m01?at=activities" goes on to that part of the page.
 	const at = /[?&]at=([\w-]+)/.exec(location.hash)?.[1]
 	if (!moved) {
-		if (first && at) goToPart(at)
+		// Moving between two sections of the same page changes only the query.
+		// The router keeps that move quiet, but the named section still needs to open.
+		if (at) goToPart(at, first ? undefined : document.activeElement)
 		return
 	}
 	window.scrollTo?.(0, 0)
@@ -66,7 +68,7 @@ function focusOn(target: HTMLElement): void {
  * The part may still be on its way, with its level: look for it for a few seconds, unless the reader has
  * gone on from where the page `start`ed them.
  */
-function goToPart(at: string, start?: HTMLElement, tries = 300, hash = location.hash): void {
+function goToPart(at: string, start?: Element | null, tries = 300, hash = location.hash): void {
 	if (location.hash !== hash) return
 	if (start?.isConnected && document.activeElement !== start) return
 	const main = document.getElementById("main")

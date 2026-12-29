@@ -71,3 +71,16 @@ test("a part that comes late leaves a reader who has moved on where they are", a
 	await wait()
 	expect(focused()).toBe("other")
 })
+
+test("changing only the named activity opens the next section on a quiet route", () => {
+	show(
+		'<details id="activity-1"><summary>One</summary></details><details id="activity-2"><summary>Two</summary></details>',
+	)
+	location.hash = "#/unit/g7-m01?at=activity-1"
+	onPageShown(false, 0, true)
+	expect(focused()).toBe("activity-1")
+	location.hash = "#/unit/g7-m01?at=activity-2"
+	onPageShown(false)
+	expect(focused()).toBe("activity-2")
+	expect(document.querySelector("#activity-2[open]")).not.toBeNull()
+})
