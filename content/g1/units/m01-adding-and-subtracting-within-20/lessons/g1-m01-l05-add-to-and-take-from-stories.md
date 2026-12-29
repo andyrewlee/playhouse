@@ -136,7 +136,9 @@ You play a pretend AI helper that adds whenever it hears the word "more". Ask it
 
 **You need:** a sock, 20 dried beans, paper for keeping score
 
-On your turn you are the storyteller. Secretly drop some beans (1 to 10) into the sock. Then add more beans where the other player can see, or take some out and show them, and tell the story: "I put some beans in. I added 5. Now there are 12 in the sock." The other player says how many were in the sock at the start and the equation (? + 5 = 12, so 7). Pour out the sock and count to check. A right answer earns the guesser a point; a wrong end number from the storyteller also gives the guesser a point. Swap roles each turn. First to 5 points wins. Choose numbers to make it tricky: a take-away with a missing start is hardest to crack.
+Take turns telling a story. Hide 1 to 10 beans in the sock. Remember the starting number. Add up to 10 beans or take out no more than you hid. Show your partner the change and announce the new total. “I put some beans in. I added 5. Now there are 12.” Your partner finds the start and explains the equation. “What plus 5 makes 12? It must be 7.”
+
+Empty the sock and count the end total. Undo the change to check the start. In the example, move 5 beans aside and count the 7 left. Give the guesser a point for a correct answer or if the storyteller gave the wrong end total. Return all 20 beans before the next turn. First to 5 points wins.
 
 ### Three-Box Story Comic (8 min)
 

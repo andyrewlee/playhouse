@@ -135,7 +135,7 @@ You play a calculator robot that sometimes adds when it should take away. Write 
 
 **You need:** 10 empty plastic bottles or paper cups, a soft ball, about 40 dried beans for points
 
-Set up the 10 bottles at the end of a hallway. On your turn, roll the ball. The other player counts the bottles still standing and says how many fell by thinking addition: "6 standing. 6 and 4 make 10, so 4 fell." Then you choose: stop and take that many beans, or roll again at the bottles still standing. If the second roll knocks down at least one more, take beans for every fallen bottle; if it misses, you get nothing this turn. Stand the bottles back up for the next player. The first to collect 20 beans wins.
+Set up 10 bottles or cups and roll the ball. The other player counts what is still standing and works out how many fell. “6 standing. 6 and 4 make 10, so 4 fell.” If all 10 fall, score 10 and end your turn. Otherwise choose whether to keep your score or roll again at the standing bottles. If the second roll knocks down at least one more, score all the fallen bottles. A miss on that roll scores zero for the turn. Reset all 10 for the next player. Take one bean per point, stopping at 20. The first player with 20 beans wins.
 
 ### Missing Part Hunt (6 min)
 

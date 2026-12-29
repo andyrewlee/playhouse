@@ -136,13 +136,17 @@ You play a robot that does only what the paper says. Together, write the steps f
 
 **You need:** the aces through 9s from a deck of playing cards (an ace is 1)
 
-Deal five cards to each player and spread the rest face down in a pond. On your turn, pick a card in your hand and ask for its ten partner: "I have a 7. Do you have a 3?" If they do, take it, lay the pair down saying "7 and 3 make 10", and go again. If not, they say "Go to the pond" and you draw one card. Two 5s make a pair too. When the pond is empty, the player with the most pairs wins. The choice: which card to ask for. A card the other player just asked you for is a good hint about what's in their hand.
+Deal five cards to each player and spread the rest face down in a pond. Lay down any pairs in your own hand that make 10, including two 5s. Say the fact as you lay down each pair. Take turns. If your hand is empty, draw one card first. Show a card and ask for its ten partner. “I have a 7. Do you have a 3?” If your partner has one, take it and score the pair. Otherwise draw one card from the pond and lay down any pair you can make. Then switch turns.
+
+When the last pond card is drawn, both players lay down any pairs in their own hands. Count one point per pair. The higher score wins, and equal scores tie. Put the remaining cards together and find the last ten partners as a team.
 
 ### Closest to Fifteen (6 min)
 
 **You need:** the same cards, paper for keeping score
 
-Each player turns over three cards and picks two of them to add, trying to get as close to 15 as possible. Say the ten move out loud: "9 and 7: 9 needs 1, 10 and 6, 16." The player whose total is closer to 15 wins a point; a total of exactly 15 wins two. First to 5 points wins. With 8, 9 and 6, which two hit 15 exactly?
+Shuffle and deal three cards to each player. Each chooses two to add, trying to get close to 15. Say the ten move aloud when it helps. “9 needs 1 from 7. That makes 10 and 6 more, or 16.” With 8, 9 and 6, which two hit 15? The 9 and 6.
+
+Score two points for exactly 15. If neither player hits 15, the closer player gets one point. If both totals are equally close, each gets one point. Collect and shuffle all six cards back into the deck after each round. Play five rounds. Compare scores and share the win if they match.
 
 ## Connect to life
 

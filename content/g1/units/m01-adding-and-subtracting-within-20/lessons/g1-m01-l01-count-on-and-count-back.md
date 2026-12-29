@@ -142,13 +142,15 @@ Write a program on a card: "Start on 9. Repeat 3 times: hop forward 1." Your chi
 
 **You need:** the paper number path, the six + and - cards, a button or coin for each player
 
-Both buttons start on 10. Shuffle the cards face down. On your turn, flip the top two cards, choose one, and move your button, saying each number you land on ("13... 14, 15"). Put both cards at the bottom of the pile. If you say the start number as a hop, you stay where you were. If you land on the same number as the other player, they slide back 2, counting back out loud. The first to land exactly on 20 wins; if both cards would take you past 20, you stay put. Near the top, the choice matters: "You're on 18 with + 3 and - 1. Which card keeps you in the race?"
+Both buttons start on 10. Shuffle the cards face down. On your turn, flip two cards and choose a move that stays between 0 and 20. Say the number you land on with each hop. From 13 with +2, say “14, 15.” If you counted 13 as a hop, try that move again. If neither card fits, stay put. Return both cards and shuffle before the next turn. Buttons may share a space.
+
+The first to land on 20 wins. If nobody reaches 20 after six turns each, the closer button wins. If the buttons share a space, it’s a tie. Ask “You’re on 18 with +3 and −1. Which move stays on the path?” Only −1 fits. It takes you to 17.
 
 ### Page Jumper (5 min)
 
 **You need:** a picture book with page numbers, a die
 
-Open the book to a page from 5 to 15. Your child rolls the die: 1, 2 or 3 means count on that many pages; 4, 5 or 6 means count back 1, 2 or 3. Before turning any pages, your child says which page you'll land on. Then touch the page numbers one at a time to check. (Both sides of a page have a number, so count the numbers, not the turns.) A right guess earns reading that page aloud together; try for five right guesses in a row.
+Use a book with pages numbered at least 1 to 18, or use your paper number path. Start each round on a number from 5 to 15. Roll a die. For 1, 2 or 3, count forward that many pages. For 4, 5 or 6, count back 1, 2 or 3 pages respectively. A roll of 5 on page 12 takes you back two to page 10. Predict first, then touch each page number to check. Count page numbers even when two are visible at once. Play five rounds and read a favorite page together.
 
 ## Connect to life
 

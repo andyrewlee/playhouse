@@ -136,7 +136,9 @@ Count two kinds of things in the room, for example 12 books and 7 toy animals. Y
 
 **You need:** the building bricks, three dice, about 30 dried beans
 
-Before each round, take turns calling "Tall wins" or "Short wins". Each player rolls three dice, picks two of them, and builds a tower with that many bricks. Stand the towers side by side. The winning player (tallest or shortest, as called) says how many bricks of difference there are and proves it with an addition fact: "7 + 4 = 11, so 4 more." The winner takes that many beans. First to 15 beans wins. The choice: in a "Short wins" round, which two dice do you keep?
+Take turns calling “Tall wins” or “Short wins” before a round. One player rolls all three dice, chooses two, adds their numbers and builds a tower with that many bricks. Pass the dice so the other player can do the same. Stand the towers side by side. If the heights match, say “Zero difference.” Nobody takes beans that round.
+
+Otherwise the winner, tallest or shortest as called, shows the difference with an addition fact. “7 + 4 = 11, so 4 more.” Take one bean for each brick of difference, stopping at 15. Take the towers apart before the next round. The first to 15 beans wins. In a “Short wins” round, which two dice would you choose?
 
 ### Two-Fist Mystery (6 min)
 

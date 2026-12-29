@@ -134,7 +134,9 @@ Together, write a recipe, one line per step: "1. Look for two numbers that make 
 
 **You need:** the aces through 9s from a deck of playing cards (an ace is 1)
 
-Deal three cards face up to each player and put the rest face down in a pile. On your turn, you may swap one of your cards for the top card of the pile, or keep your hand. As soon as two of your cards make 10, call "Ten!", slide them together and say your total: "7 and 3 is 10, and 8 more is 18." Get it right and you win the round's point; then deal again. First to 5 points wins. The choice is which card to give up: if you hold 4, 6 and 9, you already have a ten, but with 4, 5 and 9, which card is least likely to find a partner?
+Deal three cards face up to each player. Look for two cards that make 10. If you have a pair, show it and add the third card. “7 and 3 make 10, and 8 more makes 18.” If you have no pair, take turns swapping one card for the next card in the pile. Put discarded cards aside. When one player finds a pair, let the other finish the same number of turns.
+
+Each player who shows a ten pair and gives the correct total earns a point. If the pile runs out, finish the round with the hands you have. Shuffle all the cards together and deal again. Play five rounds. The higher score wins, and equal scores tie. Ask “With 4, 5 and 9, what would you keep if you knew a 6 was coming?” Keep the 4 to make 10.
 
 ### Kitchen Drawer Totals (6 min)
 
