@@ -17,7 +17,7 @@
  * event the app shell turns into a navigation, shell/App.ts).
  */
 import * as stylex from "@stylexjs/stylex"
-import { preparation } from "../../parent/preparation"
+import { advancePrep, preparation } from "../../parent/preparation"
 import { mathNow } from "../../parent/mathpast"
 import {
 	againKey,
@@ -1143,11 +1143,7 @@ const SoonList = (h: H, find: readonly Soon[], name: string) =>
 							h.a
 								.attr("href", `#/${lessonPath(lesson.id)}?at=prep`)
 								.children(fillText(lesson.title, name)),
-							start
-								? h.strong.children(
-										` Something in it has to be started ${start} ahead. Open it now.`,
-									)
-								: null,
+							start ? h.strong.children(` ${start}`) : null,
 							things.length > 0
 								? sx(h.span, undefined, ps.small, ps.muted).children(` ${things.join("; ")}.`)
 								: null,
@@ -1178,11 +1174,10 @@ function Tonight(
 		})
 	const find = lessonsOf(wanted(day.soon)).flatMap(({ step, lesson }) => {
 		const things = step.session === 1 ? findAhead(lesson, name) : []
-		const { days } = startsEarly(lesson)
-		const start = step.session === 1 ? days : null
+		const start = step.session === 1 ? advancePrep(lesson) : null
 		return things.length > 0 || start ? [{ step, lesson, things, start }] : []
 	})
-	if (units.length === 0 && next.length === 0) return null
+	if (units.length === 0 && next.length === 0 && find.length === 0) return null
 	return sx(h.section, "tonight", ps.card, styles.tonight)
 		.attr("aria-labelledby", "tonight-title")
 		.children(
@@ -1222,6 +1217,11 @@ function Tonight(
 					...next.map((step) => {
 						const lesson = courseLesson(step.lessonId ?? "")
 						const needs = lesson ? needsFor(lesson, name) : []
+						const prep =
+							lesson && step.session === 1
+								? (advancePrep(lesson) ??
+									(startsEarly(lesson).night ? "Some of it is for tonight. Open it now." : null))
+								: null
 						return h.li
 							.key(step.key)
 							.children(
@@ -1231,9 +1231,7 @@ function Tonight(
 										`#/${lesson && step.session === 1 ? `${lessonPath(lesson.id)}?at=prep` : stepPath(step)}`,
 									)
 									.children(stepTitle(step, name)),
-								lesson && step.session === 1 && startsEarly(lesson).night
-									? h.strong.children(" Some of it is for tonight. Open it now.")
-									: null,
+								prep ? h.strong.children(` ${prep}`) : null,
 								sx(h.span, undefined, ps.small, ps.muted).children(
 									!lesson
 										? " Open it to see how it goes and what to have out."

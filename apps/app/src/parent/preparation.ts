@@ -1,8 +1,8 @@
-import type { LevelId, LogEntry, Step } from "@playhouse/curriculum"
+import type { CourseLesson, LevelId, LogEntry, Step } from "@playhouse/curriculum"
 import { addDays } from "../engine/mastery"
 import { dayName } from "./stepback"
 import { courseLesson } from "../course/data"
-import { prepOf } from "./plan"
+import { plain, prepOf, startsEarly } from "./plan"
 
 // English day 3 uses writing prepared outside the assessment, often from day 2's texts.
 const writing: Partial<Record<LevelId, readonly [number, string]>> = {
@@ -17,6 +17,21 @@ const writing: Partial<Record<LevelId, readonly [number, string]>> = {
 		14,
 		"a Dust Bowl piece, a story, a myth paragraph, a procedure with results and a research project",
 	],
+}
+
+/** A reminder stays visible from the week ahead through the morning of the lesson. */
+export function advancePrep(lesson: CourseLesson): string | null {
+	const prep = prepOf(lesson)
+	if (!prep) return null
+	const text = plain(prep.markdown)
+	const reading = /Read the story (twice|two or three times) in the days before/i.exec(text)
+	if (reading) return `Read the story ${reading[1]} before acting it out together.`
+	if (lesson.id === "k3-s03-l02" && text.includes("beans from lesson 1 have sprouted"))
+		return "Allow about a week after lesson 1 for the beans to sprout. If none sprout, use two small plants of the same kind."
+	const { days } = startsEarly(lesson)
+	if (!days) return null
+	if (days === "a few days") return "Check the supply list a few days ahead."
+	return `Allow ${days} for preparation. Check the guide before starting.`
 }
 
 /** Dates are suggestions. A family can bring a diary or drafts they already have. */
@@ -40,6 +55,10 @@ export function preparation(step: Step, log: readonly LogEntry[], today: string)
 				after(step.lessonId + ":1", 7) +
 				" If the diary is ready, compare the plants now. Otherwise, leave this unticked and work on lesson 2."
 			)
+	}
+	if (step.lessonId && step.session === 1) {
+		const lesson = courseLesson(step.lessonId)
+		if (lesson) return advancePrep(lesson)
 	}
 	if (!step.ready || step.track !== "english" || step.again) return null
 	const assignment = writing[step.ready]

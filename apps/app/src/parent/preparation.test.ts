@@ -37,3 +37,20 @@ test("English day 2 warns about the drafts before the scoring day", () => {
 	expect(preparation({ ...check, ready: "k3" }, [], friday)).toBeNull()
 	expect(preparation({ ...check, track: "math" }, [], friday)).toBeNull()
 })
+
+test("lesson day still reminds parents of the work that needed an early start", () => {
+	for (const [lessonId, phrase] of [
+		["k1-u06-l3", "two or three times"],
+		["k1-u07-l3", "twice"],
+		["k3-s03-l02", "about a week after lesson 1"],
+		["g3-s02-l03", "7 days"],
+		["g6-s02-l01", "two days"],
+		["g7-s03-l01", "supply list"],
+		["g7-s04-l03", "7 days"],
+	] as const) {
+		const step = { ...plants, lessonId, key: lessonId + ":1", session: 1 }
+		expect(preparation(step, [], monday)).toContain(phrase)
+		expect(preparation({ ...step, session: 2 }, [], monday)).toBeNull()
+	}
+	expect(preparation({ ...plants, lessonId: "g7-m04-l06", session: 1 }, [], monday)).toBeNull()
+})

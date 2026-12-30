@@ -156,7 +156,7 @@ export const findAhead = (lesson: CourseLesson, name = ""): string[] =>
 	needsFor(lesson, name).filter((m) => !IN_THE_BOX.test(m))
 
 const DAYS_AHEAD =
-	/\b((?:\d+|two|three|four|five|six|seven|ten)(?: (?:or|to) \w+)? days?) (?:ahead|before|earlier)\b/i
+	/\b((?:\d+|two|three|four|five|six|seven|ten|a few)(?: (?:or|to) \w+)? days?) (?:ahead|before|earlier)\b/i
 const NIGHT_BEFORE = /\b(?:night|evening|day) before\b(?! day [2-9])|\bovernight\b(?!:)/i
 
 /** Whether a part of a lesson is what the grown-up does first: "Prep", or "Before you start" in Pre-K. */
@@ -174,7 +174,10 @@ export function startsEarly(lesson: CourseLesson): {
 	readonly night: boolean
 } {
 	const prep = prepOf(lesson)?.markdown ?? ""
-	const days = DAYS_AHEAD.exec(plain(prep))?.[1] ?? null
+	const text = plain(prep)
+	const days =
+		DAYS_AHEAD.exec(text)?.[1] ??
+		(/read the story .*?in the days before/i.test(text) ? "a few days" : null)
 	return { days, night: NIGHT_BEFORE.test(prep) }
 }
 
