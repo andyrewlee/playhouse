@@ -88,6 +88,26 @@ describe("hidden review", () => {
 		expect(hiddenCredit(log.slice(0, 2), LESSONS).size).toBe(0)
 	})
 
+	test("every scored answer must be right without help to delay an earlier skill", () => {
+		const today = "2026-12-04"
+		const log = [
+			row("sh", "2026-12-01"),
+			row("sh", "2026-12-02"),
+			row("ship", today),
+			row("ship", today),
+			row("ship", today),
+		]
+		for (const last of [row("ship", today, false), row("ship", today, true, 1)]) {
+			const mixed = [...log, last]
+			expect(hiddenCredit(mixed, LESSONS).has("sh")).toBe(false)
+			expect(dueWithCredit(mixed, LESSONS, "k3", today, 4).due.map((d) => d.skill_id)).toContain(
+				"sh",
+			)
+			expect(hiddenCredit([...log, { ...last, practice: true }], LESSONS).has("sh")).toBe(true)
+		}
+		expect(hiddenCredit([...log, row("ship", today)], LESSONS).has("sh")).toBe(true)
+	})
+
 	test("credit delays a due review, but never changes its box or mastery", () => {
 		const log = [row("sh", "2026-12-01"), row("sh", "2026-12-02"), row("ship", "2026-12-04")]
 		const before = reviewState(log, "sh", "k3")

@@ -95,7 +95,7 @@ export function hiddenCredit(
 	const edges = buildsOn(lessons)
 	const out = new Map<string, HiddenCredit>()
 	for (const s of sittings(attempts)) {
-		if (!s.correct || s.hint !== 0) continue
+		if (!s.independent) continue
 		for (const e of edges.get(s.skill_id) ?? []) {
 			const had = out.get(e.id)
 			if (!had || s.day > had.day || (s.day === had.day && e.weight > had.weight))
