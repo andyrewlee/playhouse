@@ -11,8 +11,8 @@ import { ConfirmDialog, DialogBody } from "@playhouse/uicontext/Dialog"
 import { EmptyState } from "@playhouse/uicontext/EmptyState"
 import { FormField, Input, Select, Textarea } from "@playhouse/uicontext/FormControls"
 import { PageHeader } from "@playhouse/uicontext/PageHeader"
-import { TagInput } from "@playhouse/uicontext/TagInput"
-import { color, font, space, weight } from "@playhouse/uicontext/tokens.stylex"
+import { splitTags } from "@playhouse/uicontext/TagInput"
+import { color, density, font, space, weight } from "@playhouse/uicontext/tokens.stylex"
 import * as stylex from "@stylexjs/stylex"
 import { Effect, Layer, Schema } from "effect"
 import { Command, Component, UiSchema } from "effect/ui"
@@ -39,6 +39,7 @@ const Draft = Schema.Struct({
 	name: Schema.String,
 	level: Schema.Literals(LEVELS),
 	interests: Schema.Array(Schema.String),
+	pending: Schema.String,
 	notes: Schema.String,
 })
 type Draft = typeof Draft.Type
@@ -49,7 +50,9 @@ export const KidsMessage = UiSchema.TaggedEnum({
 	ClickedCancel: {},
 	ChangedName: { name: Schema.String },
 	PickedLevel: { level: Schema.Literals(LEVELS) },
-	ChangedInterests: { interests: Schema.Array(Schema.String) },
+	TypedInterest: { text: Schema.String },
+	AddedInterest: {},
+	RemovedInterest: { index: Schema.Finite },
 	ChangedNotes: { notes: Schema.String },
 	Submitted: {},
 	ClickedTeach: { kid: Schema.String },
@@ -119,14 +122,30 @@ export class DeleteAccount extends Command.Service<DeleteAccount>()("kids/Delete
 const styles = stylex.create({
 	list: {
 		display: "grid",
+		gridTemplateColumns: "minmax(0, 1fr)",
 		gap: space.lg,
 		marginBlockStart: space.xl,
 		listStyle: "none",
 		padding: 0,
 	},
-	kid: { display: "grid", gap: space.sm },
+	dayButton: {
+		whiteSpace: "normal",
+		overflowWrap: "anywhere",
+		lineHeight: 1.35,
+		height: "auto",
+		minHeight: density.control,
+		paddingBlock: space.sm,
+	},
+	kid: { display: "grid", gridTemplateColumns: "minmax(0, 1fr)", gap: space.sm, minInlineSize: 0 },
 	head: { display: "flex", flexWrap: "wrap", alignItems: "center", gap: space.md },
-	name: { margin: 0, fontSize: font.lg, fontWeight: weight.semibold, flexGrow: 1 },
+	name: {
+		margin: 0,
+		fontSize: font.lg,
+		fontWeight: weight.semibold,
+		flexGrow: 1,
+		overflowWrap: "anywhere",
+		minInlineSize: 0,
+	},
 	about: { margin: 0, color: color.muted, fontSize: font.base, overflowWrap: "anywhere" },
 	form: { display: "grid", gap: space.xl, marginBlockStart: space.xl },
 	actions: { display: "flex", gap: space.md, justifyContent: "flex-end" },
@@ -134,6 +153,16 @@ const styles = stylex.create({
 	stays: { marginBlockStart: 0, marginBlockEnd: space.xl, color: color.muted, fontSize: font.sm },
 	end: { display: "grid", justifyItems: "start", gap: space.md, marginBlockStart: space.xxl },
 })
+
+// Keep unfinished text in the draft so moving to another field never drops it.
+const withInterests = (draft: Draft, text: string): Draft => {
+	const interests = [...draft.interests]
+	for (const tag of splitTags(text)) {
+		if (!interests.some((existing) => existing.toLowerCase() === tag.toLowerCase()))
+			interests.push(tag)
+	}
+	return { ...draft, interests, pending: "" }
+}
 
 const nothingOpen = {
 	draft: null,
@@ -153,6 +182,7 @@ const newKid = (account: Extract<AccountState, { _tag: "SignedIn" }>): Draft => 
 		name: first ? name : "",
 		level: first ? current.level : "k3",
 		interests: [],
+		pending: "",
 		notes: "",
 	}
 }
@@ -196,7 +226,11 @@ export const KidsPageNoDeps = Html.component({
 					: undefined
 			if (!kid) return $.model
 			const { name, level, interests, notes } = kid
-			return { ...$.model, failed: null, draft: { kid: id, name, level, interests, notes } }
+			return {
+				...$.model,
+				failed: null,
+				draft: { kid: id, name, level, interests, pending: "", notes },
+			}
 		},
 		ClickedCancel: ($) => ({ ...$.model, draft: null, failed: null }),
 		ChangedName: ($, { name }) => {
@@ -207,9 +241,28 @@ export const KidsPageNoDeps = Html.component({
 			const draft = draftOn($.model.draft, $.reads.account)
 			return draft ? { ...$.model, draft: { ...draft, level } } : $.model
 		},
-		ChangedInterests: ($, { interests }) => {
+		TypedInterest: ($, { text }) => {
 			const draft = draftOn($.model.draft, $.reads.account)
-			return draft ? { ...$.model, draft: { ...draft, interests } } : $.model
+			if (!draft) return $.model
+			const end = text.lastIndexOf(",") + 1
+			const next = end ? withInterests(draft, text.slice(0, end)) : draft
+			return { ...$.model, failed: null, draft: { ...next, pending: text.slice(end) } }
+		},
+		AddedInterest: ($) => {
+			const draft = draftOn($.model.draft, $.reads.account)
+			return draft
+				? { ...$.model, failed: null, draft: withInterests(draft, draft.pending) }
+				: $.model
+		},
+		RemovedInterest: ($, { index }) => {
+			const draft = draftOn($.model.draft, $.reads.account)
+			return draft
+				? {
+						...$.model,
+						failed: null,
+						draft: { ...draft, interests: draft.interests.filter((_, i) => i !== index) },
+					}
+				: $.model
 		},
 		ChangedNotes: ($, { notes }) => {
 			const draft = draftOn($.model.draft, $.reads.account)
@@ -221,7 +274,18 @@ export const KidsPageNoDeps = Html.component({
 			if (draft === null || busy) return $.model
 			if (draft.name.trim() === "")
 				return { ...$.model, failed: "Give them a name or nickname first." }
-			return $.set({ ...$.model, busy: true, failed: null }).run(SaveKid.make({ draft }))
+			const { interests } = withInterests(draft, draft.pending)
+			if (interests.length > 20)
+				return { ...$.model, failed: "Keep up to 20 interests. Remove one before adding another." }
+			if (interests.some((tag) => tag.length > 60))
+				return {
+					...$.model,
+					failed:
+						"Keep each interest to 60 characters or fewer. Shorten the long entry or remove it.",
+				}
+			return $.set({ ...$.model, busy: true, failed: null }).run(
+				SaveKid.make({ draft: { ...draft, interests } }),
+			)
 		},
 		ClickedTeach: ($, { kid }) =>
 			$.model.busy
@@ -260,6 +324,8 @@ export const KidsPageNoDeps = Html.component({
 			)
 		const { kids } = account.device.family
 		const draft = draftOn(model.draft, account)
+		// Opening a sibling's form or switching children would replace the current draft.
+		const locked = model.busy || (draft !== null && kids.length > 0)
 		const adding = draft !== null && draft.kid === null
 		const removing = kids.find((k) => k.id === model.removing)
 		const label = removing ? kidLabel(removing, kids) : ""
@@ -273,12 +339,15 @@ export const KidsPageNoDeps = Html.component({
 				actions:
 					kids.length > 0 && !adding
 						? Button(h, { tone: "primary" })
+								.disabled(locked)
 								.on("click", KidsMessage.ClickedAdd())
 								.children("Add a kid")
 						: undefined,
 			}),
-			model.failed !== null && Callout(h, { tone: "danger", style: styles.note }, model.failed),
-			adding && Form(h, draft, model.busy, kids.length > 0),
+			draft === null &&
+				model.failed !== null &&
+				Callout(h, { tone: "danger", style: styles.note }, model.failed),
+			adding && Form(h, draft, model.busy, kids.length > 0, model.failed),
 			kids.length === 0
 				? null
 				: sx(h.ul, undefined, styles.list).children(
@@ -287,8 +356,8 @@ export const KidsPageNoDeps = Html.component({
 								.key(kid.id)
 								.children(
 									model.draft?.kid === kid.id
-										? Form(h, model.draft, model.busy, true)
-										: KidCard(h, kid, account.device.kid === kid.id, kidLabel(kid, kids)),
+										? Form(h, model.draft, model.busy, true, model.failed, kidLabel(kid, kids))
+										: KidCard(h, kid, account.device.kid === kid.id, kidLabel(kid, kids), locked),
 								),
 						),
 					),
@@ -297,7 +366,7 @@ export const KidsPageNoDeps = Html.component({
 				title: `Remove ${label}?`,
 				description:
 					"Their progress, their school records and every change made for them go too, on all your devices. Print their school records first if you may need them. This can't be undone.",
-				confirmLabel: `Remove ${label}`,
+				confirmLabel: "Remove child",
 				onCancel: KidsMessage.CancelledRemove(),
 				onConfirm: KidsMessage.ConfirmedRemove(),
 			}),
@@ -310,7 +379,7 @@ export const KidsPageNoDeps = Html.component({
 						".",
 					),
 					Button(h, { size: "sm", emphasis: "ghost" })
-						.disabled(model.busy)
+						.disabled(locked)
 						.on("click", KidsMessage.ClickedDelete())
 						.children("Delete my account"),
 				),
@@ -348,17 +417,19 @@ export const KidsPageNoDeps = Html.component({
 	},
 })
 
-function KidCard(h: H, kid: Kid, inUse: boolean, label: string) {
+function KidCard(h: H, kid: Kid, inUse: boolean, label: string, locked: boolean) {
 	return sx(h.article, undefined, ps.card, styles.kid).children(
 		sx(h.div, undefined, styles.head).children(
 			sx(h.h2, undefined, styles.name).children(label),
 			inUse && Badge(h, { tone: "accent" }).children("In use"),
 			Button(h, { size: "sm" })
 				.attr("aria-label", `Edit ${label}`)
+				.disabled(locked)
 				.on("click", KidsMessage.ClickedEdit({ kid: kid.id }))
 				.children("Edit"),
 			Button(h, { size: "sm", emphasis: "ghost" })
 				.attr("aria-label", `Remove ${label}`)
+				.disabled(locked)
 				.on("click", KidsMessage.ClickedRemove({ kid: kid.id }))
 				.children("Remove"),
 		),
@@ -371,19 +442,32 @@ function KidCard(h: H, kid: Kid, inUse: boolean, label: string) {
 		kid.notes !== "" && sx(h.p, undefined, styles.about).children(kid.notes),
 		sx(h.p, undefined, styles.about).children(
 			inUse
-				? ButtonLink(h, "#/today", { tone: "primary" }).children(`Go to ${label}'s day`)
-				: Button(h)
+				? locked
+					? null
+					: ButtonLink(h, "#/today", { tone: "primary", style: styles.dayButton }).children(
+							`Go to ${label}'s day`,
+						)
+				: Button(h, { style: styles.dayButton })
+						.disabled(locked)
 						.on("click", KidsMessage.ClickedTeach({ kid: kid.id }))
 						.children(`Teach ${label} now`),
 		),
 	)
 }
 
-function Form(h: H, draft: Draft, busy: boolean, canCancel: boolean) {
+function Form(
+	h: H,
+	draft: Draft,
+	busy: boolean,
+	canCancel: boolean,
+	failed: string | null,
+	label?: string,
+) {
 	return sx(h.form, undefined, ps.card, styles.form)
-		.attr("aria-label", draft.kid === null ? "Add a kid" : `Edit ${draft.name}`)
+		.attr("aria-label", draft.kid === null ? "Add a kid" : `Edit ${label}`)
 		.on("submit", KidsMessage.Submitted())
 		.children(
+			label && sx(h.h2, undefined, styles.name).children(`Edit ${label}`),
 			FormField(
 				h,
 				{
@@ -395,23 +479,55 @@ function Form(h: H, draft: Draft, busy: boolean, canCancel: boolean) {
 				(attrs) =>
 					Input(h)
 						.attrs({ ...attrs, maxlength: "40", autocomplete: "off" })
+						.disabled(busy)
 						.value(draft.name)
 						.on("input", ({ value }) => KidsMessage.ChangedName({ name: value })),
 			),
-			// before the level, so its list of ideas never lies over the button
-			TagInput(h, {
-				props: {
-					label: "What they like (press Enter or comma after each)",
-					tags: draft.interests,
-					suggestions: ["dinosaurs", "trains", "horses", "space", "soccer", "baking", "bugs"],
+			FormField(
+				h,
+				{
+					id: "kid-interest",
+					label: "What they like",
+					description:
+						"Use Enter or a comma between interests. Save includes the last one. Up to 20 interests, 60 characters each.",
 				},
-				onEmit: {
-					RequestedChange: ({ tags }) => KidsMessage.ChangedInterests({ interests: tags }),
-				},
-			}),
+				(attrs) =>
+					Input(h)
+						.attrs({ ...attrs, list: "interest-ideas", autocomplete: "off" })
+						.disabled(busy)
+						.value(draft.pending)
+						.on("input", ({ value }) => KidsMessage.TypedInterest({ text: value }))
+						.on(
+							"keydown",
+							({ key, composing }) =>
+								key === "Enter" && !composing ? KidsMessage.AddedInterest() : undefined,
+							{ preventDefault: true },
+						),
+			),
+			h.datalist
+				.id("interest-ideas")
+				.children(
+					["dinosaurs", "trains", "horses", "space", "soccer", "baking", "bugs"].map((t) =>
+						h.option.key(t).attr("value", t),
+					),
+				),
+			draft.interests.length > 0 &&
+				sx(h.div, undefined, styles.head)
+					.attrs({ role: "group", "aria-label": "Interests" })
+					.children(
+						draft.interests.map((tag, index) =>
+							Button(h, { size: "sm", style: styles.dayButton })
+								.key(String(index))
+								.disabled(busy)
+								.attr("aria-label", `Remove interest ${tag}`)
+								.on("click", KidsMessage.RemovedInterest({ index }))
+								.children(`${tag} ×`),
+						),
+					),
 			FormField(h, { id: "kid-level", label: "Level" }, (attrs) =>
 				Select(h)
 					.attrs(attrs)
+					.disabled(busy)
 					.value(draft.level)
 					.on("change", ({ value }) =>
 						isLevel(value) ? KidsMessage.PickedLevel({ level: value }) : undefined,
@@ -433,11 +549,18 @@ function Form(h: H, draft: Draft, busy: boolean, canCancel: boolean) {
 					(attrs) =>
 						Textarea(h)
 							.attrs({ ...attrs, rows: "3", maxlength: "2000" })
+							.disabled(busy)
 							.value(draft.notes)
 							.on("input", ({ value }) => KidsMessage.ChangedNotes({ notes: value })),
 				),
+			failed !== null && Callout(h, { tone: "danger", style: styles.note }, failed),
+			canCancel &&
+				sx(h.p, undefined, styles.about).children(
+					"Save or cancel before working on another child.",
+				),
 			sx(h.div, undefined, styles.actions).children(
-				canCancel && Button(h, {}).on("click", KidsMessage.ClickedCancel()).children("Cancel"),
+				canCancel &&
+					Button(h, {}).disabled(busy).on("click", KidsMessage.ClickedCancel()).children("Cancel"),
 				Button(h, { tone: "primary", type: "submit" })
 					.disabled(busy)
 					.children(ButtonLabel(h, busy, draft.kid === null ? "Add kid" : "Save", "Saving…")),

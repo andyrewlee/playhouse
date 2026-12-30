@@ -176,6 +176,51 @@ describe("signed in", () => {
 		expect(document.body.textContent).toContain("Remove Mia · Pre-K 4 · 2 of 2?")
 		expect(asked.some((a) => a.line.startsWith("DELETE"))).toBe(false)
 	})
+	test("a sibling cannot replace a draft, including after a failed save", async () => {
+		signIn([KID, { ...KID, id: "kid2", name: "Kai" }])
+		await open("kids")
+		await press("Edit Kai", main())
+		const input = main().querySelector<HTMLInputElement>("#kid-name")!
+		await act(async () => {
+			input.value = "Robin"
+			input.dispatchEvent(new Event("input", { bubbles: true }))
+		})
+		for (const label of ["Add a kid", "Edit Mia", "Remove Mia", "Delete my account"]) {
+			const action = [...main().querySelectorAll("button")].find(
+				(b) => (b.getAttribute("aria-label") ?? b.textContent.trim()) === label,
+			)
+			expect(action?.disabled).toBe(true)
+		}
+		await press("Save", main())
+		expect(input.isConnected).toBe(true)
+		expect(input.value).toBe("Robin")
+		expect(input.form?.textContent).toContain("Check your connection")
+		expect(input.disabled).toBe(false)
+		await press("Cancel", main())
+		await press("Add a kid", main())
+		expect(main().querySelector<HTMLInputElement>("#kid-name")?.value).toBe("")
+	})
+	test("save includes the final interest, checks its length and ignores a duplicate", async () => {
+		signIn([KID])
+		await open("kids")
+		await press("Edit Mia", main())
+		const input = main().querySelector<HTMLInputElement>("#kid-interest")!
+		const enter = async (value: string) => {
+			await act(async () => {
+				input.value = value
+				input.dispatchEvent(new Event("input", { bubbles: true }))
+			})
+			await press("Save", main())
+		}
+		const edits = () => asked.filter((a) => a.line === "PATCH /api/kids/kid1")
+		await enter("x".repeat(61))
+		expect(edits()).toHaveLength(0)
+		expect(main().textContent).toContain("60 characters or fewer")
+		await enter("  sea turtles  ")
+		expect(JSON.parse(edits()[0]!.body).interests).toEqual(["dinosaurs", "sea turtles"])
+		await enter("DINOSAURS")
+		expect(JSON.parse(edits()[1]!.body).interests).toEqual(["dinosaurs"])
+	})
 	test("removing a kid asks first", async () => {
 		signIn([KID])
 		await open("kids")
