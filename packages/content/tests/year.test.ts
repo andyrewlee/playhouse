@@ -204,7 +204,7 @@ describe("the year-end check", () => {
 		).toContain("Ready for Kindergarten?")
 		expect(
 			entryName({ day: MONDAY, key: "g3-ready-english:2", minutes: 40 }, new Map(), new Map()),
-		).toBe("Ready for Grade 4? The year-end check: English")
+		).toBe("Ready for Grade 4? The year-end check: English · day 2 of 4")
 	})
 
 	test("a check longer than a day's lesson takes the sittings its page gives it", () => {

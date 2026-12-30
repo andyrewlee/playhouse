@@ -16,6 +16,7 @@ import {
 	SUBJECT_NAMES,
 	subjectOf,
 	YEAR_DAYS,
+	yearEndSitting,
 	type LogEntry,
 	type SubjectId,
 } from "@playhouse/curriculum"
@@ -219,8 +220,8 @@ export const RecordsPageNoDeps = Html.component({
 				units.set(lesson.unitId, (units.get(lesson.unitId) ?? new Set()).add(lesson.id))
 				continue
 			}
-			const ready = /^([a-z]\d)-ready(?:-(?:math|english|world))?$/.exec(id)
-			if (ready) checkedLevels.add(ready[1]!)
+			const ready = yearEndSitting(e.key)
+			if (ready) checkedLevels.add(ready.level)
 			const unit = part?.startsWith("check") && courseUnit(id)
 			if (unit) {
 				checkedLevels.add(unit.level)

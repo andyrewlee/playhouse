@@ -1,5 +1,11 @@
 import { describe, expect, test } from "bun:test"
-import { type CheckItem, type CourseLevel, type LevelId } from "@playhouse/curriculum"
+import {
+	subjectOf,
+	entryName,
+	type CheckItem,
+	type CourseLevel,
+	type LevelId,
+} from "@playhouse/curriculum"
 import { checkDays, itemNumber, scheduledDay } from "./checkDays"
 
 const item = (id: string) => ({ id }) as CheckItem
@@ -61,6 +67,18 @@ describe("the days of a year-end check", () => {
 				),
 			)
 			expect(scheduled).toEqual([...guideDays])
+			for (const track of ["math", "english", "world"]) {
+				for (let i = 1; i <= 4; i++) {
+					const day = scheduledDay(guideDays, `${track}/${i}`)
+					if (!day) continue
+					const entry = { key: `${level}-ready-${track}:${i}`, day: "2026-09-08", minutes: 40 }
+					const subject = day.name.split(" ")[0]!.toLowerCase()
+					expect(subject).toBe(subjectOf(entry, () => undefined))
+					const title = entryName(entry, new Map(), new Map()).toLowerCase()
+					expect(title).toContain(": " + subject)
+					if (track !== "world") expect(title).toContain("day " + i)
+				}
+			}
 			expect(scheduledDay(guideDays, "world/3")).toBeUndefined()
 		},
 	)

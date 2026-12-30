@@ -1387,9 +1387,8 @@ export function subjectOf(
 	if (entry.key === "practice:english" || entry.key === "practice:lessons") return "english"
 	const habit = HABIT_SUBJECT[habitKind(entry.key)]
 	if (habit) return habit
-	// the days of a year-end check; those for science and history have both in them
-	const ready = /^\w+-ready-(math|english):/.exec(entry.key)?.[1]
-	if (ready) return ready as "math" | "english"
+	const ready = yearEndSitting(entry.key)
+	if (ready) return ready.subject
 	const strand = strandOf(entry.key.split(":")[0]!)
 	if (strand === "math" || strand === "science" || strand === "history") return strand
 	if (strand === "literacy") return "english"
@@ -1448,16 +1447,32 @@ export function schoolYearOf(
 	return { from, to, name: month === 1 ? String(start) : start + " to " + (start + 1) }
 }
 
-const READY_PARTS: Readonly<Record<string, string>> = {
-	math: ": math",
-	english: ": English",
-	world: ": science and history",
-}
-
-/** "Ready for Grade 4? The year-end check" */
-const readyName = (level: string, subject?: string): string => {
-	const next = LEVEL_IDS[(LEVEL_IDS as readonly string[]).indexOf(level) + 1]
-	return `Ready for ${next ? LEVEL_NAMES[next] : "high school"}? The year-end check${READY_PARTS[subject ?? ""] ?? ""}`
+/** The guides give science and history one day each on the shared world track.
+ * The preschool check covers several subjects in one sitting. */
+export function yearEndSitting(
+	key: string,
+): { level: LevelId; subject: SubjectId; title: string } | undefined {
+	const match = /^([a-z]\d)-ready(?:-(math|english|world):([1-4])|:check)$/.exec(key)
+	if (!match) return undefined
+	const level = match[1] as LevelId
+	const index = LEVEL_IDS.indexOf(level)
+	if (index < 0) return undefined
+	const next = LEVEL_IDS[index + 1]
+	const title = `Ready for ${next ? LEVEL_NAMES[next] : "high school"}? The year-end check`
+	const track = match[2] as ReadyTrack | undefined
+	if (!track) return { level, subject: "other", title }
+	const day = Number(match[3])
+	const days = READY_DAYS[level === "k3" ? "k3" : "grades"][track]
+	if (day > days) return undefined
+	if (track === "world") {
+		const subject = day === 1 ? "science" : "history"
+		return { level, subject, title: `${title}: ${subject}` }
+	}
+	return {
+		level,
+		subject: track,
+		title: `${title}: ${track === "math" ? "math" : "English"} · day ${day} of ${days}`,
+	}
 }
 
 /** What a step is called: "Unit fractions: one equal part · day 1 of 2" or "Unit check: Fractions". */
@@ -1467,7 +1482,7 @@ export function stepName(
 	unit: CourseUnit | undefined,
 ): string {
 	const day = step.sessions > 1 ? ` · day ${step.session} of ${step.sessions}` : ""
-	if (step.ready) return `${readyName(step.ready, step.track)}${day}`
+	if (step.ready) return yearEndSitting(step.key)?.title ?? "Year-end check"
 	if (!step.lessonId) return `Unit check: ${unit?.title ?? step.unitId}${day}`
 	const title = lesson?.title ?? step.lessonId
 	return `${title}${day}`
@@ -1500,8 +1515,8 @@ export function entryName(
 	const habit = HABIT_NAMES[habitKind(e.key)]
 	if (habit) return habit
 	const [id = "", part = ""] = e.key.split(":")
-	const ready = /^(\w+)-ready(?:-(\w+))?$/.exec(id)
-	if (ready) return readyName(ready[1]!, ready[2])
+	const ready = yearEndSitting(e.key)
+	if (ready) return ready.title
 	if (part.startsWith("check")) return `Unit check: ${units.get(id)?.title ?? id}`
 	const lesson = lessons.get(id)
 	const title = lesson?.title ?? id
