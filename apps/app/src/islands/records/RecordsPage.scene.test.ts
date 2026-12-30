@@ -250,3 +250,25 @@ test("mixed preschool check time counts once and the report explains where it we
 			expect(text).toContain("Prekindergarten Learning Standards")
 		}),
 	))
+
+test("the printed activity list includes the whole year even when the screen table scrolls", () =>
+	run(
+		Effect.gen(function* () {
+			const s = yield* HtmlScene.make(RecordsPageNoDeps, { today: "2026-09-08" })
+			const log = Array.from({ length: 240 }, (_, i) => ({
+				day: i < 120 ? "2026-09-07" : "2026-09-08",
+				key: "other:" + i,
+				title: "Activity " + i,
+				minutes: 2,
+				subject: "science" as const,
+			}))
+			s.shared(Settings, DEFAULT_SETTINGS)
+				.shared(Attempts, [])
+				.shared(ProgressNotes, emptyProgress())
+				.shared(Log, log)
+			const text = Locator.textOf(s.root)
+			expect(text.match(/Activity \d+ · Science · 2 min/g)).toHaveLength(log.length)
+			expect(text).toContain("Activity 0 · Science · 2 min")
+			expect(text).toContain("Activity 239 · Science · 2 min")
+		}),
+	))

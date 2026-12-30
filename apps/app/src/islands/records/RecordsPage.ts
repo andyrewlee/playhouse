@@ -101,7 +101,25 @@ const PRINT = "@media print"
 const styles = stylex.create({
 	noPrint: { display: { default: null, [PRINT]: "none" } },
 	onlyPrint: { display: { default: "none", [PRINT]: "block" }, marginBlock: 8 },
-	/** The day-by-day list is long, and a school rarely wants it: it starts on its own page. */
+	printDays: {
+		display: { default: "none", [PRINT]: "table" },
+		width: "100%",
+		borderCollapse: "collapse",
+		fontSize: "10pt",
+		lineHeight: 1.3,
+	},
+	printDay: { breakInside: "avoid" },
+	printCell: {
+		textAlign: "start",
+		verticalAlign: "top",
+		paddingBlock: 5,
+		paddingInline: 4,
+		borderBottomWidth: 1,
+		borderBottomStyle: "solid",
+		borderBottomColor: "#ccc",
+	},
+	printList: { whiteSpace: "pre-line", overflowWrap: "anywhere" },
+	printDate: { whiteSpace: "nowrap" },
 	newPage: { breakBefore: { default: null, [PRINT]: "page" } },
 	year: { maxWidth: 220, marginBlock: 12 },
 	numbers: { display: "flex", flexWrap: "wrap", columnGap: 40, rowGap: 12, marginBlock: 16 },
@@ -272,6 +290,20 @@ export const RecordsPageNoDeps = Html.component({
 				day: "numeric",
 				year: "numeric",
 			})
+		// The screen table mounts only visible rows above 200 entries. Printing
+		// that viewport would silently drop most of a school year. Group the
+		// complete log by date so a day's activities stay together on paper.
+		const daily = new Map<string, { minutes: number; lines: string[] }>()
+		if (mine.length > 200) {
+			for (const entry of [...mine].reverse()) {
+				const day = daily.get(entry.day) ?? { minutes: 0, lines: [] }
+				day.minutes += entry.minutes
+				day.lines.push(
+					`${entryName(entry, name)} · ${SUBJECT_NAMES[subjectOf(entry, strandOfId)]} · ${entry.minutes} min`,
+				)
+				daily.set(entry.day, day)
+			}
+		}
 		return sx(h.div, undefined, ps.page).children(
 			PageHeader(h, {
 				title: "School records",
@@ -499,34 +531,66 @@ export const RecordsPageNoDeps = Html.component({
 								.children("Put it back"),
 						]),
 					),
-			Table(h, {
-				label: "Day by day",
-				empty: "Nothing yet.",
-				density: "compact",
-				rows: [...mine].reverse(),
-				rowKey: (e) => `${e.day} ${e.key}`,
-				columns: [
-					{ key: "day", heading: "Day", nowrap: true, cell: (e) => when(e.day) },
-					{ key: "what", heading: "What", rowHeader: true, cell: (e) => entryName(e, name) },
-					{
-						key: "subject",
-						heading: "Subject",
-						optional: true,
-						cell: (e) => SUBJECT_NAMES[subjectOf(e, strandOfId)],
-					},
-					{ key: "minutes", heading: "Minutes", numeric: true, cell: (e) => String(e.minutes) },
-					{
-						key: "remove",
-						heading: "",
-						style: styles.noPrint,
-						cell: (e) =>
-							Button(h, { tone: "neutral", emphasis: "ghost", size: "sm" })
-								.attr("aria-label", `Remove ${entryName(e, name)}, ${when(e.day)}`)
-								.on("click", RecordsPageMessage.ClickedRemove({ day: e.day, key: e.key }))
-								.children("Remove"),
-					},
-				],
-			}),
+			daily.size > 0 &&
+				sx(h.table, undefined, styles.printDays)
+					.attr("aria-label", "Day by day")
+					.children(
+						h.thead.children(
+							h.tr.children(
+								["Day", "Activities", "Total minutes"].map((label) =>
+									sx(h.th, undefined, styles.printCell)
+										.key(label)
+										.attr("scope", "col")
+										.children(label),
+								),
+							),
+						),
+						h.tbody.children(
+							[...daily].map(([date, day]) =>
+								sx(h.tr, undefined, styles.printDay)
+									.key(date)
+									.children(
+										sx(h.th, undefined, styles.printCell, styles.printDate)
+											.attr("scope", "row")
+											.children(when(date)),
+										sx(h.td, undefined, styles.printCell, styles.printList).children(
+											day.lines.join("\n"),
+										),
+										sx(h.td, undefined, styles.printCell).children(String(day.minutes)),
+									),
+							),
+						),
+					),
+			sx(h.div, undefined, daily.size > 0 && styles.noPrint).children(
+				Table(h, {
+					label: "Day by day",
+					empty: "Nothing yet.",
+					density: "compact",
+					rows: [...mine].reverse(),
+					rowKey: (e) => `${e.day} ${e.key}`,
+					columns: [
+						{ key: "day", heading: "Day", nowrap: true, cell: (e) => when(e.day) },
+						{ key: "what", heading: "What", rowHeader: true, cell: (e) => entryName(e, name) },
+						{
+							key: "subject",
+							heading: "Subject",
+							optional: true,
+							cell: (e) => SUBJECT_NAMES[subjectOf(e, strandOfId)],
+						},
+						{ key: "minutes", heading: "Minutes", numeric: true, cell: (e) => String(e.minutes) },
+						{
+							key: "remove",
+							heading: "",
+							style: styles.noPrint,
+							cell: (e) =>
+								Button(h, { tone: "neutral", emphasis: "ghost", size: "sm" })
+									.attr("aria-label", `Remove ${entryName(e, name)}, ${when(e.day)}`)
+									.on("click", RecordsPageMessage.ClickedRemove({ day: e.day, key: e.key }))
+									.children("Remove"),
+						},
+					],
+				}),
+			),
 		)
 	},
 })
