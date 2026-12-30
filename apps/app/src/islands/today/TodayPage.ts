@@ -17,6 +17,7 @@
  * event the app shell turns into a navigation, shell/App.ts).
  */
 import * as stylex from "@stylexjs/stylex"
+import { checkDays, scheduledDay } from "../../parent/checkDays"
 import { advancePrep, preparation } from "../../parent/preparation"
 import { mathNow } from "../../parent/mathpast"
 import {
@@ -1018,6 +1019,16 @@ const READY_ASKS: Readonly<Record<string, string>> = {
 	world: "science and history",
 }
 
+function readinessInstructions(step: Step): string {
+	const level = step.ready && courseLevel(step.ready)
+	const day =
+		level && scheduledDay(checkDays(level.guide, level.readiness), `${step.track}/${step.session}`)
+	if (day?.independent)
+		return `${day.name} is independent work. Give your child the student pages and no hints. Keep the answer guide with you and score the work afterward.`
+	const subject = READY_ASKS[step.track] ?? "reading, writing and language"
+	return `See what stuck from the whole year. Ask only the ${subject} questions for this day, with one small hint at most. Your answers are kept as you go.`
+}
+
 /** Whether there is a Review game now, and if not, why. */
 type ReviewNow = "ready" | "done" | "not due" | "off screen" | "none yet"
 const NO_REVIEW: Readonly<Record<Exclude<ReviewNow, "ready">, string>> = {
@@ -1064,7 +1075,7 @@ function NowPart(h: H, b: Block, name: string, review: ReviewNow, playedIds: Rea
 				.key("text")
 				.children(
 					step.ready && step.sessions > 1
-						? `See what stuck from the whole year. Ask only the ${READY_ASKS[step.track] ?? "reading, writing and language"} questions, split over ${step.sessions} days, with one small hint at most. The page shows them a day at a time. Your answers are kept as you go.`
+						? readinessInstructions(step)
 						: step.sessions > 1
 							? `See what stuck: sitting ${step.session} of ${step.sessions}. "How to run it" says which questions to ask in each sitting, and what you can count from work already done. One small hint at most. What your child misses tells you what to go back to.`
 							: "See what stuck. Ask the questions as they are written, with one small hint at most. What your child misses tells you what to go back to.",

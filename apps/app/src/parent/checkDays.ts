@@ -8,6 +8,7 @@ export interface CheckDay {
 	readonly name: string
 	/** What it is about, in the guide's words. */
 	readonly about: string
+	readonly independent: boolean
 	readonly pacing: string
 	readonly materials: readonly string[]
 	readonly items: readonly CheckItem[]
@@ -62,6 +63,7 @@ export function checkDays(
 	const days = guide.flatMap(({ markdown }) =>
 		[...markdown.matchAll(LINE)].map(([, name = "", ranges = "", about = "", pacing = ""]) => ({
 			pacing: pacing.trim(),
+			independent: /\balone\b/.test(about),
 			materials: supplies(markdown, name),
 			// Science and history have one day each, so "day 1" would promise another.
 			name: name.replace(/^(Science|History) day 1$/, "$1 day"),

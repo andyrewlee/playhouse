@@ -241,7 +241,7 @@ export const CheckPage = Html.component({
 				h.h1.children(title),
 				sx(h.p, undefined, ps.muted).children(
 					days.length > 0
-						? `Do one day at a time. When you work together, ask each question as written and give at most one small hint. ${days.some((d) => /\balone\b/.test(d.about)) ? "For independent work, give no hints and use the guide’s scoring rules afterward. " : ""}Leave unfinished items unmarked unless the guide says otherwise. You can change a mark any time. Only your family and the agents you connect can see it.`
+						? `Do one day at a time. When you work together, ask each question as written and give at most one small hint. ${days.some((d) => d.independent) ? "For independent work, give no hints and use the guide’s scoring rules afterward. " : ""}Leave unfinished items unmarked unless the guide says otherwise. You can change a mark any time. Only your family and the agents you connect can see it.`
 						: ofUnit && !["k1", "k2"].includes(level.id)
 							? "Ask each question as it is written and give one small hint at most, so you find out what stuck. Tap what you saw. You can change it any time. Only your family and the agents you connect can see it."
 							: "Do these in play, a few at a time, never as a test. Tap what you saw today. You can change it any time. Only your family and the agents you connect can see it.",
@@ -258,7 +258,7 @@ export const CheckPage = Html.component({
 			days.length > 0
 				? sx(h.div, undefined, styles.list).children(
 						days.map((day) => {
-							const independent = /\balone\b/.test(day.about)
+							const { independent } = day
 							const marks = day.items.map((item) => progress.checks[checkKey(place, item.id)])
 							return sx(h.details, undefined, ps.card)
 								.key(day.name)

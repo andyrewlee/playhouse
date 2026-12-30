@@ -40,6 +40,9 @@ describe("the days of a year-end check", () => {
 			const days = id === "k3" ? 6 : 9
 			const guideDays = checkDays(guide, readiness)
 			expect(guideDays).toHaveLength(days)
+			expect(guideDays.filter((day) => day.independent).map((day) => day.name)).toEqual(
+				/^g[3-8]$/.test(id) ? ["Math day 3", "English day 4"] : [],
+			)
 			if (id === "g2") expect(guideDays[1]?.pacing).toContain("Stop after item 18")
 			if (id !== "k3") expect(guideDays.every((d) => d.materials.length > 0)).toBe(true)
 			if (/^g[3-8]$/.test(id)) {
