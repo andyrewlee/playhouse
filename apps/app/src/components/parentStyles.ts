@@ -24,7 +24,7 @@ export const ps = stylex.create({
 		marginInline: "auto",
 		paddingTop: { default: 16, "@media (min-width: 720px)": 28 },
 		paddingInline: { default: 16, "@media (min-width: 720px)": 32 },
-		paddingBottom: 72,
+		paddingBottom: { default: 72, "@media print": 0 },
 		overflowWrap: "anywhere",
 	},
 	/** A bordered panel (was .card). */

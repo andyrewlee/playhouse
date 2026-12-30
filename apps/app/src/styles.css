@@ -2308,6 +2308,11 @@
 		border-radius: 0 !important;
 		box-shadow: none !important;
 	}
+	/* The screen's scroll fade makes Chromium embed table text twice in PDFs. */
+	main div:has(> table) {
+		mask-image: none !important;
+		animation: none !important;
+	}
 	/* School records: the Remove column isn't printed, so its empty heading isn't either */
 	main thead th:empty:last-child {
 		display: none;
