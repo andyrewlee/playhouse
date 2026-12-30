@@ -137,8 +137,24 @@ function soundClash(a: string, b: string): boolean {
 	return a === b || SAME_SOUND.some((g) => g.includes(a) && g.includes(b))
 }
 
+// A three-year-old hears the word, so tea and key are both valid answers for bee.
+// Keep every member of the cue's sound family out of the wrong choices.
+const RHYME_FAMILIES = [
+	["cat", "hat", "bat", "rat"],
+	["dog", "frog", "log"],
+	["tree", "bee", "key", "tea"],
+	["cake", "snake", "lake", "rake"],
+	["box", "fox", "ox"],
+	["star", "car", "jar"],
+	["moon", "balloon", "spoon"],
+]
 function rhymes(a: PictureName, b: PictureName): boolean {
-	return WORDS[a].word.slice(-2) === WORDS[b].word.slice(-2)
+	const first = WORDS[a].word
+	const other = WORDS[b].word
+	return (
+		first.slice(-2) === other.slice(-2) ||
+		RHYME_FAMILIES.some((family) => family.includes(first) && family.includes(other))
+	)
 }
 
 // ------------------------------------------------------------------ generators
@@ -238,7 +254,7 @@ export function generateRounds(spec: GameSpec, opts: GenOptions): Round[] {
 					prompt: `How many ${plural(word)}? Tap each one to count.`,
 					stimulus: { t: "group", pic, n: count },
 					countable: true,
-					choices: numberChoices(rng, count, k, 0, Math.max(max + 1, k + 1)),
+					choices: numberChoices(rng, count, k, max === 1 ? 0 : 1, max),
 					answer: `n${count}`,
 					echo: `${count} ${plural(word, count)}!`,
 				}
@@ -254,7 +270,7 @@ export function generateRounds(spec: GameSpec, opts: GenOptions): Round[] {
 			).map((count) => ({
 				prompt: "How many dots? Look quickly, no counting!",
 				stimulus: { t: "dots", n: count },
-				choices: numberChoices(rng, count, k, 1, Math.max(max + 1, k + 1)),
+				choices: numberChoices(rng, count, k, max === 1 ? 0 : 1, max),
 				answer: `n${count}`,
 				echo: `${count}!`,
 			}))
@@ -280,7 +296,7 @@ export function generateRounds(spec: GameSpec, opts: GenOptions): Round[] {
 							j === hole ? { t: "blank" } : { t: "text", text: String(x), size: "big" },
 						),
 					},
-					choices: numberChoices(rng, answer, k, 0, max + 1),
+					choices: numberChoices(rng, answer, k, 1, max),
 					answer: `n${answer}`,
 					echo: seq.join(", "),
 				})

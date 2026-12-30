@@ -70,12 +70,12 @@ export const ChildModePage = Html.component({
 			KidTop(h, h.reads.settings.name.trim(), ChildModePageMessage.HeldGrownUps()),
 			KidTiles(
 				h,
-				w.games.map(({ spec }, i) => ({
-					key: `${level}/${unit}/${week}/${i}`,
+				w.games.map(({ spec, index }, i) => ({
+					key: `${level}/${unit}/${week}/${index}`,
 					label: lessonTitle(spec),
 					icon: kindMeta(spec.kind).icon,
 					color: TILE_COLORS[i % TILE_COLORS.length]!,
-					onPress: ChildModePageMessage.ClickedGame({ index: i }),
+					onPress: ChildModePageMessage.ClickedGame({ index }),
 				})),
 			),
 		)

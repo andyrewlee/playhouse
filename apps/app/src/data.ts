@@ -51,7 +51,7 @@ export function findGame(
 	week: number,
 	index: number,
 ): PracticeGame | undefined {
-	return findWeek(level, unit, week)?.games[index]
+	return findWeek(level, unit, week)?.games.find((game) => game.index === index)
 }
 
 export function findLesson(

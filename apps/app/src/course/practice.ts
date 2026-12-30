@@ -51,7 +51,7 @@ export interface PracticeWeek {
 	focus: string
 	/** The course lessons of this week, in teaching order. */
 	lessonIds: string[]
-	games: PracticeGame[]
+	games: (PracticeGame & { index: number })[]
 	/** Letters the week's lessons work on, for the grown-up. */
 	letters: string[]
 	standards: string[]
@@ -403,19 +403,23 @@ export function gamesForLesson(lesson: CourseLesson): { spec: GameSpec; standard
 	if (sightWords.length) push({ kind: "sight-word", words: sightWords }, has(lesson, "RF.K.3.c"))
 
 	// Counting and numbers.
-	const countMax = clamp(maxNumber || COUNT_MAX[level], 3, 20)
+	const countMax = clamp(maxNumber || COUNT_MAX[level], 1, 20)
 	const countPic = f.pictures.find((p) => WORDS[p].syllables >= 1)
 	push(
 		{ kind: "count", max: countMax, ...(countPic ? { picture: countPic } : {}) },
 		has(lesson, "K.CC.B.4", "K.CC.B.5"),
 	)
 	if (f.flashMax)
-		push({ kind: "subitize", max: clamp(f.flashMax, 3, 10) }, has(lesson, "K.CC.B.4", "K.CC.B.5"))
+		push({ kind: "subitize", max: clamp(f.flashMax, 1, 10) }, has(lesson, "K.CC.B.4", "K.CC.B.5"))
+	// A wrong choice can be 40 in a lesson that only counts to 20. Use the
+	// actual number lines for the range and step of a counting sequence.
+	const lines = (lesson.interactive?.screens ?? []).filter((s) => s.type === "number-line")
+	const ones = Math.max(0, ...lines.filter((s) => (s.step ?? 1) === 1).map((s) => s.to))
 	push(
-		{ kind: "number-order", max: clamp(maxNumber || COUNT_MAX[level], 5, 100) },
-		has(lesson, "K.CC.A.2", "K.CC.B.4.c"),
+		{ kind: "number-order", max: clamp(ones || maxNumber || COUNT_MAX[level], 3, 100) },
+		has(lesson, "K.CC.A.2", "K.CC.B.4.c", ...(ones >= 3 ? ["K.CC.A.1"] : [])),
 	)
-	if (maxNumber >= 30 || /\btens?\b/.test(f.text))
+	if (lines.some((s) => s.step === 10) || /\bby (?:tens|10s)\b/.test(f.text))
 		push({ kind: "count-by-tens" }, has(lesson, "K.CC.A.1"))
 	push(
 		{ kind: "compare", max: clamp(maxNumber || COUNT_MAX[level], 3, 10) },
@@ -584,6 +588,29 @@ function focusOf(lessons: CourseLesson[]): string {
 		: `${titles.slice(0, 3).join("; ")} and ${titles.length - 3} more`
 }
 
+// Bookmarks, play counts and progress notes use the published index. When
+// a week changes, reserve its old slots, even for games no longer offered.
+const publishedGames: Record<string, readonly GameKind[]> = {
+	"k1-u07/4": ["count", "count-by-tens"],
+	"k2-u01/2": ["count", "subitize", "count-by-tens"],
+	"k2-u06/2": ["count", "subitize", "count-by-tens", "add"],
+	"k3-m01/1": ["count", "count-by-tens"],
+	"k3-m08/1": ["count-by-tens"],
+	"k3-m08/2": ["count-by-tens"],
+	"k3-m10/3": ["count-by-tens", "add", "subtract"],
+}
+
+function weekGames(key: string, lessons: CourseLesson[]): PracticeWeek["games"] {
+	const slots = publishedGames[key] ?? []
+	let next = slots.length
+	return gamesForLessons(lessons)
+		.map((game) => {
+			const slot = slots.indexOf(game.spec.kind)
+			return { ...game, index: slot < 0 ? next++ : slot }
+		})
+		.sort((a, b) => a.index - b.index)
+}
+
 export function practiceUnit(unit: CourseUnit): PracticeUnit {
 	const weeks = unitWeeks(unit).map((lessons, i): PracticeWeek => {
 		const letters = [...new Set(lessons.flatMap((l) => scan(l).letters))].filter((l) =>
@@ -593,7 +620,7 @@ export function practiceUnit(unit: CourseUnit): PracticeUnit {
 			inUnit: i + 1,
 			focus: focusOf(lessons),
 			lessonIds: lessons.map((l) => l.id),
-			games: gamesForLessons(lessons),
+			games: weekGames(`${unit.id}/${i + 1}`, lessons),
 			letters,
 			standards: [...new Set(lessons.flatMap((l) => l.standards))],
 			checks: lessons.flatMap((l) => l.checks),

@@ -110,7 +110,7 @@ describe("lessons in a simulated browser", () => {
 		const { level, unit, week } = firstWeek((w) =>
 			w.games.some((g) => g.spec.kind !== "letter-intro"),
 		)
-		const index = week.games.findIndex((g) => g.spec.kind !== "letter-intro")
+		const index = week.games.find((g) => g.spec.kind !== "letter-intro")!.index
 		const key = `${level.id}/${unit.number}/${week.inUnit}/${index}`
 		const spec = mod.findLesson(level.id, unit.number, week.inUnit, index)!
 		const rounds = mod.generateRounds(spec, {
@@ -160,7 +160,7 @@ describe("lessons in a simulated browser", () => {
 	test("counting lets the child tap each picture", async () => {
 		const { level, unit, week } = firstWeek((w) => w.games.some((g) => g.spec.kind === "count"))
 		await goTo(
-			`play/${level.id}/${unit.number}/${week.inUnit}/${week.games.findIndex((g) => g.spec.kind === "count")}`,
+			`play/${level.id}/${unit.number}/${week.inUnit}/${week.games.find((g) => g.spec.kind === "count")!.index}`,
 		)
 		const items = document.querySelectorAll<HTMLButtonElement>(".group-item.countable")
 		expect(items.length).toBeGreaterThan(0)
@@ -209,7 +209,7 @@ describe("lessons in a simulated browser", () => {
 		const { level, unit, week } = firstWeek((w) =>
 			w.games.some((g) => g.spec.kind !== "letter-intro"),
 		)
-		const index = week.games.findIndex((g) => g.spec.kind !== "letter-intro")
+		const index = week.games.find((g) => g.spec.kind !== "letter-intro")!.index
 		const key = `${level.id}/${unit.number}/${week.inUnit}/${index}`
 		const spec = mod.findLesson(level.id, unit.number, week.inUnit, index)!
 		const seed = mod.seedFrom(key) + Math.floor(Date.now() / 86_400_000) + 7

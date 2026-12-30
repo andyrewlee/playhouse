@@ -184,7 +184,7 @@ describe("screens render", () => {
 		for (const l of levels) {
 			for (const u of l.units) {
 				for (const w of u.weeks) {
-					for (let index = 0; index < w.games.length; index++) {
+					for (const { index } of w.games) {
 						const html = await renderPage(LessonPlayerPage, {
 							game: { _tag: "Practice", level: l.id, unit: u.number, week: w.inUnit, index },
 							mode: "play",

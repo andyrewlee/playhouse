@@ -39,7 +39,7 @@ function firstGame(min: number, pace: LessonPlayerProps["pace"] = "steady") {
 	for (const level of practiceLevels())
 		for (const unit of level.units)
 			for (const week of unit.weeks)
-				for (let index = 0; index < week.games.length; index++) {
+				for (const { index, spec } of week.games) {
 					const game = {
 						_tag: "Practice" as const,
 						level: level.id,
@@ -49,7 +49,7 @@ function firstGame(min: number, pace: LessonPlayerProps["pace"] = "steady") {
 					}
 					const rounds = playerRounds({ ...PROPS, pace, game }, 1)
 					if (
-						week.games[index]!.spec.kind !== "letter-intro" &&
+						spec.kind !== "letter-intro" &&
 						rounds.length > CHECK_ROUNDS &&
 						rounds.every((r) => r.choices.length >= min)
 					)

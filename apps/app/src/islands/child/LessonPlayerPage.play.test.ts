@@ -51,8 +51,8 @@ function findGame(
 	for (const level of practiceLevels())
 		for (const unit of level.units)
 			for (const week of unit.weeks)
-				for (let index = 0; index < week.games.length; index++) {
-					if (week.games[index]!.spec.kind === "letter-intro") continue
+				for (const { index, spec } of week.games) {
+					if (spec.kind === "letter-intro") continue
 					const props: LessonPlayerProps = {
 						...base,
 						game: {
@@ -150,7 +150,7 @@ describe("Lesson player on TestHost (HtmlPlay)", () => {
 	test("practice: counting each picture aloud, finishing marks it played, the back button holds", async () => {
 		const props = findGame((p) => {
 			const r = playerRounds(p, p.seed)[0]
-			return r?.countable === true && r.stimulus?.t === "group"
+			return r?.countable === true && r.stimulus?.t === "group" && r.stimulus.n >= 2
 		}, BASE)
 		const rounds = playerRounds(props, props.seed)
 		const r = rounds[0]!

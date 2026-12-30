@@ -154,10 +154,10 @@ export const PracticeUnit = Html.component({
 											"No practice games this week. These lessons are best done hands-on; open them from Unit lessons.",
 										),
 								]
-							: week.games.map((game, i) => {
+							: week.games.map((game) => {
 									const spec = game.spec
 									const meta = kindMeta(spec.kind)
-									const key = `${level.id}/${unit.number}/${week.inUnit}/${i}`
+									const key = `${level.id}/${unit.number}/${week.inUnit}/${game.index}`
 									const times = done[key]
 									return sx(h.div, undefined, ps.card, practice.gameRow)
 										.key(key)

@@ -1,4 +1,5 @@
 import { describe, expect, test } from "bun:test"
+import { RHYME_PAIRS, WORDS } from "@playhouse/art"
 import type { LessonKind, LessonSpec } from "@playhouse/curriculum"
 import { practiceLevels } from "../data"
 import { buildSpec, DEFAULT_FORM } from "./freeplay"
@@ -244,4 +245,33 @@ describe("answering a practice round", () => {
 		const two = tapChoice(tapChoice(FRESH_TAP, "a", "b", choices).state, "a", "c", choices)
 		expect(two.outcome).toBe("show")
 	})
+})
+
+test("each built-in rhyme has one matching sound in either direction", () => {
+	const families = [
+		"cat hat bat rat",
+		"bee tree tea key",
+		"dog frog log",
+		"cake snake lake rake",
+		"box fox ox",
+		"star car jar",
+		"moon balloon spoon",
+	].map((line) => line.split(" "))
+	for (const pair of RHYME_PAIRS) {
+		const asked = new Set<string>()
+		for (const seed of [484, 7, 19, 101]) {
+			for (const round of generateRounds(
+				{ kind: "rhyme", pairs: [pair] },
+				{ pace: "stretch", seed },
+			)) {
+				const cue = round.prompt.slice("What rhymes with ".length, -1)
+				asked.add(cue)
+				const family = families.find((group) => group.includes(cue))!
+				expect(round.choices.filter((c) => family.includes(c.label)).map((c) => c.id)).toEqual([
+					round.answer,
+				])
+			}
+		}
+		expect(asked).toEqual(new Set(pair.map((p) => WORDS[p].word)))
+	}
 })

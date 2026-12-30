@@ -489,3 +489,53 @@ describe("grade games come from the lesson's own screens", () => {
 		expect(spec.kind === "math-facts" && spec.facts.length).toBe(3)
 	})
 })
+
+test("One and Two stays within two on both quick checks", () => {
+	const specs = gamesForLesson(COURSE.lessons.get("k1-u01-m3")!).map((g) => g.spec)
+	expect(specs.map((s) => s.kind)).toEqual(["count", "subitize"])
+	for (const spec of specs) {
+		const rounds = generateRounds(spec, { pace: "steady", seed: 484 })
+		expect(new Set(rounds.map((r) => r.answer))).toEqual(new Set(["n1", "n2"]))
+		for (const r of rounds) expect(r.choices.map((c) => c.id).sort()).toEqual(["n1", "n2"])
+	}
+})
+
+test("hearing ten or counting past thirty does not teach counting by tens", () => {
+	expect(gamesForLesson(COURSE.lessons.get("k3-m01-l01")!).map((g) => g.spec)).toContainEqual({
+		kind: "number-order",
+		max: 20,
+	})
+	const tens = (id: string) =>
+		gamesForLesson(COURSE.lessons.get(id)!).some((g) => g.spec.kind === "count-by-tens")
+	for (const id of ["k1-u07-m4", "k2-u01-l05", "k2-u06-l05", "k3-m01-l01", "k3-m08-l01"])
+		expect(tens(id)).toBe(false)
+	for (const id of ["k3-m08-l02", "k3-m08-l03", "k3-m10-l06"]) expect(tens(id)).toBe(true)
+})
+
+test("updated counting weeks keep published game links and leave retired slots empty", () => {
+	expect(findLesson("k1", 7, 4, 1)).toBeUndefined()
+	expect(findLesson("k2", 1, 2, 2)).toBeUndefined()
+	expect(findLesson("k2", 6, 2, 2)).toBeUndefined()
+	expect(findLesson("k2", 6, 2, 3)?.kind).toBe("add")
+	expect(findLesson("k3", 1, 1, 1)).toBeUndefined()
+	expect(findLesson("k3", 1, 1, 2)?.kind).toBe("number-order")
+	for (const week of [1, 2]) {
+		expect(findLesson("k3", 8, week, 0)?.kind).toBe("count-by-tens")
+		expect(findLesson("k3", 8, week, 1)?.kind).toBe("number-order")
+	}
+	expect([0, 1, 2, 3].map((i) => findLesson("k3", 10, 3, i)?.kind)).toEqual([
+		"count-by-tens",
+		"add",
+		"subtract",
+		"number-order",
+	])
+})
+
+test("every weekly game resolves to itself by its saved index", () => {
+	for (const level of levels)
+		for (const unit of level.units)
+			for (const week of unit.weeks)
+				for (const game of week.games) {
+					expect(findLesson(level.id, unit.number, week.inUnit, game.index)).toBe(game.spec)
+				}
+})
