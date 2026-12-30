@@ -52,6 +52,8 @@ import { planOrder } from "../parent/plan"
 import {
 	childLessons,
 	lessonProgress,
+	levelTracks,
+	startsOf,
 	minuteReadLevel,
 	schoolDay,
 	taughtLessons,
@@ -120,11 +122,17 @@ function minuteRead(reads: Reads): Page {
 	const { settings, attempts, played, log } = reads
 	const { starts, strands, placedLevel } = setupOf(settings)
 	const level = minuteReadLevel(reads, dayOf(new Date().toISOString()))
+	const placement = startsOf(reads, levelTracks(settings.current.level, settings))
+	const start = [
+		placement.english,
+		placement.phonics,
+		placedLevel === level ? strands?.phonics : undefined,
+	].find((id) => id?.startsWith(level + "-"))
 	return oneMinuteReadPage(attempts, played, {
 		level,
 		completed: lessonProgress({ settings, attempts, played, log }).done,
 		wordDays: wordDaysDone(reads, level),
-		start: (placedLevel === level ? strands?.phonics : undefined) ?? starts[level],
+		start: start ?? starts[level],
 	})
 }
 

@@ -645,6 +645,16 @@ export function nextSteps(
 	return out
 }
 
+/** Progress for opening practice and checks. Catch-up follows the first unfinished
+ * step from the chosen start, even when work in a higher grade is already recorded. */
+export function trackPosition(track: Track, done: ReadonlySet<string>, from?: string): number {
+	const { steps } = track
+	const start = Math.max(0, from ? steps.findIndex((s) => s.lessonId === from) : 0)
+	if (!track.catchUp) return Math.max(start, steps.findLastIndex((s) => wasDone(done, s)) + 1)
+	const open = steps.findIndex((s, i) => i >= start && !done.has(s.key))
+	return open < 0 ? steps.length : open
+}
+
 /**
  * Whether a track is past a lesson: it is done, or it lies before where the family started or before
  * something later they have done, so it was skipped. A lesson that isn't in the track holds nothing up.
@@ -657,8 +667,7 @@ export function pastLesson(
 ): boolean {
 	const steps = track?.steps ?? []
 	const last = steps.findLastIndex((s) => s.lessonId === lessonId)
-	const start = from ? steps.findIndex((s) => s.lessonId === from) : -1
-	return last < start || last <= steps.findLastIndex((s) => wasDone(done, s))
+	return !track || last < trackPosition(track, done, from)
 }
 
 // ---------------------------------------------------------------- the day

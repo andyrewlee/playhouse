@@ -79,6 +79,15 @@ describe("when a look comes up", () => {
 			if (after < track.steps.length) expect(at(after)).not.toContain(look.id)
 		})
 
+	test("later math work leaves the fall check available in the current catch-up grade", () => {
+		const settings = withCatchUp(
+			withSubject(withSetup(DEFAULT_SETTINGS, { level: "g6" }), "math", "g1"),
+			{ math: true },
+		)
+		const log = [...did("g1", "math", 1), ...did("g6", "math", 1)]
+		expect(up("g6", log, emptyProgress("g6"), settings)).toContain("g1-look-fall-math")
+	})
+
 	test("a combined track introduces each grade's fall checks as the child reaches it", () => {
 		const settings = withCatchUp(
 			withSubject(withSetup(DEFAULT_SETTINGS, { level: "g6" }), "math", "k3"),

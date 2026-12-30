@@ -13,6 +13,7 @@ import {
 } from "@playhouse/curriculum"
 import { courseLesson, courseLevel } from "../course/data"
 import { DEFAULT_SETTINGS, type Settings } from "../engine/settings"
+import { openSets } from "../engine/facts"
 import { mathNow } from "./mathpast"
 import { onTheirOwn } from "./everyone"
 import { catchUpFor, setupOf, withCatchUp, withSetup, withSubject } from "../state/setup"
@@ -180,6 +181,14 @@ describe("math, two grades behind", () => {
 			.map((s): LogEntry => ({ day: START, key: s.key, minutes: 1 }))
 		const next = dayOn(settings, log, nextSchoolDay(START))
 		expect(stepsIn(next, "math")[0]?.key).toBe("g6-m01-l01:1")
+	})
+
+	test("later work does not open facts before the catch-up lessons that teach them", () => {
+		const settings = withCatchUp(withSubject(at("g6"), "math", "g3"), { math: true })
+		const log = [{ day: START, key: "g6-m01-l01:1", minutes: 40 }]
+		const now = mathNow({ settings, attempts: [], played: {}, log }, nextSchoolDay(START))
+		expect(now.level).toBe("g3")
+		expect(openSets(now.level, {}, now.past)).toEqual([])
 	})
 
 	test("work already done in Grade 6 doesn't jump over the lower grades", () => {

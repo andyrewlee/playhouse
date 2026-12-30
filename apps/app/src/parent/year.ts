@@ -27,6 +27,7 @@ import {
 	nextSteps,
 	ticked,
 	wasDone,
+	trackPosition,
 	type Child,
 	type CourseLesson,
 	type CourseLevel,
@@ -352,7 +353,7 @@ export function leftOutBefore(
 /** How far a family is through a track. */
 export interface Reached {
 	readonly track: Track
-	/** The step after the furthest one done, counted from 0; where the family started, before any. */
+	/** The next position from the chosen start, in order for a catch-up track. */
 	readonly position: number
 	/** Something in it is done. */
 	readonly begun: boolean
@@ -372,12 +373,11 @@ export function reachedBefore(
 		child.touchedBefore(today),
 	)
 	return tracks.map((track) => {
-		const start = track.steps.findIndex((s) => s.lessonId === starts[track.id])
-		const furthest = track.steps.findLastIndex((s) => wasDone(done, s))
+		const position = trackPosition(track, done, starts[track.id])
 		return {
 			track,
-			position: Math.max(0, starts[track.id] ? start : 0, furthest + 1),
-			begun: furthest >= 0,
+			position,
+			begun: track.steps.some((s) => wasDone(done, s)),
 		}
 	})
 }
