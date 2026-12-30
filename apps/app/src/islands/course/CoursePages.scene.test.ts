@@ -130,6 +130,30 @@ describe("Unit page view (HtmlScene)", () => {
 			}),
 		))
 
+	test("the last warm-up distinguishes lessons to review, practice and teach as planned", () =>
+		run(
+			Effect.gen(function* () {
+				const unit = courseUnit("g3-r01")!
+				const s = yield* scene(unit.id)
+				s.shared(Warmups, {
+					[unit.id]: {
+						day: "2026-12-10",
+						marks: { [unit.lessons[0]!.id]: "skim", [unit.lessons[1]!.id]: "care" },
+					},
+				})
+				s.expect(
+					Locator.text(`On 2026-12-10, the warm-up covered 2 of ${unit.lessons.length} lessons.`),
+				)
+					.toExist()
+					.expect(Locator.text("Correct in the warm-up. Review briefly."))
+					.toHaveCount(1)
+					.expect(Locator.text("Missed or unsure in the warm-up. Practice together."))
+					.toHaveCount(1)
+					.expect(Locator.text("Not in the last warm-up. Teach as planned."))
+					.toHaveCount(unit.lessons.length - 2)
+			}),
+		))
+
 	test("a unit that isn't in the course says so", () =>
 		run(
 			Effect.gen(function* () {

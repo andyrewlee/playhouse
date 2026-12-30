@@ -16,7 +16,7 @@ import { ps } from "../../components/parentStyles"
 import { courseLevel, courseUnit } from "../../course/data"
 import { activityAnchor } from "../../course/paths"
 import { missedInGame, reviewState } from "../../engine/mastery"
-import { warmupGame, warmupSummary, type WarmupRecord } from "../../engine/warmup"
+import { warmupGame, warmupSummary, type WarmupMark, type WarmupRecord } from "../../engine/warmup"
 import { isExtra, isExtraUnit } from "../../parent/extras"
 import { levelSeeds } from "../../parent/plan"
 import { unitCheckPath } from "../../parent/year"
@@ -64,13 +64,11 @@ const styles = stylex.create({
 
 /**
  * The unit warm-up (docs/socratic-teaching.md section 1): a button that plays 3 to 5 quick items,
- * easy to hard, and what the last one showed: lessons to skim and lessons to take care with.
+ * with the last check’s coverage. Advice appears beside each lesson below.
  */
 function WarmupCard(h: Html.H<CoursePageMessage>, unit: Unit, record: WarmupRecord | undefined) {
 	const items = warmupGame(unit.lessons)
 	if (items.length === 0) return null
-	const titles = (ids: string[]) =>
-		ids.map((i) => unit.lessons.find((l) => l.id === i)?.title ?? i).join(", ")
 	const sum = record ? warmupSummary(unit.lessons, record.marks) : null
 	return sx(h.section, undefined, ps.card, ps.cta)
 		.attr("aria-labelledby", "warmup-title")
@@ -78,30 +76,34 @@ function WarmupCard(h: Html.H<CoursePageMessage>, unit: Unit, record: WarmupReco
 			h.div.children(
 				h.b.id("warmup-title").children("Warm-up check"),
 				sx(h.span, undefined, ps.block, ps.small, ps.muted).children(
-					`${items.length} quick tasks, easy to hard, to see what your child already knows. No help and no teaching, and it doesn't count toward progress.`,
+					`${items.length} quick ${items.length === 1 ? "task" : "tasks"}. Let your child try without help. Choosing “Not sure” is fine. This check doesn’t count toward progress.`,
 				),
 				sum &&
 					record &&
 					sx(h.div, undefined, ps.small)
 						.attr("aria-live", "polite")
 						.children(
-							sx(h.p, undefined, ps.ctaText).children(`Last warm-up: ${record.day}.`),
-							sum.skim.length > 0 &&
-								sx(h.p, undefined, ps.ctaText).children(
-									h.b.children("Can skim:"),
-									` ${titles(sum.skim)}.`,
-								),
-							sum.care.length > 0 &&
-								sx(h.p, undefined, ps.ctaText).children(
-									h.b.children("Take care with:"),
-									` ${titles(sum.care)}.`,
-								),
+							sx(h.p, undefined, ps.ctaText).children(
+								`On ${record.day}, the warm-up covered ${unit.lessons.length - sum.unchecked.length} of ${unit.lessons.length} lessons.`,
+							),
+							sx(h.p, undefined, ps.ctaText).children(
+								"See the suggestions below. Check what your child can do in each lesson before moving on.",
+							),
 						),
 			),
 			Button(h, { tone: record ? "neutral" : "primary" })
 				.on("click", CoursePageMessage.ClickedPage({ path: `warmup/${enc(unit.id)}` }))
 				.children(record ? "Warm up again" : "Warm-up check"),
 		)
+}
+
+/** A new lesson can use a suggestion. For one already begun, let its progress speak. */
+function warmupNote(mark: WarmupMark | undefined, started: boolean): string {
+	const note = (result: string, suggestion: string) =>
+		started ? result : result + " " + suggestion
+	if (mark === "care") return note("Missed or unsure in the warm-up.", "Practice together.")
+	if (mark === "skim") return note("Correct in the warm-up.", "Review briefly.")
+	return note("Not in the last warm-up.", "Teach as planned.")
 }
 
 type CoursePageMessage = typeof CoursePageMessage.Type
@@ -160,6 +162,8 @@ export const UnitPage = Html.component({
 					.toSorted((a, b) => (a.week ?? 0) - (b.week ?? 0))
 					.map((l, i) => {
 						const st = reviewState(attempts, l.id, l.level, seeds[l.id])
+						const mark = warmups[unit.id]?.marks[l.id]
+						const started = !!played[l.id] || marked.has(l.id) || st.mastery !== "not-started"
 						// Review mixes in a question from lessons ahead: that isn't having been taught.
 						const onlyMet =
 							!played[l.id] &&
@@ -182,6 +186,8 @@ export const UnitPage = Html.component({
 													`Week ${l.week}`,
 												)
 											: null,
+										warmups[unit.id] &&
+											sx(h.span, undefined, ps.block, ps.small).children(warmupNote(mark, started)),
 									),
 								),
 								sx(h.span, undefined, ps.small).children(

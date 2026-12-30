@@ -176,7 +176,7 @@ export const RecordsPageNoDeps = Html.component({
 		ClickedPutBack: ($) => {
 			const { removed } = $.model
 			if (removed === null) return $
-			const back = $.evolve({ removed: null })
+			const back = $.evolve({ removed: null, yearOf: removed.day })
 			// ticked again meanwhile, here or on another device
 			return $.reads.log.some((e) => e.day === removed.day && e.key === removed.key)
 				? back
@@ -187,6 +187,10 @@ export const RecordsPageNoDeps = Html.component({
 	view: (h, model) => {
 		const { settings, attempts, progress } = h.reads
 		const log = recorded(h.reads.log)
+		// Parents may have replaced this entry here or in another tab.
+		const { removed } = model
+		const canRestore =
+			removed !== null && !log.some((e) => e.day === removed.day && e.key === removed.key)
 		const name = settings.name.trim()
 		const year = schoolYearOf(model.yearOf ?? h.props.today, model.firstMonth)
 		// Every school year with something in it, and this one: the record of the whole journey.
@@ -456,12 +460,12 @@ export const RecordsPageNoDeps = Html.component({
 			),
 			sx(h.h2, undefined, ps.sectionTitle, styles.newPage).children("Day by day"),
 			sx(h.p, undefined, styles.onlyPrint).children(reportTitle),
-			model.removed !== null &&
+			canRestore &&
 				sx(h.div, undefined, styles.noPrint)
 					.key("removed")
 					.children(
 						Callout(h, { tone: "info" }, [
-							`Took ${entryName(model.removed, name)} off ${when(model.removed.day)}. `,
+							`Took ${entryName(removed, name)} off ${when(removed.day)}. `,
 							Button(h, { size: "sm" })
 								.on("click", RecordsPageMessage.ClickedPutBack())
 								.children("Put it back"),

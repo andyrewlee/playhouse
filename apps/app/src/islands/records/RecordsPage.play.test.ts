@@ -51,5 +51,28 @@ test("a thing taken off the record can be put back, and one that can't be added 
 
 	await press(/^Add$/)
 	expect(main().textContent).toContain("Say what you did first.")
+	const fill = (id: string, value: string) =>
+		act(async () => {
+			const field = main().querySelector<HTMLInputElement>(`#record-${id}`)!
+			field.value = value
+			field.dispatchEvent(new Event("input", { bubbles: true }))
+			await sleep(20)
+		})
+	await press(/^Remove Zoo/)
+	await fill("title", "Zoo")
+	await fill("day", zoo.day)
+	await fill("minutes", "60")
+	await press(/^Add$/)
+	expect(main().textContent).not.toContain("Put it back")
+	expect(loadLog()).toMatchObject([{ key: zoo.key, minutes: 60 }])
+	await press(/^Remove Zoo/)
+	await fill("title", "Museum")
+	await fill("day", "2024-02-29")
+	await press(/^Add$/)
+	expect(main().textContent).toContain("Museum")
+	await press(/^Put it back$/)
+	expect(main().textContent).not.toContain("Museum")
+	expect(main().textContent).toContain("Zoo")
+	expect(loadLog()).toMatchObject([{ title: "Museum" }, { title: "Zoo", minutes: 60 }])
 	await app.unmount()
 })
