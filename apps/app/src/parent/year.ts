@@ -15,6 +15,7 @@ import {
 	schoolDayOf,
 	schoolWeekOf,
 	stepName,
+	unitStrand,
 	SUBJECTS_APART,
 	weeksToGrade,
 	wordKey,
@@ -420,7 +421,7 @@ export const stepTitle = (step: Step, name = ""): string =>
 
 /** The strand of a lesson or a unit, for the record's subjects. */
 export const strandOfId = (id: string): string | undefined =>
-	courseLesson(id)?.strand ?? COURSE.units.get(id)?.lessons[0]?.strand
+	courseLesson(id)?.strand ?? unitStrand(COURSE.units.get(id))
 
 export interface PlannedDay {
 	readonly day: string

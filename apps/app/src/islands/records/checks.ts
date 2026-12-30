@@ -6,6 +6,7 @@ import {
 	LEVEL_IDS,
 	isDay,
 	subjectOf,
+	unitStrand,
 	type CheckItem,
 	type LevelId,
 	type SubjectId,
@@ -27,11 +28,11 @@ export interface CheckRow {
 
 const SOURCE = /^check:([a-z]\d)\/(\d+)\/0\/(.+)$/
 
-/** What a year-end question is about, from the first of its codes that says. */
+/** What a question in a mixed check is about, from the first of its codes that says. */
 const subjectOfItem = (item: Pick<CheckItem, "standards">): SubjectId => {
 	for (const code of item.standards) {
 		if (/^(RL|RI|RF|W|SL|L|RH|RST|WHST)\./.test(code)) return "english"
-		if (/^(K|\d)\.[A-Z]+\./.test(code)) return "math"
+		if (/^(?:(?:K|\d)\.[A-Z]+\.|MP[1-8]$)/.test(code)) return "math"
 		if (/^D\d\./.test(code)) return "history"
 		if (/^(K|\d|MS)-(\d-)?[A-Z]/.test(code)) return "science"
 	}
@@ -73,11 +74,15 @@ export function checkRows(
 							? [{ id: source.slice(prefix.length), standards: entry.standards ?? [] }]
 							: [],
 					)
+			// Preschool units alternate English and math. The first lesson's subject
+			// cannot stand for every question in the check.
+			const mixed = unit && !unitStrand(unit)
 			const groups = new Map<SubjectId, string[]>()
 			for (const item of itemsHere) {
-				const subject = unit
-					? subjectOf({ day: "", key: unit.id, minutes: 0 }, strandOfId)
-					: subjectOfItem(item)
+				const subject =
+					unit && !mixed
+						? subjectOf({ day: "", key: unit.id, minutes: 0 }, strandOfId)
+						: subjectOfItem(item)
 				groups.set(subject, [...(groups.get(subject) ?? []), item.id])
 			}
 			return [...groups].flatMap(([subject, items]) => {

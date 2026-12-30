@@ -28,6 +28,7 @@ import {
 	schoolWeekOf,
 	schoolYearOf,
 	stepName,
+	unitStrand,
 	SUBJECTS_APART,
 	subjectLevelsOf,
 	SUBJECT_IDS,
@@ -133,7 +134,7 @@ const read = (course: Course, kid: SchoolKid) => {
 			levels: course.levels,
 		},
 		nameOf: (s: Step) => stepName(s, lessons.get(s.lessonId ?? ""), units.get(s.unitId)),
-		strandOf: (id: string) => lessons.get(id)?.strand ?? units.get(id)?.lessons[0]?.strand,
+		strandOf: (id: string) => lessons.get(id)?.strand ?? unitStrand(units.get(id)),
 	}
 }
 

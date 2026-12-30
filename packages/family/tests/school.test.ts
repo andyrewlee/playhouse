@@ -288,3 +288,17 @@ describe("a kid's school day for an agent", () => {
 		expect(after.today.some((b) => b.key.startsWith(lesson))).toBe(false)
 	})
 })
+
+test("a shared preschool check has one time total alongside subject-specific lessons", () => {
+	const log = [
+		{ key: "k1-u01:check", minutes: 15 },
+		{ key: "k2-u01:check", minutes: 15 },
+		{ key: "k1-u01-m3:1", minutes: 12 },
+		{ key: "g3-m01:check", minutes: 18 },
+	].map((e) => ({ ...e, day: "2026-09-08" }))
+	const record = recordsFor(course, kid({ log }), app, now, {}) as {
+		hoursBySubject: Record<string, number>
+	}
+	expect(record.hoursBySubject).toEqual({ Math: 0.5, Other: 0.5 })
+	expect(record).toMatchObject({ hours: 1, days: 1 })
+})

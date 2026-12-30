@@ -206,11 +206,26 @@ export const RecordsPageNoDeps = Html.component({
 		].sort((a, b) => (a.from < b.from ? 1 : -1))
 		const mine = log.filter((e) => e.day >= year.from && e.day <= year.to)
 		const hours = hoursOf(mine, year.from, year.to, strandOfId)
-		// Each unit with anything done in it this year, and how its lessons stand.
+		let mixedMinutes = 0
+		const checkedLevels = new Set<string>()
+		// A check records a level even when no individual question was marked.
+		// Only lessons count toward the number taught.
 		const units = new Map<string, Set<string>>()
 		for (const e of mine) {
-			const lesson = courseLesson(e.key.split(":")[0]!)
-			if (lesson) units.set(lesson.unitId, (units.get(lesson.unitId) ?? new Set()).add(lesson.id))
+			const [id, part] = e.key.split(":")
+			if (!id) continue
+			const lesson = courseLesson(id)
+			if (lesson) {
+				units.set(lesson.unitId, (units.get(lesson.unitId) ?? new Set()).add(lesson.id))
+				continue
+			}
+			const ready = /^([a-z]\d)-ready(?:-(?:math|english|world))?$/.exec(id)
+			if (ready) checkedLevels.add(ready[1]!)
+			const unit = part?.startsWith("check") && courseUnit(id)
+			if (unit) {
+				checkedLevels.add(unit.level)
+				if (!e.subject && !strandOfId(id)) mixedMinutes += e.minutes
+			}
 		}
 		const marked = new Set(log.filter((e) => e.day <= year.to).map((e) => e.key))
 		const throughYear = attempts.filter((a) => dayOf(a.timestamp) <= year.to)
@@ -226,12 +241,26 @@ export const RecordsPageNoDeps = Html.component({
 				const days = daysOf(l, marked)
 				return lessons.has(l.id) && days.done === days.of
 			}).length
-			return [{ id, unit, lessons: done, secure }]
+			const subjects = new Set(
+				[...lessons].map((key) => subjectOf({ day: "", key, minutes: 0 }, strandOfId)),
+			)
+			return [
+				{
+					id,
+					unit,
+					lessons: done,
+					secure,
+					subjects: [...subjects].map((s) => SUBJECT_NAMES[s]).join(", "),
+				},
+			]
 		})
 		// What they were taught that year, not what they are taught now.
 		const checks = checkRows(progress.entries, year.from, year.to)
 		const grades = LEVEL_IDS.filter(
-			(id) => taught.some((t) => t.unit.level === id) || checks.some((c) => c.level === id),
+			(id) =>
+				checkedLevels.has(id) ||
+				taught.some((t) => t.unit.level === id) ||
+				checks.some((c) => c.level === id),
 		)
 		const levels = grades.map((id) => LEVEL_NAMES[id])
 		const onlyPreK = grades.length > 0 && grades.every((id) => id === "k1" || id === "k2")
@@ -328,6 +357,11 @@ export const RecordsPageNoDeps = Html.component({
 					},
 				],
 			}),
+			mixedMinutes > 0
+				? sx(h.p, undefined, ps.muted).children(
+						`Other includes ${duration(mixedMinutes)} for unit checks covering more than one subject. Each check counts once.`,
+					)
+				: null,
 			sx(h.h2, undefined, ps.sectionTitle).children("What was taught"),
 			Table(h, {
 				label: "What was taught",
@@ -346,7 +380,7 @@ export const RecordsPageNoDeps = Html.component({
 						key: "subject",
 						heading: "Subject",
 						optional: true,
-						cell: (r) => SUBJECT_NAMES[subjectOf({ day: "", key: r.id, minutes: 0 }, strandOfId)],
+						cell: (r) => r.subjects,
 					},
 					{
 						key: "lessons",
@@ -387,14 +421,7 @@ export const RecordsPageNoDeps = Html.component({
 							cell: (r) =>
 								r.unit === null
 									? `${LEVEL_NAMES[r.level]}, year-end check: ${SUBJECT_NAMES[r.subject]}`
-									: `${LEVEL_NAMES[r.level]}, ${fillText(r.unit, name)}`,
-						},
-						// a phone has room for the three counts and not much more
-						{
-							key: "subject",
-							heading: "Subject",
-							optional: true,
-							cell: (r) => SUBJECT_NAMES[r.subject],
+									: `${LEVEL_NAMES[r.level]}, ${fillText(r.unit, name)} · ${SUBJECT_NAMES[r.subject]}`,
 						},
 						...(["got-it", "emerging", "not-yet"] as const).map((status) => ({
 							key: status,

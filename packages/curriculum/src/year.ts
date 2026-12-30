@@ -1370,6 +1370,13 @@ export function weeksLeft(
 
 // ---------------------------------------------------------------- the record
 
+/** A shared unit check has one duration. Only assign it to a single
+ * subject when all the lessons have that subject. */
+export function unitStrand(unit: CourseUnit | undefined): string | undefined {
+	const first = unit?.lessons[0]?.strand
+	return unit?.lessons.every((lesson) => lesson.strand === first) ? first : undefined
+}
+
 /** The subject a log entry counts toward. */
 export function subjectOf(
 	entry: LogEntry,

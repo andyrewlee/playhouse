@@ -201,6 +201,22 @@ describe("School records", () => {
 			}),
 		))
 
+	test("a mixed preschool unit counts each answer under its own subject", () => {
+		for (const level of ["k1", "k2"] as const) {
+			for (const unit of COURSE.levels.get(level)!.units) {
+				const place = { level, unit: unit.number, week: 0 }
+				const entries = unit.checks.reduce(
+					(p, i) => recordCheck(p, place, i, "got-it", "2027-05-01"),
+					emptyProgress(level),
+				).entries
+				const rows = checkRows(entries, "2026-07-01", "2027-06-30")
+				expect(rows.some((r) => r.subject === "math")).toBe(true)
+				expect(rows.some((r) => r.subject === "english")).toBe(true)
+				expect(rows.reduce((n, r) => n + r.counts["got-it"], 0)).toBe(unit.checks.length)
+			}
+		}
+	})
+
 	test("every question of every year-end check has a subject", () => {
 		for (const level of COURSE.levels.values()) {
 			const entries = level.readiness.reduce(
@@ -208,10 +224,29 @@ describe("School records", () => {
 				emptyProgress(level.id),
 			).entries
 			const rows = checkRows(entries, "2026-07-01", "2027-06-30")
-			// Pre-K 4 has one question, on patterns, whose codes name no subject.
+			// Pattern questions marked MP7 or MP8 count toward math.
 			const other = rows.filter((r) => r.subject === "other").reduce((n, r) => n + r.of, 0)
-			expect(other).toBe(level.id === "k2" ? 1 : 0)
+			expect(other).toBe(0)
 			expect(rows.reduce((n, r) => n + r.counts["got-it"], 0)).toBe(level.readiness.length)
 		}
 	})
 })
+
+test("mixed preschool check time counts once and the report explains where it went", () =>
+	run(
+		Effect.gen(function* () {
+			const s = yield* HtmlScene.make(RecordsPageNoDeps, { today: "2026-09-08" })
+			s.shared(Settings, DEFAULT_SETTINGS)
+				.shared(Attempts, [])
+				.shared(ProgressNotes, emptyProgress())
+				.shared(Log, [
+					{ day: "2026-09-08", key: "k1-u01:check", minutes: 15 },
+					{ day: "2026-09-08", key: "k2-u01:check", minutes: 15 },
+				])
+			const text = Locator.textOf(s.root)
+			expect(text).toContain("Other includes 30")
+			expect(text).toContain("Other30 minutes")
+			expect(text).toContain("Pre-K 3 and Pre-K 4")
+			expect(text).toContain("Prekindergarten Learning Standards")
+		}),
+	))
