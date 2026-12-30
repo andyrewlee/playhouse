@@ -249,7 +249,9 @@ describe("Questions to ask", () => {
 		expect(missing).toEqual([])
 	})
 
-	test("Ask again today: lessons finished one to three days ago, newest first, at most two", () => {
+	test("Ask again today: lessons finished one to three days ago, newest first, at most two", async () => {
+		const { lessonProgress } = await import("./parent/year")
+		const { DEFAULT_SETTINGS: settings } = await import("./engine/settings")
 		const ids = [...COURSE.lessons.keys()].slice(0, 6)
 		const played = {
 			[ids[0]!]: { times: 1, last: dayAgo(0) },
@@ -258,7 +260,10 @@ describe("Questions to ask", () => {
 			[ids[3]!]: { times: 2, last: dayAgo(2) },
 		}
 		const today = dayAgo(0)
-		const picks = Q.askAgainToday(played, [], today)
+		const picks = Q.askAgainToday(
+			lessonProgress({ settings, played, attempts: [], log: [] }).finished,
+			today,
+		)
 		expect(picks.map((p) => [p.lesson.id, p.daysAgo])).toEqual([
 			[ids[3]!, 2],
 			[ids[1]!, 3],
@@ -273,7 +278,11 @@ describe("Questions to ask", () => {
 		})
 		const app = { ...own, attempt_id: "x", skill_id: ids[5]!, source: "app" as const }
 		const review = { ...own, attempt_id: "y", skill_id: ids[2]!, note: `${plan.REVIEW_NOTE}: due` }
-		const withLogs = Q.askAgainToday(played, [own, app, review], today, { max: 5 })
+		const withLogs = Q.askAgainToday(
+			lessonProgress({ settings, played, attempts: [own, app, review], log: [] }).finished,
+			today,
+			{ max: 5 },
+		)
 		expect(withLogs.map((p) => p.lesson.id)).toEqual([ids[4]!, ids[3]!, ids[1]!])
 		expect(Q.daysBetween("2026-02-28", "2026-03-01")).toBe(1)
 	})
@@ -446,6 +455,27 @@ describe("in the app", () => {
 		expect(document.querySelector(".sp-questions-panel")).toBeNull()
 		expect(document.querySelector(".pnav")).toBeNull()
 		expect(window.location.hash).toBe(`#/child-lesson/${encodeURIComponent(lesson.id)}`)
+	})
+
+	test("Ask again waits for every teaching day and respects a request to start over", async () => {
+		saveSettings("k1")
+		const lesson = plan.planOrder("k1").find((l) => l.sessions === 2)!
+		const id = lesson.id
+		const first = { key: id + ":1", day: dayAgo(2), minutes: 10 }
+		const second = { key: id + ":2", day: dayAgo(1), minutes: 10 }
+		const setDays = async (entries: (typeof first)[]) => {
+			localStorage.setItem("playhouse-log-v1", JSON.stringify(entries))
+			await mountApp()
+			return document.querySelector(".ask-again-list")?.textContent
+		}
+		expect(await setDays([first, second])).toContain(Q.comeBackLine(lesson)!)
+		localStorage.setItem(PLAYED, JSON.stringify({ [id]: { times: 1, last: dayAgo(2) } }))
+		expect(await setDays([first])).toBeUndefined()
+		expect(await setDays([first, second])).toContain("(yesterday)")
+		expect(await setDays([first, { ...second, day: dayAgo(0) }])).toBeUndefined()
+		expect(
+			await setDays([first, second, { key: "again:" + id, day: dayAgo(0), minutes: 0 }]),
+		).toBeUndefined()
 	})
 
 	test("Today lists Ask again today from yesterday's lesson, with its Come back to it line", async () => {

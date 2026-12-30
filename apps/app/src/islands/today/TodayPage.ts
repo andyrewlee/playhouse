@@ -391,7 +391,8 @@ export const TodayPageNoDeps = Html.component({
 		const firstWeek = inFirstWeek(family, today)
 		const week = schoolWeek(family, today, name)
 		const year = yearLessons(settings)
-		const g = glance(year ?? core, attempts, played, seeds, lessonProgress(family).done)
+		const { done, finished } = lessonProgress(family)
+		const g = glance(year ?? core, attempts, played, seeds, done)
 		const lv = courseLevel(level)
 
 		const off = daysOffOf(settings)[today]
@@ -433,7 +434,7 @@ export const TodayPageNoDeps = Html.component({
 							)
 						: null
 		const back = stepBacks(plan, attempts, today)
-		const again = askAgainToday(played, attempts, today, { name })
+		const again = askAgainToday(finished, today, { name })
 		// Lessons practised inside a harder lesson can wait (hidden review, engine/review.ts).
 		const taught = taughtLessons(settings, log)
 		const reviews = dueWithCredit(attempts, plan, level, today, REVIEW_BUDGET[level], seeds, taught)

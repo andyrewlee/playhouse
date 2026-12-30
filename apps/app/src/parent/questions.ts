@@ -8,9 +8,7 @@
 import type { CourseLesson } from "@playhouse/curriculum"
 import { COURSE, type CourseIndex } from "../course/data"
 import { fillText } from "../course/personalize"
-import { dayOf, type Attempt } from "../engine/mastery"
-import type { Played } from "../engine/played"
-import { plain, REVIEW_NOTE } from "./plan"
+import { plain } from "./plan"
 
 export type QuestionKey = "warmup" | "ask" | "stuck" | "right" | "comeBack" | "other"
 
@@ -97,25 +95,6 @@ export function daysBetween(from: string, to: string): number {
 	return Math.round((t(to) - t(from)) / 86_400_000)
 }
 
-/**
- * The last day each lesson was finished on this device: its screen part played to the end, or the
- * parent's own log of the off-screen part. App rows from a half-played lesson and Review game rows
- * do not count.
- */
-export function finishedDays(played: Played, attempts: Attempt[]): Map<string, string> {
-	const out = new Map<string, string>()
-	const add = (id: string, day: string) => {
-		const prev = out.get(id)
-		if (!prev || day > prev) out.set(id, day)
-	}
-	for (const [id, p] of Object.entries(played)) if (p.last) add(id, p.last)
-	for (const a of attempts) {
-		if (a.source === "app" || a.note.startsWith(REVIEW_NOTE)) continue
-		add(a.skill_id, dayOf(a.timestamp))
-	}
-	return out
-}
-
 export interface AskAgain {
 	lesson: CourseLesson
 	/** 1 to 3. */
@@ -132,15 +111,14 @@ export const ASK_AGAIN_DAYS = [1, 3] as const
  * for the review schedule.
  */
 export function askAgainToday(
-	played: Played,
-	attempts: Attempt[],
+	finished: ReadonlyMap<string, string>,
 	today: string,
 	opts: { name?: string; max?: number; index?: CourseIndex } = {},
 ): AskAgain[] {
 	const index = opts.index ?? COURSE
 	const order = new Map([...index.lessons.keys()].map((id, i) => [id, i]))
 	const picks: AskAgain[] = []
-	for (const [id, day] of finishedDays(played, attempts)) {
+	for (const [id, day] of finished) {
 		const lesson = index.lessons.get(id)
 		if (!lesson) continue
 		const ago = daysBetween(day, today)

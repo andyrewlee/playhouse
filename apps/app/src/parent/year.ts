@@ -168,7 +168,8 @@ export const taughtLessons = (settings: Settings, log: readonly LogEntry[]): Tau
  */
 export function lessonProgress({ settings, attempts, played, log }: Family) {
 	const entries = ticked(log)
-	const marked = new Set(counting(entries).map((e) => e.key))
+	const counted = counting(entries)
+	const marked = new Set(counted.map((e) => e.key))
 	const touched = touchedBefore(attempts, played, "9999-12-31")
 	const done = new Set(touched.keys())
 	for (const [id, note] of againNotes(entries)) {
@@ -182,12 +183,20 @@ export function lessonProgress({ settings, attempts, played, log }: Family) {
 		if (days.done === days.of) done.add(id)
 		else done.delete(id)
 	}
+	// Keep the latest actual finish for follow-up questions. A passed unit
+	// check alone gives no date on which the child worked through a lesson.
+	const finished = new Map<string, string>()
+	for (const [id, moment] of touched) if (done.has(id)) finished.set(id, moment.slice(0, 10))
+	for (const entry of counted) {
+		const id = entry.key.split(":")[0]!
+		if (done.has(id) && entry.day > (finished.get(id) ?? "")) finished.set(id, entry.day)
+	}
 	// A passed catch-up check can also settle a unit without individual ticks.
 	if (setupOf(settings).catchUp) {
 		const tracks = levelTracks(settings.current.level, settings)
 		for (const id of doneLessons(tracks, doneKeys(tracks, entries, touched))) done.add(id)
 	}
-	return { done, marked }
+	return { done, marked, finished }
 }
 
 /**
