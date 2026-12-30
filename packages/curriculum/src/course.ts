@@ -95,6 +95,8 @@ interface ScreenBase {
 	 * can't read yet when a choice is more than one word. false: reading them is the task.
 	 */
 	aloud?: boolean
+	/** Outside this lesson, use a question with its own evidence, or false if it needs the passage. */
+	standalone?: string | false
 }
 
 /** The shared interactive screen types every level's lessons are converted into. */

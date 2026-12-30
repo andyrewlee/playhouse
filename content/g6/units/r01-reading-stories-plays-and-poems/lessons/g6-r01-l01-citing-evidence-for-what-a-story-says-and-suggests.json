@@ -86,6 +86,7 @@
       {
         "type": "sort",
         "say": "Does Field Notes say each one outright, or only suggest it?",
+        "standalone": false,
         "bins": [{"text": "Says outright"}, {"text": "Suggests"}],
         "items": [
           {"text": "Dana married Ezra's dad in April.", "bin": 0},
@@ -148,6 +149,7 @@
       {
         "type": "choose",
         "say": "Rosa writes, \"Ezra likes the marsh. The text says, 'Ezra was glad.'\" What is wrong with this evidence?",
+        "standalone": false,
         "options": [
           {"text": "Ezra is glad that Dana didn't ask if he'd had fun, not glad about the marsh."},
           {"text": "It is not copied exactly, because a word or two has been left out of the quote."},

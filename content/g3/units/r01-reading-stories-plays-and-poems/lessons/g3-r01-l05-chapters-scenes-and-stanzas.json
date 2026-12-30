@@ -136,6 +136,7 @@
       {
         "type": "order",
         "say": "Put the stanzas of Our Pumpkin in order.",
+        "standalone": false,
         "items": [
           {"text": "We dug a hole and tucked a seed inside."},
           {"text": "Vines covered half the yard, and a green ball grew."},

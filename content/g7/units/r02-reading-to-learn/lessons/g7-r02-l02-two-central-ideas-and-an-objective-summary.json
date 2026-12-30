@@ -127,6 +127,7 @@
       {
         "type": "choose",
         "say": "Which detail belongs to both central ideas?",
+        "standalone": false,
         "options": [{"text": "Lawmakers feared the smell because they thought it carried disease."}, {"text": "The project used more than 300 million bricks."}, {"text": "Embankments made room for roads and gardens beside the river."}, {"text": "Cesspits were holes in the ground."}],
         "answer": 0,
         "hints": [
@@ -147,6 +148,7 @@
       {
         "type": "choose",
         "say": "This summary is missing something: \"London's river stank in 1858. Parliament passed a law, and Bazalgette built new sewers. The work took years.\" What should be added?",
+        "standalone": false,
         "options": [{"text": "How many miles of street sewers were built"}, {"text": "That the sewers also ended cholera, which spread through water"}, {"text": "The name of the pump that John Snow studied"}, {"text": "That the smell got into people's homes and Parliament's rooms"}],
         "answer": 1,
         "hints": [
@@ -157,6 +159,7 @@
       {
         "type": "order",
         "say": "Trace the second idea in the order the article builds it.",
+        "standalone": false,
         "items": [
           {"text": "Doctors believe that bad air spreads cholera."},
           {"text": "Snow argues that dirty water spreads it."},

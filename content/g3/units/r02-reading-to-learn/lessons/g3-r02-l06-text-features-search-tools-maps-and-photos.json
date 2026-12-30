@@ -163,6 +163,7 @@
       {
         "type": "choose",
         "say": "Why do the fall monarchs need to live so much longer than summer monarchs? Use the sidebar and the words.",
+        "standalone": false,
         "options": [
           {"text": "They have a long trip south and must last through the winter."},
           {"text": "They eat more milkweed, so they grow bigger and stronger."},

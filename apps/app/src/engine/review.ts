@@ -19,7 +19,7 @@
  * order) and today's date, and it returns the items. Logging each item's result against its own
  * skill_id is the caller's job.
  */
-import { standsAlone } from "../course/alone"
+import { standaloneScreen, standsAlone } from "../course/alone"
 import type { CourseLesson, LevelId, Screen } from "@playhouse/curriculum"
 import {
 	creditedDue,
@@ -168,8 +168,11 @@ export function reviewPrompt(
 	index: number,
 ): Screen | undefined {
 	const screens = lesson.interactive?.screens
-	const screen = screens?.[index]
-	if (!screen || !reviewScreen(screen)) return undefined
+	const original = screens?.[index]
+	if (!original || !reviewScreen(original)) return undefined
+	// A teaching suggestion can name the answer before the child has tried.
+	const { parentCard: _card, ...screen } = original
+	if (screen.standalone !== undefined) return standaloneScreen(screen)
 	if (screen.type !== "choose") return screen
 	if (/you heard\.$/i.test(screen.say)) {
 		const cue = screens?.[index - 1]
@@ -265,7 +268,7 @@ export function reviewGame(
 		used.set(id, n + 1)
 		const screen = reviewPrompt(lesson, index)!
 		const intro =
-			why === "new" && screen === lesson.interactive!.screens[index]
+			why === "new" && screen.say === lesson.interactive!.screens[index]!.say
 				? introFor(lesson, index)
 				: undefined
 		return {

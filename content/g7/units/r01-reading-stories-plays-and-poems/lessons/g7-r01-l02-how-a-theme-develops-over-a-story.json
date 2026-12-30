@@ -90,6 +90,7 @@
       {
         "type": "order",
         "say": "Put these moments in the order they develop the theme.",
+        "standalone": false,
         "items": [
           {"text": "Lena tapes up a sign that says DO NOT TOUCH."},
           {"text": "Three jars crowd the top of the refrigerator."},
@@ -106,6 +107,7 @@
       {
         "type": "choose",
         "say": "Why does the moldy jar matter to the theme?",
+        "standalone": false,
         "options": [{"text": "It shows that Lena is careless."}, {"text": "It shows that guarding can harm the thing you guard."}, {"text": "It shows that starter is hard to make."}, {"text": "It shows that Theo was right to be angry with Lena."}],
         "answer": 1,
         "hints": [
@@ -116,6 +118,7 @@
       {
         "type": "choose",
         "say": "Lena had read the front of the card a hundred times and never turned it over. What does this detail add?",
+        "standalone": false,
         "options": [{"text": "It shows that Lena knew the recipe but had missed what mattered most."}, {"text": "It shows that Grandma hid the names on purpose, to test the family."}, {"text": "It shows that the card was too old to read."}, {"text": "It shows that Lena can't bake."}],
         "answer": 0,
         "hints": [
@@ -126,6 +129,7 @@
       {
         "type": "choose",
         "say": "At the start Grandma says, \"It'll outlive us all.\" Which later moment shows best that this was true?",
+        "standalone": false,
         "options": [{"text": "Lena feeds the jar at seven each morning, as she was taught."}, {"text": "Lena moves the starter to a bigger jar."}, {"text": "Dolores says hers has been going for more than twenty years."}, {"text": "The loaf comes out a little flat."}],
         "answer": 2,
         "hints": [
@@ -146,6 +150,7 @@
       {
         "type": "choose",
         "say": "A friend's summary goes from the funeral straight to Lena giving jars away. Which event must be added?",
+        "standalone": false,
         "options": [{"text": "She is late to swim practice because of the jar."}, {"text": "She stirs exactly twenty times."}, {"text": "The loaf has a dark crust."}, {"text": "She finds the list of people Grandma shared with."}],
         "answer": 3,
         "hints": [

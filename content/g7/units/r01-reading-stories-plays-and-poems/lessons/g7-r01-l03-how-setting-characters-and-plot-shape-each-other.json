@@ -82,6 +82,7 @@
       {
         "type": "sort",
         "say": "What is each thing caused by?",
+        "standalone": false,
         "bins": [{"text": "The place"}, {"text": "A person's choice"}],
         "items": [
           {"text": "Fog swallows the pier.", "bin": 0},
@@ -99,6 +100,7 @@
       {
         "type": "choose",
         "say": "Which two things together put the cousins in danger?",
+        "standalone": false,
         "options": [{"text": "The cold air, and Junie's quietness"}, {"text": "The heavy buckets, and Aunt Ro's rule about eleven"}, {"text": "The fog and tide, and Eli losing track of time"}, {"text": "The phone, and the mussel shells"}],
         "answer": 2,
         "hints": [
@@ -154,6 +156,7 @@
       {
         "type": "choose",
         "say": "Which sentence explains how setting, character and plot work together here?",
+        "standalone": false,
         "options": [{"text": "Island life taught Junie to listen, so she can lead them home, and Eli learns to respect the tide."}, {"text": "The story is set on an island with a causeway."}, {"text": "Eli and Junie go clamming on an island, get lost in the fog on the flats and come home late but safe."}, {"text": "Junie is quiet, and Eli is from Boston."}],
         "answer": 0,
         "hints": [

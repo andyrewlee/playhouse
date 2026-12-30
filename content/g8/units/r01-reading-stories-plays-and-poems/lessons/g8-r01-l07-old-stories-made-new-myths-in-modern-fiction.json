@@ -98,6 +98,7 @@
       {
         "type": "choose",
         "say": "Which line best shows that Kai is like Icarus because he chose to ignore the warning, not because he missed it?",
+        "standalone": "Like Icarus, Kai pushes past a limit despite a warning. Which line best shows that Kai chose to ignore the warning rather than missing it?",
         "options": [
           {"text": "\"The last pitch read ninety-two.\""},
           {"text": "\"I heard you. I just liked the numbers better.\""},
@@ -113,6 +114,7 @@
       {
         "type": "sort",
         "say": "Did Ninety-Two keep each detail from the myth, change it, or add something new?",
+        "standalone": false,
         "bins": [{"text": "Kept"}, {"text": "Changed"}, {"text": "Added"}],
         "items": [
           {"text": "The son lives and gets a second chance.", "bin": 1},
@@ -160,6 +162,7 @@
       {
         "type": "order",
         "say": "Put these moments in the order the theme develops in Ninety-Two.",
+        "standalone": false,
         "items": [
           {"text": "Dad says knowing when to stop is the hard part."},
           {"text": "Kai sees Dad stand up and turns back to the radar guns."},

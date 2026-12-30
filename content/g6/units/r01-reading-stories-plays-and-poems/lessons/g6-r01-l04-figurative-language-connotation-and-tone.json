@@ -100,6 +100,7 @@
       {
         "type": "sort",
         "say": "Which feeling does each word or phrase carry in the story?",
+        "standalone": false,
         "bins": [{"text": "Negative"}, {"text": "Positive"}],
         "items": [
           {"text": "cramped", "bin": 0},

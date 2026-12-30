@@ -117,6 +117,7 @@
       {
         "type": "choose",
         "say": "What does the narrator mean by \"I had gotten longer\"?",
+        "standalone": false,
         "options": [
           {"text": "They had grown taller over the summer."},
           {"text": "They had learned to read much faster."},
@@ -163,6 +164,7 @@
       {
         "type": "choose",
         "say": "At the end, June sets the clocks to the same time. Which evidence best supports the claim that she is taking her place in the shop?",
+        "standalone": false,
         "options": [
           {"text": "\"Mr. Patel says the shop is yours as long as you want it.\""},
           {"text": "\"Lock up, apprentice. Saturday, nine sharp.\""},

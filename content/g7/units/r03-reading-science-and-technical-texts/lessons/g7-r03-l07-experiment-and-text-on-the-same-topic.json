@@ -202,6 +202,7 @@
       {
         "type": "sort",
         "say": "Where could you learn each one?",
+        "standalone": false,
         "bins": [{"text": "Only from the drops"}, {"text": "Only from the text"}, {"text": "From both"}],
         "items": [
           {"text": "A sheet on top of a book rides down with it.", "bin": 0},

@@ -99,6 +99,7 @@
       {
         "type": "sort",
         "say": "Which story does each detail belong to?",
+        "standalone": false,
         "bins": [{"text": "The Missing Trophy"}, {"text": "The Flour Footprints"}],
         "items": [
           {"text": "A new kid is blamed because he was seen staring.", "bin": 0},
@@ -115,6 +116,7 @@
       {
         "type": "choose",
         "say": "Which feature do both mysteries share?",
+        "standalone": "A trophy vanishes and kids suspect Carlos because he looked at it. Rolls vanish and people suspect Max because he has crumbs on his sweater. What do the mysteries have in common?",
         "options": [
           {"text": "The thief turns out to be an animal."},
           {"text": "Someone is blamed without real proof."},
@@ -130,6 +132,7 @@
       {
         "type": "choose",
         "say": "In The Flour Footprints, Max had crumbs on his sweater. What is that clue?",
+        "standalone": false,
         "options": [
           {"text": "A red herring, pointing the wrong way"},
           {"text": "Proof that Max is the real thief"},
@@ -160,6 +163,7 @@
       {
         "type": "choose",
         "say": "How do the two detectives approach solving their mysteries differently?",
+        "standalone": false,
         "options": [
           {"text": "Ines asks questions; Tess sets a trap."},
           {"text": "Ines sets a trap; Tess asks questions."},

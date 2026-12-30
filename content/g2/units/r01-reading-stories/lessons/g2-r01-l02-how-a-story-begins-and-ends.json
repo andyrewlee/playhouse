@@ -102,6 +102,7 @@
       {
         "type": "sort",
         "say": "Is it from the beginning or the ending? Sort each sentence.",
+        "standalone": false,
         "bins": [{"text": "Beginning"}, {"text": "Ending"}],
         "items": [
           {"text": "On Saturday morning, Jada's kitchen smelled like blueberries.", "bin": 0},
@@ -118,6 +119,7 @@
       {
         "type": "order",
         "say": "Put Jada's story in order, from beginning to ending.",
+        "standalone": false,
         "items": [
           {"text": "Jada and Dad bake blueberry muffins."},
           {"text": "The hot tray tips and the muffins break into crumbs."},

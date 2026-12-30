@@ -106,6 +106,7 @@
       {
         "type": "choose",
         "say": "How does Anika respond when her high note cracks?",
+        "standalone": "Anika misses the high note. \"She took a breath and played the next phrase. Then the next. The last notes floated out soft and steady.\" How does Anika respond to the mistake?",
         "options": [
           {"text": "She stops and walks off the stage."},
           {"text": "She takes a breath and keeps playing to the end."},
@@ -151,6 +152,7 @@
       {
         "type": "order",
         "say": "Put these events of The Crack in order for a summary.",
+        "standalone": false,
         "items": [
           {"text": "Anika practices the solo for three months."},
           {"text": "Her high note cracks at the concert."},

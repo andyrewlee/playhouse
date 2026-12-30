@@ -78,6 +78,7 @@
       {
         "type": "sort",
         "say": "Which text's structure does each feature belong to?",
+        "standalone": false,
         "bins": [{"text": "Notes on the Refrigerator"}, {"text": "Night Shift"}],
         "items": [
           {"text": "The reader fills the gaps.", "bin": 0},
@@ -110,6 +111,7 @@
       {
         "type": "choose",
         "say": "Mom writes around 6 in the evening, and Eli writes around 7 in the morning. What do the times show that no note says?",
+        "standalone": false,
         "options": [
           {"text": "Eli gets up too late for school."},
           {"text": "One is always leaving as the other settles in."},
@@ -125,6 +127,7 @@
       {
         "type": "choose",
         "say": "Stanzas 1 and 3 of Night Shift use the same words: \"the way the sun does, a little at a time.\" What is different in stanza 3?",
+        "standalone": false,
         "options": [
           {"text": "She is leaving again, and this time for good."},
           {"text": "She comes home in the evening, as the sun sets."},
@@ -140,6 +143,7 @@
       {
         "type": "choose",
         "say": "What does each structure add? Tap every true one.",
+        "standalone": false,
         "options": [
           {"text": "The poem's circle makes the routine feel as if it will go on."},
           {"text": "The change in the last note shows that Eli has grown."},
@@ -155,6 +159,7 @@
       {
         "type": "choose",
         "say": "Suppose a narrator told the story of the notes: \"Eli hid his math test, and Mom found it.\" What would be lost?",
+        "standalone": false,
         "options": [
           {"text": "The facts of what happened"},
           {"text": "The order of the days and the times on the clock"},

@@ -152,6 +152,7 @@
       {
         "type": "order",
         "say": "Put these in the order they happened, not the order the author tells them.",
+        "standalone": false,
         "items": [
           {"text": "Mary is born."},
           {"text": "Her father dies and leaves the family in debt."},

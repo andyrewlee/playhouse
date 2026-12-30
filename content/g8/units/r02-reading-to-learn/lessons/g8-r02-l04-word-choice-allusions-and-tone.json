@@ -88,6 +88,7 @@
       {
         "type": "choose",
         "say": "The article never defines \"toxin.\" Which words nearby give the best clue to its meaning?",
+        "standalone": false,
         "options": [
           {"text": "\"two large bulges called parotoid glands\""},
           {"text": "\"can kill it quickly\""},
@@ -170,6 +171,7 @@
       {
         "type": "order",
         "say": "Put these phrases in order to show how the tone moves from the start of the article to the end.",
+        "standalone": false,
         "items": [
           {"text": "Light and a little ironic: \"a small group of travelers\""},
           {"text": "Alarmed: \"carries death inside\""},

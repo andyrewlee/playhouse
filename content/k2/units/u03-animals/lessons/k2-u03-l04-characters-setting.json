@@ -114,12 +114,14 @@
       {
         "type": "choose",
         "say": "Who was the story about? Tap the character.",
+        "standalone": "Hen lost her hat and went to find it. Who is this story about?",
         "options": [{"picture": "hen"}, {"picture": "car"}],
         "answer": 0
       },
       {
         "type": "choose",
         "say": "Who was splashing in the pond?",
+        "standalone": "Goat ate grass. Duck splashed in the pond. Who was splashing?",
         "options": [{"picture": "goat"}, {"picture": "duck"}, {"picture": "dog"}],
         "answer": 1
       },
@@ -131,12 +133,14 @@
       {
         "type": "choose",
         "say": "Where did Hen find her hat? Tap it.",
+        "standalone": "Hen looked up. Her hat was in a big tree! Where did Hen find her hat?",
         "options": [{"picture": "tree"}, {"picture": "car"}, {"picture": "boat"}],
         "answer": 0
       },
       {
         "type": "choose",
         "say": "Which one was a character in Hen's story?",
+        "standalone": "Hen asked Goat about her hat. Goat said, I haven't seen it. Tap a character in this story.",
         "options": [{"picture": "pizza"}, {"picture": "goat"}],
         "answer": 1
       },

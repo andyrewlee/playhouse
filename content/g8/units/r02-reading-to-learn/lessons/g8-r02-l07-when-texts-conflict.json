@@ -81,6 +81,7 @@
       {
         "type": "sort",
         "say": "Which passage says it: only A, only B, or both?",
+        "standalone": false,
         "bins": [{"text": "Only A"}, {"text": "Both"}, {"text": "Only B"}],
         "items": [
           {"text": "Strabo described a working community of scholars.", "bin": 2},
@@ -157,6 +158,7 @@
       {
         "type": "choose",
         "say": "A sign says, \"The library was destroyed by fire in 48 BCE.\" Which rewrite is the most careful?",
+        "standalone": false,
         "options": [
           {"text": "The library may never have existed at all."},
           {"text": "Caesar's soldiers burned all 700,000 of the library's scrolls in one night."},

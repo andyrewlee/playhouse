@@ -89,6 +89,7 @@
       {
         "type": "choose",
         "say": "How does Dale feel about the wolves coming back?",
+        "standalone": "Dale lost two calves to wolves and fears for the rest of his herd. How does Dale feel about the wolves coming back?",
         "options": [
           {"text": "Thrilled, because he loves watching them"},
           {"text": "Worried and upset, because wolves killed two of his calves"},
@@ -104,6 +105,7 @@
       {
         "type": "sort",
         "say": "Who would say each thing, Dale or Ana?",
+        "standalone": false,
         "bins": [{"text": "Dale"}, {"text": "Ana"}],
         "items": [
           {"text": "I check on my herd late at night now.", "bin": 0},
@@ -135,6 +137,7 @@
       {
         "type": "choose",
         "say": "What do all three accounts agree on?",
+        "standalone": false,
         "options": [
           {"text": "The wolves have caused only good changes."},
           {"text": "The wolves should be taken away again."},
@@ -165,6 +168,7 @@
       {
         "type": "choose",
         "say": "A friend asks: did the wolves make the willows grow back? Which answer uses the texts best?",
+        "standalone": false,
         "options": [
           {"text": "Yes, definitely. The wolves brought every one of them back."},
           {"text": "Partly, perhaps. Wet years may have helped the willows too."},

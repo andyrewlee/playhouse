@@ -115,6 +115,7 @@
       {
         "type": "choose",
         "say": "A friend says bats are blind. What does the text say?",
+        "standalone": false,
         "options": [
           {"text": "Bats can see, but they hunt mostly by ear."},
           {"text": "Bats are blind, so they have to use echoes."},
@@ -145,6 +146,7 @@
       {
         "type": "sort",
         "say": "Is the answer right there in one sentence, or do you put it together?",
+        "standalone": false,
         "bins": [{"text": "Right there"}, {"text": "Put it together"}],
         "items": [
           {"text": "What is a bat's wing made of?", "bin": 0},

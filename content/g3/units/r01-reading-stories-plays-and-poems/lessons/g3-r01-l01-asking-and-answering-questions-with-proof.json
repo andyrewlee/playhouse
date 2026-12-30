@@ -142,6 +142,7 @@
       {
         "type": "sort",
         "say": "Is each answer right there in one sentence, or do you have to put clues together?",
+        "standalone": false,
         "bins": [{"text": "Right there"}, {"text": "Put it together"}],
         "items": [
           {"text": "What is the library book called?", "bin": 0},
@@ -159,6 +160,7 @@
       {
         "type": "choose",
         "say": "Grandpa told Priya to tell Ms. Ortiz the truth. What happened when she did?",
+        "standalone": "Priya explained the chewed corner of her library book. Ms. Ortiz smiled. \"Thank you for telling me,\" she said. \"We have special tape for this.\" How did Ms. Ortiz respond?",
         "options": [
           {"text": "Ms. Ortiz was angry and took away her library card."},
           {"text": "Ms. Ortiz gave her a brand new copy of the book."},

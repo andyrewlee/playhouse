@@ -136,6 +136,7 @@
       {
         "type": "order",
         "say": "Put the causes and effects from Why the Ground Shakes in order.",
+        "standalone": false,
         "items": [
           {"text": "The plates' rough edges get stuck."},
           {"text": "The plates keep pushing."},

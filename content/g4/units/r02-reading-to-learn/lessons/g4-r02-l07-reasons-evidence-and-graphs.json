@@ -91,6 +91,7 @@
       {
         "type": "choose",
         "say": "What is the main point of the letter?",
+        "standalone": false,
         "options": [
           {"text": "Front Street has only three trees now."},
           {"text": "The town should plant more trees on Front Street."},
@@ -137,6 +138,7 @@
       {
         "type": "choose",
         "say": "Which sentence from the letter has NO evidence to support it?",
+        "standalone": false,
         "options": [
           {"text": "Everyone in town loves trees."},
           {"text": "The sidewalk in the sun measured 120 degrees."},
@@ -164,6 +166,7 @@
       {
         "type": "choose",
         "say": "The letter tells what a tree's roots do. Which reason do the roots help explain?",
+        "standalone": false,
         "options": [
           {"text": "Trees help when it rains hard."},
           {"text": "Trees are homes for animals."},

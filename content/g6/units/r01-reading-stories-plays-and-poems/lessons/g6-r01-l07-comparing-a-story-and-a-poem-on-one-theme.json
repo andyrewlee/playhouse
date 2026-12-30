@@ -80,6 +80,7 @@
       {
         "type": "sort",
         "say": "Put each feature where it goes in the Venn diagram.",
+        "standalone": false,
         "bins": [{"text": "Story only"}, {"text": "Poem only"}, {"text": "Both"}],
         "items": [
           {"text": "a real date and place", "bin": 0},
@@ -146,6 +147,7 @@
       {
         "type": "choose",
         "say": "How does each text get the theme across?",
+        "standalone": false,
         "options": [
           {"text": "The story says it in stanzas, and the poem shows it with a storm."},
           {"text": "Both of them list rules for how to be hopeful in a bad year."},
@@ -178,6 +180,7 @@
       {
         "type": "choose",
         "say": "Nell's father says, \"Don't get your hopes up.\" Why does the author include him?",
+        "standalone": false,
         "options": [
           {"text": "To show that he is the villain of the story."},
           {"text": "To explain how the dust storms got started."},

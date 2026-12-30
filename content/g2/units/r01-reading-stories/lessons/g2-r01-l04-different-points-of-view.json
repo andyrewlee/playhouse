@@ -124,6 +124,7 @@
       {
         "type": "sort",
         "say": "Who would say it? Sort each line by the character's point of view.",
+        "standalone": false,
         "bins": [{"text": "Nora"}, {"text": "Sam"}, {"text": "Dad"}],
         "items": [
           {"text": "I need lots of energy for my game.", "bin": 0},

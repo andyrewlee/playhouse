@@ -87,6 +87,7 @@
       {
         "type": "order",
         "say": "Put these steps from lab card 1 in order.",
+        "standalone": false,
         "items": [
           {"text": "Label the bottles."},
           {"text": "Stretch the balloons."},
@@ -103,6 +104,7 @@
       {
         "type": "choose",
         "say": "Why does step 8 say \"Immediately\"?",
+        "standalone": false,
         "options": [{"text": "The water would get too hot."}, {"text": "The balloon would lose its stretch."}, {"text": "The sugar would sink to the bottom and stay there."}, {"text": "Gas would escape before the balloon could catch it."}],
         "answer": 3,
         "hints": [
@@ -113,6 +115,7 @@
       {
         "type": "choose",
         "say": "You put sugar and also an extra packet of yeast in bottle A. Balloon A grows more. What can you conclude?",
+        "standalone": false,
         "options": [{"text": "Sugar made the difference."}, {"text": "You can't tell which change did it."}, {"text": "The extra yeast made the difference."}, {"text": "Bottle B's yeast was dead."}],
         "answer": 1,
         "hints": [
@@ -123,6 +126,7 @@
       {
         "type": "sort",
         "say": "What would each mistake do to the test?",
+        "standalone": false,
         "bins": [{"text": "No gas, or very little"}, {"text": "Gas is made, but the test is unfair"}],
         "items": [
           {"text": "Boiling water in both bottles", "bin": 0},

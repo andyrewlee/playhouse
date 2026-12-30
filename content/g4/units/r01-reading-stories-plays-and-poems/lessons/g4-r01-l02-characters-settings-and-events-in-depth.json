@@ -119,6 +119,7 @@
       {
         "type": "choose",
         "say": "Which details best describe the setting the morning after the storm?",
+        "standalone": false,
         "options": [
           {"text": "Bea wore an orange hat and was bossing everyone around."},
           {"text": "Theo's stiff new boots still had a price tag on one heel."},

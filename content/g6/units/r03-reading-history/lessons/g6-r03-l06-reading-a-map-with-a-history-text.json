@@ -387,6 +387,7 @@
       {
         "type": "order",
         "say": "Put the places in the order the Corps reached them going west.",
+        "standalone": false,
         "items": [
           {"text": "St. Louis"},
           {"text": "Fort Mandan"},
@@ -419,6 +420,7 @@
       {
         "type": "choose",
         "say": "Mina measures this lesson's map with a ruler to find how many miles the Corps traveled. Why won't that work?",
+        "standalone": false,
         "options": [
           {"text": "The map has no colors to show where the hills are."},
           {"text": "The Corps didn't travel in a straight line in the mountains."},

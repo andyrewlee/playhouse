@@ -114,6 +114,7 @@
       {
         "type": "choose",
         "say": "Which mismatch would give someone a wrong idea about how alternating current moves?",
+        "standalone": "An analogy compares alternating current, which reverses direction repeatedly, to water flowing from a pipe into a sink. Which mismatch could mislead someone about the motion?",
         "options": [
           {"text": "Water is wet, and electricity is not."},
           {"text": "Pipes are wider than wires."},
@@ -129,6 +130,7 @@
       {
         "type": "sort",
         "say": "According to the article, which kind of current is each one?",
+        "standalone": false,
         "bins": [{"text": "Alternating current"}, {"text": "Direct current"}],
         "items": [
           {"text": "some long cables under the sea today", "bin": 1},
@@ -147,6 +149,7 @@
       {
         "type": "choose",
         "say": "The author writes that Edison \"had a point\" and then \"But his side went further.\" What distinction is this?",
+        "standalone": false,
         "options": [
           {"text": "between Edison's early work and his later work"},
           {"text": "between a real danger and an unfair way of using it"},
@@ -162,6 +165,7 @@
       {
         "type": "choose",
         "say": "Tesla and Westinghouse were on the same side. How does the author tell them apart?",
+        "standalone": false,
         "options": [
           {"text": "By what each believed about DC"},
           {"text": "By how famous each man was at the time"},
@@ -177,6 +181,7 @@
       {
         "type": "choose",
         "say": "How does sorting today's uses into AC and DC change the answer to \"Which current won?\"",
+        "standalone": false,
         "options": [
           {"text": "It shows that DC won after all."},
           {"text": "It shows that the war never really happened."},

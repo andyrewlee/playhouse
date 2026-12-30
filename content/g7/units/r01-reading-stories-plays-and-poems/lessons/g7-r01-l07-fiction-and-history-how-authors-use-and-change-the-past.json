@@ -78,6 +78,7 @@
       {
         "type": "sort",
         "say": "Check each detail against the account.",
+        "standalone": false,
         "bins": [{"text": "Kept"}, {"text": "Changed"}, {"text": "Invented"}],
         "items": [
           {"text": "A train is stuck above the street.", "bin": 0},
@@ -135,6 +136,7 @@
       {
         "type": "order",
         "say": "Trace the theme. Put these moments in order.",
+        "standalone": false,
         "items": [
           {"text": "Strangers pull Nell out of the snow."},
           {"text": "The ladder man lets Tom down for nothing."},

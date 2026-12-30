@@ -89,6 +89,7 @@
       {
         "type": "order",
         "say": "Put the steps of Theseus's quest in order.",
+        "standalone": false,
         "items": [
           {"text": "Theseus chooses to go to Crete as one of the fourteen."},
           {"text": "Ariadne gives him a ball of thread."},
@@ -105,6 +106,7 @@
       {
         "type": "sort",
         "say": "Which tale does each detail come from? Some come from both.",
+        "standalone": false,
         "bins": [{"text": "Theseus"}, {"text": "Momotaro"}, {"text": "Both"}],
         "items": [
           {"text": "The hero goes into a twisting maze.", "bin": 0},
@@ -121,6 +123,7 @@
       {
         "type": "choose",
         "say": "How do both tales treat good and evil?",
+        "standalone": "Theseus defeats a monster that takes young people from Athens. Momotaro defeats ogres who rob villagers. How do the tales treat good and evil?",
         "options": [
           {"text": "The evil ones say they are sorry, and nobody has to fight."},
           {"text": "A brave hero stands up to an evil that hurts people, and wins."},
@@ -136,6 +139,7 @@
       {
         "type": "choose",
         "say": "What is one big difference in how the two heroes win?",
+        "standalone": false,
         "options": [
           {"text": "Theseus has animal friends to help him, and Momotaro has a thread."},
           {"text": "Theseus wins by sharing his food, and Momotaro by a clever trick."},

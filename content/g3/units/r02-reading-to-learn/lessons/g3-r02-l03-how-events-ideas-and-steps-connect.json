@@ -89,6 +89,7 @@
       {
         "type": "order",
         "say": "Put the railroad events in the order they happened.",
+        "standalone": false,
         "items": [
           {"text": "Families cross the country in covered wagons."},
           {"text": "Workers start building the railroad from two ends."},

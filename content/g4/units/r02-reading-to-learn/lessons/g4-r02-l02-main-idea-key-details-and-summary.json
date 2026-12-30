@@ -165,6 +165,7 @@
       {
         "type": "order",
         "say": "Put these summary sentences in the same order as the text.",
+        "standalone": false,
         "items": [
           {"text": "An earthworm's body is built for dark, damp soil."},
           {"text": "Its tunnels let air and water reach plant roots."},

@@ -143,6 +143,7 @@
       {
         "type": "order",
         "say": "Put these events in time order.",
+        "standalone": false,
         "items": [
           {"text": "The convention at Seneca Falls"},
           {"text": "Wyoming Territory gives women the vote."},
@@ -224,6 +225,7 @@
       {
         "type": "choose",
         "say": "What does the article tell you that the amendment's words can't? Choose every one.",
+        "standalone": false,
         "options": [
           {"text": "Many Black women were still kept from voting until 1965."},
           {"text": "The vote can't be denied on account of sex."},

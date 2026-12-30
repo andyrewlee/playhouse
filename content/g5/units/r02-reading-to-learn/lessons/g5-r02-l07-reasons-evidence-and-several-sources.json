@@ -89,6 +89,7 @@
       {
         "type": "choose",
         "say": "What is the first point in the letter?",
+        "standalone": false,
         "options": [
           {"text": "Milkweed is easy to care for."},
           {"text": "Monarch butterflies need more milkweed."},
@@ -135,6 +136,7 @@
       {
         "type": "choose",
         "say": "Which claim from the letter has no evidence behind it?",
+        "standalone": false,
         "options": [
           {"text": "Oak Hill students counted 38 monarch caterpillars."},
           {"text": "Monarch caterpillars can eat only milkweed."},
@@ -165,6 +167,7 @@
       {
         "type": "choose",
         "say": "Which milkweed should the club plant in the wet, sunny corner?",
+        "standalone": false,
         "options": [
           {"text": "Butterfly weed"},
           {"text": "Swamp milkweed"},

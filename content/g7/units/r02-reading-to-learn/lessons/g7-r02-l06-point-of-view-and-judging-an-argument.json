@@ -108,6 +108,7 @@
       {
         "type": "choose",
         "say": "Why does she mention stargazers who want the lights off, though she loves stars too?",
+        "standalone": false,
         "options": [{"text": "To show that she has changed her mind"}, {"text": "To make fun of her own club"}, {"text": "To prove that dark streets are as safe as bright ones"}, {"text": "To make her own plan sound like the reasonable middle"}],
         "answer": 3,
         "hints": [
@@ -134,6 +135,7 @@
       {
         "type": "choose",
         "say": "The bird number is true. Which fact would make it fit her second reason much better?",
+        "standalone": false,
         "options": [{"text": "How many different kinds of birds fly over Millbrook at night in spring and fall"}, {"text": "How tall the buildings are"}, {"text": "How many birds are harmed near bright lights and near shielded ones"}, {"text": "How many birds live in Millbrook"}],
         "answer": 2,
         "hints": [

@@ -128,6 +128,7 @@
       {
         "type": "sort",
         "say": "Who tells you: the letter, the article, or both?",
+        "standalone": false,
         "bins": [{"text": "Only the letter"}, {"text": "Only the article"}, {"text": "Both"}],
         "items": [
           {"text": "The crowd let out a roar.", "bin": 0},

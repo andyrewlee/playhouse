@@ -153,6 +153,7 @@
       {
         "type": "sort",
         "say": "Does the story tell us this? Sort each sentence.",
+        "standalone": false,
         "bins": [{"text": "The story tells us"}, {"text": "The story does not tell us"}],
         "items": [
           {"text": "Leo is Priya's big brother.", "bin": 0},

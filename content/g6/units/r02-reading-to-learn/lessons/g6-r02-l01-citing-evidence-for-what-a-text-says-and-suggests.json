@@ -93,6 +93,7 @@
       {
         "type": "choose",
         "say": "Which card copies the article exactly and answers the question: How did von Frisch tell the bees apart?",
+        "standalone": false,
         "options": [
           {"text": "\"he painted small dots on the bees\""},
           {"text": "\"marked the visiting bees with tiny dots of paint\""},
@@ -109,6 +110,7 @@
       {
         "type": "sort",
         "say": "Does the article state it, or do you infer it?",
+        "standalone": false,
         "bins": [{"text": "The article states it"}, {"text": "You infer it"}],
         "items": [
           {"text": "Bees do a round dance when food is close.", "bin": 0},
@@ -126,6 +128,7 @@
       {
         "type": "choose",
         "say": "A bee waggles straight down the comb. Which sentence is the best evidence for where the food is?",
+        "standalone": false,
         "options": [
           {"text": "\"Straight up on the comb stands for the direction of the sun.\""},
           {"text": "\"The farther away the food, the longer the bee waggles.\""},
@@ -171,6 +174,7 @@
       {
         "type": "choose",
         "say": "In 2005, scientists moved the bees before letting them go. Why was that step so clever?",
+        "standalone": false,
         "options": [
           {"text": "It gave the bees time to rest before they flew."},
           {"text": "It let the bees find a better flower patch, closer to their new home."},

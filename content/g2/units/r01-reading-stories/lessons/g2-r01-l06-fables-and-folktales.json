@@ -87,6 +87,7 @@
       {
         "type": "order",
         "say": "Put The Lion and the Mouse in order, from beginning to end.",
+        "standalone": false,
         "items": [
           {"text": "The mouse runs across the sleeping lion's paw."},
           {"text": "The lion traps the mouse, then lets it go."},
@@ -148,6 +149,7 @@
       {
         "type": "choose",
         "say": "Lily retold Stone Soup like this: 'A man made soup. Everyone ate it.' What important part did Lily leave out?",
+        "standalone": false,
         "options": [
           {"text": "The fire was hot."},
           {"text": "The villagers each added food to the pot."},

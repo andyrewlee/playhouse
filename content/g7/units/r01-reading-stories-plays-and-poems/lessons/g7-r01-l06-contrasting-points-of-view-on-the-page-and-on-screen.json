@@ -79,6 +79,7 @@
       {
         "type": "sort",
         "say": "Whose view is it?",
+        "standalone": false,
         "bins": [{"text": "Leo's"}, {"text": "Mr. Fenwick's"}, {"text": "Only the reader has both"}],
         "items": [
           {"text": "The football was stabbed with a garden fork.", "bin": 0},
@@ -106,6 +107,7 @@
       {
         "type": "choose",
         "say": "Leo says, \"The door was enormous.\" Which swap would take most of the fear out?",
+        "standalone": false,
         "options": [{"text": "enormous to big"}, {"text": "enormous to huge"}, {"text": "enormous to gigantic"}, {"text": "door to doorway"}],
         "answer": 0,
         "hints": [
@@ -126,6 +128,7 @@
       {
         "type": "choose",
         "say": "You are filming the moment Leo climbs the steps, and you want the audience to feel as small as he does. Where does the camera go?",
+        "standalone": false,
         "options": [{"text": "High up, looking down at the house"}, {"text": "Low, near Leo's knees, looking up at the door"}, {"text": "Across the street, showing the whole road"}, {"text": "Inside, close to Mr. Fenwick's smile"}],
         "answer": 1,
         "hints": [
@@ -136,6 +139,7 @@
       {
         "type": "choose",
         "say": "Which part would be hardest to film without a voice-over?",
+        "standalone": false,
         "options": [{"text": "Mr. Fenwick remembering how his wife called their son"}, {"text": "The ball breaking the glass and rolling across the floor"}, {"text": "Leo saying sorry six times"}, {"text": "Mr. Fenwick shutting the door"}],
         "answer": 0,
         "hints": [
@@ -146,6 +150,7 @@
       {
         "type": "choose",
         "say": "In shot 5, Mr. Fenwick's near-smile is sharp, and Leo is a blur behind him. What can this one shot do that Part 1 can't?",
+        "standalone": false,
         "options": [{"text": "Tell us Mr. Fenwick's whole past"}, {"text": "Let us hear what Leo is thinking"}, {"text": "Show his warmth just as Leo misses it"}, {"text": "Prove that Leo was right to be afraid"}],
         "answer": 2,
         "hints": [

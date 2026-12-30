@@ -88,6 +88,7 @@
       {
         "type": "sort",
         "say": "Does Sunday Crossword say each one outright, or only suggest it?",
+        "standalone": false,
         "bins": [{"text": "Says outright"}, {"text": "Suggests"}],
         "items": [
           {"text": "Grandpa started the Sunday crossword.", "bin": 0},
@@ -149,6 +150,7 @@
       {
         "type": "choose",
         "say": "A reader says Noor will go to the clinic on Thursday. Which evidence could easily be explained another way? Tap every one.",
+        "standalone": false,
         "options": [
           {"text": "She watches the city slide past the bus window."},
           {"text": "She works out the time if she leaves right after third period."},
@@ -164,6 +166,7 @@
       {
         "type": "choose",
         "say": "A reader says, \"Grandma is just tired and clumsy today.\" Which detail is the hardest for that reader to explain?",
+        "standalone": false,
         "options": [
           {"text": "She buttons her cardigan one button off."},
           {"text": "The tape and nail polish dots in the kitchen"},

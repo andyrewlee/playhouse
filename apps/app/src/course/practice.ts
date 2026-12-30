@@ -23,7 +23,7 @@ import type {
 	Visual,
 } from "@playhouse/curriculum"
 import { WORDS, type PictureName } from "@playhouse/art"
-import { standsAlone } from "./alone"
+import { standaloneScreen, standsAlone } from "./alone"
 import { ALPHABET, COMMON_SIGHT_WORDS } from "../engine/phonics"
 import {
 	gradeGameSize,
@@ -279,7 +279,9 @@ export function gradeGamesForLesson(
 		options.length >= 2
 	// a question about a picture above it, or a story read before, can't be asked without them
 	const alone = (s: { say: string; look?: Visual }) => !s.look && standsAlone(lesson, s.say)
-	for (const s of lesson.interactive?.screens ?? []) {
+	for (const original of lesson.interactive?.screens ?? []) {
+		const s = standaloneScreen(original)
+		if (!s) continue
 		switch (s.type) {
 			case "equation":
 				if (s.op === "÷" && (s.b === 0 || s.a % s.b !== 0)) break

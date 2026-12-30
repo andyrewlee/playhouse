@@ -119,6 +119,7 @@
       {
         "type": "order",
         "say": "Put the key events of a summary of The Corner Garden in order.",
+        "standalone": false,
         "items": [
           {"text": "Mr. Ortiz starts planting beans in an empty lot."},
           {"text": "Priya helps him pick up the broken glass."},

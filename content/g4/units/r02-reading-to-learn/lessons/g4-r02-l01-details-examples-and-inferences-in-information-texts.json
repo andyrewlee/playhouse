@@ -102,6 +102,7 @@
       {
         "type": "sort",
         "say": "Does the text say it directly, or is it an inference?",
+        "standalone": false,
         "bins": [{"text": "Said directly"}, {"text": "Inference"}],
         "items": [
           {"text": "A queen can lay more than a thousand eggs in a day.", "bin": 0},
@@ -118,6 +119,7 @@
       {
         "type": "choose",
         "say": "Why do the workers push the drones out in the fall? Which inference fits the details best?",
+        "standalone": false,
         "options": [
           {"text": "To save the stored food, because drones don't gather any."},
           {"text": "Because winter is too cold for the drones to fly."},
@@ -148,6 +150,7 @@
       {
         "type": "order",
         "say": "Put the steps from flower to honey in order, the way the text tells them.",
+        "standalone": false,
         "items": [
           {"text": "A worker sucks up nectar with her long tongue."},
           {"text": "She carries it home in a special stomach."},

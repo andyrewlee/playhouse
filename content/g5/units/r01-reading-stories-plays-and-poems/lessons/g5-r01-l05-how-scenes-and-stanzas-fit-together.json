@@ -96,6 +96,7 @@
       {
         "type": "order",
         "say": "Put the scenes of The Missing Recipe in order.",
+        "standalone": false,
         "items": [
           {"text": "Nora and Eli search the recipe box and find no dumpling recipe."},
           {"text": "In the attic, they find Aunt June's letter and Grandma's note."},
@@ -110,6 +111,7 @@
       {
         "type": "sort",
         "say": "Which scene does each job?",
+        "standalone": false,
         "bins": [{"text": "Scene 1"}, {"text": "Scene 2"}, {"text": "Scene 3"}],
         "items": [
           {"text": "Sets up the problem: no recipe, reunion tomorrow", "bin": 0},
@@ -125,6 +127,7 @@
       {
         "type": "choose",
         "say": "Why does Scene 1 end with Nora grabbing a flashlight and saying they will search the attic?",
+        "standalone": "Scene 2 opens in a dark attic. Why end Scene 1 with Nora grabbing a flashlight and announcing that they will search the attic?",
         "options": [
           {"text": "It leads straight into Scene 2, in the attic."},
           {"text": "It shows that Nora is afraid of the dark."},
@@ -140,6 +143,7 @@
       {
         "type": "order",
         "say": "Put the stanzas of Seed in order by what happens in each.",
+        "standalone": false,
         "items": [
           {"text": "The speaker plants a seed and waits, but nothing grows."},
           {"text": "The pot stays bare for days, and the speaker nearly gives up."},

@@ -125,6 +125,7 @@
       {
         "type": "sort",
         "say": "Who would think this? Sort each thought.",
+        "standalone": false,
         "bins": [{"text": "Ivy, the narrator"}, {"text": "Ben"}],
         "items": [
           {"text": "He drowned my project!", "bin": 0},
@@ -142,6 +143,7 @@
       {
         "type": "choose",
         "say": "At the very end, Ivy says, He still ruins everything. Mostly. What does the word mostly show?",
+        "standalone": false,
         "options": [
           {"text": "Ivy is angrier than ever."},
           {"text": "Ivy's view of Ben is starting to soften."},

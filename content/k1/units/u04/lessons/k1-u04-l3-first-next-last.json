@@ -87,6 +87,7 @@
       {
         "type": "choose",
         "say": "In Goldilocks, what happens first? Tap it.",
+        "standalone": "First Goldilocks eats porridge. Then she sleeps. Last the bears come home. What happens first?",
         "hints": [
           "Hmm, let's think again. What happens first?",
           "First she is hungry. What does she eat?",
@@ -118,6 +119,7 @@
       {
         "type": "choose",
         "say": "In Goldilocks, what happens last? Tap it.",
+        "standalone": "First Goldilocks eats porridge. Then she sleeps. Last the bears come home. What happens last?",
         "hints": [
           "Hmm, let's think again. What happens last?",
           "Who comes home at the end?",

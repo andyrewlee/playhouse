@@ -146,6 +146,7 @@
       {
         "type": "sort",
         "say": "Does the text tell us this? Sort each sentence.",
+        "standalone": false,
         "bins": [{"text": "The text tells us"}, {"text": "The text does not tell us"}],
         "items": [
           {"text": "Bees store honey in rooms made of wax.", "bin": 0},

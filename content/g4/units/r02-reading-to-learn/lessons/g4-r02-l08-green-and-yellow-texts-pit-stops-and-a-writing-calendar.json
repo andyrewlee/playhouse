@@ -133,6 +133,7 @@
       {
         "type": "choose",
         "say": "Grandpa says, She answered him. Use the article. Who answered?",
+        "standalone": false,
         "options": [
           {"text": "Grandma, calling to him from inside the house."},
           {"text": "A firefly, answering the code from his flashlight."},

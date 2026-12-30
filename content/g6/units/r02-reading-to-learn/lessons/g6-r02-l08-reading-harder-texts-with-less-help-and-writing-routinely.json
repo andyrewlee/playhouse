@@ -105,6 +105,7 @@
       {
         "type": "choose",
         "say": "Mara says she quit because of the hours. Which details suggest the rest of the truth? Choose every one.",
+        "standalone": false,
         "options": [
           {"text": "the climb \"had always made her hands shake\""},
           {"text": "\"the kind of true that is easiest to say out loud\""},
@@ -121,6 +122,7 @@
       {
         "type": "choose",
         "say": "At the end, Mara doesn't take the bow. She says, \"Play it again,\" and sits on the floor to listen. What has changed?",
+        "standalone": false,
         "options": [
           {"text": "Nothing. She still can't stand the sound of the cello."},
           {"text": "She lets the music in, though she isn't ready to play."},

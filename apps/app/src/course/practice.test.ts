@@ -165,7 +165,8 @@ describe("practice games come from the real course", () => {
 						for (const w of spec.words)
 							expect(screens.some((s) => s.type === "build-word" && s.word === w.word)).toBe(true)
 					if (spec.kind === "lesson-questions")
-						for (const q of spec.questions) expect(screens.some((s) => s.say === q.say)).toBe(true)
+						for (const q of spec.questions)
+							expect(screens.some((s) => (s.standalone ?? s.say) === q.say)).toBe(true)
 					// Every round has one right answer among distinct choices.
 					for (const pace of ["gentle", "stretch"] as const) {
 						const rounds = generateRounds(spec, { pace, seed: 7 })

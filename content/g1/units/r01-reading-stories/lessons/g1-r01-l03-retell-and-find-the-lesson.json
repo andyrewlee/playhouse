@@ -78,6 +78,7 @@
       {
         "type": "order",
         "say": "Put Sam's story in order, first to last.",
+        "standalone": false,
         "items": [
           {"text": "Sam stacks blocks fast and the tower crashes."},
           {"text": "Sam says, 'I give up!'"},
@@ -123,6 +124,7 @@
       {
         "type": "choose",
         "say": "Lily retold the story. Her retell has a big part missing. What did she leave out? Her retell: Sam built a tower. Then it was taller than Sam.",
+        "standalone": false,
         "options": [
           {"text": "The tower fell and Sam tried a new way."},
           {"text": "Sam has a cousin."},

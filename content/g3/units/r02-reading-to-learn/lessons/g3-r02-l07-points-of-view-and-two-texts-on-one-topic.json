@@ -80,6 +80,7 @@
       {
         "type": "choose",
         "say": "What is the author's point of view in Sharks: Built to Hunt?",
+        "standalone": false,
         "options": [
           {"text": "Sharks are amazing hunters, and a little frightening."},
           {"text": "Sharks are monsters that hunt people who swim."},
@@ -141,6 +142,7 @@
       {
         "type": "sort",
         "say": "Which text gives each key detail?",
+        "standalone": false,
         "bins": [{"text": "Sharks: Built to Hunt"}, {"text": "Sharks Need Friends"}],
         "items": [
           {"text": "Sharks lose teeth and grow new ones.", "bin": 0},

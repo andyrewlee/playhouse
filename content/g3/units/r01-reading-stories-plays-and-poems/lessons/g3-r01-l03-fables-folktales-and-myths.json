@@ -92,6 +92,7 @@
       {
         "type": "order",
         "say": "Put the key events of The Monkey and the Crocodile in order.",
+        "standalone": false,
         "items": [
           {"text": "The monkey shares sweet fruit with his friend the crocodile."},
           {"text": "The crocodile's wife wants to eat the monkey's heart."},
@@ -108,6 +109,7 @@
       {
         "type": "choose",
         "say": "What is the central message of The Monkey and the Crocodile?",
+        "standalone": "A crocodile plans to eat Monkey. Instead of panicking, Monkey tricks him into swimming back to shore and escapes. What lesson does Monkey show us?",
         "options": [
           {"text": "Crocodiles are strong swimmers in wide rivers."},
           {"text": "When you are in danger, stay calm and think."},
@@ -168,6 +170,7 @@
       {
         "type": "sort",
         "say": "Which tale does each lesson go with?",
+        "standalone": false,
         "bins": [{"text": "Monkey and Crocodile"}, {"text": "Tortoise"}, {"text": "King Midas"}],
         "items": [
           {"text": "Stay calm and think in danger.", "bin": 0},

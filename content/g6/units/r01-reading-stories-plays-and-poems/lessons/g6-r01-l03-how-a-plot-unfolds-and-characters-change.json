@@ -76,6 +76,7 @@
       {
         "type": "order",
         "say": "Put these events in order.",
+        "standalone": false,
         "items": [
           {"text": "Caleb hands out life jackets from the dock."},
           {"text": "Caleb tips over and finds he can stand."},
@@ -92,6 +93,7 @@
       {
         "type": "choose",
         "say": "Which event is the climax, and why?",
+        "standalone": "Caleb tips over on Thursday. Later, still afraid of the water, he paddles out to help a girl in danger. Afterward Ruth paints his name on the board. Which event is the climax, and why?",
         "options": [
           {"text": "Ruth paints his name on the board, because it is the very last thing in the story."},
           {"text": "Caleb tips over on Thursday, because that is when he falls in the cold water."},
@@ -124,6 +126,7 @@
       {
         "type": "choose",
         "say": "Suppose the Thursday episode were cut. Which parts of Saturday would stop making sense? Choose every one.",
+        "standalone": false,
         "options": [
           {"text": "Caleb keeps the kayak straight \"the way he had practiced.\""},
           {"text": "The wind comes up."},
@@ -140,6 +143,7 @@
       {
         "type": "sort",
         "say": "How does Caleb respond in each episode?",
+        "standalone": false,
         "bins": [{"text": "Monday"}, {"text": "Thursday"}, {"text": "Saturday"}],
         "items": [
           {"text": "Says he is really fine", "bin": 0},
@@ -157,6 +161,7 @@
       {
         "type": "choose",
         "say": "Lena writes, \"By Saturday, Caleb isn't scared of the water anymore.\" Which sentence fits the evidence better?",
+        "standalone": false,
         "options": [
           {"text": "Caleb still remembers his fear, but he acts anyway."},
           {"text": "Caleb was never scared; he only said that he was."},

@@ -88,6 +88,7 @@
       {
         "type": "sort",
         "say": "Which text gives each detail?",
+        "standalone": false,
         "bins": [{"text": "Memoir only"}, {"text": "Biography only"}, {"text": "Both"}],
         "items": [
           {"text": "thick fog and wind", "bin": 0},
@@ -170,6 +171,7 @@
       {
         "type": "choose",
         "say": "Aisha's report says, \"The net saved more than forty men.\" How should she fix it?",
+        "standalone": false,
         "options": [
           {"text": "Leave it. Frank was there."},
           {"text": "\"The net saved about 30 men,\" halfway between the two."},

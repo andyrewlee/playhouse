@@ -137,6 +137,7 @@
       {
         "type": "choose",
         "say": "An actor playing Sam shouts the line I don't like the dark. Which stage direction did the actor miss?",
+        "standalone": false,
         "options": [
           {"text": "(in a tiny voice)"},
           {"text": "(crawling out, amazed)"},

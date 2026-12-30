@@ -134,6 +134,7 @@
       {
         "type": "sort",
         "say": "Where did each piece of information come from?",
+        "standalone": false,
         "bins": [{"text": "The words"}, {"text": "The diagram"}, {"text": "The table"}],
         "items": [
           {"text": "Mules pulled the boats along a towpath.", "bin": 0},
@@ -151,6 +152,7 @@
       {
         "type": "choose",
         "say": "The words say the canal climbed more than 550 feet with 83 locks. If the locks shared the climb equally, about how far did each one lift a boat?",
+        "standalone": false,
         "options": [
           {"text": "about 1 foot"},
           {"text": "about 7 feet"},
@@ -167,6 +169,7 @@
       {
         "type": "choose",
         "say": "Max says, \"The table proves that the canal made New York City grow.\" What is the best answer?",
+        "standalone": false,
         "options": [
           {"text": "The table shows how much it grew, not why it grew."},
           {"text": "Max is right. The numbers go up after 1825, so it did."},

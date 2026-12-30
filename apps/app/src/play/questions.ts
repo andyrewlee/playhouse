@@ -23,7 +23,7 @@ import {
 	type UnitWord,
 	type Visual as CourseVisual,
 } from "@playhouse/curriculum"
-import { standsAlone } from "../course/alone"
+import { standaloneScreen, standsAlone } from "../course/alone"
 import type { GameSpec } from "../engine/gradegames"
 import { cycle, makeRng, nearNumbers, randInt, shuffle, type Rng } from "../engine/rng"
 import { generateRounds } from "../engine/rounds"
@@ -411,7 +411,9 @@ export function fromScreens(lesson: CourseLesson, longest = LONGEST): Question[]
 	const add = (question: Question, items: readonly Item[]) => {
 		if (reads(items) && once(items)) out.push(question)
 	}
-	for (const s of lesson.interactive?.screens ?? []) {
+	for (const original of lesson.interactive?.screens ?? []) {
+		const s = standaloneScreen(original)
+		if (!s) continue
 		// an equation tells its own fact, whatever story it is about
 		if (s.say.length > 160) continue
 		if (s.type !== "equation" && !standsAlone(lesson, s.say, s.look !== undefined)) continue

@@ -104,6 +104,7 @@
       {
         "type": "sort",
         "say": "Tree or ground? Does the piece give support for each claim?",
+        "standalone": false,
         "bins": [{"text": "Tree: supported"}, {"text": "Ground: no support"}],
         "items": [
           {"text": "Many teens have trouble falling asleep before about 11.", "bin": 0},
@@ -121,6 +122,7 @@
       {
         "type": "choose",
         "say": "What is Dr. Alvarez's purpose, and how do you know?",
+        "standalone": false,
         "options": [
           {"text": "To inform: she explains what melatonin does in the brain."},
           {"text": "To entertain: she writes about zombies and grumpy kids."},
@@ -137,6 +139,7 @@
       {
         "type": "choose",
         "say": "Which phrases show that she sees the issue as a doctor who takes the students' side? Choose every one.",
+        "standalone": false,
         "options": [
           {"text": "\"This is biology, not laziness.\""},
           {"text": "\"In my office, I see the results every week\""},
@@ -182,6 +185,7 @@
       {
         "type": "choose",
         "say": "A soccer coach wants to answer her. Which claim has the best support?",
+        "standalone": false,
         "options": [
           {"text": "Everyone knows that practice matters far more to a team than sleep."},
           {"text": "A later start is a terrible idea."},

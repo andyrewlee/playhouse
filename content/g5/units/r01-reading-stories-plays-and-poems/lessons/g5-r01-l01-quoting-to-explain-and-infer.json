@@ -91,6 +91,7 @@
       {
         "type": "choose",
         "say": "Mrs. Petrova tells how long the radio has been silent. Which of these quotes her accurately?",
+        "standalone": "Mrs. Petrova says of her radio, \"It hasn't made a sound in twenty years. I don't expect miracles.\" Which choice quotes her accurately?",
         "options": [
           {"text": "\"It hasn't worked for about twenty years or so.\""},
           {"text": "\"It has been quiet for thirty-one years.\""},
@@ -132,6 +133,7 @@
       {
         "type": "sort",
         "say": "Is each idea stated outright in the story, or inferred from clues?",
+        "standalone": false,
         "bins": [{"text": "Stated outright"}, {"text": "Inferred"}],
         "items": [
           {"text": "The radio belonged to Mrs. Petrova's mother.", "bin": 0},

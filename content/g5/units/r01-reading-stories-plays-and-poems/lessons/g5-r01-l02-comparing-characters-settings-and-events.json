@@ -94,6 +94,7 @@
       {
         "type": "sort",
         "say": "Who does each thing in Two Paddles, Jade or Marcus?",
+        "standalone": false,
         "bins": [{"text": "Jade"}, {"text": "Marcus"}],
         "items": [
           {"text": "Tapes a list to the canoe seat", "bin": 0},
@@ -110,6 +111,7 @@
       {
         "type": "choose",
         "say": "Which pair of words best contrasts Jade and Marcus at the start?",
+        "standalone": "Jade counts paddle strokes to stay on schedule. Marcus keeps pointing out a loon, a beaver lodge and a funny rock. Which pair of words best contrasts them?",
         "options": [
           {"text": "Jade is a planner; Marcus is a noticer."},
           {"text": "Jade is bossy; Marcus is lazy."},
@@ -155,6 +157,7 @@
       {
         "type": "choose",
         "say": "Compare two events: Marcus stopping for a loon, and Jade stopping for the moose. What does Jade's stop show?",
+        "standalone": false,
         "options": [
           {"text": "Jade has learned to notice things, like Marcus."},
           {"text": "Jade is still in a hurry to reach camp."},

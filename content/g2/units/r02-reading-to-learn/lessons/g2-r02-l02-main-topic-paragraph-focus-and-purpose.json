@@ -125,6 +125,7 @@
       {
         "type": "order",
         "say": "Put the octopus tricks in the order the paragraphs tell them.",
+        "standalone": false,
         "items": [{"text": "Change color"}, {"text": "Squeeze into tiny spaces"}, {"text": "Squirt ink"}, {"text": "Use its arms"}],
         "hints": [
           "The paragraphs start with First, Second, Third and Last. What comes first?",

@@ -87,6 +87,7 @@
       {
         "type": "sort",
         "say": "Does the story say each one outright, or only suggest it?",
+        "standalone": false,
         "bins": [{"text": "Says outright"}, {"text": "Suggests"}],
         "items": [
           {"text": "Priya wanted to work at the pool.", "bin": 0},
@@ -114,6 +115,7 @@
       {
         "type": "choose",
         "say": "You have two cards for that claim, both about the new blue ink. Which third card makes the case strongest?",
+        "standalone": false,
         "options": [{"text": "The columns in the ledger are neat."}, {"text": "An old note says \"Pay when you can.\""}, {"text": "The ink is all the same shade."}, {"text": "Priya frowns at the page."}],
         "answer": 1,
         "hints": [
@@ -124,6 +126,7 @@
       {
         "type": "choose",
         "say": "Someone says, \"Walt is closing because he is tired of the store.\" Which line answers that best?",
+        "standalone": false,
         "options": [{"text": "\"It's just a store, Pri.\""}, {"text": "\"The new owners want a list.\""}, {"text": "\"Every screw, every hinge, every can of paint.\""}, {"text": "\"The rent would have doubled.\""}],
         "answer": 3,
         "hints": [
@@ -134,6 +137,7 @@
       {
         "type": "choose",
         "say": "Walt says \"It's just a store\" three times. Which reading fits the rest of his actions best?",
+        "standalone": false,
         "options": [{"text": "He wants customers to stop coming in to say goodbye."}, {"text": "He has forgotten that he said it."}, {"text": "He is trying to talk himself into believing it."}, {"text": "He never cared much about the store or its customers."}],
         "answer": 2,
         "hints": [
@@ -144,6 +148,7 @@
       {
         "type": "choose",
         "say": "Priya writes \"Value: not countable\" beside the ledgers. Which explanation uses the evidence best?",
+        "standalone": false,
         "options": [{"text": "She saw what Walt gave people, and no number could show it."}, {"text": "She ran out of time to add up everything that people owed."}, {"text": "The writing was too faded to read."}, {"text": "Ledgers can't be sold in a store."}],
         "answer": 0,
         "hints": [
@@ -154,6 +159,7 @@
       {
         "type": "order",
         "say": "Put these clues in the order a reader meets them.",
+        "standalone": false,
         "items": [
           {"text": "Walt wipes a counter that is already clean."},
           {"text": "He says it's just a store."},

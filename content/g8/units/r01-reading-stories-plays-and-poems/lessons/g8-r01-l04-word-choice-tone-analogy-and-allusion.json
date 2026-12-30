@@ -148,6 +148,7 @@
       {
         "type": "choose",
         "say": "\"Someone once wrote that we must imagine Sisyphus happy. I don't have to imagine.\" What do these lines do to the poem?",
+        "standalone": false,
         "options": [
           {"text": "They show that the mother is being punished."},
           {"text": "They show that the speaker has never heard the myth."},

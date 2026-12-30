@@ -98,6 +98,7 @@
       {
         "type": "choose",
         "say": "A frog's moist skin dries out quickly. Which sentence in the text comes because of that?",
+        "standalone": false,
         "options": [
           {"text": "Most frogs stay close to water."},
           {"text": "Toads have shorter back legs."},
@@ -128,6 +129,7 @@
       {
         "type": "order",
         "say": "Put the tadpole steps in order, the way the author did with first, second and third.",
+        "standalone": false,
         "items": [
           {"text": "A tadpole with a tail hatches from an egg in the water."},
           {"text": "The tadpole grows back legs, then front legs."},

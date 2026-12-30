@@ -128,6 +128,7 @@
       {
         "type": "order",
         "say": "Put the events of Mail on Horseback in order.",
+        "standalone": false,
         "items": [
           {"text": "Mail took weeks to cross the country by stagecoach."},
           {"text": "A company started the Pony Express."},

@@ -1,4 +1,4 @@
-import type { CourseLesson } from "@playhouse/curriculum"
+import type { CourseLesson, Screen } from "@playhouse/curriculum"
 
 /**
  * Whether a question can be asked on its own. A game takes a lesson's questions out of the lesson and mixes
@@ -89,4 +89,13 @@ export function standsAlone(
 			asks.some((ask) => PAST.test(ask))
 		)
 	)
+}
+
+/** The author can supply a short excerpt with the question, or reserve it for the full lesson.
+ * The original hints can ask the reader to turn back to a page that isn't here. */
+export function standaloneScreen(screen: Screen): Screen | undefined {
+	if (screen.standalone === undefined) return screen
+	if (!screen.standalone) return undefined
+	const { hints: _hints, ...rest } = screen
+	return { ...rest, say: screen.standalone }
 }

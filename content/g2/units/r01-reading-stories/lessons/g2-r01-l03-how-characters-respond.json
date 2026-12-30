@@ -136,6 +136,7 @@
       {
         "type": "order",
         "say": "Put Theo's responses in order, from the start of the story to the end.",
+        "standalone": false,
         "items": [
           {"text": "Theo squeezes his cap and doesn't wave."},
           {"text": "Theo won't unpack and watches the rain."},
@@ -152,6 +153,7 @@
       {
         "type": "sort",
         "say": "A picture shows Theo and Rosa drawing a rocket, a small dog on Rosa's porch, and Mom smiling on Theo's porch. Which details does the story tell us in words too?",
+        "standalone": false,
         "bins": [{"text": "The words tell us"}, {"text": "Only the picture shows us"}],
         "items": [
           {"text": "Rosa is drawing a rocket.", "bin": 0},

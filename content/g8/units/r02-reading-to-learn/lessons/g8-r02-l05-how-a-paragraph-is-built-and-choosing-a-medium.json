@@ -137,6 +137,7 @@
       {
         "type": "sort",
         "say": "Which does each job better: the print article or the video?",
+        "standalone": false,
         "bins": [{"text": "The article"}, {"text": "The video"}],
         "items": [
           {"text": "Explains the testing instrument that caused the error", "bin": 0},
@@ -154,6 +155,7 @@
       {
         "type": "choose",
         "say": "A friend watched only the video. Which question could they not answer?",
+        "standalone": false,
         "options": [
           {"text": "How much too flat was the edge of the mirror?"},
           {"text": "What did the astronauts do for Hubble in December 1993?"},

@@ -78,6 +78,7 @@
       {
         "type": "sort",
         "say": "Sort each one: a fact Owen reports, what Owen decides it means, or what only the reader works out.",
+        "standalone": false,
         "bins": [{"text": "Fact Owen reports"}, {"text": "What Owen decides"}, {"text": "What the reader works out"}],
         "items": [
           {"text": "She sits in the window every afternoon.", "bin": 0},
@@ -95,6 +96,7 @@
       {
         "type": "choose",
         "say": "Why does the author have Owen number his reasons as \"evidence\"?",
+        "standalone": "Owen is sure he has solved the mystery. He lists his reasons one by one, but each clue has another possible explanation. Why does the author have Owen number his reasons as \"evidence\"?",
         "options": [
           {"text": "To prove that he is right, since evidence can't be wrong."},
           {"text": "To make the story easier to follow when it is read aloud."},
@@ -111,6 +113,7 @@
       {
         "type": "choose",
         "say": "Which clues point to Mrs. Kowalski as the one who fixed the bike? Choose every one.",
+        "standalone": false,
         "options": [
           {"text": "She said the chain was rusted through."},
           {"text": "The card is signed K."},
@@ -127,6 +130,7 @@
       {
         "type": "choose",
         "say": "\"Probably somebody named Kevin.\" Why is this line funny, and what does it do?",
+        "standalone": false,
         "options": [
           {"text": "Kevin sounds like a funny name, so it is only a joke."},
           {"text": "It tells the reader the name of the person who did it."},
@@ -175,6 +179,7 @@
       {
         "type": "choose",
         "say": "Mia says, \"Owen is lying, so we can't trust him.\" What is a better way to say it?",
+        "standalone": false,
         "options": [
           {"text": "Owen tells the truth about everything, so we can trust all of it."},
           {"text": "Owen reports what he saw but gets the meaning wrong."},

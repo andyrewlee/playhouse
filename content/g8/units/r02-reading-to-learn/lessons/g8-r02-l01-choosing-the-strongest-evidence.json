@@ -90,6 +90,7 @@
       {
         "type": "sort",
         "say": "Does the article state this outright, or do you have to infer it?",
+        "standalone": false,
         "bins": [{"text": "Stated outright"}, {"text": "Inferred"}],
         "items": [
           {"text": "Kulik was disappointed by what he found.", "bin": 1},

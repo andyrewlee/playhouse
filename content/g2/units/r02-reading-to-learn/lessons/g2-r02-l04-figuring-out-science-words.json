@@ -145,6 +145,7 @@
       {
         "type": "sort",
         "say": "Which animals migrate and which hibernate in the text? Sort them.",
+        "standalone": false,
         "bins": [{"text": "Migrates"}, {"text": "Hibernates"}],
         "items": [
           {"text": "Geese", "bin": 0},

@@ -107,6 +107,7 @@
       {
         "type": "choose",
         "say": "Why is the soliloquy placed after Ms. Farrell leaves and before Sam comes in?",
+        "standalone": false,
         "options": [{"text": "The actor playing Sam needs time to rest."}, {"text": "The audience needs to learn who Ms. Farrell is."}, {"text": "It is the one moment when Kenji can choose in secret."}, {"text": "A play must have one long speech somewhere in the middle."}],
         "answer": 2,
         "hints": [
@@ -117,6 +118,7 @@
       {
         "type": "order",
         "say": "Put the thoughts of the sonnet in order.",
+        "standalone": false,
         "items": [
           {"text": "I learned the lead's lines in the shadows."},
           {"text": "I told myself I didn't want his place."},
@@ -148,6 +150,7 @@
       {
         "type": "choose",
         "say": "In the first twelve lines, rhymes are a line apart. In the last two, they come back to back. What does the close rhyme add?",
+        "standalone": false,
         "options": [{"text": "It makes the ending sound unsure."}, {"text": "It makes the decision sound settled."}, {"text": "It starts a new story."}, {"text": "It shows that the speaker is angry."}],
         "answer": 1,
         "hints": [
@@ -158,6 +161,7 @@
       {
         "type": "choose",
         "say": "Sam says, \"You know all my lines, don't you?\" Kenji pauses. What does the audience understand that Sam doesn't?",
+        "standalone": false,
         "options": [{"text": "Kenji never learned the lines."}, {"text": "Kenji is still angry with Ms. Farrell and means to quit."}, {"text": "Kenji plans to take the part tomorrow."}, {"text": "Kenji wanted the part badly and is helping anyway."}],
         "answer": 3,
         "hints": [

@@ -97,6 +97,7 @@
       {
         "type": "choose",
         "say": "How does she handle the research that robberies drop when evenings are lighter?",
+        "standalone": false,
         "options": [
           {"text": "She shows that the research was done badly."},
           {"text": "She changes the subject and never answers it."},
@@ -162,6 +163,7 @@
       {
         "type": "choose",
         "say": "Which new evidence would help her argument most?",
+        "standalone": false,
         "options": [
           {"text": "A poll showing that most people hate switching the clocks twice a year"},
           {"text": "A study comparing morning accidents under each permanent time"},

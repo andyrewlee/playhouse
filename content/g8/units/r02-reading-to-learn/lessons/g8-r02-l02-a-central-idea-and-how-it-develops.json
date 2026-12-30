@@ -107,6 +107,7 @@
       {
         "type": "order",
         "say": "Put the steps in the order the article uses to build its central idea.",
+        "standalone": false,
         "items": [
           {"text": "CFCs seem perfect and spread into everyday products."},
           {"text": "Two chemists warn that chlorine from CFCs could destroy ozone."},
@@ -122,6 +123,7 @@
       {
         "type": "sort",
         "say": "What job does each supporting idea do for the central idea?",
+        "standalone": false,
         "bins": [{"text": "Cause"}, {"text": "Evidence"}, {"text": "Complication"}, {"text": "Result"}],
         "items": [
           {"text": "Antarctic ozone may return to its 1980 level around 2066.", "bin": 3},
@@ -169,6 +171,7 @@
       {
         "type": "choose",
         "say": "Suppose the author had stopped after the Nobel Prize. How would the central idea change?",
+        "standalone": false,
         "options": [
           {"text": "It would be about chemistry instead of the sky."},
           {"text": "It would sound as if the problem was finished in 1995."},

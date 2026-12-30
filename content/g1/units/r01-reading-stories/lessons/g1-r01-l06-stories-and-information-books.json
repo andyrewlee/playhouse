@@ -85,6 +85,7 @@
       {
         "type": "sort",
         "say": "Did it come from the story or the information text? Sort them.",
+        "standalone": false,
         "bins": [{"text": "Story"}, {"text": "Information"}],
         "items": [
           {"text": "Fern croaked, 'There is no room for me!'", "bin": 0},

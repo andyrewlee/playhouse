@@ -95,6 +95,7 @@
       {
         "type": "choose",
         "say": "Pasteur left the necks open. Whose objection was he answering?",
+        "standalone": false,
         "options": [{"text": "Critics who said that a sealed flask shuts out fresh air"}, {"text": "Redi's, that flies lay eggs on gauze"}, {"text": "Lister's, that germs infect wounds"}, {"text": "Critics who said that boiling doesn't kill microbes"}],
         "answer": 0,
         "hints": [
@@ -131,6 +132,7 @@
       {
         "type": "choose",
         "say": "Move The problem of the broth to the end of the article. What goes wrong?",
+        "standalone": false,
         "options": [{"text": "The article gets too long."}, {"text": "Readers won't know why the neck was bent and left open."}, {"text": "Readers never learn who Redi was or what he did with meat."}, {"text": "The results no longer match the procedure."}],
         "answer": 1,
         "hints": [
@@ -151,6 +153,7 @@
       {
         "type": "choose",
         "say": "The article begins with a bowl of soup. Why does its closing section mention canned soup?",
+        "standalone": false,
         "options": [{"text": "To advertise canned food"}, {"text": "To show that Pasteur invented the can and grew rich from selling soup"}, {"text": "To show that the answer to the opening question is still at work today"}, {"text": "To ask the first question all over again"}],
         "answer": 2,
         "hints": [

@@ -108,6 +108,7 @@
       {
         "type": "sort",
         "say": "Which story is it in? Sort each detail.",
+        "standalone": false,
         "bins": [{"text": "Cinderella"}, {"text": "Yeh-Shen"}, {"text": "Both"}],
         "items": [
           {"text": "glass slippers", "bin": 0},

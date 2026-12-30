@@ -142,6 +142,7 @@
       {
         "type": "order",
         "say": "Put the big events in order, first to last.",
+        "standalone": false,
         "items": [
           {"text": "Rain means no park today."},
           {"text": "Leo and Ivy build a blanket fort."},

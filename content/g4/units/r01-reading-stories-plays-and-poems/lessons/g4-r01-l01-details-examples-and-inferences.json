@@ -103,6 +103,7 @@
       {
         "type": "choose",
         "say": "Grandma Lou stops pouring and sets the coffee pot down carefully. What can you infer?",
+        "standalone": "Nora shows Grandma Lou a key to the lighthouse where she used to help her father. Grandma Lou stops pouring coffee. After a long silence, she sets the pot down carefully. What can you infer?",
         "options": [
           {"text": "The coffee is too hot, and she is afraid of spilling it."},
           {"text": "Seeing the key surprises her and stirs up strong feelings."},
@@ -133,6 +134,7 @@
       {
         "type": "sort",
         "say": "Is each answer stated directly in the story, or do you infer it?",
+        "standalone": false,
         "bins": [{"text": "Stated directly"}, {"text": "Inferred"}],
         "items": [
           {"text": "The town closed the lighthouse when a new automatic light went in.", "bin": 0},

@@ -119,6 +119,7 @@
       {
         "type": "order",
         "say": "Put these events in order. Each action causes the next one.",
+        "standalone": false,
         "items": [
           {"text": "Grandma says no, so Lucy decides to prove herself."},
           {"text": "Lucy sneaks to the pond and finds a tangled duckling."},

@@ -146,6 +146,7 @@
       {
         "type": "sort",
         "say": "Does the article say it outright, or is it an inference?",
+        "standalone": false,
         "bins": [{"text": "Said outright"}, {"text": "Inference"}],
         "items": [
           {"text": "Monarch caterpillars eat milkweed.", "bin": 0},

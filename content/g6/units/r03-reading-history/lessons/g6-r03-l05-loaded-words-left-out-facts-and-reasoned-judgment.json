@@ -113,6 +113,7 @@
       {
         "type": "choose",
         "say": "Neither Telling A nor Telling B mentions the trial. What does that tell you?",
+        "standalone": false,
         "options": [
           {"text": "Both writers were hiding it."},
           {"text": "Nothing about slant: it hadn't happened yet."},

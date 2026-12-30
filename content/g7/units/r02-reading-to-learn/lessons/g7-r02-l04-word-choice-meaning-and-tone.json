@@ -147,6 +147,7 @@
       {
         "type": "choose",
         "say": "Which change would make the tone of the last sentence more careful? \"proof that life does not always need the sun\"",
+        "standalone": false,
         "options": [{"text": "proof to amazing proof"}, {"text": "life to all life"}, {"text": "proof to evidence"}, {"text": "the sun to sunlight"}],
         "answer": 2,
         "hints": [

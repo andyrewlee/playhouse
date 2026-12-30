@@ -79,6 +79,7 @@
       {
         "type": "choose",
         "say": "Which sentence states the central idea of the whole article?",
+        "standalone": "The Silk Road had many routes. Over centuries, merchants carried goods between distant lands. Beliefs and illnesses traveled too. Which sentence best sums up all these points?",
         "options": [
           {"text": "The Silk Road was one long road on which traders carried silk from China all the way to Rome."},
           {"text": "Two-humped camels carried goods across the deserts of Central Asia, because they can go days without water."},
@@ -95,6 +96,7 @@
       {
         "type": "sort",
         "say": "Where does each sentence come from?",
+        "standalone": false,
         "bins": [{"text": "In the article"}, {"text": "Outside knowledge"}, {"text": "Opinion"}],
         "items": [
           {"text": "Few traders traveled the whole way.", "bin": 0},
@@ -160,6 +162,7 @@
       {
         "type": "order",
         "say": "Put the article's ideas in the order its sections give them.",
+        "standalone": false,
         "items": [
           {"text": "The Silk Road was a web of routes."},
           {"text": "Many goods traveled, and prices grew along the way."},
@@ -175,6 +178,7 @@
       {
         "type": "choose",
         "say": "Tomasz's summary says: \"The Silk Road linked China with the Mediterranean. Goods and religions moved along it. It was amazing. Ships later replaced it.\" What is the best way to improve it?",
+        "standalone": false,
         "options": [
           {"text": "Add that Marco Polo traveled on it in the 1270s."},
           {"text": "Cut the sentence about ships, which come last."},

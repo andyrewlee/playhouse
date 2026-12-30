@@ -156,6 +156,7 @@
       {
         "type": "order",
         "say": "Use the time order part. Put the Moon's shapes in order, starting at the new moon.",
+        "standalone": false,
         "items": [
           {"text": "New moon: no Moon in the sky"},
           {"text": "A thin crescent"},

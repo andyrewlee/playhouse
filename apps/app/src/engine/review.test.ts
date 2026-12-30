@@ -231,3 +231,60 @@ test("isolated questions cannot require a missing cue, passage or graph", () => 
 	expect(warmupGame([dependent])).toEqual([])
 	expect(reviewGame([], [dependent], { level: "g8", day: TODAY }).items).toEqual([])
 })
+
+test("reading warm-ups and due reviews carry the evidence without changing the full lesson", () => {
+	const course = raw as unknown as Course
+	for (const [level, evidence] of [
+		["g3", "We have special tape for this."],
+		["g4", "a key to the lighthouse"],
+		["g5", "It hasn't made a sound in twenty years."],
+	] as const) {
+		const unit = course.levels
+			.find((l) => l.id === level)!
+			.units.find((u) => u.id === level + "-r01")!
+		const first = unit.lessons[0]!
+		const warmup = warmupGame(unit.lessons).find((item) => item.lessonId === first.id)!
+		expect(warmup.screen.say).toContain(evidence)
+		const due = reviewGame([row(first.id, "2026-12-06")], [first], { level, day: TODAY })
+		expect(due.items.length).toBeGreaterThan(0)
+		for (const item of due.items) {
+			expect(item.screen.say).toContain(evidence)
+			expect(item.screenIndex).toBe(warmup.screenIndex)
+			expect(first.interactive!.screens[item.screenIndex]!.say).not.toContain(evidence)
+		}
+	}
+})
+
+test("reading units keep a warm-up without falling back to passage-only sorting or ordering", () => {
+	const course = raw as unknown as Course
+	const types = new Set<string>()
+	for (const unit of course.levels.flatMap((l) => l.units)) {
+		if (!/^g[1-8]-r/.test(unit.id)) continue
+		expect(warmupGame(unit.lessons).length).toBeGreaterThanOrEqual(3)
+		for (const lesson of unit.lessons) {
+			const screens = lesson.interactive?.screens ?? []
+			const dependent = screens.filter((s) => s.standalone === false)
+			for (const s of dependent) types.add(s.type)
+			expect(warmupGame([{ ...lesson, interactive: { screens: dependent } }])).toEqual([])
+			for (const s of screens)
+				if (typeof s.standalone === "string") {
+					expect(warmupGame([lesson]).length).toBeGreaterThan(0)
+				}
+		}
+	}
+	expect([...types].sort()).toEqual(["choose", "order", "sort"])
+})
+
+test("a teaching card cannot give away a warm-up or review answer", () => {
+	const prompt = {
+		...choose("Which animal has two claps?"),
+		parentCard: "Ask how they knew tiger has two.",
+	}
+	const animal = lesson("claps", [prompt])
+	const warm = warmupGame([animal])
+	const due = reviewGame([row("claps", "2026-12-06")], [animal], { level: "k1", day: TODAY })
+	expect(warm.length).toBeGreaterThan(0)
+	expect(due.items.length).toBeGreaterThan(0)
+	for (const item of [...warm, ...due.items]) expect(item.screen.parentCard).toBeUndefined()
+	expect(prompt.parentCard).toContain("tiger")
+})

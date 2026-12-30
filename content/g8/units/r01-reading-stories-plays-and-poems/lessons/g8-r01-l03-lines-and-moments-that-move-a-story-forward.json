@@ -91,6 +91,7 @@
       {
         "type": "sort",
         "say": "What job does each line or moment do most?",
+        "standalone": false,
         "bins": [
           {"text": "Reveals character"},
           {"text": "Forces a decision"},
@@ -112,6 +113,7 @@
       {
         "type": "order",
         "say": "Put the chain of cause and effect in order.",
+        "standalone": false,
         "items": [
           {"text": "Javi says they didn't see an envelope."},
           {"text": "Javi says they can't knock now, or she'll think they stole it."},
@@ -127,6 +129,7 @@
       {
         "type": "choose",
         "say": "Which moment most strongly pushes Ana to say, \"Then we don't knock\"?",
+        "standalone": false,
         "options": [
           {"text": "Javi lists what the money could buy."},
           {"text": "She hears the elevator groan and stop."},
@@ -157,6 +160,7 @@
       {
         "type": "choose",
         "say": "Mrs. Petrova's note says, \"You may bounce the ball in the hall.\" What does that show? Tap every one.",
+        "standalone": false,
         "options": [
           {"text": "She has a good idea of who returned the envelope."},
           {"text": "Ana's excuse for keeping the money turned into her thank-you."},

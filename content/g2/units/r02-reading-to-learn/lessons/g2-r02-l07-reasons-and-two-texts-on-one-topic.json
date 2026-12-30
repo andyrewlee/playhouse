@@ -163,6 +163,7 @@
       {
         "type": "sort",
         "say": "Which text gives this reason? Sort them.",
+        "standalone": false,
         "bins": [{"text": "Trees Help People"}, {"text": "Trees Are Homes"}],
         "items": [
           {"text": "Shade keeps a house cooler.", "bin": 0},

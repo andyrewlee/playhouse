@@ -92,6 +92,7 @@
       {
         "type": "choose",
         "say": "Kenji says everyone laughed at him. What does Amara say happened?",
+        "standalone": false,
         "options": [
           {"text": "One boy laughed, and most kids looked worried."},
           {"text": "Two hundred kids laughed and pointed."},
@@ -122,6 +123,7 @@
       {
         "type": "sort",
         "say": "Which narrator describes each thing, Kenji or Amara?",
+        "standalone": false,
         "bins": [{"text": "Kenji"}, {"text": "Amara"}],
         "items": [
           {"text": "Someone's backpack strap reached out and grabbed my foot.", "bin": 0},

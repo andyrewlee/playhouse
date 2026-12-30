@@ -89,6 +89,7 @@
       {
         "type": "sort",
         "say": "Who uses each fact?",
+        "standalone": false,
         "bins": [{"text": "Only Reyes"}, {"text": "Only Marsh"}, {"text": "Both"}],
         "items": [
           {"text": "The Earthrise photograph", "bin": 0},
@@ -126,6 +127,7 @@
       {
         "type": "choose",
         "say": "Both authors mention Soviet robot probes. What does each one do with them?",
+        "standalone": false,
         "options": [{"text": "Both use them to show that robots are better."}, {"text": "Reyes points to how little they brought back, and Marsh to how safe and cheap they were."}, {"text": "Reyes says that they failed, and Marsh says that they won the race."}, {"text": "Reyes leaves out what the probes found, and Marsh leaves out what they had cost to build."}],
         "answer": 1,
         "hints": [

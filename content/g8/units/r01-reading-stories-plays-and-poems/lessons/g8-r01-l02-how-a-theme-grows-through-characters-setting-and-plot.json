@@ -109,6 +109,7 @@
       {
         "type": "order",
         "say": "Put these moments in the order they build the theme.",
+        "standalone": false,
         "items": [
           {"text": "Wes says, \"Not Penny.\""},
           {"text": "Wes hides Penny and hauls water every night."},
@@ -154,6 +155,7 @@
       {
         "type": "choose",
         "say": "Which change would do the most damage to the theme?",
+        "standalone": false,
         "options": [
           {"text": "Penny has two white socks instead of one."},
           {"text": "The sale is held on a Sunday, in a different town."},

@@ -92,6 +92,7 @@
       {
         "type": "choose",
         "say": "Who was on the log?",
+        "standalone": "Frog hopped onto a log. Who was on the log?",
         "hints": [
           "Hmm, let's look again.",
           "Think of the log. Who was sitting there? Did it hop or purr?",
@@ -111,6 +112,7 @@
       {
         "type": "choose",
         "say": "Where was the owl? Tap the place.",
+        "standalone": "Owl sat in a tree. Where was Owl? Tap the place.",
         "hints": [
           "Hmm, let's look again.",
           "The owl was up high. Which one is tall?",
@@ -136,6 +138,7 @@
       {
         "type": "choose",
         "say": "Where does Duck swim? Tap the place.",
+        "standalone": "Duck swims in a pond. Where does Duck swim?",
         "hints": [
           "Think of Duck swimming. Was Duck wet or dry?",
           "Ducks swim in water. Which one has water?",

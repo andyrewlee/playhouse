@@ -117,6 +117,7 @@
       {
         "type": "choose",
         "say": "In The Relay, the rider says, I only ride my part. What does that mean?",
+        "standalone": false,
         "options": [
           {"text": "He hands the mail on to the next rider."},
           {"text": "He carries only some of the letters."},
@@ -132,6 +133,7 @@
       {
         "type": "sort",
         "say": "Did each fact help start the Pony Express or help end it?",
+        "standalone": false,
         "bins": [{"text": "Helped start it"}, {"text": "Helped end it"}],
         "items": [
           {"text": "Letters from the East took three weeks or more.", "bin": 0},

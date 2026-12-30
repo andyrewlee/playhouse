@@ -97,6 +97,7 @@
       {
         "type": "choose",
         "say": "East and West has dates in it: the 1040s and 1377. Why isn't it a time-order section?",
+        "standalone": false,
         "options": [
           {"text": "The dates are there only for decoration."},
           {"text": "A time-order section would have more dates."},
@@ -113,6 +114,7 @@
       {
         "type": "order",
         "say": "Put Gutenberg's steps in the order the article gives them.",
+        "standalone": false,
         "items": [
           {"text": "Cast single letters in metal."},
           {"text": "Mix an oil-based ink."},
@@ -128,6 +130,7 @@
       {
         "type": "order",
         "say": "Build the chain of causes in What changed.",
+        "standalone": false,
         "items": [
           {"text": "Printing makes books faster and cheaper to make."},
           {"text": "More people buy books and learn to read."},

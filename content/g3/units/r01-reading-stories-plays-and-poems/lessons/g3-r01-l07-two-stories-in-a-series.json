@@ -85,6 +85,7 @@
       {
         "type": "sort",
         "say": "Which story does each setting detail come from?",
+        "standalone": false,
         "bins": [{"text": "The Long Nap"}, {"text": "The Deep Water"}],
         "items": [
           {"text": "The first snow falls.", "bin": 0},
@@ -102,6 +103,7 @@
       {
         "type": "choose",
         "say": "How are the plots of the two stories alike?",
+        "standalone": "In winter Wren clears snow from sleeping Badger's door. In summer she patiently teaches him to swim. How are the two plots alike?",
         "options": [
           {"text": "In both, Wren gives Badger the help he needs."},
           {"text": "In both, Badger and Wren go sledding together."},
@@ -162,6 +164,7 @@
       {
         "type": "choose",
         "say": "In The Deep Water, Wren remembers waking Badger in winter. Why does that sentence matter for the series?",
+        "standalone": false,
         "options": [
           {"text": "It shows the story happens before The Long Nap."},
           {"text": "It shows Wren learned from what happened before."},

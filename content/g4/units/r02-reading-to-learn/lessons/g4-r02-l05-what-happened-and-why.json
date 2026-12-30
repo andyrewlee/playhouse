@@ -157,6 +157,7 @@
       {
         "type": "sort",
         "say": "Was it true before the canal or after the canal opened?",
+        "standalone": false,
         "bins": [{"text": "Before the canal"}, {"text": "After the canal"}],
         "items": [
           {"text": "Grain went east by wagon, over hills and through forests.", "bin": 0},

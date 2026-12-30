@@ -115,6 +115,7 @@
       {
         "type": "order",
         "say": "Put the chain of causes in order.",
+        "standalone": false,
         "items": [
           {"text": "Prairie roots hold the soil, even in dry years."},
           {"text": "High wheat prices and tractors lead farmers to plow the grass."},
@@ -179,6 +180,7 @@
       {
         "type": "choose",
         "say": "Fatima has room for one more sentence in her summary. Which one would a reader miss most?",
+        "standalone": false,
         "options": [
           {"text": "Birds flew ahead of the storm on Black Sunday."},
           {"text": "The storm on April 14 came in the afternoon."},

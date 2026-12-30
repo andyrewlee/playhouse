@@ -90,6 +90,7 @@
       {
         "type": "choose",
         "say": "Which text is a firsthand account of a total solar eclipse?",
+        "standalone": "In The Day the Sun Went Out, Maya describes the eclipse she watched. Total Solar Eclipses explains how the moon blocks sunlight. Which is a firsthand account?",
         "options": [
           {"text": "The Day the Sun Went Out"},
           {"text": "Total Solar Eclipses"},
@@ -105,6 +106,7 @@
       {
         "type": "sort",
         "say": "Which text gives each piece of information?",
+        "standalone": false,
         "bins": [{"text": "Maya's journal"}, {"text": "Total Solar Eclipses"}],
         "items": [
           {"text": "The crickets started chirping.", "bin": 0},
@@ -151,6 +153,7 @@
       {
         "type": "choose",
         "say": "Maya saw a glowing white ring around a black circle. What was the ring? Use the second text.",
+        "standalone": false,
         "options": [
           {"text": "A bright planet"},
           {"text": "The corona, the Sun's outer layer"},

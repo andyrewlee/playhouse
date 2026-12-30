@@ -111,6 +111,7 @@
       {
         "type": "sort",
         "say": "How sure is the article about each claim?",
+        "standalone": false,
         "bins": [{"text": "Stated as fact"}, {"text": "Only suggested or debated"}, {"text": "Not in the article"}],
         "items": [
           {"text": "Haze reflected sunlight into space.", "bin": 0},

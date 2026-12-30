@@ -118,6 +118,7 @@ const base = {
 	parentCard: opt(Schema.String),
 	look: opt(VisualSchema),
 	aloud: opt(Schema.Boolean),
+	standalone: opt(Schema.Union([Schema.String, Schema.Literal(false)])),
 }
 
 const screen = <T extends string, F extends Schema.Struct.Fields>(type: T, fields: F) =>

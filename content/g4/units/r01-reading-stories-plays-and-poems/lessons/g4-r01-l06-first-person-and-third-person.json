@@ -104,6 +104,7 @@
       {
         "type": "choose",
         "say": "Why doesn't Jada's version tell us that Marcus read the library book at home?",
+        "standalone": false,
         "options": [
           {"text": "Jada saw the book, but she forgot to mention it."},
           {"text": "Jada wasn't there, so she can't tell us about it."},
@@ -119,6 +120,7 @@
       {
         "type": "choose",
         "say": "In Jada's version, Marcus shrugs and walks off. What does the third-person version show about that shrug?",
+        "standalone": false,
         "options": [
           {"text": "He didn't care about the project at all."},
           {"text": "He was tired after mixing his paints until midnight."},

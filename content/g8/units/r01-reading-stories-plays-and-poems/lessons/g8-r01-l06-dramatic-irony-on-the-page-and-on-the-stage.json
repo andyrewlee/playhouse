@@ -94,6 +94,7 @@
       {
         "type": "sort",
         "say": "What does the audience feel most: is it funny or tense, or is it not dramatic irony at all?",
+        "standalone": false,
         "bins": [{"text": "Funny"}, {"text": "Tense"}, {"text": "Not dramatic irony"}],
         "items": [
           {"text": "The inspector gives a Grade A.", "bin": 2},
@@ -110,6 +111,7 @@
       {
         "type": "choose",
         "say": "Lena whispers, \"Please don't tell the man in the suit.\" The quiet woman says, \"Your secret is safe with me.\" Why does the audience laugh?",
+        "standalone": false,
         "options": [
           {"text": "She has not seen the bread fall."},
           {"text": "She is lying to be polite, and she plans to tell him later."},
@@ -125,6 +127,7 @@
       {
         "type": "sort",
         "say": "Is each choice in the filmed version faithful to the script, an addition, or a cut?",
+        "standalone": false,
         "bins": [{"text": "Faithful"}, {"text": "Addition"}, {"text": "Cut"}],
         "items": [
           {"text": "Mr. Briggs wears a gray suit.", "bin": 0},
@@ -142,6 +145,7 @@
       {
         "type": "choose",
         "say": "The film hides the badge until the end. What does that do to the play?",
+        "standalone": false,
         "options": [
           {"text": "Nothing, because the lines are the same."},
           {"text": "The audience gets one surprise but loses the jokes with two meanings."},

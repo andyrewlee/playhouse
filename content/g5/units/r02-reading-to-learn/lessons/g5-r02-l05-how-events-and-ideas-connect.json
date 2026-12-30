@@ -91,6 +91,7 @@
       {
         "type": "choose",
         "say": "Why did the two railroad companies race each other?",
+        "standalone": "Congress offered each railroad company land and loans for every mile of track it laid. Why did the two companies race?",
         "options": [
           {"text": "They were paid land and loans by the mile."},
           {"text": "The winner would get a golden spike to keep."},
@@ -121,6 +122,7 @@
       {
         "type": "order",
         "say": "Put these events in the order they happened.",
+        "standalone": false,
         "items": [
           {"text": "Congress passes a law to build the railroad."},
           {"text": "The Central Pacific starts building east from Sacramento."},
@@ -137,6 +139,7 @@
       {
         "type": "sort",
         "say": "Which company does each detail tell about?",
+        "standalone": false,
         "bins": [{"text": "Central Pacific"}, {"text": "Union Pacific"}],
         "items": [
           {"text": "Steep, rocky mountains right away", "bin": 0},

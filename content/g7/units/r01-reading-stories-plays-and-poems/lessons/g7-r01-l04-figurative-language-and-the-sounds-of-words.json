@@ -126,6 +126,7 @@
       {
         "type": "choose",
         "say": "In the last stanza the refrain becomes \"clack... clack... away...\" What do the gaps let you hear?",
+        "standalone": false,
         "options": [{"text": "The train is speeding up."}, {"text": "The speaker is falling asleep on the train."}, {"text": "The train has hit something."}, {"text": "The train is getting farther away."}],
         "answer": 3,
         "hints": [
@@ -136,6 +137,7 @@
       {
         "type": "choose",
         "say": "\"And I am here. I stay.\" Why end with such short sentences?",
+        "standalone": false,
         "options": [{"text": "The poet ran out of rhymes."}, {"text": "They make the train seem louder."}, {"text": "They sound flat and still after the moving train."}, {"text": "They show that the speaker is happy to stay."}],
         "answer": 2,
         "hints": [
