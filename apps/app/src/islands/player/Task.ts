@@ -18,6 +18,7 @@ import { Schema } from "effect"
 import { UiSchema } from "effect/ui"
 import { Html } from "effect/ui/html"
 import type { Cues } from "../../engine/cues"
+import { sizeLabel } from "../../course/sizeLabel"
 import { digits, Pic, TokenArt, visualLabel } from "../shared/Pic"
 import { capChoices } from "./rules"
 import { PlayCue, UnlockAudio } from "./Sounds"
@@ -133,10 +134,7 @@ export function sizedLabel(items: ReadonlyArray<GridItem>, i: number): string {
 	const label = itemLabel(items[i]!)
 	const sizeOf = (it: GridItem) => (it._tag === "Visual" ? ((it.v as Visual).size ?? 1) : 1)
 	const alike = items.filter((it) => it._tag === "Visual" && itemLabel(it) === label)
-	const sizes = [...new Set(alike.map(sizeOf))].toSorted((a, b) => a - b)
-	if (alike.length < 2 || sizes.length !== alike.length || sizes.length > 3) return label
-	const at = sizes.indexOf(sizeOf(items[i]!))
-	return `the ${at === 0 ? "small" : at === sizes.length - 1 ? "big" : "middle"} ${label}`
+	return sizeLabel(label, sizeOf(items[i]!), alike.map(sizeOf))
 }
 
 export const ItemArt = <M>(h: Html.H<M>, it: GridItem) =>

@@ -404,9 +404,21 @@ export function gamesForLesson(lesson: CourseLesson): { spec: GameSpec; standard
 
 	// Counting and numbers.
 	const countMax = clamp(maxNumber || COUNT_MAX[level], 1, 20)
+	const includeZero = lesson.interactive?.screens.some(
+		(s) =>
+			(s.type === "count" && s.count === 0) ||
+			(s.type === "choose" &&
+				typeof s.answer === "number" &&
+				(s.options[s.answer]?.numeral === 0 || s.options[s.answer]?.dots === 0)),
+	)
 	const countPic = f.pictures.find((p) => WORDS[p].syllables >= 1)
 	push(
-		{ kind: "count", max: countMax, ...(countPic ? { picture: countPic } : {}) },
+		{
+			kind: "count",
+			max: countMax,
+			...(includeZero ? { includeZero: true } : {}),
+			...(countPic ? { picture: countPic } : {}),
+		},
 		has(lesson, "K.CC.B.4", "K.CC.B.5"),
 	)
 	if (f.flashMax)
@@ -482,7 +494,14 @@ function merge(a: GameSpec, b: GameSpec): GameSpec {
 			return { ...a, moods: union(a.moods, (b as typeof a).moods) }
 		case "teen-numbers":
 			return { ...a, numbers: union(a.numbers, (b as typeof a).numbers).sort((x, y) => x - y) }
-		case "count":
+		case "count": {
+			const other = b as typeof a
+			return {
+				...a,
+				max: Math.max(a.max, other.max),
+				...(other.includeZero ? { includeZero: true } : {}),
+			}
+		}
 		case "subitize":
 		case "number-order":
 		case "compare":

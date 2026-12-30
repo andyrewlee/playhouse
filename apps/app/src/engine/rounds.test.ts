@@ -4,7 +4,7 @@ import type { LessonKind, LessonSpec } from "@playhouse/curriculum"
 import { practiceLevels } from "../data"
 import { buildSpec, DEFAULT_FORM } from "./freeplay"
 import type { GameSpec } from "./gradegames"
-import { ALL_KINDS } from "./meta"
+import { ALL_KINDS, lessonTitle } from "./meta"
 import {
 	choiceCount,
 	FRESH_TAP,
@@ -274,4 +274,22 @@ test("each built-in rhyme has one matching sound in either direction", () => {
 		}
 		expect(asked).toEqual(new Set(pair.map((p) => WORDS[p].word)))
 	}
+})
+
+test("two different drawings with the same spoken name never appear as separate choices", () => {
+	for (const spec of [
+		{ kind: "rhyme", pairs: [] },
+		{ kind: "cvc-blend", words: ["dog", "cat", "sun", "pig"] },
+	] as GameSpec[]) {
+		for (let seed = 1; seed <= 300; seed++)
+			for (const round of generateRounds(spec, { seed, pace: "stretch" })) {
+				expect(new Set(round.choices.map((c) => c.label)).size).toBe(round.choices.length)
+			}
+	}
+})
+
+test("game titles use the same singular and plural picture names as the questions", () => {
+	expect(lessonTitle({ kind: "count", max: 5, picture: "bus" })).toBe("Count to 5 buses")
+	expect(lessonTitle({ kind: "count", max: 5, picture: "box" })).toBe("Count to 5 boxes")
+	expect(lessonTitle({ kind: "count", max: 1, picture: "apple" })).toBe("Count to 1 apple")
 })

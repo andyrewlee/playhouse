@@ -132,6 +132,15 @@ function picChoice(p: PictureName): Choice {
 	return { id: `p${p}`, visual: { t: "pic", name: p }, label: WORDS[p].word }
 }
 
+// Several drawings share a spoken name, such as the red and yellow bowls.
+function onePerWord(pictures: readonly PictureName[]): PictureName[] {
+	return [...new Map(pictures.map((pic) => [WORDS[pic].word, pic])).values()]
+}
+const rhymePictures = onePerWord(
+	(Object.keys(WORDS) as PictureName[]).filter((p) => WORDS[p].syllables === 1),
+)
+const blendPictures = onePerWord(CVC_PICTURES)
+
 const SAME_SOUND: string[][] = [["c", "k", "q"], ["x"]]
 function soundClash(a: string, b: string): boolean {
 	return a === b || SAME_SOUND.some((g) => g.includes(a) && g.includes(b))
@@ -247,14 +256,20 @@ export function generateRounds(spec: GameSpec, opts: GenOptions): Round[] {
 				Array.from({ length: max - low + 1 }, (_, i) => low + i),
 				n,
 			)
+			// Quick checks use the first three rounds. Include an empty set in
+			// that sample when the lesson explicitly teaches zero.
+			if (spec.includeZero) targets[randInt(rng, 0, 2)] = 0
 			return targets.map((count) => {
 				const pic = pick(rng, pics)
 				const word = WORDS[pic].word
 				return {
-					prompt: `How many ${plural(word)}? Tap each one to count.`,
+					prompt:
+						count === 0
+							? `The basket is empty. How many ${plural(word)} are in it?`
+							: `How many ${plural(word)}? Tap each one to count.`,
 					stimulus: { t: "group", pic, n: count },
-					countable: true,
-					choices: numberChoices(rng, count, k, max === 1 ? 0 : 1, max),
+					countable: count > 0,
+					choices: numberChoices(rng, count, k, spec.includeZero || max === 1 ? 0 : 1, max),
 					answer: `n${count}`,
 					echo: `${count} ${plural(word, count)}!`,
 				}
@@ -478,7 +493,7 @@ export function generateRounds(spec: GameSpec, opts: GenOptions): Round[] {
 				([a, b]) => a in WORDS && b in WORDS,
 			)
 			const usable = pairs.length ? pairs : RHYME_PAIRS
-			const pool = (Object.keys(WORDS) as PictureName[]).filter((p) => WORDS[p].syllables === 1)
+			const pool = rhymePictures
 			return cycle(rng, usable, n).map(([a, b]) => {
 				const flip = rng() < 0.5
 				const [cue, ans] = flip ? [b, a] : [a, b]
@@ -568,7 +583,7 @@ export function generateRounds(spec: GameSpec, opts: GenOptions): Round[] {
 				if (pic) {
 					const others = distinct(
 						rng,
-						CVC_PICTURES.filter((p) => WORDS[p].word !== w),
+						blendPictures.filter((p) => WORDS[p].word !== w),
 						k - 1,
 					)
 					return {

@@ -283,7 +283,11 @@ export const LessonSpecSchema = Schema.Union([
 	kind("letter-intro", { letter, case: Schema.Literals(["upper", "lower", "both"]) }),
 	kind("find-letter", { letters: list(letter, 1, 8), case: Case }),
 	kind("letter-sound", { letters: list(letter, 1, 8) }),
-	kind("count", { max: whole(1, 20), picture: opt(PictureNameSchema) }),
+	kind("count", {
+		max: whole(1, 20),
+		picture: opt(PictureNameSchema),
+		includeZero: opt(Schema.Boolean),
+	}),
 	kind("subitize", { max: whole(1, 10) }),
 	kind("number-order", { max: whole(2, 100) }),
 	kind("find-color", { colors: list(ColorSchema, 2, 6) }),

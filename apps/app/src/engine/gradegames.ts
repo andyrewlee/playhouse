@@ -6,6 +6,8 @@
  * words and numbers as the lessons, for a few extra minutes of play. course/practice.ts picks them.
  */
 import type { LessonSpec, PlaySpec, Visual as CourseVisual } from "@playhouse/curriculum"
+import { modelLabel } from "@playhouse/curriculum"
+import { sizeLabel } from "../course/sizeLabel"
 import { WORDS } from "@playhouse/art"
 import { cycle, distinct, makeRng, nearNumbers, pick, randInt, shuffle, type Rng } from "./rng"
 import type { Choice, GenOptions, Round, Visual } from "./types"
@@ -241,6 +243,7 @@ const course = (v: CourseVisual): Visual => ({ t: "course", v })
 
 function label(v: CourseVisual): string {
 	if (v.text) return v.text
+	if (v.model) return modelLabel(v.model)
 	if (v.picture)
 		return WORDS[v.picture as keyof typeof WORDS]?.word ?? v.picture.replace(/[-_]+/g, " ")
 	if (v.letter) return v.letter
@@ -249,6 +252,15 @@ function label(v: CourseVisual): string {
 	if (v.shape) return v.shape
 	if (v.token) return v.token.replace(/[-_]+/g, " ")
 	return "picture"
+}
+
+function optionName(v: CourseVisual, options: readonly CourseVisual[]): string {
+	const name = label(v)
+	if (!v.picture) return name
+	const sizes = options
+		.filter((other) => other.picture === v.picture && label(other) === name)
+		.map((other) => other.size ?? 1)
+	return sizeLabel(name, v.size ?? 1, sizes)
 }
 
 function numChoice(n: number): Choice {
@@ -408,9 +420,15 @@ function questionRound(rng: Rng, q: Question, k: number): Round {
 			const choices = shown.map((v, i) => ({
 				id: v === right ? "right" : `o${i}`,
 				visual: course(v),
-				label: label(v),
+				label: optionName(v, shown),
 			}))
-			return { prompt: q.say, say: q.say, choices, answer: "right", echo: `${label(right)}!` }
+			return {
+				prompt: q.say,
+				say: q.say,
+				choices,
+				answer: "right",
+				echo: `${optionName(right, shown)}!`,
+			}
 		}
 		case "sort": {
 			const item = pick(rng, q.items)
@@ -434,10 +452,10 @@ function questionRound(rng: Rng, q: Question, k: number): Round {
 				choices: shown.map((v, i) => ({
 					id: v === first ? "first" : `o${i}`,
 					visual: course(v),
-					label: label(v),
+					label: optionName(v, shown),
 				})),
 				answer: "first",
-				echo: `${label(first)} comes first!`,
+				echo: `${optionName(first, shown)} comes first!`,
 			}
 		}
 	}

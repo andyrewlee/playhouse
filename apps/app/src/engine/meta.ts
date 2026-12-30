@@ -1,4 +1,5 @@
 import type { LessonKind } from "@playhouse/curriculum"
+import { plural } from "../course/plural"
 import { WORDS } from "@playhouse/art"
 import {
 	GRADE_KIND_META,
@@ -174,7 +175,7 @@ export function lessonTitle(spec: GameSpec): string {
 		case "letter-sound":
 			return `Sounds: ${spec.letters.map((l) => l.toLowerCase()).join(", ")}`
 		case "count":
-			return `Count to ${spec.max}${spec.picture ? ` ${WORDS[spec.picture]?.word ?? ""}s` : ""}`
+			return `Count to ${spec.max}${spec.picture ? ` ${plural(WORDS[spec.picture].word, spec.max)}` : ""}`
 		case "subitize":
 			return `Quick look: 1 to ${spec.max}`
 		case "number-order":

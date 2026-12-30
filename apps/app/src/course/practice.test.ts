@@ -539,3 +539,38 @@ test("every weekly game resolves to itself by its saved index", () => {
 					expect(findLesson(level.id, unit.number, week.inUnit, game.index)).toBe(game.spec)
 				}
 })
+
+test("a quick check on zero includes an empty set without asking the child to tap missing pictures", () => {
+	for (const id of ["k2-u05-l05", "k3-m02-l03"]) {
+		const unit = practiceUnit(COURSE.units.get(COURSE.lessons.get(id)!.unitId)!)
+		const game = unit.weeks
+			.flatMap((w) => w.games)
+			.find((g) => g.spec.kind === "count" && g.from.some((l) => l.id === id))!
+		for (let seed = 0; seed < 40; seed++) {
+			const rounds = generateRounds(game.spec, { pace: "steady", seed }).slice(0, 3)
+			const zero = rounds.find((r) => r.answer === "n0")
+			expect(zero?.stimulus).toMatchObject({ t: "group", n: 0 })
+			expect(zero?.prompt).not.toContain("Tap each")
+			expect(zero?.countable).toBe(false)
+			expect(rounds.some((r) => r.answer !== "n0")).toBe(true)
+		}
+	}
+})
+
+test("every grade question gives each button a distinct spoken name, including diagrams and sizes", () => {
+	for (const level of gradeLevels())
+		for (const unit of level.units)
+			for (const week of unit.weeks)
+				for (const { spec } of week.games) {
+					if (spec.kind !== "lesson-questions") continue
+					for (const question of spec.questions) {
+						const [round] = generateRounds(
+							{ kind: "lesson-questions", questions: [question] },
+							{ pace: "stretch", seed: 3 },
+						)
+						const labels = round!.choices.map((c) => c.label)
+						expect(labels).not.toContain("picture")
+						expect(new Set(labels).size).toBe(labels.length)
+					}
+				}
+})

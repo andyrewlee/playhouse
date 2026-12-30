@@ -232,7 +232,7 @@ export type LessonSpec =
 	| { kind: "letter-intro"; letter: string; case: "upper" | "lower" | "both" }
 	| { kind: "find-letter"; letters: string[]; case: "upper" | "lower" }
 	| { kind: "letter-sound"; letters: string[] }
-	| { kind: "count"; max: number; picture?: PictureName }
+	| { kind: "count"; max: number; picture?: PictureName; includeZero?: boolean }
 	| { kind: "subitize"; max: number }
 	| { kind: "number-order"; max: number }
 	| { kind: "find-color"; colors: Color[] }
