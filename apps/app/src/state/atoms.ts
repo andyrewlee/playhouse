@@ -166,13 +166,16 @@ export const addSelfCheckAtom = action<SelfCheck>((ctx, entry) =>
 
 // ---- progress notes (progress.local.json)
 
+// A second tab can save a correction or clear its notes before the storage event
+// reaches this tab. Start each edit from storage, plus any unsaved work here.
+function latestProgress(pending: Progress | null): Progress {
+	const saved = loadProgress()
+	return pending ? (mergeWork("progress", saved, pending) as Progress) : saved
+}
+
 export const progressAtom = Atom.keepAlive(
 	Atom.writable(
-		(get) => {
-			const pending = get(pendingProgress)
-			const saved = loadProgress()
-			return pending ? (mergeWork("progress", saved, pending) as Progress) : saved
-		},
+		(get) => latestProgress(get(pendingProgress)),
 		(ctx, value: Progress) => {
 			const saved = saveProgress(value)
 			ctx.set(pendingProgress, saved ? null : value)
@@ -185,14 +188,21 @@ export const progressAtom = Atom.keepAlive(
 export const retryRecordsAtom = action<void>((ctx) => {
 	if (ctx.get(pendingLog)) writeSchoolLog(ctx)
 	const pending = ctx.get(pendingProgress)
-	if (pending) ctx.set(progressAtom, mergeWork("progress", loadProgress(), pending) as Progress)
+	if (pending) ctx.set(progressAtom, latestProgress(pending))
 })
 
 export const recordCheckAtom = action<{ place: CheckPlace; item: CheckItem; status: Status }>(
 	(ctx, { place, item, status }) =>
 		ctx.set(
 			progressAtom,
-			recordCheck(ctx.get(progressAtom), place, item, status, undefined, new Date().toISOString()),
+			recordCheck(
+				latestProgress(ctx.get(pendingProgress)),
+				place,
+				item,
+				status,
+				undefined,
+				new Date().toISOString(),
+			),
 		),
 )
 
@@ -205,7 +215,7 @@ export const recordLessonCheckAtom = action<{
 	ctx.set(
 		progressAtom,
 		recordLessonCheck(
-			ctx.get(progressAtom),
+			latestProgress(ctx.get(pendingProgress)),
 			place,
 			lesson,
 			correct,

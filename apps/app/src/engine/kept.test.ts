@@ -121,3 +121,36 @@ test("two tabs marking or removing the same work before a refresh do not undo ea
 	expect(b.get(logAtom)).toEqual([])
 	expect(AtomRegistry.make().get(logAtom)).toEqual([])
 })
+
+test("assessment edits in another tab preserve corrections and respect an explicit clear", async () => {
+	store.clear()
+	const { AtomRegistry } = await import("effect/reactivity")
+	const { progressAtom, recordCheckAtom, recordLessonCheckAtom, clearProgressAtom } =
+		await import("../state/atoms")
+	const { COURSE } = await import("../course/data")
+	const { checkKey } = await import("./progress")
+	const unit = COURSE.levels.get("g8")!.units[0]!
+	const place = { level: "g8" as const, unit: unit.number, week: 0 }
+	const [first, second] = unit.checks
+	const key = checkKey(place, first!.id)
+	const a = AtomRegistry.make()
+	const b = AtomRegistry.make()
+	a.set(recordCheckAtom, { place, item: first!, status: "got-it" })
+	expect(b.get(progressAtom).checks[key]).toBe("got-it")
+	a.set(recordCheckAtom, { place, item: first!, status: "not-yet" })
+	b.set(recordCheckAtom, { place, item: second!, status: "got-it" })
+	const reload = () => AtomRegistry.make().get(progressAtom)
+	expect(reload().checks[key]).toBe("not-yet")
+	a.set(recordLessonCheckAtom, {
+		place,
+		lesson: { key: "example", title: "Example", standards: [] },
+		correct: 1,
+		total: 2,
+	})
+	expect(reload().checks[checkKey(place, second!.id)]).toBe("got-it")
+	expect(reload().entries).toHaveLength(3)
+	a.set(clearProgressAtom, "g8")
+	b.set(recordCheckAtom, { place, item: second!, status: "emerging" })
+	expect(reload().checks).toEqual({ [checkKey(place, second!.id)]: "emerging" })
+	expect(reload().entries).toHaveLength(1)
+})
