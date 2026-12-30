@@ -103,3 +103,21 @@ test("a full device does not mark a lesson or check saved, and a retry works", a
 	expect(reload.get(atoms.progressAtom).checks.reading).toBe("got-it")
 	expect(reload.get(atoms.progressAtom).currentUnit).toBe(3)
 })
+
+test("two tabs marking or removing the same work before a refresh do not undo each other", async () => {
+	store.clear()
+	const { AtomRegistry } = await import("effect/reactivity")
+	const { logAtom, toggleLogAtom } = await import("../state/atoms")
+	const a = AtomRegistry.make()
+	const b = AtomRegistry.make()
+	const entry = { day: "2026-12-26", key: "other:garden", title: "Garden", minutes: 45 }
+	expect(b.get(logAtom)).toEqual([])
+	a.set(toggleLogAtom, entry)
+	b.set(toggleLogAtom, { ...entry, minutes: 30 })
+	expect(b.get(logAtom)).toMatchObject([entry])
+	expect(AtomRegistry.make().get(logAtom)).toMatchObject([entry])
+	a.set(toggleLogAtom, entry)
+	b.set(toggleLogAtom, { ...entry, minutes: 0 })
+	expect(b.get(logAtom)).toEqual([])
+	expect(AtomRegistry.make().get(logAtom)).toEqual([])
+})

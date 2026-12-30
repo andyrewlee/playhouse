@@ -35,6 +35,18 @@ export function writeLog(
 		before = pending ?? visible
 		readable = false
 	}
+	// Toggle what the parent saw. Another tab may already have made the same change
+	// (or replaced the entry) before this tab receives the storage event.
+	if (entry) {
+		const { day, key } = entry
+		const matches = (e: LogEntry) => e.day === day && e.key === key && !e.off
+		const seen = visible.find(matches)
+		const saved = before.find(matches)
+		if (!!seen !== !!saved || seen?.at !== saved?.at) {
+			if (!pending && readable) return { visible: ticked(before), pending: null }
+			entry = undefined
+		}
+	}
 	const next = entry ? toggled(before, entry, at) : before
 	if (readable) {
 		try {
@@ -47,4 +59,5 @@ export function writeLog(
 	return { visible: ticked(next), pending: next }
 }
 
-export const toggleLog = (entry: LogEntry, at?: string) => writeLog(null, [], entry, at).visible
+export const toggleLog = (entry: LogEntry, at?: string) =>
+	writeLog(null, loadLog(), entry, at).visible
