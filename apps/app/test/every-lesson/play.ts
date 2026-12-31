@@ -12,7 +12,8 @@ const QUICK = process.env.QUICK === "1"
 const SETTINGS = { rate: 1, sound: false, name: "", reduceMotion: false }
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
-export async function everyLessonOf(level: LevelId): Promise<void> {
+/** `part` of `parts` plays every `parts`-th unit of the level only, for a level too long for one file. */
+export async function everyLessonOf(level: LevelId, part = 1, parts = 1): Promise<void> {
 	GlobalRegistrator.register({ url: "http://localhost/" })
 	class FakeUtterance {
 		onend: (() => void) | null = null
@@ -58,9 +59,11 @@ export async function everyLessonOf(level: LevelId): Promise<void> {
 	const playable = [...COURSE.lessons.values()].filter(
 		(l) => l.level === level && l.interactive?.screens.length,
 	)
-	const units = [...new Set(playable.map((l) => l.unitId))]
+	const all = [...new Set(playable.map((l) => l.unitId))]
+	const units = all.filter((_, i) => i % parts === part - 1)
 
 	test(`${level.toUpperCase()} has lessons to play`, () => {
+		expect(all.length).toBeGreaterThanOrEqual(parts)
 		expect(units.length).toBeGreaterThan(0)
 	})
 

@@ -1,53 +1,63 @@
 # The whole of `bun run check`, in parts side by side. It only reads and never deploys.
+#
+# Eight jobs a run: GitHub Free runs 20 at a time, so a push to main and a pull request fit side by
+# side. Each job costs ~20s to start, so the small checks share two jobs (tools/ci-each.sh runs every
+# one even when one fails), and the app's tests are split in four by time (apps/app/test/timings.json;
+# redo it with `bun run --cwd apps/app test:timings` when the shards drift apart).
 name: Check
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
   contents: read
 
-# One run at a time: while it runs, only the newest push waits, so quick pushes don't stop each other.
+# On main, one run at a time: while it runs only the newest push waits, so every commit that lands is
+# checked or followed by a checked one. On a pull request a new push cancels the run it replaces.
 concurrency:
   group: check-${{ github.ref }}
-  cancel-in-progress: false
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
   part:
     name: ${{ matrix.name }}
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 20
     strategy:
       fail-fast: false
       matrix:
         include:
-          - { name: format, run: bun run format:check }
           - { name: lint, run: bun run lint }
           - { name: types, run: bun run typecheck }
-          - name: maps
-            run: bun run --cwd packages/content standards-map && git diff --exit-code
-          - { name: content, run: cd packages/content && bun test --timeout 60000 }
-          - { name: printables, run: cd packages/printables && bun test --timeout 120000 }
-          - { name: curriculum, run: bun run --cwd packages/curriculum test }
-          - name: small packages
-            run: |
-              status=0
-              for p in packages/family packages/art packages/ui packages/uicontext apps/server apps/door infra; do
-                echo "== $p"; bun run --cwd "$p" test || status=1
-              done
-              exit $status
-          - name: worksheets
-            run: |
-              uv run -q --no-project --with reportlab==5.0.0 python -I tools/worksheets/test_render.py
-              uv run -q --no-project --with reportlab==5.0.0 python -I content/k2/tools/test_render.py
-              uv run -q --no-project python -I content/k2/tools/validate_lessons.py
-              uv run -q --no-project --with reportlab==5.0.0 python -I content/k1/printables/src/test_pages.py
-              cd content/k3 && uv run -q --no-project --with reportlab==5.0.0 python -I tools/test_render.py
-          - { name: app 1, run: cd apps/app && bun ../../tools/test-files.ts --jobs 3 --shard 1/4 }
-          - { name: app 2, run: cd apps/app && bun ../../tools/test-files.ts --jobs 3 --shard 2/4 }
-          - { name: app 3, run: cd apps/app && bun ../../tools/test-files.ts --jobs 3 --shard 3/4 }
-          - { name: app 4, run: cd apps/app && bun ../../tools/test-files.ts --jobs 3 --shard 4/4 }
+          - name: content
+            run: >-
+              tools/ci-each.sh
+              "bun run --cwd packages/content standards-map && git diff --exit-code"
+              "cd packages/content && bun test --timeout 60000"
+              "cd packages/printables && bun test --timeout 120000 --path-ignore-patterns='**/python-renders.test.ts'"
+          # The app as it would be served, kept for a day to try out: `gh run download <run> -n site`.
+          - name: small and site
+            site: true
+            run: >-
+              tools/ci-each.sh
+              "bun run format:check"
+              "bun run --cwd packages/curriculum test"
+              "bun run --cwd packages/family test"
+              "bun run --cwd packages/art test"
+              "bun run --cwd packages/ui test"
+              "bun run --cwd packages/uicontext test"
+              "bun run --cwd apps/server test"
+              "bun run --cwd apps/door test"
+              "bun run --cwd infra test"
+              "cd packages/printables && bun test ./tests/python-renders.test.ts"
+              "cd apps/app && node_modules/.bin/vite build --outDir \"$RUNNER_TEMP/site\" --emptyOutDir"
+          # The app's test files, split in four by time: apps/app/test/timings.json.
+          - { name: app 1, shard: 1 }
+          - { name: app 2, shard: 2 }
+          - { name: app 3, shard: 3 }
+          - { name: app 4, shard: 4 }
     steps:
       - uses: actions/checkout@v4
       - uses: oven-sh/setup-bun@v2
@@ -55,23 +65,11 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - uses: astral-sh/setup-uv@v6
+        if: matrix.site
       - run: bun install --frozen-lockfile
       - run: bun run --cwd packages/content build
-      - run: ${{ matrix.run }}
-
-  # The app as it would be served, kept for a day to try out: `gh run download <run> -n site`.
-  site:
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
-    steps:
-      - uses: actions/checkout@v4
-      - uses: oven-sh/setup-bun@v2
-        with: { bun-version: 1.4.2 }
-      - uses: actions/setup-node@v4
-        with: { node-version: 24 }
-      - run: bun install --frozen-lockfile
-      - run: bun run --cwd packages/content build
-      - run: cd apps/app && node_modules/.bin/vite build --outDir "$RUNNER_TEMP/site" --emptyOutDir
+      - run: ${{ matrix.run || format('cd apps/app && bun ../../tools/test-files.ts --jobs 3 --timings test/timings.json --shard {0}/4', matrix.shard) }}
       - uses: actions/upload-artifact@v4
+        if: ${{ matrix.site && !cancelled() }}
         with:
           { name: site, path: "${{ runner.temp }}/site", retention-days: 1, compression-level: 1 }
