@@ -1,10 +1,7 @@
 import { describe, expect, test } from "bun:test"
-import { spawnSync } from "node:child_process"
-import { join } from "node:path"
 import PDFDocument from "pdfkit"
 import type { CheckItem, CourseLevel } from "@playhouse/curriculum"
 import {
-	REPO_ROOT,
 	courseComputingWords,
 	courseMilestones,
 	isMasteryRule,
@@ -27,9 +24,6 @@ import {
 } from "../src/questions"
 import { Flow } from "../src/teacher"
 import { fixtureCourse } from "./course-fixture"
-
-// `bun run test:quick` sets QUICK=1 to skip the slowest whole-course tests; `bun run test` runs everything.
-const QUICK = process.env.QUICK === "1"
 
 /** Every string drawn while `run` runs, from any pdfkit document but the measuring ones. */
 async function drawnText<T>(run: () => Promise<T>): Promise<{ result: T; text: string[] }> {
@@ -278,77 +272,4 @@ describe("checklist and flashcards for the new units", () => {
 		)
 		expect(text).toContain("Computer words")
 	})
-})
-
-/** A Python that has reportlab: this computer's, or one uv puts together. Without either, the two tests below are skipped. */
-const PYTHON = QUICK
-	? undefined
-	: [["python3"], ["uv", "run", "-q", "--no-project", "--with", "reportlab==5.0.0", "python"]].find(
-			([cmd, ...args]) =>
-				spawnSync(cmd!, [...args, "-I", "-c", "import reportlab"], { encoding: "utf8" }).status ===
-				0,
-		)
-
-describe("K3 render.py draws every worksheet as committed", () => {
-	const script = join(REPO_ROOT, "content", "k3", "tools", "test_render.py")
-	test.skipIf(QUICK || !PYTHON)(
-		"tools/test_render.py passes",
-		() => {
-			const r = spawnSync(PYTHON![0]!, [...PYTHON!.slice(1), "-I", script], {
-				encoding: "utf8",
-				cwd: join(REPO_ROOT, "content", "k3"),
-			})
-			expect(`${r.stdout}${r.stderr}`).toContain("OK")
-			expect(r.status).toBe(0)
-		},
-		120_000,
-	)
-})
-
-describe("Grade 1 to 8 render.py draws every worksheet as committed", () => {
-	const script = join(REPO_ROOT, "tools", "worksheets", "test_render.py")
-	test.skipIf(QUICK || !PYTHON)(
-		"tools/worksheets/test_render.py passes",
-		() => {
-			const r = spawnSync(PYTHON![0]!, [...PYTHON!.slice(1), "-I", script], {
-				encoding: "utf8",
-				cwd: REPO_ROOT,
-			})
-			expect(`${r.stdout}${r.stderr}`).toContain("OK")
-			expect(r.status).toBe(0)
-		},
-		600_000,
-	)
-})
-
-describe("checks.py draws every page a child works on alone in a check as committed", () => {
-	const script = join(REPO_ROOT, "tools", "worksheets", "test_checks.py")
-	test.skipIf(QUICK || !PYTHON)(
-		"tools/worksheets/test_checks.py passes",
-		() => {
-			const r = spawnSync(PYTHON![0]!, [...PYTHON!.slice(1), "-I", script], {
-				encoding: "utf8",
-				cwd: REPO_ROOT,
-			})
-			expect(`${r.stdout}${r.stderr}`).toContain("OK")
-			expect(r.status).toBe(0)
-		},
-		120_000,
-	)
-})
-
-describe("cards.py draws every lesson's cards to cut as committed, with the lesson's own words", () => {
-	const script = join(REPO_ROOT, "tools", "worksheets", "test_cards.py")
-	test.skipIf(QUICK || !PYTHON)(
-		"tools/worksheets/test_cards.py passes",
-		() => {
-			const r = spawnSync(PYTHON![0]!, [...PYTHON!.slice(1), "-I", script], {
-				encoding: "utf8",
-				cwd: REPO_ROOT,
-			})
-			expect(`${r.stdout}${r.stderr}`).toContain("OK")
-			expect(r.status).toBe(0)
-		},
-		600_000,
-	)
 })

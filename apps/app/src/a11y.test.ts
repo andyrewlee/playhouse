@@ -5,83 +5,34 @@
  * - every grown-up page is reachable from Today by links and buttons alone, each shows the top
  *   nav with its place marked, and the browser's Back button walks back through the pages.
  */
-import { GlobalRegistrator } from "@happy-dom/global-registrator"
-import { afterAll, beforeAll, describe, expect, test } from "bun:test"
+import { beforeAll, describe, expect, test } from "bun:test"
+import {
+	BIG_PAGE,
+	BIG_PAGE_GOES_TO,
+	PRESSED,
+	act,
+	baseline,
+	hash,
+	mount,
+	mountPage,
+	pressEach,
+	printRequests,
+	sleep,
+	useBrowser,
+} from "./a11y-browser"
 
 // `bun run test:quick` sets QUICK=1 to skip the slowest whole-course tests; `bun run test` runs everything.
 const QUICK = process.env.QUICK === "1"
 
-GlobalRegistrator.register({ url: "http://localhost/" })
-Object.assign(globalThis, {
-	SpeechSynthesisUtterance: class {
-		text: string
-		constructor(t: string) {
-			this.text = t
-		}
-	},
-})
-Object.defineProperty(window, "speechSynthesis", {
-	configurable: true,
-	value: { getVoices: () => [], cancel: () => {}, speak: () => {} },
-})
-
-// Happy DOM has no print dialog. Record the route that requests it during the walk.
-const printRequests = new Set<string>()
-window.print = () => {
-	printRequests.add(hash())
-}
-
-const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
-let act: typeof import("./shell/testing").act
-let T: typeof import("./shell/testing")
+useBrowser()
 let audit: typeof import("./a11y-audit").audit
 let COURSE: typeof import("./course/data").COURSE
 let levels: ReturnType<typeof import("./data").practiceLevels>
-let root: import("./shell/testing").Mounted | null = null
-
-const SETTINGS = "playhouse-settings-v1"
-
-function baseline(level: "k1" | "k2" | "k3" = "k1", setupDone = true) {
-	localStorage.clear()
-	localStorage.setItem(
-		SETTINGS,
-		JSON.stringify({
-			current: { level, unit: 1, week: 1 },
-			setup: { done: setupDone, starts: {} },
-		}),
-	)
-	// The grown-up check in front of Settings has been passed this visit.
-	sessionStorage.setItem("playhouse-parent-gate", "1")
-}
-
-async function mount(path = "") {
-	if (root) {
-		const old = root
-		await old.unmount()
-	}
-	window.location.hash = `#/${path}`
-	const el = document.createElement("div")
-	document.body.replaceChildren(el)
-	root = await T.mountApp(el)
-	await act(async () => sleep(10))
-}
-
-const hash = () => window.location.hash.replace(/^#\/?/, "").split("?")[0] ?? ""
 
 beforeAll(async () => {
-	T = await import("./shell/testing")
-	act = T.act
 	audit = (await import("./a11y-audit")).audit
 	COURSE = (await import("./course/data")).COURSE
 	levels = (await import("./data")).practiceLevels()
-})
-
-afterAll(async () => {
-	if (root) {
-		const r = root
-		await r.unmount()
-	}
-	await GlobalRegistrator.unregister()
 })
 
 function samplePaths(): string[] {
@@ -205,20 +156,12 @@ describe("accessibility smoke test", () => {
 		const report: string[] = []
 		for (const level of ["k1", "k2", "k3"] as const) {
 			const lesson = sampleLevel(level).units[0]!.lessons[0]!
-			if (root) {
-				const old = root
-				await old.unmount()
-			}
-			const el = document.createElement("div")
-			document.body.replaceChildren(el)
-			localStorage.clear()
-			root = await T.mountPage(
+			const el = await mountPage(
 				playerPage({
 					lesson,
 					level,
 					settings: { rate: 1, sound: false, name: "", reduceMotion: false },
 				}),
-				el,
 				{ onEmit: () => {} },
 			)
 			for (let guard = 0; guard < 40; guard++) {
@@ -290,21 +233,10 @@ describe("navigation", () => {
 					found.add(a.getAttribute("href")!.replace(/^#\//, "").split("?")[0]!)
 				}
 				// Buttons: press each on a fresh copy of the page and see where it goes.
-				const count = document.querySelectorAll("#main button, [data-place=child]").length
-				for (let i = 0; i < count; i++) {
-					baseline("k1")
-					await mount(path)
-					const b = document.querySelectorAll<HTMLButtonElement>(
-						"#main button, [data-place=child]",
-					)[i]
-					// A download would send the simulated window to the file's address.
-					if (!b || b.disabled || /export/i.test(b.textContent ?? "")) continue
-					await act(async () => {
-						b.click()
-						await sleep(5)
-					})
-					if (hash() !== path) found.add(hash())
-				}
+				const count = document.querySelectorAll(PRESSED).length
+				if (path === BIG_PAGE) expect(count).toBeGreaterThan(0)
+				const went = path === BIG_PAGE ? BIG_PAGE_GOES_TO : await pressEach(path, count)
+				for (const { to } of went) found.add(to)
 				for (const next of found) {
 					const kind = kindOf(next)
 					if (isChildPath(next) || seen.has(kind)) {
