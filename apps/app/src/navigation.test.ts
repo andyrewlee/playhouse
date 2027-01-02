@@ -59,6 +59,10 @@ async function goTo(path: string) {
 	})
 }
 
+/** A menu link's words, without the arrow that shows it opens. */
+const navLabel = (a: Element | null | undefined): string | undefined =>
+	a?.textContent?.replace(/^›/u, "").trim()
+
 function byName(name: string): HTMLButtonElement | undefined {
 	return [...document.querySelectorAll<HTMLButtonElement>("button")].find(
 		(b) => (b.getAttribute("aria-label") ?? b.textContent?.trim()) === name,
@@ -113,24 +117,22 @@ describe("first run", () => {
 		localStorage.clear()
 		sessionStorage.clear()
 		await mount()
+		// Four places, and nothing that competes with the one question on the page.
 		const nav = document.querySelector('nav[aria-label="Main"]')!
-		expect([...nav.querySelectorAll("a")].map((a) => a.textContent)).toEqual([
+		expect([...nav.querySelectorAll("a")].map(navLabel)).toEqual([
 			"Today",
+			"Lessons",
 			"How to teach",
-			"All lessons",
-			"Games",
-			"Books, art and music",
-			"The year",
 			"Progress",
-			"School records",
-			"Kids",
 			"Settings",
-			"Connect an AI assistant",
 		])
 		expect(nav.querySelector('[aria-current="page"]')?.textContent).toBe("Today")
-		expect(byName("Hand to child")).toBeTruthy()
+		expect(byName("Hand to child")).toBeUndefined()
+		expect(document.querySelector("#library-search")).toBeNull()
+		expect(document.querySelector('select[aria-labelledby="teaching-label"]')).toBeNull()
 		expect(document.querySelector("h1")?.textContent).toStartWith("Teach your child at home")
 		expect(document.body.textContent).toContain("how old is your child?")
+		expect(document.body.textContent).not.toContain("can't teach without you")
 
 		await click(byName("4"))
 		const saved = JSON.parse(localStorage.getItem(SETTINGS)!)
@@ -138,6 +140,11 @@ describe("first run", () => {
 		expect(saved.setup).toMatchObject({ done: true, age: 4 })
 		expect(document.body.textContent).not.toContain("how old is your child?")
 		expect(now()).toBe(title(mod.planOrder("k2")[0]!.id))
+		// Once there is a child to teach, the menu says who, and the device can be handed over.
+		expect(
+			document.querySelector<HTMLSelectElement>('select[aria-labelledby="teaching-label"]')?.value,
+		).toBe("k2")
+		expect(byName("Hand to child")).toBeTruthy()
 	})
 
 	test("the placement check goes one item at a time and saves a start per strand", async () => {
@@ -342,9 +349,9 @@ describe("search and lessons", () => {
 		expect(crumbs[0]!.getAttribute("href")).toBe("#/library")
 		expect(crumbs.length).toBe(4)
 		expect(crumbs.at(-1)!.getAttribute("aria-current")).toBe("page")
-		expect(
-			document.querySelector('nav[aria-label="Main"] [aria-current="page"]')?.textContent,
-		).toBe("All lessons")
+		expect(navLabel(document.querySelector('nav[aria-label="Main"] [aria-current="page"]'))).toBe(
+			"Lessons",
+		)
 		await goTo(`unit/${lesson.unitId}`)
 		expect(
 			[...document.querySelectorAll('nav[aria-label="Breadcrumb"] a')].map((a) => a.textContent),
@@ -405,9 +412,9 @@ describe("standards", () => {
 		await goTo("progress")
 		expect(document.querySelector("h1")?.textContent).toBe("Progress")
 		expect(byName("Standards progress")).toBeTruthy()
-		expect(
-			document.querySelector('nav[aria-label="Main"] [aria-current="page"]')?.textContent,
-		).toBe("Progress")
+		expect(navLabel(document.querySelector('nav[aria-label="Main"] [aria-current="page"]'))).toBe(
+			"Progress",
+		)
 	})
 })
 

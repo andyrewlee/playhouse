@@ -286,7 +286,10 @@ describe("Lesson page view (HtmlScene)", () => {
 					.toExist()
 					.expect(HtmlLocator.role("region", { name: "Questions to ask" }))
 					.toExist()
+					// The standards wait behind one closed line (course.test.ts opens it).
 					.expect(HtmlLocator.role("list", { name: "Standards" }))
+					.toBeAbsent()
+					.expect(Locator.text("What this lesson teaches, in the standards' words"))
 					.toExist()
 					.expect(HtmlLocator.role("heading", { name: "Teacher's edition" }))
 					.toExist()

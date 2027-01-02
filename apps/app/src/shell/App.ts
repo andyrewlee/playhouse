@@ -30,7 +30,7 @@ import { Attempts, Log, Played, Settings } from "../islands/atoms"
 import { BreakReminder } from "./BreakReminder"
 import { LevelGate } from "./LevelGate"
 import { RoutePage } from "./RoutePage"
-import { AppRoute, libraryOf, pathOf, queryOf } from "./routes"
+import { AppRoute, pathOf } from "./routes"
 import { Brand, PageRef, Sidebar } from "./Sidebar"
 
 /** Child play routes: full screen, no grown-up chrome. */
@@ -145,13 +145,6 @@ export const App = Html.component({
 		const coursePlay = isCoursePlay(p)
 		const playing = PLAY_HEADS.has(p[0] ?? "") || coursePlay
 		const child = playing || p[0] === "child" || p[0] === "child-games"
-		const query = queryOf(route)
-		const filters = new URLSearchParams()
-		const library = libraryOf(route)
-		for (const key of ["grade", "subject", "kind"] as const) {
-			const value = library?.[key]
-			if (value) filters.set(key, value)
-		}
 		const requested = {
 			RequestedPage: (e: { readonly path: string }) => AppMessage.RequestedPage({ path: e.path }),
 		}
@@ -212,13 +205,9 @@ export const App = Html.component({
 			slots: {
 				sidebarHeader: Brand(h),
 				sidebar: Sidebar(h, {
-					key: query,
-					props: {
-						// the bare address opens Today (RoutePage.ts)
-						head: p[0] ?? "today",
-						query,
-						filters: filters.toString(),
-					},
+					key: "sidebar",
+					// the bare address opens Today (RoutePage.ts)
+					props: { head: p[0] ?? "today" },
 					onEmit: requested,
 				}),
 				main: h.div.children(
