@@ -43,7 +43,7 @@ test("Today left open overnight is the new day's when it is looked at again", as
 
 test("words being typed over midnight are kept until they are done", async () => {
 	await open("#/today")
-	const box = host.querySelector<HTMLInputElement>("#library-search")!
+	const box = host.querySelector<HTMLSelectElement>("select")!
 	box.focus()
 	setSystemTime(new Date(2026, 11, 29, 0, 1))
 	await seen()

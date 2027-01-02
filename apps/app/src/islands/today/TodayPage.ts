@@ -143,18 +143,11 @@ export const TodayPageEvents = UiSchema.TaggedEnum({
 const PHONE = "@media (max-width: 480px)"
 
 const styles = stylex.create({
+	/** The welcome reads as one short column, like a letter, not a dashboard. */
+	welcomeFrame: { maxWidth: "64ch", marginInline: "auto", paddingBlockStart: 24 },
 	welcome: { marginBlock: 20 },
 	lead: { fontSize: "1.1rem", lineHeight: 1.5, maxWidth: "62ch", marginBlock: 8, marginInline: 0 },
-	welcomeLinks: {
-		display: "flex",
-		flexWrap: "wrap",
-		rowGap: 8,
-		columnGap: 16,
-		alignItems: "center",
-		marginTop: 4,
-		marginInline: 0,
-		marginBottom: 0,
-	},
+	welcomeLinks: { marginTop: 12, marginInline: 0, marginBottom: 0 },
 	head: { marginBottom: 20 },
 	h1: { margin: 0 },
 	/** Today's lesson: the one thing to do, so it gets the most room and the only filled button. */
@@ -713,19 +706,18 @@ const Waiting = (h: H) =>
 /** The first page a new family sees: what this is, and the child's age, which picks a level to start with. */
 function Welcome(h: H) {
 	const ages = setupAges()
-	return h.div.children(
-		h.h1("Teach your child at home, from age 3 to Grade 8"),
+	return sx(h.div, undefined, styles.welcomeFrame).children(
+		h.h1("Teach your child at home, one short lesson a day"),
 		sx(h.p, undefined, styles.lead).children(
-			"You teach with Playhouse, and it's free. Each day includes a plan, words you can use and a list of supplies. Start with what you have. You can read a story here even without a library card.",
-		),
-		sx(h.p, undefined, ps.muted).children(
-			"It can't teach without you, and it can't promise how your child will do.",
+			"Playhouse gives you today's lesson, the words to say and what to have on the table, and it's free, from age 3 to Grade 8.",
 		),
 		sx(h.section, undefined, ps.card, styles.welcome)
 			.attr("aria-labelledby", "welcome-title")
 			.children(
 				h.h2.id("welcome-title").children("Start here: how old is your child?"),
-				sx(h.p, undefined, ps.muted).children("This picks a level. You can change it any time."),
+				sx(h.p, undefined, ps.muted).children(
+					"Pick an age and today's lesson is ready. You can change it any time.",
+				),
 				sx(h.div, undefined, ps.ages)
 					.attrs({ role: "group", "aria-label": "Child's age" })
 					.children(
@@ -737,11 +729,12 @@ function Welcome(h: H) {
 						),
 					),
 			),
-		sx(h.p, undefined, styles.welcomeLinks).children(
-			sx(h.a, undefined, ps.tapLink)
-				.attr("href", "#/library")
-				.children("Look at the lessons first"),
-			sx(h.a, undefined, ps.tapLink).attr("href", "#/help").children("How it works"),
+		sx(h.p, undefined, ps.small, ps.muted, styles.welcomeLinks).children(
+			"Just looking? ",
+			h.a.attr("href", "#/library").children("Browse the lessons"),
+			" or read ",
+			h.a.attr("href", "#/help").children("how to teach"),
+			".",
 		),
 	)
 }
@@ -760,9 +753,9 @@ function JustStarted(h: H, level: LevelId, age: number | undefined, checked: boo
 					: `You're starting in ${LEVEL_NAMES[level]}`,
 			},
 			[
-				"New to teaching? ",
+				"Today's lesson is below: open it and follow along. New to teaching? ",
 				h.a.attr("href", "#/help").children("Read this first"),
-				". The first two parts take five minutes. ",
+				" (five minutes). ",
 				checked ? "If the level feels wrong, " : "If your child might be ahead or behind, ",
 				h.a.attr("href", "#/setup").children(checked ? "change it" : "take the short check"),
 				".",
@@ -1112,11 +1105,14 @@ function NowPart(h: H, b: Block, name: string, review: ReviewNow, playedIds: Rea
 				Button(h, { tone: "primary" })
 					.on("click", page(stepPath(step)))
 					.children(step.sessions > 1 ? `Teach day ${step.session}` : "Open today's lesson"),
+				// One button leads; the others are there, quietly, for a parent who knows the lesson.
 				step.session === 1 && prepOf(lesson)
-					? pageButton(h, "Get ready first", `${lessonPath(lesson.id)}?at=prep`)
+					? pageButton(h, "Get ready first", `${lessonPath(lesson.id)}?at=prep`, {
+							emphasis: "ghost",
+						})
 					: null,
 				screens
-					? Button(h, { tone: "primary", emphasis: "soft" })
+					? Button(h, { tone: "primary", emphasis: "ghost" })
 							.on("click", page(`${lessonPath(lesson.id)}/play`))
 							.children(
 								sx(h.span, undefined, styles.btnIcon).children(Icon(h, "play", { size: 16 })),

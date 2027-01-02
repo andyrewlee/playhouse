@@ -15,7 +15,7 @@ import { LEVEL_NAMES } from "@playhouse/family/api"
 import { Badge } from "@playhouse/uicontext/Badge"
 import { Button, ButtonLink } from "@playhouse/uicontext/Button"
 import { EmptyState } from "@playhouse/uicontext/EmptyState"
-import { Select } from "@playhouse/uicontext/FormControls"
+import { Input, Select } from "@playhouse/uicontext/FormControls"
 import { PageHeader } from "@playhouse/uicontext/PageHeader"
 import { SkeletonList } from "@playhouse/uicontext/Skeleton"
 import { color, corner, font, space, weight } from "@playhouse/uicontext/tokens.stylex"
@@ -107,6 +107,7 @@ const styles = stylex.create({
 		marginBlockEnd: space.lg,
 	},
 	grade: { inlineSize: "auto", minInlineSize: 176 },
+	search: { inlineSize: "auto", minInlineSize: 250 },
 	said: { margin: 0, marginBlockEnd: space.lg, fontSize: font.sm, color: color.muted },
 	grades: {
 		display: "grid",
@@ -211,6 +212,8 @@ export const LibraryMessage = UiSchema.TaggedEnum({
 	PickedSubject: { subject: Schema.NullOr(Schema.Literals(SUBJECTS)) },
 	PickedKind: { kind: Schema.Literals(KINDS) },
 	ClickedMore: {},
+	ChangedQuery: { text: Schema.String },
+	SubmittedSearch: {},
 })
 type LibraryMessage = typeof LibraryMessage.Type
 type H = Html.H<LibraryMessage>
@@ -249,13 +252,31 @@ export const LibraryPageNoDeps = Html.component({
 		index: Schema.NullOr(Schema.Unknown),
 		failed: Schema.Boolean,
 		shown: Schema.Finite,
+		/** The search box's text, started from the address's search. */
+		q: Schema.String,
 	}),
 	message: LibraryMessage,
 	events: LibraryEvents,
 	reads: { settings: Settings, attempts: Attempts, played: Played, log: Log },
 }).make({
-	init: ($) => $.set({ index: null, failed: false, shown: PAGE }).run(LoadLibrary.make({})),
+	init: ($) =>
+		$.set({ index: null, failed: false, shown: PAGE, q: $.props.q }).run(LoadLibrary.make({})),
 	update: {
+		ChangedQuery: ($, { text }) => ({ ...$.model, q: text }),
+		// Words to look for ask every grade, unless a grade was picked on purpose (libraryProps).
+		SubmittedSearch: ($) => {
+			const { grade, subject, kind, q } = $.props
+			const own = $.reads.settings.current.level
+			const search = new URLSearchParams()
+			const text = $.model.q.trim()
+			if (text) search.set("q", text)
+			if (grade !== null && (grade !== own || q)) search.set("grade", grade)
+			if (subject) search.set("subject", subject)
+			if (kind !== "lessons") search.set("kind", kind)
+			return $.emit(
+				LibraryEvents.RequestedPage({ path: search.size ? `library?${search}` : "library" }),
+			)
+		},
 		Loaded: ($, { index }) => ({ ...$.model, index, failed: false }),
 		FailedLoad: ($) => ({ ...$.model, failed: true }),
 		ClickedRetry: ($) => $.set({ ...$.model, failed: false }).run(LoadLibrary.make({})),
@@ -279,7 +300,7 @@ export const LibraryPageNoDeps = Html.component({
 						: undefined
 					: "Pre-K 3 to Grade 8. Math and English follow the Common Core: the list, used in most US states, of what a child should be able to do by the end of each grade.",
 			}),
-			Filters(h, ask),
+			Filters(h, ask, model.q),
 			model.failed
 				? EmptyState(h, {
 						title: "The lessons didn't load",
@@ -296,10 +317,28 @@ export const LibraryPageNoDeps = Html.component({
 	},
 })
 
-function Filters(h: H, ask: Ask) {
+function Filters(h: H, ask: Ask, q: string) {
 	return sx(h.div, undefined, styles.bar)
 		.attrs({ role: "group", "aria-label": "Show" })
 		.children(
+			h.form
+				.attr("role", "search")
+				.on("submit", LibraryMessage.SubmittedSearch())
+				.children(
+					sx(h.label, undefined, ps.srOnly)
+						.attr("for", "library-search")
+						.children("Search the library"),
+					Input(h, { style: styles.search })
+						.attrs({
+							id: "library-search",
+							type: "search",
+							placeholder: "Search, or a code like 3.NF.1",
+							enterkeyhint: "search",
+							autocomplete: "off",
+						})
+						.value(q)
+						.on("input", ({ value }) => LibraryMessage.ChangedQuery({ text: value })),
+				),
 			Select(h, { style: styles.grade })
 				.attrs({ "aria-label": "Grade" })
 				.value(ask.grade ?? "all")

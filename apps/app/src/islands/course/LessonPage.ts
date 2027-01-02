@@ -122,6 +122,15 @@ export class LogOffScreen extends Command.Service<LogOffScreen>()("lesson/LogOff
 
 const styles = stylex.create({
 	courseHead: { marginTop: 6, marginInline: 0, marginBottom: 16 },
+	standards: { marginBlock: 12, paddingBlock: 12 },
+	standardsTitle: {
+		cursor: "pointer",
+		fontWeight: 600,
+		// Not flex: that takes away the arrow that shows it opens.
+		display: "list-item",
+		listStylePosition: "inside",
+		lineHeight: 1.5,
+	},
 	/** The lesson's "Start the screen part" card. */
 	start: {
 		display: "flex",
@@ -501,8 +510,15 @@ export const LessonPageNoDeps = Html.component({
 						.children("Was that easy? Harder problems for this unit, with hints and answers"),
 				),
 			QuestionsCard(h, lesson, name),
-			lesson.prek && lesson.prek.length > 0 && PrekList(h, lesson.prek),
-			StandardsList(h, lesson.standards),
+			// The standards matter to a parent who keeps records; they wait behind one line for the rest.
+			((lesson.prek && lesson.prek.length > 0) || lesson.standards.length > 0) &&
+				sx(h.details, "lesson-standards", ps.card, styles.standards).children(
+					sx(h.summary, undefined, styles.standardsTitle).children(
+						"What this lesson teaches, in the standards' words",
+					),
+					lesson.prek && lesson.prek.length > 0 && PrekList(h, lesson.prek),
+					StandardsList(h, lesson.standards),
+				),
 			lesson.materials.length > 0 && subTitle("Materials", "materials-title"),
 			Chips(h, lesson.materials, "Materials"),
 			Manipulatives(h, lesson.manipulatives, unit?.manipulativePdfs ?? []),

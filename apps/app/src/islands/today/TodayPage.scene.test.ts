@@ -65,8 +65,9 @@ describe("Today page view (HtmlScene)", () => {
 					.toExist()
 					.expect(Locator.text("it's free", { exact: false }))
 					.toExist()
+					// No warning on the first screen: the one thing to do is pick an age.
 					.expect(Locator.text("it can't promise how your child will do", { exact: false }))
-					.toExist()
+					.toBeAbsent()
 				const picked = withSetup(DEFAULT_SETTINGS, { level: levelForAge(4), age: 4 })
 				s.click(button("4"))
 					.expectExact(Settings.set(picked))

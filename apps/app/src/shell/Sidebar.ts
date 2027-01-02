@@ -1,16 +1,18 @@
 /**
- * The grown-up pages' sidebar: which kid Playhouse is set for, a search of the library, the places,
- * and Hand to child. It fills the sidebar of uicontext's AppShell (shell/App.ts), which folds it
+ * The grown-up pages' sidebar: who Playhouse is teaching, four places, and a quiet way to hand the
+ * device to the child. It fills the sidebar of uicontext's AppShell (shell/App.ts), which folds it
  * into a drawer on a phone. Child screens never show it.
  *
- * The search box's text is the sidebar's Model, started from the address's search text; the app
- * keys the sidebar by that text, so a new search starts it afresh.
+ * A new parent sees as little as possible: until the welcome has picked a level there is no kid or
+ * level picker here (the page asks the one question), and the places are Today, Lessons, How to
+ * teach, Progress and Settings. The other pages sit under those and show when one of them is open.
+ * Searching the library lives on the Lessons page, beside its filters.
  */
 import { kidLabel } from "../account/kidLabel"
 import { LEVEL_NAMES, LEVELS, type Level } from "@playhouse/family/api"
 import { Button, ButtonLink } from "@playhouse/uicontext/Button"
 import { only } from "@playhouse/uicontext/Emit"
-import { Input, Select } from "@playhouse/uicontext/FormControls"
+import { Select } from "@playhouse/uicontext/FormControls"
 import { Nav, type NavSection } from "@playhouse/uicontext/Nav"
 import { color, density, font, space, weight } from "@playhouse/uicontext/tokens.stylex"
 import * as stylex from "@stylexjs/stylex"
@@ -20,7 +22,7 @@ import { Html, HtmlCommand } from "effect/ui/html"
 import { Account, accountLayer, signOut, switchKid, type AccountState } from "../account/Account"
 import { wordsFor } from "../account/Client"
 import { BrandMark, Icon } from "../components/Icon"
-import { ps } from "../components/parentStyles"
+import { setupOf } from "../state/setup"
 import { SetLevel, Settings } from "../islands/atoms"
 import { sx } from "../islands/sx"
 
@@ -29,36 +31,33 @@ interface Place {
 	readonly path: string
 	/** The first parts of the addresses that belong to it. */
 	readonly heads: ReadonlyArray<string>
+	/** The place it sits under in the menu; the four top places have none. */
+	readonly under?: string
 }
 
-const LEARN: ReadonlyArray<Place> = [
+/** The places a parent needs, and under each the pages that go with it. */
+export const PLACES: ReadonlyArray<Place> = [
 	{ label: "Today", path: "today", heads: ["today", "setup", "words", "mix", "book"] },
-	{ label: "How to teach", path: "help", heads: ["help"] },
 	{
-		label: "All lessons",
+		label: "Lessons",
 		path: "library",
 		heads: ["library", "lessons", "search", "lesson", "level", "unit", "practice", "free"],
 	},
-	{ label: "Games", path: "games", heads: ["games"] },
-	{ label: "Books, art and music", path: "together", heads: ["together"] },
-	{ label: "The year", path: "year", heads: ["year"] },
-]
-const HOW_ITS_GOING: ReadonlyArray<Place> = [
+	{ label: "Games", path: "games", heads: ["games"], under: "library" },
+	{ label: "Books, art and music", path: "together", heads: ["together"], under: "library" },
+	{ label: "The year", path: "year", heads: ["year"], under: "library" },
+	{ label: "How to teach", path: "help", heads: ["help"] },
 	{
 		label: "Progress",
 		path: "progress",
 		heads: ["progress", "check", "one-minute-read", "compare", "facts", "standards", "skill-map"],
 	},
-	{ label: "School records", path: "records", heads: ["records"] },
-]
-const FAMILY: ReadonlyArray<Place> = [
-	{ label: "Kids", path: "kids", heads: ["kids"] },
+	{ label: "School records", path: "records", heads: ["records"], under: "progress" },
 	{ label: "Settings", path: "settings", heads: ["settings", "sounds"] },
-	{ label: "Connect an AI assistant", path: "connect", heads: ["connect"] },
+	{ label: "Kids", path: "kids", heads: ["kids"], under: "settings" },
+	{ label: "Connect an AI assistant", path: "connect", heads: ["connect"], under: "settings" },
+	{ label: "Changes", path: "changes", heads: ["changes"], under: "settings" },
 ]
-/** What an assistant changed: in the menu once there is something in it, or while it is open. */
-const CHANGES: Place = { label: "Changes", path: "changes", heads: ["changes"] }
-export const PLACES = [...LEARN, ...HOW_ITS_GOING, ...FAMILY, CHANGES]
 
 /** Which place a path belongs to, by its first part. */
 export const placeFor = (head: string): string | null =>
@@ -86,7 +85,12 @@ const styles = stylex.create({
 		gap: space.lg,
 		paddingBlockEnd: space.lg,
 	},
-	top: { display: "grid", gap: space.md, paddingInline: space.lg, paddingBlockStart: space.sm },
+	top: { display: "grid", gap: space.xs, paddingInline: space.lg, paddingBlockStart: space.sm },
+	teaching: {
+		margin: 0,
+		fontSize: font.meta,
+		color: color.muted,
+	},
 	nav: { flexGrow: 1, paddingInline: space.sm },
 	foot: { display: "grid", gap: space.md, paddingInline: space.lg },
 	wide: { inlineSize: "100%" },
@@ -121,8 +125,6 @@ export const Brand = <M>(h: Html.H<M>) =>
 		.children(BrandMark(h, 22), "Playhouse")
 
 export const SidebarMessage = UiSchema.TaggedEnum({
-	ChangedQuery: { text: Schema.String },
-	SubmittedSearch: {},
 	PickedLevel: { level: Schema.Literals(LEVELS) },
 	PickedKid: { kid: Schema.String },
 	ClickedChild: {},
@@ -165,29 +167,24 @@ export class SignOut extends Command.Service<SignOut>()("sidebar/SignOut", {
 
 const isLevel = (value: string): value is Level => (LEVELS as ReadonlyArray<string>).includes(value)
 
-const itemsOf = (places: ReadonlyArray<Place>, count: Readonly<Record<string, number>> = {}) =>
-	places.map((place) => ({
-		id: place.path,
-		label: place.label,
-		href: `#/${place.path}`,
-		...(count[place.path] ? { count: count[place.path] } : {}),
-	}))
-
 const sectionsFor = (account: AccountState, head: string): ReadonlyArray<NavSection> => {
 	const kid =
 		account._tag === "SignedIn"
 			? account.device.family.kids.find((k) => k.id === account.device.kid)
 			: undefined
 	const changes = kid?.changes ?? 0
+	// What an assistant changed: in the menu once there is something in it, or while it is open.
+	const shown = PLACES.filter((p) => p.path !== "changes" || changes > 0 || head === "changes")
 	return [
-		{ id: "learn", items: itemsOf(LEARN) },
-		{ id: "going", title: "How it's going", items: itemsOf(HOW_ITS_GOING) },
 		{
-			id: "family",
-			title: "Your family",
-			items: itemsOf(changes > 0 || head === "changes" ? [...FAMILY, CHANGES] : FAMILY, {
-				changes,
-			}),
+			id: "places",
+			items: shown.map((place) => ({
+				id: place.path,
+				label: place.label,
+				href: `#/${place.path}`,
+				...(place.under ? { parent: place.under } : {}),
+				...(place.path === "changes" && changes > 0 ? { count: changes } : {}),
+			})),
 		},
 	]
 }
@@ -197,12 +194,8 @@ export const Sidebar = Html.component({
 	props: Schema.Struct({
 		/** The address's first part, which picks the place that is lit. */
 		head: Schema.String,
-		/** The address's search text, the box's text when the sidebar opens. */
-		query: Schema.String,
-		filters: Schema.String,
 	}),
 	model: Schema.Struct({
-		q: Schema.String,
 		switching: Schema.Boolean,
 		failed: Schema.NullOr(Schema.String),
 	}),
@@ -211,19 +204,8 @@ export const Sidebar = Html.component({
 	reads: { settings: Settings, account: Account },
 })
 	.make({
-		init: ($) => ({ q: $.props.query, switching: false, failed: null }),
+		init: () => ({ switching: false, failed: null }),
 		update: {
-			ChangedQuery: ($, { text }) => ({ ...$.model, q: text }),
-			SubmittedSearch: ($) => {
-				const text = $.model.q.trim()
-				const params = new URLSearchParams($.props.filters)
-				if (text) params.set("q", text)
-				return $.emit(
-					SidebarEvents.RequestedPage({
-						path: params.size ? `library?${params}` : "library",
-					}),
-				)
-			},
 			PickedLevel: ($, { level }) => $.run(SetLevel.set(level)),
 			PickedKid: ($, { kid }) =>
 				$.set({ ...$.model, switching: true, failed: null }).run(SwitchKid.make({ kid })),
@@ -237,60 +219,49 @@ export const Sidebar = Html.component({
 		view: (h, model) => {
 			const { account, settings } = h.reads
 			const family = account._tag === "SignedIn" ? account.device.family : null
+			const current = placeFor(h.props.head)
+			// Until the welcome has picked a level, the page asks the one question; nothing competes with it.
+			const started = setupOf(settings).done || (family !== null && family.kids.length > 0)
 			return sx(h.div, undefined, styles.frame).children(
 				ButtonLink(h, "#page", { style: styles.skip })
 					.on("click", SidebarMessage.ClickedSkip(), { preventDefault: true })
 					.children("Skip to content"),
-				sx(h.div, undefined, styles.top).children(
-					family !== null && family.kids.length > 0
-						? Select(h)
-								.attrs({ "aria-label": "Kid" })
-								.value(account._tag === "SignedIn" ? (account.device.kid ?? "") : "")
-								.disabled(model.switching)
-								.on("change", ({ value }) => SidebarMessage.PickedKid({ kid: value }))
-								.children(
-									family.kids.map((kid) =>
-										h.option
-											.key(kid.id)
-											.attrs({ value: kid.id })
-											.children(kidLabel(kid, family.kids, true)),
+				started &&
+					sx(h.div, undefined, styles.top).children(
+						sx(h.p, undefined, styles.teaching).attr("id", "teaching-label").children("Teaching"),
+						family !== null && family.kids.length > 0
+							? Select(h)
+									.attrs({ "aria-labelledby": "teaching-label" })
+									.value(account._tag === "SignedIn" ? (account.device.kid ?? "") : "")
+									.disabled(model.switching)
+									.on("change", ({ value }) => SidebarMessage.PickedKid({ kid: value }))
+									.children(
+										family.kids.map((kid) =>
+											h.option
+												.key(kid.id)
+												.attrs({ value: kid.id })
+												.children(kidLabel(kid, family.kids, true)),
+										),
+									)
+							: Select(h)
+									.attrs({ "aria-labelledby": "teaching-label" })
+									.value(settings.current.level)
+									.on("change", ({ value }) =>
+										isLevel(value) ? SidebarMessage.PickedLevel({ level: value }) : undefined,
+									)
+									.children(
+										LEVELS.map((level) =>
+											h.option.key(level).attrs({ value: level }).children(LEVEL_NAMES[level]),
+										),
 									),
-								)
-						: Select(h)
-								.attrs({ "aria-label": "Level" })
-								.value(settings.current.level)
-								.on("change", ({ value }) =>
-									isLevel(value) ? SidebarMessage.PickedLevel({ level: value }) : undefined,
-								)
-								.children(
-									LEVELS.map((level) =>
-										h.option.key(level).attrs({ value: level }).children(LEVEL_NAMES[level]),
-									),
-								),
-					h.form
-						.attr("role", "search")
-						.on("submit", SidebarMessage.SubmittedSearch())
-						.children(
-							sx(h.label, undefined, ps.srOnly)
-								.attr("for", "library-search")
-								.children("Search the library"),
-							Input(h)
-								.attrs({
-									id: "library-search",
-									type: "search",
-									placeholder: "Search or 3.NF.1",
-									enterkeyhint: "search",
-									autocomplete: "off",
-								})
-								.value(model.q)
-								.on("input", ({ value }) => SidebarMessage.ChangedQuery({ text: value })),
-						),
-				),
+					),
 				sx(h.div, undefined, styles.nav).children(
 					Nav(h, {
 						props: {
 							label: "Main",
-							current: placeFor(h.props.head),
+							current,
+							// The open place shows what sits under it; the others stay one line each.
+							expanded: current ? [current] : [],
 							sections: sectionsFor(account, h.props.head),
 						},
 						// Every place is a link, so there is nothing to answer.
@@ -300,10 +271,11 @@ export const Sidebar = Html.component({
 				sx(h.div, undefined, styles.foot).children(
 					model.failed !== null &&
 						sx(h.p, undefined, styles.failed).attr("role", "alert").children(model.failed),
-					Button(h, { tone: "primary", style: styles.wide })
-						.attr("data-place", "child")
-						.on("click", SidebarMessage.ClickedChild())
-						.children(Icon(h, "child", { size: 16 }), "Hand to child"),
+					started &&
+						Button(h, { style: styles.wide })
+							.attr("data-place", "child")
+							.on("click", SidebarMessage.ClickedChild())
+							.children(Icon(h, "child", { size: 16 }), "Hand to child"),
 					account._tag === "SignedIn"
 						? sx(h.div, undefined, styles.account).children(
 								sx(h.span, undefined, styles.email)
